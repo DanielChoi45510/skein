@@ -2001,6 +2001,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-28T23:48:37.286305Z",
+    "id": "t22883cf25cdd",
+    "item_ids": [
+      "cab223fb5a6bdc67"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-28T22:32:53Z",
+    "state": "pending",
+    "title": "US shoppers spent billions on Black Friday while seeking wide-ranging deals",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t22aee7627680",
     "item_ids": [
@@ -3116,6 +3128,18 @@
     "state": "pending",
     "title": "House Democrats Win an 85-Seat Margin",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-28T23:48:37.286305Z",
+    "id": "t3d7814006599",
+    "item_ids": [
+      "1562be590edca473"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-28T23:14:55Z",
+    "state": "pending",
+    "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
