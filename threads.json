@@ -26,10 +26,11 @@
       "aca31400fc4deb34",
       "60ee51a3238329bf",
       "79af71bc59b20ad7",
-      "aebb8dc1c8ddcec3"
+      "aebb8dc1c8ddcec3",
+      "2ce223d9455e0523"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-27T10:02:41Z",
+    "last_item_at": "2026-11-28T20:25:09Z",
     "state": "active",
     "title": "Consumer Discretionary",
     "topic_id": "markets"
@@ -4737,7 +4738,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-25T20:38:48Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Global · Youth",
     "topic_id": "world-news"
   },
