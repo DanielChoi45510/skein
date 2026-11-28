@@ -6490,6 +6490,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-28T22:48:45.555047Z",
+    "id": "t91421d2de236",
+    "item_ids": [
+      "f0dfabe8e9cacc2e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-28T22:33:43Z",
+    "state": "pending",
+    "title": "Cyberattack on SAT administrator College Board exposed user data, organization says",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-26T23:48:46.402939Z",
     "id": "t91c433087bbf",
     "item_ids": [
@@ -10293,12 +10305,13 @@
       "0475b9c8a2958ccd",
       "38d03ba2e3bd0970",
       "20483f433c207d56",
-      "c3dfc40043e14821"
+      "c3dfc40043e14821",
+      "79e3d7956fc16c0e"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T17:09:19Z",
+    "last_item_at": "2026-11-28T20:40:28Z",
     "state": "active",
-    "title": "Attack · Saudi · Capital · Houthi",
+    "title": "Saudi · Arabia · Attack · Houthi",
     "topic_id": "world-news"
   },
   {
@@ -10890,6 +10903,18 @@
     "state": "active",
     "title": "France · Presidential",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-28T22:48:45.555047Z",
+    "id": "tf2995003b599",
+    "item_ids": [
+      "8b716eecbb9560f2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-28T11:57:04Z",
+    "state": "pending",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
