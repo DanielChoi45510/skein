@@ -2275,7 +2275,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T23:03:16Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Died · Hong · Kong · Fire",
     "topic_id": "world-news"
   },
@@ -2979,12 +2979,13 @@
     "created_at": "2026-11-27T09:48:41.326343Z",
     "id": "t36cdcdcecf8c",
     "item_ids": [
-      "067cd71670184835"
+      "067cd71670184835",
+      "4a524eb87d067e36"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T08:39:43Z",
-    "state": "pending",
-    "title": "Spain election: what the main parties are proposing",
+    "last_item_at": "2026-11-29T23:20:48Z",
+    "state": "active",
+    "title": "Spain · Election",
     "topic_id": "us-politics"
   },
   {
@@ -4966,6 +4967,18 @@
     "state": "pending",
     "title": "International Student Enrollment Plunged. Schools Are Bracing for More Losses.",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-29T23:48:36.354096Z",
+    "id": "t60dddcae78e1",
+    "item_ids": [
+      "bd208dc587ecd804"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T23:19:35Z",
+    "state": "pending",
+    "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-24T13:48:36.047221Z",
@@ -9070,10 +9083,11 @@
       "afa0307d1924d129",
       "45f5071859ce4628",
       "c9ef24c166401cc0",
-      "2a1e95a89eafe56f"
+      "2a1e95a89eafe56f",
+      "6b27b3d15d778314"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T22:27:00Z",
+    "last_item_at": "2026-11-29T23:39:51Z",
     "state": "active",
     "title": "Spain · Far · Right · Election",
     "topic_id": "world-news"
