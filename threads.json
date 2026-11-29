@@ -645,6 +645,18 @@
     "topic_id": "health-sleep"
   },
   {
+    "created_at": "2026-11-29T03:48:24.754541Z",
+    "id": "t06bf6bb99e76",
+    "item_ids": [
+      "0d396ce2e309b273"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-28T17:12:25Z",
+    "state": "pending",
+    "title": "Computer Disease (2020)",
+    "topic_id": "jobs-market"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t06d1d04905bb",
     "item_ids": [
@@ -1282,12 +1294,13 @@
       "05025eb8b78f9e3e",
       "85dfcb49ec463a20",
       "46ef955fb84061a4",
-      "f9556af68a1860b4"
+      "f9556af68a1860b4",
+      "0dff40e8c5104d80"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-28T15:39:19Z",
+    "last_item_at": "2026-11-29T02:17:31Z",
     "state": "active",
-    "title": "Elections · Taiwan · Local · China",
+    "title": "Taiwan · Elections · Beijing · China",
     "topic_id": "world-news"
   },
   {
@@ -2658,6 +2671,18 @@
     "last_item_at": "2026-11-26T20:09:25Z",
     "state": "pending",
     "title": "Israeli strikes kill 10 in Gaza as Iranian drones kill 2 Italians in Kuwait, and other Mideast news",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-29T03:48:24.754541Z",
+    "id": "t32da22c4710d",
+    "item_ids": [
+      "83e3ec5eea32e4fa"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-28T20:57:51Z",
+    "state": "pending",
+    "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
     "topic_id": "world-news"
   },
   {
@@ -6032,6 +6057,18 @@
     "state": "pending",
     "title": "Hollywood Needs a New Pixar",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-29T03:48:24.754541Z",
+    "id": "t834b3078a6f1",
+    "item_ids": [
+      "b8ef21ba7b58f8ed"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T03:00:00Z",
+    "state": "pending",
+    "title": "India’s Caste Census Spurs Political Reckoning Over Affirmative Action",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-24T18:48:44.911441Z",
@@ -10041,6 +10078,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-29T03:48:24.754541Z",
+    "id": "tdcf552271dea",
+    "item_ids": [
+      "76cb8a6d545b0cd1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-28T22:12:15Z",
+    "state": "pending",
+    "title": "PocketBase has moved off GitHub",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-25T16:48:43.548621Z",
     "id": "tdcf5ab0eb835",
     "item_ids": [
@@ -10869,10 +10918,11 @@
     "item_ids": [
       "7403440163c3efc3",
       "5833e94dd3221108",
-      "8b5af438bcfe1ded"
+      "8b5af438bcfe1ded",
+      "8a3f20822977a02a"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T15:15:19Z",
+    "last_item_at": "2026-11-28T19:54:16Z",
     "state": "active",
     "title": "Macy · Thanksgiving · Parade",
     "topic_id": "world-news"
