@@ -633,7 +633,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T16:55:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Myanmar · Genocide · Israel · Ruling",
     "topic_id": "world-news"
   },
@@ -2943,12 +2943,13 @@
     "id": "t36eac9c01107",
     "item_ids": [
       "32dc31d62f70b3f3",
-      "19951a57bc588867"
+      "19951a57bc588867",
+      "1e78815ddad8a5ee"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-21T19:11:51Z",
-    "state": "cooling",
-    "title": "Tech Outages Are Only the Beginning. A.I. Will Bring More Disruptions.",
+    "last_item_at": "2026-11-29T16:51:00Z",
+    "state": "active",
+    "title": "How AI Can Prevent More System Outages",
     "topic_id": "us-politics"
   },
   {
@@ -4999,7 +5000,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-19T17:23:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "A Lesson on the Economics of Tariff Leverage",
     "topic_id": "us-politics"
   },
@@ -9471,7 +9472,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T16:55:46Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump · GDP · Demands",
     "topic_id": "us-politics"
   },
@@ -9852,6 +9853,18 @@
     "state": "pending",
     "title": "Even Putin Is a ’90s Nostalgist",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-29T17:47:44.702759Z",
+    "id": "td2b2dbf3cb6b",
+    "item_ids": [
+      "f8a3d7fb857feb73"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T16:54:00Z",
+    "state": "pending",
+    "title": "Why Major League Baseball Barrels Toward a Lockout",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-25T04:48:48.459198Z",
