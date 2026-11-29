@@ -8613,12 +8613,13 @@
       "ee0e388866212e9f",
       "cc6f1b92e33952b8",
       "8683e10a2141ff98",
-      "2bfefdc460b5a437"
+      "2bfefdc460b5a437",
+      "f5777681b2ec8555"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-28T05:01:09Z",
+    "last_item_at": "2026-11-29T00:05:00Z",
     "state": "active",
-    "title": "Spain · Lose · Change · Power",
+    "title": "Spain · Lose · Power · Change",
     "topic_id": "world-news"
   },
   {
@@ -9464,6 +9465,18 @@
     "state": "pending",
     "title": "A New Trump Tactic to Restrict Transit Funding: Rewrite the Rules",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-29T00:36:38.487419Z",
+    "id": "td03a9bd09013",
+    "item_ids": [
+      "e03d97fc25a0e7e7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-28T20:19:37Z",
+    "state": "pending",
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-23T05:03:30.236987Z",
