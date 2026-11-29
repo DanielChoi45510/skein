@@ -208,10 +208,12 @@
       "c226238599fb7244",
       "c1b0c64a9570186d",
       "792b6d077f801296",
-      "b73889353b3f4328"
+      "b73889353b3f4328",
+      "81043fcf66a7ee61",
+      "4443f26e39fbe00d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-27T06:24:00Z",
+    "last_item_at": "2026-11-29T10:30:00Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -346,10 +348,11 @@
       "d64a1996074ed6a8",
       "c50e35a00a88a520",
       "e1f301116bd61209",
-      "d0860cd544d04ff4"
+      "d0860cd544d04ff4",
+      "a010cdd3d8cf76ec"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-27T10:57:43Z",
+    "last_item_at": "2026-11-29T10:30:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -1299,6 +1302,19 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-11-29T10:48:47.324522Z",
+    "id": "t11e837812c1c",
+    "item_ids": [
+      "bbee6ef2a4733d40",
+      "6a9a8420afb2d662"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T10:00:49Z",
+    "state": "active",
+    "title": "Gold · Fueling",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T04:48:41.211473Z",
     "id": "t12bd6b156fde",
     "item_ids": [
@@ -1337,7 +1353,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T10:04:03Z",
-    "state": "active",
+    "state": "cooling",
     "title": "How a Thanksgiving Tradition Connects to Presidential Powers",
     "topic_id": "us-politics"
   },
@@ -4591,6 +4607,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-29T10:48:47.324522Z",
+    "id": "t5de0f62021ff",
+    "item_ids": [
+      "da65e8e5caa4a180"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T10:30:00Z",
+    "state": "pending",
+    "title": "How Drug Lords Transformed the Amazon Into an Underworld Crossroads",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t5e2e1c9dc13c",
     "item_ids": [
@@ -5843,6 +5871,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-29T10:48:47.324522Z",
+    "id": "t7cad637d8f6c",
+    "item_ids": [
+      "72c9a3cef73c173f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T10:00:00Z",
+    "state": "pending",
+    "title": "5 ways states could expand voting access after Democrats' election gains",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t7db4f1910d2c",
     "item_ids": [
@@ -6385,6 +6425,18 @@
     "state": "pending",
     "title": "As Trump basks in summit pomp, China's Xi strengthens his hand",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-29T10:48:47.324522Z",
+    "id": "t8bf4a25caa72",
+    "item_ids": [
+      "bd36cc9825ca3fb9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T10:01:50Z",
+    "state": "pending",
+    "title": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T10:43:53.978530Z",
@@ -7898,6 +7950,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-29T10:48:47.324522Z",
+    "id": "tae1095fe35af",
+    "item_ids": [
+      "fd387b0a29e76da7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T10:01:04Z",
+    "state": "pending",
+    "title": "History vs. Housing: Juneau Shows How Hard Tackling Affordability Can Be",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T22:48:27.815057Z",
     "id": "tae241aa0bb96",
     "item_ids": [
@@ -8689,7 +8753,8 @@
       "2bfefdc460b5a437",
       "f5777681b2ec8555",
       "5f32b7cc2381f2bb",
-      "4e46f50e9478c09b"
+      "4e46f50e9478c09b",
+      "afa0307d1924d129"
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T08:49:35Z",
@@ -9782,7 +9847,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T10:00:12Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Duped · Fighting · Russia",
     "topic_id": "world-news"
   },
@@ -10487,6 +10552,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-29T10:48:47.324522Z",
+    "id": "te94e71fc3141",
+    "item_ids": [
+      "934ffbeb3660f40e"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-11-29T10:01:03Z",
+    "state": "pending",
+    "title": "Can Exposure to Black Mold Really Induce Murderous Rage?",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-11-27T11:48:38.683149Z",
     "id": "te9b16ef2f19a",
     "item_ids": [
@@ -10977,7 +11054,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T10:03:58Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Move · Trump",
     "topic_id": "us-politics"
   },
