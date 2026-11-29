@@ -7827,12 +7827,13 @@
     "id": "ta6b0aa711826",
     "item_ids": [
       "dbc76a5012a78768",
-      "038eaedf77af7e47"
+      "038eaedf77af7e47",
+      "86c2fd2af96ddae4"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-21T13:00:00Z",
-    "state": "cooling",
-    "title": "Our Best Stuff on the Spate of Tech Outages",
+    "last_item_at": "2026-11-29T21:08:49Z",
+    "state": "active",
+    "title": "Government · Tech",
     "topic_id": "us-politics"
   },
   {
@@ -8245,6 +8246,18 @@
     "last_item_at": "2026-11-24T06:01:00Z",
     "state": "pending",
     "title": "How Ukrainian Forces Are Dealing With Starlink Uncertainty",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-29T21:48:26.218760Z",
+    "id": "taf24147378ea",
+    "item_ids": [
+      "cbba61b7645f2b72"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T21:01:44Z",
+    "state": "pending",
+    "title": "Kremlin says Europe hindering Ukraine peace prospects",
     "topic_id": "world-news"
   },
   {
@@ -8993,10 +9006,11 @@
       "5f32b7cc2381f2bb",
       "4e46f50e9478c09b",
       "afa0307d1924d129",
-      "45f5071859ce4628"
+      "45f5071859ce4628",
+      "c9ef24c166401cc0"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T18:45:20Z",
+    "last_item_at": "2026-11-29T21:30:00Z",
     "state": "active",
     "title": "Spain · Far · Right · Election",
     "topic_id": "world-news"
@@ -10480,6 +10494,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-29T21:48:26.218760Z",
+    "id": "tdc8e80760da3",
+    "item_ids": [
+      "3d9ef15620a690a9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T21:16:00Z",
+    "state": "pending",
+    "title": "Notable & Quotable: The Hurricane Season That Wasn’t",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T05:00:54.883483Z",
     "id": "tdcdd856e9c0a",
     "item_ids": [
@@ -10844,12 +10870,13 @@
       "20483f433c207d56",
       "c3dfc40043e14821",
       "79e3d7956fc16c0e",
-      "e231e30d7fdd29d1"
+      "e231e30d7fdd29d1",
+      "27e06dd7aadec00b"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T12:02:03Z",
+    "last_item_at": "2026-11-29T21:25:49Z",
     "state": "active",
-    "title": "Saudi · Arabia · Houthi · Houthis",
+    "title": "Houthis · Saudi · Arabia · Houthi",
     "topic_id": "world-news"
   },
   {
@@ -12044,11 +12071,12 @@
       "fa9136539de5ecb7",
       "1881b895e965b033",
       "9b7f0538ab934225",
-      "555529a69b5d605c"
+      "555529a69b5d605c",
+      "512e6210ed674ab4"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-24T20:02:03Z",
-    "state": "cooling",
+    "last_item_at": "2026-11-29T21:43:48Z",
+    "state": "active",
     "title": "Jensen · Huang · Nvidia · Trump",
     "topic_id": "ai-news"
   },
