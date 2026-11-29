@@ -3124,6 +3124,19 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-29T22:48:27.244284Z",
+    "id": "t3902cfcd8045",
+    "item_ids": [
+      "27635485fadad5d0",
+      "2eb87ecd80002d05"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T22:28:00Z",
+    "state": "active",
+    "title": "Reading · Tea · Leaves · Free",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t3915651da431",
     "item_ids": [
@@ -3757,6 +3770,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-11-29T22:48:27.244284Z",
+    "id": "t4745e8b99e64",
+    "item_ids": [
+      "35b780133f6f4bfa"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T22:40:09Z",
+    "state": "pending",
+    "title": "Europe loses its loudest left-wing leader as Spain's Sanchez defeated",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t48211cfc1ea9",
     "item_ids": [
@@ -4191,6 +4216,18 @@
     "state": "pending",
     "title": "Net Migration to U.K. Falls to Lowest Level Since 1997, Excluding Pandemic",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-29T22:48:27.244284Z",
+    "id": "t51e062c09c4c",
+    "item_ids": [
+      "b8ecc44442436af2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T22:24:00Z",
+    "state": "pending",
+    "title": "Excessive Fines Return to the Supreme Court in Jouppi v. Alaska",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-28T12:48:40.119316Z",
@@ -6014,12 +6051,13 @@
     "created_at": "2026-11-28T13:48:30.413540Z",
     "id": "t7b18ab46c3d5",
     "item_ids": [
-      "5e4f0d4d005721e4"
+      "5e4f0d4d005721e4",
+      "c33deb9de718d0fe"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-28T12:43:42Z",
-    "state": "pending",
-    "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+    "last_item_at": "2026-11-29T22:24:00Z",
+    "state": "active",
+    "title": "Supreme · Court",
     "topic_id": "us-politics"
   },
   {
@@ -6344,6 +6382,18 @@
     "last_item_at": "2026-11-24T02:15:59Z",
     "state": "pending",
     "title": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-29T22:48:27.244284Z",
+    "id": "t83e3c24c7ec8",
+    "item_ids": [
+      "895bd6a414e0e790"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T19:20:51Z",
+    "state": "pending",
+    "title": "France beat Springboks to win Nations Championship in all-time classic",
     "topic_id": "world-news"
   },
   {
@@ -8021,6 +8071,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-29T22:48:27.244284Z",
+    "id": "taacdb7b173b6",
+    "item_ids": [
+      "c39d562ccd196a08"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T22:29:19Z",
+    "state": "pending",
+    "title": "Turnout reaches levels rarely seen in 50 years.",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-27T15:48:29.653356Z",
     "id": "taae2af0c9abf",
     "item_ids": [
@@ -9007,10 +9069,11 @@
       "4e46f50e9478c09b",
       "afa0307d1924d129",
       "45f5071859ce4628",
-      "c9ef24c166401cc0"
+      "c9ef24c166401cc0",
+      "2a1e95a89eafe56f"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T21:30:00Z",
+    "last_item_at": "2026-11-29T22:27:00Z",
     "state": "active",
     "title": "Spain · Far · Right · Election",
     "topic_id": "world-news"
