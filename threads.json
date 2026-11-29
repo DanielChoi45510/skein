@@ -6301,6 +6301,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-29T09:48:36.799992Z",
+    "id": "t89d73d3f5d55",
+    "item_ids": [
+      "680ed7fd763bb606"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T09:15:55Z",
+    "state": "pending",
+    "title": "Israeli leadership rivals begin talks to break election deadlock",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T10:48:44.901744Z",
     "id": "t8aa9c591bff1",
     "item_ids": [
@@ -8676,12 +8688,13 @@
       "8683e10a2141ff98",
       "2bfefdc460b5a437",
       "f5777681b2ec8555",
-      "5f32b7cc2381f2bb"
+      "5f32b7cc2381f2bb",
+      "4e46f50e9478c09b"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T05:01:05Z",
+    "last_item_at": "2026-11-29T08:49:35Z",
     "state": "active",
-    "title": "Spain · Far · Right · Power",
+    "title": "Far · Spain · Right · Power",
     "topic_id": "world-news"
   },
   {
@@ -11269,7 +11282,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T09:09:49Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Fire · Cairo · Dozens",
     "topic_id": "world-news"
   },
