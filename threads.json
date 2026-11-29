@@ -592,6 +592,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-29T12:48:33.857224Z",
+    "id": "t046daa84f39b",
+    "item_ids": [
+      "515747105d17f8bd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T12:00:00Z",
+    "state": "pending",
+    "title": "The Tragedy of Prediction Markets",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t0523ddca4df1",
     "item_ids": [
@@ -1084,6 +1096,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-29T12:48:33.857224Z",
+    "id": "t0d09090c57da",
+    "item_ids": [
+      "c6b27d3483404bda"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T12:00:13Z",
+    "state": "pending",
+    "title": "As a Mother, It’s My Duty to Raise Better Men",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t0d87730d8496",
     "item_ids": [
@@ -1501,12 +1525,13 @@
     "item_ids": [
       "603b5b3a9a99f4b1",
       "ab10e0b13048fd79",
-      "c33817265957a248"
+      "c33817265957a248",
+      "d90a2e54cadfe9a6"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-26T06:00:04Z",
-    "state": "cooling",
-    "title": "The Spanish Bulwark of Progressivism May Be Crumbling",
+    "last_item_at": "2026-11-29T12:00:00Z",
+    "state": "active",
+    "title": "Why the New Christian Right Sounds More Like the New Atheists",
     "topic_id": "us-politics"
   },
   {
@@ -3812,6 +3837,18 @@
     "last_item_at": "2026-11-27T17:41:49Z",
     "state": "pending",
     "title": "Spanish Police Find a Vast Marijuana Bunker Beneath a Backyard Playground",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-29T12:48:33.857224Z",
+    "id": "t4bd90b3ab9d2",
+    "item_ids": [
+      "59226731377fc4c5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T12:00:06Z",
+    "state": "pending",
+    "title": "My Father, John le Carré, Knew Whom to Trust",
     "topic_id": "world-news"
   },
   {
@@ -10255,6 +10292,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-11-29T12:48:33.857224Z",
+    "id": "tddcfe904f8b5",
+    "item_ids": [
+      "75bf90748cfe8266"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T11:59:53Z",
+    "state": "pending",
+    "title": "Swiss voters likely to accept looser rules on arms exports",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tddd6de296961",
     "item_ids": [
@@ -10544,12 +10593,13 @@
       "38d03ba2e3bd0970",
       "20483f433c207d56",
       "c3dfc40043e14821",
-      "79e3d7956fc16c0e"
+      "79e3d7956fc16c0e",
+      "e231e30d7fdd29d1"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-28T20:40:28Z",
+    "last_item_at": "2026-11-29T12:02:03Z",
     "state": "active",
-    "title": "Saudi · Arabia · Attack · Houthi",
+    "title": "Saudi · Arabia · Houthi · Houthis",
     "topic_id": "world-news"
   },
   {
@@ -11099,12 +11149,13 @@
       "fd2593a31b066d9f",
       "2c1d902c2e1a6e7b",
       "65ea1dd9d99d3138",
-      "85ba8db2afd4b9a9"
+      "85ba8db2afd4b9a9",
+      "504532c5d3c830d3"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-26T10:03:58Z",
-    "state": "cooling",
-    "title": "Move · Trump",
+    "last_item_at": "2026-11-29T12:00:00Z",
+    "state": "active",
+    "title": "Trump · Move",
     "topic_id": "us-politics"
   },
   {
