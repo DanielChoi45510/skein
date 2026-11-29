@@ -2619,6 +2619,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-29T19:48:38.045447Z",
+    "id": "t2fc76b91cc6d",
+    "item_ids": [
+      "531559c7ce808e88"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T19:34:00Z",
+    "state": "pending",
+    "title": "Venezuelans Sour on Trump’s Post-Maduro Strategy",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T14:48:38.783438Z",
     "id": "t2ffc24da2339",
     "item_ids": [
@@ -2817,6 +2829,18 @@
     "state": "pending",
     "title": "China Bars Bloomberg Reporter From Trilateral Talks for Asking a Question",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-29T19:48:38.045447Z",
+    "id": "t34d2cfad8829",
+    "item_ids": [
+      "7675d1e03746b8f3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T11:00:08Z",
+    "state": "pending",
+    "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-24T11:48:45.891620Z",
@@ -3521,12 +3545,13 @@
     "item_ids": [
       "5071cad85fccd006",
       "8ded4bccf2111a44",
-      "0f7967f6adbaf52f"
+      "0f7967f6adbaf52f",
+      "3b912de4a95039fa"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T21:48:00Z",
+    "last_item_at": "2026-11-29T18:51:00Z",
     "state": "active",
-    "title": "Why Democrats Should Pursue Air-Traffic Reform",
+    "title": "WSJ · Democrats",
     "topic_id": "world-news"
   },
   {
@@ -5863,6 +5888,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-29T19:48:38.045447Z",
+    "id": "t7993664559d3",
+    "item_ids": [
+      "55a25a1f3192abaa"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T18:58:00Z",
+    "state": "pending",
+    "title": "WSJ Opinion: Blue Wave Could Engulf School Choice",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t79d6beaed71d",
     "item_ids": [
@@ -7499,6 +7536,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-29T19:48:38.045447Z",
+    "id": "ta14c9452976d",
+    "item_ids": [
+      "2ad1ed22b93d5302"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T19:09:00Z",
+    "state": "pending",
+    "title": "WSJ Opinion: Hits and Misses of the Week",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T12:34:08.686149Z",
     "id": "ta1a2a3819b19",
     "item_ids": [
@@ -7689,10 +7738,11 @@
       "b04ba6c29797159e",
       "291eec9f66e9f955",
       "fb9acb1fdf4c6b31",
-      "62a7744a22371bcc"
+      "62a7744a22371bcc",
+      "c4dd7ac568a35b5d"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T13:06:18Z",
+    "last_item_at": "2026-11-29T18:02:00Z",
     "state": "active",
     "title": "Nvidia · Trump · Jensen · Huang",
     "topic_id": "us-politics"
