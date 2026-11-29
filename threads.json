@@ -1021,6 +1021,18 @@
     "topic_id": "health-wellbeing"
   },
   {
+    "created_at": "2026-11-29T05:48:42.998340Z",
+    "id": "t0c29082ee076",
+    "item_ids": [
+      "5dea7b00a7fcc78c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T05:01:12Z",
+    "state": "pending",
+    "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T15:49:13.573524Z",
     "id": "t0c360aa1cda9",
     "item_ids": [
@@ -8663,12 +8675,13 @@
       "cc6f1b92e33952b8",
       "8683e10a2141ff98",
       "2bfefdc460b5a437",
-      "f5777681b2ec8555"
+      "f5777681b2ec8555",
+      "5f32b7cc2381f2bb"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T00:05:00Z",
+    "last_item_at": "2026-11-29T05:01:05Z",
     "state": "active",
-    "title": "Spain · Lose · Power · Change",
+    "title": "Spain · Far · Right · Power",
     "topic_id": "world-news"
   },
   {
@@ -10566,7 +10579,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T05:01:04Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Was Japan Prime Minister Takaichi Snubbed at China’s Big Summit?",
     "topic_id": "world-news"
   },
@@ -10711,10 +10724,11 @@
     "item_ids": [
       "0af7401b5a3894e5",
       "f83cfed049decf0e",
-      "4f3ec132f13fb8d5"
+      "4f3ec132f13fb8d5",
+      "0900853d5041d86b"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-11-19T16:09:55Z",
+    "last_item_at": "2026-11-28T14:20:00Z",
     "state": "active",
     "title": "Tablets",
     "topic_id": "tech-trackers"
@@ -11063,6 +11077,18 @@
     "state": "pending",
     "title": "Religion Is a Solution to the Problems of Our Tech Age",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-29T05:48:42.998340Z",
+    "id": "tf349e041e85e",
+    "item_ids": [
+      "16fb28c2a0fa580d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T05:01:14Z",
+    "state": "pending",
+    "title": "Afrikaners Cry Foul Over White Supremacy Accusations",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-26T12:48:42.229036Z",
