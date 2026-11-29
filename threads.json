@@ -350,10 +350,11 @@
       "c50e35a00a88a520",
       "e1f301116bd61209",
       "d0860cd544d04ff4",
-      "a010cdd3d8cf76ec"
+      "a010cdd3d8cf76ec",
+      "e2f6a77f34f12de9"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-29T10:30:00Z",
+    "last_item_at": "2026-11-29T11:28:20Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -6917,7 +6918,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T16:04:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Nvidia · Shipments · Southeast",
     "topic_id": "world-news"
   },
