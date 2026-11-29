@@ -1547,7 +1547,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T11:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Britain · Burnham · Reset · Brexit",
     "topic_id": "world-news"
   },
@@ -2099,7 +2099,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T11:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Gratitude Is the Taproot of American Identity",
     "topic_id": "us-politics"
   },
@@ -3240,6 +3240,18 @@
     "last_item_at": "2026-11-27T00:47:43Z",
     "state": "active",
     "title": "Death-sentenced Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-29T11:48:24.580678Z",
+    "id": "t3e39fe60d3dd",
+    "item_ids": [
+      "0097f80217ef2427"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T00:01:11Z",
+    "state": "pending",
+    "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
     "topic_id": "world-news"
   },
   {
@@ -4667,6 +4679,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-29T11:48:24.580678Z",
+    "id": "t5e8b34b8ad04",
+    "item_ids": [
+      "069f1e50ab54cd4a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T11:00:00Z",
+    "state": "pending",
+    "title": "The Age of Informative News Is Over",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T21:48:44.228305Z",
     "id": "t5e92300dd447",
     "item_ids": [
@@ -4973,12 +4997,13 @@
       "f9aaa50a66ad629d",
       "571fb16af3cdada5",
       "d4c26b0fef85de44",
-      "bb802224487765a9"
+      "bb802224487765a9",
+      "0ff9b3b0fe494b17"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T06:01:00Z",
+    "last_item_at": "2026-11-29T11:00:00Z",
     "state": "active",
-    "title": "The Nvidia Scandal Exposes a Bigger Failure",
+    "title": "What the Nvidia Saga Reveals About Our Polarized Times",
     "topic_id": "us-politics"
   },
   {
@@ -8569,7 +8594,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T11:11:53Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Least · Fire",
     "topic_id": "us-politics"
   },
@@ -8584,6 +8609,18 @@
     "state": "pending",
     "title": "Radio Offers Russian Troops Classic Rock, Nostalgia — and Pleas to Surrender",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-29T11:48:24.580678Z",
+    "id": "tb8dd90917e1b",
+    "item_ids": [
+      "ddd6a215095990bb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T11:00:00Z",
+    "state": "pending",
+    "title": "Britain’s Abortion Warning for America",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-25T16:48:43.548621Z",
@@ -9777,6 +9814,18 @@
     "state": "active",
     "title": "6 Craft Retreats Offer Knitting, Pottery and More for All Skill Levels",
     "topic_id": "health-training"
+  },
+  {
+    "created_at": "2026-11-29T11:48:24.580678Z",
+    "id": "td48472046c1b",
+    "item_ids": [
+      "6598f1cf930c1494"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T11:33:43Z",
+    "state": "pending",
+    "title": "Fixing America’s Assimilation Crisis Begins at Home",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-28T01:48:38.460540Z",

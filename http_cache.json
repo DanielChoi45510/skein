@@ -12,19 +12,19 @@
     "last_modified": "Sun, 29 Nov 2026 01:04:53 GMT"
   },
   "https://deepmind.google/blog/rss.xml": {
-    "etag": "\"QVXwCg\"",
+    "etag": "\"prY9xw\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"9ec4-PSkJN9mtNRjCuBeQIOJAgHVo0sw\"",
+    "etag": "W/\"9ec4-wa+tpafJ7ElEHQJEqViQ8LgFwjY\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f4ad-eLWMDzRLXKmlxYM2oxkomgA4nNg\"",
+    "etag": "W/\"f4ad-IoigaRUEdegzRCxV1g7SL9QYVT0\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"ca8d-DlPRK7i9AfvFQ2hAJuMI774aa8c\"",
+    "etag": "W/\"ca8d-mr5MPgRbCN5QaUf/11+5SDbwkgE\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
@@ -32,7 +32,7 @@
     "last_modified": "Wed, 25 Nov 2026 15:58:30 GMT"
   },
   "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss": {
-    "etag": "W/\"b117-RghljgVOxwQvY6svdYzhOhbuMq8\"",
+    "etag": "W/\"b54a-fEq/wdVOA3MqO/I7Ck3xz7VJaUA\"",
     "last_modified": null
   },
   "https://flipboard.com/@associatedpress/u.s.-news-lhl4uphvz.rss": {
@@ -43,12 +43,8 @@
     "etag": null,
     "last_modified": "Sun, 29 Nov 2026 02:24:23 GMT"
   },
-  "https://latent.space/feeds/news.xml": {
-    "etag": null,
-    "last_modified": "Sun, 29 Nov 2026 10:47:49 GMT"
-  },
   "https://newsletter.pragmaticengineer.com/feed": {
-    "etag": "W/\"b69b3-g3T2CJ0ajSgudYco4+OJDOhRMX0\"",
+    "etag": "W/\"b69b3-8KYIjsKuU/LmehMKtRrEob2kHkE\"",
     "last_modified": null
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml": {
@@ -84,15 +80,15 @@
     "last_modified": "Tue, 24 Nov 2026 19:00:17 GMT"
   },
   "https://www.nationalreview.com/feed/": {
-    "etag": "W/\"70fc9611302816ee0016a54a334d03fcfc0748d59a93d7d7d0d8f50d70a3b254\"",
+    "etag": "W/\"44d8bfdf4fef0c265502102d6dc912b99d007bee6f2dd6e1114bb9c942494b99\"",
     "last_modified": null
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Sun, 29 Nov 2026 10:48:54 GMT"
+    "last_modified": "Sun, 29 Nov 2026 11:48:30 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
-    "etag": "W/\"e0f01-NBTYKL/IE1R0sIqARc1cdilxkA4\"",
+    "etag": "W/\"e0f01-wsQkxU1PsHrfXbwG+gPs61673AM\"",
     "last_modified": null
   },
   "https://www.rtings.com/latest-rss.xml": {
