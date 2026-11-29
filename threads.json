@@ -697,7 +697,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T14:35:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "A Coming Democratic Push for Medicare for All",
     "topic_id": "us-politics"
   },
@@ -9671,6 +9671,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-29T14:48:36.175381Z",
+    "id": "tce6195201030",
+    "item_ids": [
+      "78e7416c5f175557"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T02:00:28Z",
+    "state": "pending",
+    "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T10:48:41.839815Z",
     "id": "tce7fad5092dc",
     "item_ids": [
@@ -10345,12 +10357,13 @@
     "created_at": "2026-11-29T12:48:33.857224Z",
     "id": "tddcfe904f8b5",
     "item_ids": [
-      "75bf90748cfe8266"
+      "75bf90748cfe8266",
+      "a823826bc340cbf3"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T11:59:53Z",
-    "state": "pending",
-    "title": "Swiss voters likely to accept looser rules on arms exports",
+    "last_item_at": "2026-11-29T14:09:46Z",
+    "state": "active",
+    "title": "Arms · Rules",
     "topic_id": "world-news"
   },
   {
@@ -10460,6 +10473,18 @@
     "last_item_at": "2026-11-24T18:52:19Z",
     "state": "pending",
     "title": "Schumer accuses Nvidia CEO of violating US export control law",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-29T14:48:36.175381Z",
+    "id": "te1edd3687f2e",
+    "item_ids": [
+      "78fb745ef7159304"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T14:00:02Z",
+    "state": "pending",
+    "title": "A Round of Opinions on the Supreme Court",
     "topic_id": "us-politics"
   },
   {
@@ -11670,7 +11695,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T14:30:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "WSJ Opinion: What Are You Thankful For?",
     "topic_id": "world-news"
   },
