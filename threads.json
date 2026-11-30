@@ -307,10 +307,11 @@
       "879d9ae0766fd1fc",
       "4c504e31016d1944",
       "7bc8bc0166e66e56",
-      "4d0a0e4807f4a94b"
+      "4d0a0e4807f4a94b",
+      "0120ef4a5fc9325e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T12:51:24Z",
+    "last_item_at": "2026-11-30T16:08:48Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -405,10 +406,11 @@
       "f689b3faa8d6e4a3",
       "22c46c7598ceb5e7",
       "0a1b4c860c792de5",
-      "5294a0f8467e44c2"
+      "5294a0f8467e44c2",
+      "9b3775789fb1348c"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T10:30:00Z",
+    "last_item_at": "2026-11-30T16:00:00Z",
     "state": "active",
     "title": "Real Estate",
     "topic_id": "markets"
@@ -6166,6 +6168,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-30T17:48:33.628781Z",
+    "id": "t752acf282f0a",
+    "item_ids": [
+      "bc2a9bd1e44ef3e3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T17:00:38Z",
+    "state": "pending",
+    "title": "What does a Senate majority leader actually do anyway?",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-26T03:48:47.077467Z",
     "id": "t754296c678a9",
     "item_ids": [
@@ -6748,6 +6762,18 @@
     "state": "active",
     "title": "Health · RFK · Jr",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-11-30T17:48:33.628781Z",
+    "id": "t82ebe463fa43",
+    "item_ids": [
+      "aadd23d9b22206a8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T11:52:42Z",
+    "state": "pending",
+    "title": "Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -8944,12 +8970,13 @@
     "created_at": "2026-11-30T16:48:37.469686Z",
     "id": "tae6bc6adc755",
     "item_ids": [
-      "7761c675c9ba3550"
+      "7761c675c9ba3550",
+      "4d1cef6c27fd44bb"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T16:07:53Z",
-    "state": "pending",
-    "title": "Sarkozy, first ex-head of an EU state ever imprisoned, fails to overturn 5-year term in Libya case",
+    "last_item_at": "2026-11-30T16:13:18Z",
+    "state": "active",
+    "title": "France's ex-President Sarkozy: what legal battles has he faced?",
     "topic_id": "us-politics"
   },
   {
@@ -10382,6 +10409,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-30T17:48:33.628781Z",
+    "id": "tc9756856f6f5",
+    "item_ids": [
+      "86a440ff410756a1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T17:22:08Z",
+    "state": "pending",
+    "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-24T11:48:45.891620Z",
     "id": "tc9a18f6f0213",
     "item_ids": [
@@ -10842,6 +10881,18 @@
     "last_item_at": "2026-11-22T15:47:00Z",
     "state": "pending",
     "title": "Buying Cheap Furniture Can Cost You More",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-30T17:48:33.628781Z",
+    "id": "td358f49e8410",
+    "item_ids": [
+      "01cb2c8e4fdbd528"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T17:36:52Z",
+    "state": "pending",
+    "title": "How Much Pro Bono in Big Law?",
     "topic_id": "us-politics"
   },
   {
