@@ -12,19 +12,19 @@
     "last_modified": "Sun, 29 Nov 2026 18:23:27 GMT"
   },
   "https://deepmind.google/blog/rss.xml": {
-    "etag": "\"L9kwrQ\"",
+    "etag": "\"0UIA6A\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"9c2a-kukckzd6hdrsaxu+TqnUSGt3fMk\"",
+    "etag": "W/\"9b38-EVlPyJWwQOjnXMT5vGnvrbHBVK4\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f8fa-DGx9pb4bUShVHHeMN0+IQ21ubtc\"",
+    "etag": "W/\"f8fa-HEgJU2XP4s78eIGK/VADlH7MvwI\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"cf6d-Cf9HI11Pg4YU7ACt0URSSQYEYU0\"",
+    "etag": "W/\"cf15-ysb9QXWPR+QewSZ1vCarUABtkwc\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
@@ -44,7 +44,7 @@
     "last_modified": "Sun, 29 Nov 2026 23:02:27 GMT"
   },
   "https://newsletter.pragmaticengineer.com/feed": {
-    "etag": "W/\"b69b3-nJQ3qvF5o18PXxIOMb2biIlqxIY\"",
+    "etag": "W/\"b69b3-F+iVOTgRgNez2IG9pLwaUvxz3O0\"",
     "last_modified": null
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml": {
@@ -72,8 +72,8 @@
     "last_modified": "Sun, 29 Nov 2026 23:15:14 GMT"
   },
   "https://www.cochrane.org/evidence/rss": {
-    "etag": "\"1796000405-gzip\"",
-    "last_modified": "Mon, 30 Nov 2026 01:00:05 GMT"
+    "etag": "\"1796005818-gzip\"",
+    "last_modified": "Mon, 30 Nov 2026 02:30:18 GMT"
   },
   "https://www.federalreserve.gov/feeds/press_monetary.xml": {
     "etag": "W/\"de8654b467cdd1:0\"",
@@ -85,10 +85,10 @@
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Mon, 30 Nov 2026 01:49:00 GMT"
+    "last_modified": "Mon, 30 Nov 2026 02:48:57 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
-    "etag": "W/\"e0f01-kNI5+VXj+zoIUHubp1zDfzQ+CnI\"",
+    "etag": "W/\"e0f01-8/yube3p2FA9be67WQwTk6QlKy8\"",
     "last_modified": null
   },
   "https://www.rtings.com/latest-rss.xml": {
