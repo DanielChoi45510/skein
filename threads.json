@@ -102,10 +102,11 @@
       "97eac82962c094eb",
       "814257e1bc9536a6",
       "7a68bc6140c21510",
-      "ab08edfbf091f238"
+      "ab08edfbf091f238",
+      "6e06666a2d2c9226"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-27T18:22:00Z",
+    "last_item_at": "2026-11-30T01:21:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -224,10 +225,11 @@
     "created_at": "2026-11-24T15:48:51.224435Z",
     "id": "markets--industrials",
     "item_ids": [
-      "65f1ce930456a87c"
+      "65f1ce930456a87c",
+      "1aab4d6ddc545cba"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-24T15:11:11Z",
+    "last_item_at": "2026-11-30T01:38:00Z",
     "state": "active",
     "title": "Industrials (incl. aerospace & defense)",
     "topic_id": "markets"
@@ -281,10 +283,11 @@
       "de1ff291eddd7949",
       "8234c4721cb10646",
       "cb3d9ebf7366cd42",
-      "96b18355215fdc7d"
+      "96b18355215fdc7d",
+      "2e28465d2bdf317b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-28T10:00:44Z",
+    "last_item_at": "2026-11-30T00:24:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -311,10 +314,11 @@
       "d43cb54503e0b6af",
       "fca44b556370d52f",
       "199c55078ef345e1",
-      "78d9a82c7a52749b"
+      "78d9a82c7a52749b",
+      "0f5581aa9009f20c"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-27T12:51:00Z",
+    "last_item_at": "2026-11-30T00:59:00Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -352,10 +356,11 @@
       "e1f301116bd61209",
       "d0860cd544d04ff4",
       "a010cdd3d8cf76ec",
-      "e2f6a77f34f12de9"
+      "e2f6a77f34f12de9",
+      "aa975490332a0969"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-29T11:28:20Z",
+    "last_item_at": "2026-11-30T01:15:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -2531,7 +2536,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-20T01:44:20Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Anthropic Has Gone Public. What Now?",
     "topic_id": "us-politics"
   },
@@ -3354,7 +3359,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T00:47:43Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Death-sentenced Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind",
     "topic_id": "world-news"
   },
@@ -5544,7 +5549,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T00:35:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump · Putin",
     "topic_id": "world-news"
   },
@@ -7550,6 +7555,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T01:48:52.354824Z",
+    "id": "t9d5a01eb2d27",
+    "item_ids": [
+      "67163f3437a81103"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T01:03:00Z",
+    "state": "pending",
+    "title": "International Criminal Court meets under cloud of US sanctions",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T23:48:50.044707Z",
     "id": "t9d6ab9b93c72",
     "item_ids": [
@@ -7995,6 +8012,18 @@
     "state": "pending",
     "title": "Why C.E.O.s Who Commit Adultery Are Dangerous for Their Companies",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-30T01:48:52.354824Z",
+    "id": "ta879edfcc676",
+    "item_ids": [
+      "400c8653c5003f6b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-29T18:28:11Z",
+    "state": "pending",
+    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -8621,12 +8650,13 @@
       "08a1b8764e52cecd",
       "b20f27120b84b303",
       "687e7a216ba2326b",
-      "a2c7a0e2d782b16a"
+      "a2c7a0e2d782b16a",
+      "291da15072940bb7"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T21:52:00Z",
+    "last_item_at": "2026-11-30T00:59:00Z",
     "state": "active",
-    "title": "Nvidia · Huang · Jensen · China",
+    "title": "Huang · Jensen · Nvidia · China",
     "topic_id": "world-news"
   },
   {
