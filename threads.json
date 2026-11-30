@@ -234,10 +234,11 @@
       "b73889353b3f4328",
       "81043fcf66a7ee61",
       "4443f26e39fbe00d",
-      "e044a15035ffde5b"
+      "e044a15035ffde5b",
+      "ac14e1478fe070cb"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T07:20:00Z",
+    "last_item_at": "2026-11-30T23:31:00Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -3011,6 +3012,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T23:48:50.321788Z",
+    "id": "t31717ec861c4",
+    "item_ids": [
+      "56f2e5ad2e1108b2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T23:14:58Z",
+    "state": "pending",
+    "title": "Nusseibeh gains ground but UN chief race remains deadlocked",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-27T17:48:40.558263Z",
     "id": "t31c1dd833a1e",
     "item_ids": [
@@ -4269,12 +4282,13 @@
     "id": "t4ba34a27d4b5",
     "item_ids": [
       "fdf57d77848f5d39",
-      "a596eecb59bc4ab4"
+      "a596eecb59bc4ab4",
+      "bcd94844405abb42"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T20:14:09Z",
+    "last_item_at": "2026-11-30T23:07:00Z",
     "state": "active",
-    "title": "US issues advisory saying China is riskier for business",
+    "title": "Issues · China",
     "topic_id": "world-news"
   },
   {
@@ -4554,6 +4568,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T23:48:50.321788Z",
+    "id": "t508aafa38dce",
+    "item_ids": [
+      "de1d1e4d49bc06a5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T23:03:00Z",
+    "state": "pending",
+    "title": "America’s Great Wealth Migration",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T17:48:40.108094Z",
     "id": "t5132ff4623d9",
     "item_ids": [
@@ -4605,12 +4631,13 @@
     "created_at": "2026-11-30T13:48:39.910731Z",
     "id": "t53b7994781cd",
     "item_ids": [
-      "9bf514f46fcdca0b"
+      "9bf514f46fcdca0b",
+      "d293a7c2ca7bcea1"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T13:00:00Z",
-    "state": "pending",
-    "title": "What the Race Realists Get Wrong",
+    "last_item_at": "2026-11-30T22:52:00Z",
+    "state": "active",
+    "title": "Med School Discrimination Recalls Bigotry of the Past",
     "topic_id": "us-politics"
   },
   {
@@ -8134,6 +8161,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-30T23:48:50.321788Z",
+    "id": "t9ab8be20bfe3",
+    "item_ids": [
+      "123fc27e428517f3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T23:05:14Z",
+    "state": "pending",
+    "title": "The future of abortion policy in Texas",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T04:48:44.339544Z",
     "id": "t9ad03909ea1e",
     "item_ids": [
@@ -8622,6 +8661,18 @@
     "state": "active",
     "title": "Ukraine · Press · Freedom",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-30T23:48:50.321788Z",
+    "id": "ta432584b0e99",
+    "item_ids": [
+      "759f76ff79a08d5d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T22:48:00Z",
+    "state": "pending",
+    "title": "This Is How Much Voters Hate Inflation",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T11:48:25.998267Z",
@@ -10433,6 +10484,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T23:48:50.321788Z",
+    "id": "tc2c263e8e1cf",
+    "item_ids": [
+      "8df5780469c7c277"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T23:28:43Z",
+    "state": "pending",
+    "title": "Sooner or Later",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T16:48:35.825333Z",
     "id": "tc2d77dfdc426",
     "item_ids": [
@@ -11079,6 +11142,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T23:48:50.321788Z",
+    "id": "td06ab5fb41c0",
+    "item_ids": [
+      "597f63f3b838cd2e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T20:42:03Z",
+    "state": "pending",
+    "title": "Trump administration issues new warning to US companies about risks in China",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "td12d3a79ca4c",
     "item_ids": [
@@ -11094,12 +11169,13 @@
     "created_at": "2026-11-30T21:26:29.842795Z",
     "id": "td156718ea295",
     "item_ids": [
-      "08c8b62af1621d9a"
+      "08c8b62af1621d9a",
+      "6e16d6ed23c19ab3"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T21:07:43Z",
-    "state": "pending",
-    "title": "Trump to end restrictions on cooperation with Azerbaijan, US official says",
+    "last_item_at": "2026-11-30T23:25:00Z",
+    "state": "active",
+    "title": "Opinion | Trump Makes a Strategic Play for Central Asia",
     "topic_id": "world-news"
   },
   {
@@ -12528,7 +12604,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T23:39:47Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Democrats · Federal · Contractors · Trump",
     "topic_id": "us-politics"
   },
@@ -12603,6 +12679,18 @@
     "state": "pending",
     "title": "AP reporter says Texas execution was like no other he's witnessed before",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-30T23:48:50.321788Z",
+    "id": "tefaa27a00f1c",
+    "item_ids": [
+      "8c0f0380fae13f4b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T23:06:28Z",
+    "state": "pending",
+    "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -12942,6 +13030,18 @@
     "last_item_at": "2026-11-27T12:00:00Z",
     "state": "cooling",
     "title": "Gift Guide for the AI Apocalypse",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-30T23:48:50.321788Z",
+    "id": "tf4d0f7740b97",
+    "item_ids": [
+      "f56fc90b25b3fffe"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T23:19:23Z",
+    "state": "pending",
+    "title": "What the Senate Rumble Between Schumer and Van Hollen Means for Democrats",
     "topic_id": "us-politics"
   },
   {
@@ -13479,7 +13579,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T23:11:19Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Severe · Storms · Power · Thanksgiving",
     "topic_id": "world-news"
   },
