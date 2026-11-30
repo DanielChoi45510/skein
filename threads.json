@@ -146,10 +146,11 @@
       "5186745e68617870",
       "16b75e4f5750b378",
       "cad7823fb7f1bc53",
-      "8cb6ed473d59f222"
+      "8cb6ed473d59f222",
+      "587a05c4412ce3fb"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T07:21:00Z",
+    "last_item_at": "2026-11-30T22:32:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -310,10 +311,12 @@
       "4c504e31016d1944",
       "7bc8bc0166e66e56",
       "4d0a0e4807f4a94b",
-      "0120ef4a5fc9325e"
+      "0120ef4a5fc9325e",
+      "dfdf58264386eaed",
+      "910ffb010946a144"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T16:08:48Z",
+    "last_item_at": "2026-11-30T21:53:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -488,6 +491,18 @@
     "last_item_at": "2026-11-20T17:00:00Z",
     "state": "pending",
     "title": "Trump initially accepted the midterm results, but most GOP voters doubt they were fair",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-30T22:48:39.012954Z",
+    "id": "t01175aa07de3",
+    "item_ids": [
+      "1b07f5159216fd6b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T22:22:00Z",
+    "state": "pending",
+    "title": "Congress Tells the IRS to Punish Losing Gamblers",
     "topic_id": "us-politics"
   },
   {
@@ -1177,6 +1192,18 @@
     "last_item_at": "2026-11-23T21:55:00Z",
     "state": "pending",
     "title": "Opinion | Anchors Aweigh on the SS United States",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-30T22:48:39.012954Z",
+    "id": "t0ca4472719ed",
+    "item_ids": [
+      "542b7790f0d2d867"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T22:19:00Z",
+    "state": "pending",
+    "title": "Yoav Gallant Comes to New York",
     "topic_id": "world-news"
   },
   {
@@ -2717,6 +2744,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T22:48:39.012954Z",
+    "id": "t2dd6a396cd16",
+    "item_ids": [
+      "0fccb462c0de8818"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T22:02:40Z",
+    "state": "pending",
+    "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-23T21:48:40.140351Z",
     "id": "t2de4e638610b",
     "item_ids": [
@@ -3042,10 +3081,11 @@
       "99be0c0a7e074380",
       "58da586369f33999",
       "7ad44f990f0c53ef",
-      "ed36a6f663ddfbb0"
+      "ed36a6f663ddfbb0",
+      "ee4f4765ef2148cf"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T00:00:00Z",
+    "last_item_at": "2026-11-30T22:03:20Z",
     "state": "active",
     "title": "AI · Frontier",
     "topic_id": "ai-news"
@@ -3209,6 +3249,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T22:48:39.012954Z",
+    "id": "t36a4c3da8490",
+    "item_ids": [
+      "0cd5f55a4a040350"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T22:22:00Z",
+    "state": "pending",
+    "title": "JB Pritzker’s Illinois Folly",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t36c691cbee66",
     "item_ids": [
@@ -3225,10 +3277,11 @@
     "id": "t36cdcdcecf8c",
     "item_ids": [
       "067cd71670184835",
-      "4a524eb87d067e36"
+      "4a524eb87d067e36",
+      "60c0e6abefe42de7"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T23:20:48Z",
+    "last_item_at": "2026-11-30T20:03:00Z",
     "state": "active",
     "title": "Spain · Election",
     "topic_id": "us-politics"
@@ -3469,6 +3522,18 @@
     "state": "pending",
     "title": "Border Barrier Cannot be Removed for Decades, Texas Republicans and D.O.J. Agree",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-30T22:48:39.012954Z",
+    "id": "t3b8219a48497",
+    "item_ids": [
+      "3d119bcfdae1b182"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T19:15:22Z",
+    "state": "pending",
+    "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -6456,6 +6521,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T22:48:39.012954Z",
+    "id": "t796680c9ed63",
+    "item_ids": [
+      "e12314a57c33cf30"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T21:51:58Z",
+    "state": "pending",
+    "title": "US Treasury's Bessent, UK's Healey discuss economic issues, G20 plans",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-29T19:48:38.045447Z",
     "id": "t7993664559d3",
     "item_ids": [
@@ -6752,7 +6829,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T21:48:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Putin · Summit · Xi · Trump",
     "topic_id": "world-news"
   },
@@ -7159,6 +7236,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T22:48:39.012954Z",
+    "id": "t88c711f1522c",
+    "item_ids": [
+      "12a896e93878a499"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T22:10:21Z",
+    "state": "pending",
+    "title": "Justice Department and Alabama agree to a settlement over the state's troubled prison system",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t890c420b01fb",
     "item_ids": [
@@ -7470,6 +7559,18 @@
     "state": "pending",
     "title": "The Call for Civility in a Divided Government",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-30T22:48:39.012954Z",
+    "id": "t91191170f00c",
+    "item_ids": [
+      "b45ad0d96d1b1717"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T22:07:30Z",
+    "state": "pending",
+    "title": "China’s new export rules may block US access to robotics hardware",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-28T22:48:45.555047Z",
@@ -8348,7 +8449,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T10:07:27Z",
-    "state": "pending",
+    "state": "active",
     "title": "Modi revives bill to dramatically redraw India's political map",
     "topic_id": "world-news"
   },
@@ -8973,6 +9074,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-30T22:48:39.012954Z",
+    "id": "tac5046feffb1",
+    "item_ids": [
+      "c9c73bfea33d2e9f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T22:19:21Z",
+    "state": "pending",
+    "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-27T22:48:27.815057Z",
     "id": "tac653dce166e",
     "item_ids": [
@@ -8981,7 +9094,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T21:58:19Z",
-    "state": "active",
+    "state": "cooling",
     "title": "AI-generated political ads didn't sway voters but they're probably not going anywhere",
     "topic_id": "us-politics"
   },
@@ -11495,10 +11608,11 @@
       "c8b690c8ec584c44",
       "bab6155974c03852",
       "01f63174add3a56b",
-      "e8c5396e0c901a99"
+      "e8c5396e0c901a99",
+      "dc065f97d4cb4b0a"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T16:05:33Z",
+    "last_item_at": "2026-11-30T21:22:07Z",
     "state": "active",
     "title": "Kim · Jong · Un · China",
     "topic_id": "world-news"
@@ -11514,7 +11628,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T21:50:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Plot · Electoral · College",
     "topic_id": "us-politics"
   },
@@ -11882,6 +11996,18 @@
     "last_item_at": "2026-11-30T06:00:24Z",
     "state": "pending",
     "title": "In France, to Feast Is Political",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-30T22:48:39.012954Z",
+    "id": "te497949cc0e6",
+    "item_ids": [
+      "3063704d0139a27a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T22:42:53Z",
+    "state": "pending",
+    "title": "A White House Ally Could Soon Assume Watchdog Role",
     "topic_id": "us-politics"
   },
   {
@@ -12265,10 +12391,11 @@
       "b842d21ffa31c9be",
       "dcdbf01a13cd369c",
       "0955bc4afcfd8da1",
-      "48dd6b9f4e8078fe"
+      "48dd6b9f4e8078fe",
+      "1fd0e04ac5a14646"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-11-27T16:53:06Z",
+    "last_item_at": "2026-11-30T21:51:10Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
@@ -12333,10 +12460,12 @@
       "9f65069e1b378911",
       "54548d32095a8c03",
       "4a3e4368fe606a45",
-      "4f9209e4dafdd752"
+      "4f9209e4dafdd752",
+      "b614134e3dea4fa3",
+      "df385125a29bf01e"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-11-30T20:45:27Z",
+    "last_item_at": "2026-11-30T21:33:48Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -12542,12 +12671,13 @@
     "created_at": "2026-11-30T10:48:37.088411Z",
     "id": "tf1689e19cdce",
     "item_ids": [
-      "bdaad528bc53af03"
+      "bdaad528bc53af03",
+      "84b719499715d6a0"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T09:49:25Z",
-    "state": "pending",
-    "title": "Kremlin says Estonia's border closure with Russia will cause suffering to people on both sides",
+    "last_item_at": "2026-11-30T22:03:24Z",
+    "state": "active",
+    "title": "Estonia · Border · Russia",
     "topic_id": "world-news"
   },
   {
@@ -12610,10 +12740,11 @@
       "65ea1dd9d99d3138",
       "85ba8db2afd4b9a9",
       "504532c5d3c830d3",
-      "52e3372205e7971b"
+      "52e3372205e7971b",
+      "738889d5311c33a3"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T18:21:00Z",
+    "last_item_at": "2026-11-30T22:25:00Z",
     "state": "active",
     "title": "Trump · Move",
     "topic_id": "us-politics"
@@ -13286,6 +13417,30 @@
     "last_item_at": "2026-11-23T13:19:43Z",
     "state": "pending",
     "title": "Tajikistan becomes fourth country to withdraw from ICC since US diplomatic push",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-30T22:48:39.012954Z",
+    "id": "tfc7d5cedf31b",
+    "item_ids": [
+      "4d81d86fb2d6e4e6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T22:13:38Z",
+    "state": "pending",
+    "title": "A little-known Patriot Act provision lets the government probe Americans' finances",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-30T22:48:39.012954Z",
+    "id": "tfc7f9657b9c1",
+    "item_ids": [
+      "c70b32e688bd6295"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T10:40:54Z",
+    "state": "pending",
+    "title": "Pakistani astronaut thanks China in Mandarin after returning from space mission",
     "topic_id": "world-news"
   },
   {
