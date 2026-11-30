@@ -68,7 +68,8 @@
       "5c68e4c7171891ec",
       "ca4c98bda71f2060",
       "db9f915a2e257b18",
-      "4b2f1de8d2745fad"
+      "4b2f1de8d2745fad",
+      "e7616d9286ccd585"
     ],
     "kind": "fixed",
     "last_item_at": "2026-11-30T00:00:00Z",
@@ -5651,7 +5652,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T04:52:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Zealand · Election",
     "topic_id": "world-news"
   },
@@ -9074,10 +9075,11 @@
       "2614a9bd98e3bf13",
       "98668531e5be1d68",
       "e30fe84cc23e9392",
-      "efb5aa0b0999e234"
+      "efb5aa0b0999e234",
+      "0f195825b5c7b76b"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T05:00:00Z",
+    "last_item_at": "2026-11-30T05:00:00Z",
     "state": "active",
     "title": "Pepper · Salt",
     "topic_id": "us-politics"
@@ -9171,12 +9173,13 @@
       "6b27b3d15d778314",
       "d193ebbe6d070a9c",
       "eca909abd3b8f89d",
-      "8f188441fbfbc27c"
+      "8f188441fbfbc27c",
+      "3c05b676a37f537e"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T02:51:15Z",
+    "last_item_at": "2026-11-30T05:01:07Z",
     "state": "active",
-    "title": "Spain · Far · Election · Nchez",
+    "title": "Spain · Right · Election · Nchez",
     "topic_id": "world-news"
   },
   {
