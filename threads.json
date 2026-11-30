@@ -8,10 +8,11 @@
       "7e77f56783aa3faa",
       "29a0c4c48a41c90d",
       "20c5775f189aefaa",
-      "38e98e84f3626b0f"
+      "38e98e84f3626b0f",
+      "5444c3dd7848e264"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-27T15:29:05Z",
+    "last_item_at": "2026-11-30T12:38:00Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -108,10 +109,11 @@
       "ab08edfbf091f238",
       "6e06666a2d2c9226",
       "07e94f0b9b4f8ed0",
-      "3eb81a8048271727"
+      "3eb81a8048271727",
+      "9cd2af8ed199c756"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T10:54:00Z",
+    "last_item_at": "2026-11-30T12:45:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -197,10 +199,12 @@
       "fab7198c842a2b7e",
       "51d9f6f957e9aa41",
       "318180577ac41ea7",
-      "a22a73103d7d29a9"
+      "a22a73103d7d29a9",
+      "fb753230129d306e",
+      "47380a6c5f7a8db1"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T11:29:00Z",
+    "last_item_at": "2026-11-30T12:43:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -374,10 +378,12 @@
       "d0860cd544d04ff4",
       "a010cdd3d8cf76ec",
       "e2f6a77f34f12de9",
-      "aa975490332a0969"
+      "aa975490332a0969",
+      "75e2d564edd89c11",
+      "d6df71a59113027b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T01:15:00Z",
+    "last_item_at": "2026-11-30T12:48:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -2165,12 +2171,13 @@
     "created_at": "2026-11-28T23:48:37.286305Z",
     "id": "t22883cf25cdd",
     "item_ids": [
-      "cab223fb5a6bdc67"
+      "cab223fb5a6bdc67",
+      "d26f28aff28238c2"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-28T22:32:53Z",
-    "state": "pending",
-    "title": "US shoppers spent billions on Black Friday while seeking wide-ranging deals",
+    "last_item_at": "2026-11-30T05:01:06Z",
+    "state": "active",
+    "title": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
     "topic_id": "us-politics"
   },
   {
@@ -3858,7 +3865,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T12:30:50Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Administration · Tariffs · Trump",
     "topic_id": "us-politics"
   },
@@ -5881,6 +5888,18 @@
     "topic_id": "health-sleep"
   },
   {
+    "created_at": "2026-11-30T12:48:40.041797Z",
+    "id": "t72141cf29eff",
+    "item_ids": [
+      "c9e46262a57a855f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T12:29:59Z",
+    "state": "pending",
+    "title": "Congress' major permitting reform bill is bipartisan. Why is it so divisive?",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T22:38:09.702477Z",
     "id": "t723bca88e57e",
     "item_ids": [
@@ -5964,6 +5983,18 @@
     "state": "cooling",
     "title": "The New York Times warns photographers not to update Photoshop over AI features",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-11-30T12:48:40.041797Z",
+    "id": "t73b03e754879",
+    "item_ids": [
+      "b096c4dd80b2c237"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T12:15:25Z",
+    "state": "pending",
+    "title": "'I have not killed people': Austria's ex-top diplomat fears being left stateless over Russia ties",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-24T10:48:41.839815Z",
@@ -7347,6 +7378,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T12:48:40.041797Z",
+    "id": "t94b17dbdb6b0",
+    "item_ids": [
+      "4a96884e9773998b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T12:20:11Z",
+    "state": "pending",
+    "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T09:48:37.764472Z",
     "id": "t94b4a9efe855",
     "item_ids": [
@@ -7896,6 +7939,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T12:48:40.041797Z",
+    "id": "t9e51b01de905",
+    "item_ids": [
+      "c52a9caea5b8911a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T12:00:00Z",
+    "state": "pending",
+    "title": "‘Everybody Gets Shot’",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-24T19:48:37.851435Z",
     "id": "t9ed67608826d",
     "item_ids": [
@@ -8378,6 +8433,18 @@
     "last_item_at": "2026-11-17T18:56:00Z",
     "state": "cooling",
     "title": "The Broken Promises Behind Trump’s Tariffs",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-30T12:48:40.041797Z",
+    "id": "ta8b637ffcd97",
+    "item_ids": [
+      "51384924d07c7d5e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T12:11:32Z",
+    "state": "pending",
+    "title": "China to impose export controls on some legged robots, related items",
     "topic_id": "world-news"
   },
   {
@@ -9817,6 +9884,18 @@
     "last_item_at": "2026-11-22T16:59:00Z",
     "state": "cooling",
     "title": "U.N · Climate · Talks · Fossil",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-30T12:48:40.041797Z",
+    "id": "tc2587e03c220",
+    "item_ids": [
+      "72a13cd47a387f63"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T12:25:00Z",
+    "state": "pending",
+    "title": "Saudi Arabia Announces $136 Billion in Energy, Industry and Mining Deals",
     "topic_id": "world-news"
   },
   {
@@ -12186,7 +12265,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T12:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Gift Guide for the AI Apocalypse",
     "topic_id": "us-politics"
   },
