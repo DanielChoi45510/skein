@@ -385,10 +385,11 @@
       "e2f6a77f34f12de9",
       "aa975490332a0969",
       "75e2d564edd89c11",
-      "d6df71a59113027b"
+      "d6df71a59113027b",
+      "d23048b92656e1d4"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T12:48:00Z",
+    "last_item_at": "2026-11-30T18:22:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -4615,6 +4616,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-30T18:48:44.853502Z",
+    "id": "t56143cda0d72",
+    "item_ids": [
+      "2dffd76cc73c90cb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T18:41:40Z",
+    "state": "pending",
+    "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t5618f88ef83f",
     "item_ids": [
@@ -6666,6 +6679,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T18:48:44.853502Z",
+    "id": "t7fcc3ee2ae58",
+    "item_ids": [
+      "757d295df471dd78"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T00:00:00Z",
+    "state": "pending",
+    "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T12:34:08.686149Z",
     "id": "t801ff55c363f",
     "item_ids": [
@@ -7552,6 +7577,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T18:48:44.853502Z",
+    "id": "t94901f06fe86",
+    "item_ids": [
+      "d643231aaa3f3366"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T18:23:00Z",
+    "state": "pending",
+    "title": "Who’s an ‘Accredited Investor’?",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T12:48:40.041797Z",
     "id": "t94b17dbdb6b0",
     "item_ids": [
@@ -7671,6 +7708,18 @@
     "last_item_at": "2026-11-27T21:46:00Z",
     "state": "pending",
     "title": "Opinion | Treasury Aims at China, Hits American Cancer Patients",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-30T18:48:44.853502Z",
+    "id": "t9733673ba98d",
+    "item_ids": [
+      "d370d177b0c58d72"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T17:56:28Z",
+    "state": "pending",
+    "title": "Ukraine's Zelenskiy warns of new Russian attacks",
     "topic_id": "world-news"
   },
   {
@@ -8212,6 +8261,18 @@
     "state": "pending",
     "title": "Things Cost What They Cost",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-30T18:48:44.853502Z",
+    "id": "ta06dc0749332",
+    "item_ids": [
+      "a435f3dde9cf1dba"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T00:00:00Z",
+    "state": "pending",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-28T17:48:45.948540Z",
@@ -9656,6 +9717,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-30T18:48:44.853502Z",
+    "id": "tb9c1c8010e2f",
+    "item_ids": [
+      "c342853d324ffd16"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T08:00:00Z",
+    "state": "pending",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-26T11:48:42.917402Z",
     "id": "tba7e0107d8d2",
     "item_ids": [
@@ -9789,12 +9862,13 @@
       "d16923339272beea",
       "c9993ea7aeb54cc8",
       "9b25cb96096c2686",
-      "8e8494cb074db273"
+      "8e8494cb074db273",
+      "160758c7476780ae"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T10:14:02Z",
+    "last_item_at": "2026-11-30T17:52:18Z",
     "state": "active",
-    "title": "Spain · Right · Election · Nchez",
+    "title": "Spain · Election · Right · Nchez",
     "topic_id": "world-news"
   },
   {
@@ -12404,10 +12478,11 @@
       "2c1d902c2e1a6e7b",
       "65ea1dd9d99d3138",
       "85ba8db2afd4b9a9",
-      "504532c5d3c830d3"
+      "504532c5d3c830d3",
+      "52e3372205e7971b"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T12:00:00Z",
+    "last_item_at": "2026-11-30T18:21:00Z",
     "state": "active",
     "title": "Trump · Move",
     "topic_id": "us-politics"
