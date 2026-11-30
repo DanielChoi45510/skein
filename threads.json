@@ -110,10 +110,11 @@
       "6e06666a2d2c9226",
       "07e94f0b9b4f8ed0",
       "3eb81a8048271727",
-      "9cd2af8ed199c756"
+      "9cd2af8ed199c756",
+      "6abb77823f7c7343"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T12:45:00Z",
+    "last_item_at": "2026-11-30T14:18:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -2180,6 +2181,18 @@
     "state": "pending",
     "title": "Senator proposes select committee on AI as Democrats hope to move quickly to regulate it",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-30T14:48:36.602962Z",
+    "id": "t220dea9eefd2",
+    "item_ids": [
+      "3c4626269b05d245"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T14:00:00Z",
+    "state": "pending",
+    "title": "I Took My 9-Year-Old to See Emmett Till’s Casket",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-28T23:48:37.286305Z",
@@ -6126,6 +6139,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T14:48:36.602962Z",
+    "id": "t768e70d77807",
+    "item_ids": [
+      "4c348f00339ee95b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T14:40:03Z",
+    "state": "pending",
+    "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t76a7e41b9264",
     "item_ids": [
@@ -8042,6 +8067,18 @@
     "state": "pending",
     "title": "Modi revives bill to dramatically redraw India's political map",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-30T14:48:36.602962Z",
+    "id": "t9feb7521856b",
+    "item_ids": [
+      "26f5c34ec7c1cf2b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T14:00:00Z",
+    "state": "pending",
+    "title": "Things Cost What They Cost",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-28T17:48:45.948540Z",
@@ -10074,6 +10111,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T14:48:36.602962Z",
+    "id": "tc5529e9c0107",
+    "item_ids": [
+      "4751f501a621e72d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T14:04:31Z",
+    "state": "pending",
+    "title": "French Former President Loses Appeal in Graft Case",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T18:48:44.911441Z",
     "id": "tc593c4478b25",
     "item_ids": [
@@ -10325,7 +10374,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T14:33:04Z",
-    "state": "active",
+    "state": "cooling",
     "title": "2028 · Presidential · Race",
     "topic_id": "us-politics"
   },
@@ -11742,10 +11791,11 @@
       "7b217c03ed138544",
       "98cb1220faa01178",
       "77b6dfdbdd2a5469",
-      "97103f19560c4ef1"
+      "97103f19560c4ef1",
+      "000c993f88cf7917"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-11-30T08:01:46Z",
+    "last_item_at": "2026-11-30T13:53:13Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -11834,10 +11884,11 @@
       "b6ee6677400bc75d",
       "e507b20348abbae3",
       "c60451fe77ccc504",
-      "79b9cb849b3eb4d7"
+      "79b9cb849b3eb4d7",
+      "8a03dd8c598e446c"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-11-28T19:44:43Z",
+    "last_item_at": "2026-11-30T14:13:02Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -12203,6 +12254,18 @@
     "state": "pending",
     "title": "Officials Find Cascade of Problems With ICE Training in Trump’s Immigration Crackdown",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-30T14:48:36.602962Z",
+    "id": "tf2b9e9eb7518",
+    "item_ids": [
+      "c3bf96caa2af4083"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T14:25:45Z",
+    "state": "pending",
+    "title": "US daily air passengers top 3 million for first time since November 2025",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
