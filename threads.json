@@ -28,10 +28,11 @@
       "60ee51a3238329bf",
       "79af71bc59b20ad7",
       "aebb8dc1c8ddcec3",
-      "2ce223d9455e0523"
+      "2ce223d9455e0523",
+      "bd41cad650d9c4bb"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-28T20:25:09Z",
+    "last_item_at": "2026-11-30T15:42:47Z",
     "state": "active",
     "title": "Consumer Discretionary",
     "topic_id": "markets"
@@ -482,6 +483,18 @@
     "state": "pending",
     "title": "Trump initially accepted the midterm results, but most GOP voters doubt they were fair",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-30T15:48:47.267746Z",
+    "id": "t01423d0d2444",
+    "item_ids": [
+      "b4044ef81a9ea897"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T15:15:41Z",
+    "state": "pending",
+    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-25T16:48:43.548621Z",
@@ -4393,6 +4406,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-30T15:48:47.267746Z",
+    "id": "t52129be03873",
+    "item_ids": [
+      "d4afb9e7ceab0894"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T12:24:47Z",
+    "state": "pending",
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-30T13:48:39.910731Z",
     "id": "t53b7994781cd",
     "item_ids": [
@@ -6118,12 +6143,13 @@
     "id": "t7663695b6503",
     "item_ids": [
       "3298713995b15316",
-      "6545db87281ad58e"
+      "6545db87281ad58e",
+      "e84826799faf6e6f"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-23T20:00:00Z",
-    "state": "cooling",
-    "title": "Claude AI can review pull requests and ship fixes on its own now",
+    "last_item_at": "2026-11-30T15:10:04Z",
+    "state": "active",
+    "title": "Anthropic · Put · AI",
     "topic_id": "ai-news"
   },
   {
@@ -8166,6 +8192,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-30T15:48:47.267746Z",
+    "id": "ta3458fcdf718",
+    "item_ids": [
+      "b26bfeb31418d739"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T15:00:00Z",
+    "state": "pending",
+    "title": "The Hottest Thing a Single Person Can Do",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "ta3552385c417",
     "item_ids": [
@@ -8205,12 +8243,13 @@
     "created_at": "2026-11-29T13:48:40.377927Z",
     "id": "ta3f8eda0bfd6",
     "item_ids": [
-      "45d5aa7252154ec8"
+      "45d5aa7252154ec8",
+      "847bca7aea432ed8"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T13:00:55Z",
-    "state": "pending",
-    "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
+    "last_item_at": "2026-11-30T14:28:39Z",
+    "state": "active",
+    "title": "Ukraine · Press · Freedom",
     "topic_id": "world-news"
   },
   {
@@ -8309,12 +8348,13 @@
       "fb9acb1fdf4c6b31",
       "62a7744a22371bcc",
       "c4dd7ac568a35b5d",
-      "9e4e1154b3d7938e"
+      "9e4e1154b3d7938e",
+      "84be44b2ac7d9209"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T10:04:20Z",
+    "last_item_at": "2026-11-30T13:30:32Z",
     "state": "active",
-    "title": "Trump · Jensen · Nvidia · Huang",
+    "title": "Trump · Nvidia · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -8548,7 +8588,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T15:18:51Z",
-    "state": "active",
+    "state": "cooling",
     "title": "John Simpson: Ukraine is bowed but still unbroken as freezing weather sets in",
     "topic_id": "world-news"
   },
@@ -11444,6 +11484,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T15:48:47.267746Z",
+    "id": "te3f83986f944",
+    "item_ids": [
+      "21471b37ccde7c53"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T14:59:36Z",
+    "state": "active",
+    "title": "Unions Put Health Care Atop Wish List for Democrats in Congress",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T06:48:37.854466Z",
     "id": "te459a0583524",
     "item_ids": [
@@ -11885,10 +11937,11 @@
       "e507b20348abbae3",
       "c60451fe77ccc504",
       "79b9cb849b3eb4d7",
-      "8a03dd8c598e446c"
+      "8a03dd8c598e446c",
+      "9f65069e1b378911"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-11-30T14:13:02Z",
+    "last_item_at": "2026-11-30T15:16:19Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -12806,10 +12859,11 @@
       "1881b895e965b033",
       "9b7f0538ab934225",
       "555529a69b5d605c",
-      "512e6210ed674ab4"
+      "512e6210ed674ab4",
+      "d56ac25a47498a79"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T21:43:48Z",
+    "last_item_at": "2026-11-30T15:03:11Z",
     "state": "active",
     "title": "Jensen · Huang · Nvidia · Trump",
     "topic_id": "ai-news"
