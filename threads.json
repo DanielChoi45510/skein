@@ -104,10 +104,11 @@
       "814257e1bc9536a6",
       "7a68bc6140c21510",
       "ab08edfbf091f238",
-      "6e06666a2d2c9226"
+      "6e06666a2d2c9226",
+      "07e94f0b9b4f8ed0"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T01:21:00Z",
+    "last_item_at": "2026-11-30T08:41:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -190,10 +191,11 @@
       "53689786f16ca58c",
       "ef59eb2e545dbfd8",
       "da04e8a7e3d9713c",
-      "fab7198c842a2b7e"
+      "fab7198c842a2b7e",
+      "51d9f6f957e9aa41"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T06:01:00Z",
+    "last_item_at": "2026-11-30T09:11:45Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -290,10 +292,11 @@
       "cb3d9ebf7366cd42",
       "96b18355215fdc7d",
       "2e28465d2bdf317b",
-      "5802ea431a0ff769"
+      "5802ea431a0ff769",
+      "879d9ae0766fd1fc"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T02:42:00Z",
+    "last_item_at": "2026-11-30T08:22:09Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -2193,6 +2196,18 @@
     "last_item_at": "2026-11-26T11:00:00Z",
     "state": "cooling",
     "title": "Gratitude Is the Taproot of American Identity",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-30T09:48:37.764472Z",
+    "id": "t24beccb341dc",
+    "item_ids": [
+      "03e0037be38da46e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T09:20:48Z",
+    "state": "pending",
+    "title": "Why Beijing is starting to worry about sliding stocks",
     "topic_id": "us-politics"
   },
   {
@@ -4382,7 +4397,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T08:27:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Oil · Prices · Middle · East",
     "topic_id": "world-news"
   },
@@ -5503,6 +5518,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-30T09:48:37.764472Z",
+    "id": "t6b53ba1d4ef0",
+    "item_ids": [
+      "95a9b8c0f29461a8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T08:44:15Z",
+    "state": "pending",
+    "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t6b777e93c212",
     "item_ids": [
@@ -5621,6 +5648,18 @@
     "last_item_at": "2026-11-27T00:35:00Z",
     "state": "cooling",
     "title": "Trump · Putin",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-30T09:48:37.764472Z",
+    "id": "t6eb692fc77b5",
+    "item_ids": [
+      "7ca3d7ebc53d79fb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T06:28:29Z",
+    "state": "pending",
+    "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
     "topic_id": "world-news"
   },
   {
@@ -6162,6 +6201,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T09:48:37.764472Z",
+    "id": "t7c50e8f1349d",
+    "item_ids": [
+      "5cce6d0779f29da4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T09:37:14Z",
+    "state": "pending",
+    "title": "New Mexico will start to pay lawmakers, but some question if standards will also rise",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T10:48:47.324522Z",
     "id": "t7cad637d8f6c",
     "item_ids": [
@@ -6489,12 +6540,13 @@
     "created_at": "2026-11-29T22:48:27.244284Z",
     "id": "t83e3c24c7ec8",
     "item_ids": [
-      "895bd6a414e0e790"
+      "895bd6a414e0e790",
+      "0dc8cd83310f824a"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T19:20:51Z",
-    "state": "pending",
-    "title": "France beat Springboks to win Nations Championship in all-time classic",
+    "last_item_at": "2026-11-30T07:52:13Z",
+    "state": "active",
+    "title": "Nations · Championship",
     "topic_id": "world-news"
   },
   {
@@ -7145,6 +7197,18 @@
     "last_item_at": "2026-11-26T07:40:04Z",
     "state": "pending",
     "title": "New UK-EU treaty has 10-year termination clause, BBC understands",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-30T09:48:37.764472Z",
+    "id": "t94b4a9efe855",
+    "item_ids": [
+      "e10f9a29e7643924"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T09:39:00Z",
+    "state": "pending",
+    "title": "Interpol Meets in Hong Kong Despite Pushback Over City’s Pursuit of Dissidents",
     "topic_id": "world-news"
   },
   {
@@ -9240,12 +9304,13 @@
       "eca909abd3b8f89d",
       "8f188441fbfbc27c",
       "3c05b676a37f537e",
-      "d16923339272beea"
+      "d16923339272beea",
+      "c9993ea7aeb54cc8"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T05:19:34Z",
+    "last_item_at": "2026-11-30T09:07:34Z",
     "state": "active",
-    "title": "Spain · Right · Election · Nchez",
+    "title": "Spain · Far · Right · Election",
     "topic_id": "world-news"
   },
   {
@@ -9476,7 +9541,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T08:58:08Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Guinea-Bissau · Military · Elections · Extending",
     "topic_id": "world-news"
   },
@@ -10667,12 +10732,13 @@
     "created_at": "2026-11-30T02:48:34.635914Z",
     "id": "tdbe788233b95",
     "item_ids": [
-      "c8b690c8ec584c44"
+      "c8b690c8ec584c44",
+      "bab6155974c03852"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T02:41:45Z",
-    "state": "pending",
-    "title": "Kim Jong Un to visit China, says state media",
+    "last_item_at": "2026-11-30T09:12:54Z",
+    "state": "active",
+    "title": "Kim · Jong · Un · China",
     "topic_id": "world-news"
   },
   {
@@ -11365,10 +11431,11 @@
       "9bc86ee69b219913",
       "7b217c03ed138544",
       "98cb1220faa01178",
-      "77b6dfdbdd2a5469"
+      "77b6dfdbdd2a5469",
+      "97103f19560c4ef1"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-11-28T17:18:44Z",
+    "last_item_at": "2026-11-30T08:01:46Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
