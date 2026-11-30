@@ -70,10 +70,11 @@
       "db9f915a2e257b18",
       "4b2f1de8d2745fad",
       "e7616d9286ccd585",
-      "6fed823b6f022584"
+      "6fed823b6f022584",
+      "433a6dae6db59435"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T10:17:44Z",
+    "last_item_at": "2026-11-30T11:37:56Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -106,10 +107,11 @@
       "7a68bc6140c21510",
       "ab08edfbf091f238",
       "6e06666a2d2c9226",
-      "07e94f0b9b4f8ed0"
+      "07e94f0b9b4f8ed0",
+      "3eb81a8048271727"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T08:41:00Z",
+    "last_item_at": "2026-11-30T10:54:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -193,10 +195,12 @@
       "ef59eb2e545dbfd8",
       "da04e8a7e3d9713c",
       "fab7198c842a2b7e",
-      "51d9f6f957e9aa41"
+      "51d9f6f957e9aa41",
+      "318180577ac41ea7",
+      "a22a73103d7d29a9"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T09:11:45Z",
+    "last_item_at": "2026-11-30T11:29:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -663,6 +667,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T11:48:32.590960Z",
+    "id": "t056c1d65824f",
+    "item_ids": [
+      "94b9d991073864f3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T11:40:49Z",
+    "state": "pending",
+    "title": "Democrats Won Texas. Can They Govern It?",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T12:48:37.980822Z",
     "id": "t05a46b753734",
     "item_ids": [
@@ -909,7 +925,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-20T11:00:14Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "‘It Feels Corrupt Because It Likely Is’",
     "topic_id": "us-politics"
   },
@@ -3386,6 +3402,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-30T11:48:32.590960Z",
+    "id": "t3d59238391be",
+    "item_ids": [
+      "1fdeb893b8e1b6f4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T11:00:00Z",
+    "state": "pending",
+    "title": "Xi Jinping’s Succession Conundrum",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T23:48:37.286305Z",
     "id": "t3d7814006599",
     "item_ids": [
@@ -5453,6 +5481,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T11:48:32.590960Z",
+    "id": "t68d44bc1fb60",
+    "item_ids": [
+      "891ac61846fee6ba"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T09:28:41Z",
+    "state": "pending",
+    "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-25T18:48:30.856667Z",
     "id": "t6957ed5da574",
     "item_ids": [
@@ -6292,6 +6332,18 @@
     "state": "pending",
     "title": "Dementia Caregivers Are Becoming Influencers, and Filming it All",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-11-30T11:48:32.590960Z",
+    "id": "t7d432cc0658e",
+    "item_ids": [
+      "45a86e40628ae194"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T11:35:34Z",
+    "state": "pending",
+    "title": "Why Senegal's president is threatening to dissolve parliament",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -8005,6 +8057,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-11-30T11:48:32.590960Z",
+    "id": "ta386df0a4c87",
+    "item_ids": [
+      "9ff6679d2ca6f21f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T11:00:00Z",
+    "state": "pending",
+    "title": "A Ban on Drug Ads Is Bad for Your Health",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "ta3989aded281",
     "item_ids": [
@@ -9238,12 +9302,13 @@
     "created_at": "2026-11-29T11:48:24.580678Z",
     "id": "tb8dd90917e1b",
     "item_ids": [
-      "ddd6a215095990bb"
+      "ddd6a215095990bb",
+      "24d94f9c016a8420"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T11:00:00Z",
-    "state": "pending",
-    "title": "Britain’s Abortion Warning for America",
+    "last_item_at": "2026-11-30T11:00:00Z",
+    "state": "active",
+    "title": "Abortion · Warning",
     "topic_id": "us-politics"
   },
   {
@@ -12296,6 +12361,18 @@
     "last_item_at": "2026-11-25T16:22:17Z",
     "state": "cooling",
     "title": "South · African · President · Farmgate",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-30T11:48:32.590960Z",
+    "id": "tf78081bbe4bb",
+    "item_ids": [
+      "44793d8a32b21e32"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T10:54:13Z",
+    "state": "pending",
+    "title": "French Politician Convicted of Glorifying Terrorism in Social Media Post",
     "topic_id": "world-news"
   },
   {
