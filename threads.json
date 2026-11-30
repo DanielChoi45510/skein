@@ -204,10 +204,11 @@
       "318180577ac41ea7",
       "a22a73103d7d29a9",
       "fb753230129d306e",
-      "47380a6c5f7a8db1"
+      "47380a6c5f7a8db1",
+      "f3faf40361489db5"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T12:43:00Z",
+    "last_item_at": "2026-11-30T20:35:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -1227,6 +1228,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T20:48:39.107482Z",
+    "id": "t0dd107ad6edc",
+    "item_ids": [
+      "f4f864f51b7d3c67"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T08:44:51Z",
+    "state": "pending",
+    "title": "Sawe's sub-two-hour marathon wins moment of year",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-28T05:48:35.559781Z",
     "id": "t0dd766730e8d",
     "item_ids": [
@@ -1908,7 +1921,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T19:59:51Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year",
     "topic_id": "world-news"
   },
@@ -2082,6 +2095,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-30T20:48:39.107482Z",
+    "id": "t1f00091c03fd",
+    "item_ids": [
+      "4fa80021a48c6614"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T17:00:00Z",
+    "state": "pending",
+    "title": "How agents are reshaping software engineering",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-26T17:48:40.240159Z",
     "id": "t1f500782aa57",
     "item_ids": [
@@ -2133,12 +2158,13 @@
     "created_at": "2026-11-30T13:48:39.910731Z",
     "id": "t2081540288f9",
     "item_ids": [
-      "137e9670a5492dbf"
+      "137e9670a5492dbf",
+      "3fc96c6e4bc98cc8"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T13:14:30Z",
-    "state": "pending",
-    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+    "last_item_at": "2026-11-30T20:13:36Z",
+    "state": "active",
+    "title": "Amazon · AI",
     "topic_id": "ai-news"
   },
   {
@@ -2435,6 +2461,18 @@
     "state": "cooling",
     "title": "Died · Hong · Kong · Fire",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-30T20:48:39.107482Z",
+    "id": "t2704e80b8857",
+    "item_ids": [
+      "abd07e1ae17f0c26"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T20:35:36Z",
+    "state": "pending",
+    "title": "Nvidia's rough-and-tumble reputation in Washington won't help it with lawmakers",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T20:48:27.182294Z",
@@ -4135,6 +4173,19 @@
     "last_item_at": "2026-11-19T22:18:00Z",
     "state": "pending",
     "title": "Guess Who’s Coming to Mecca",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-30T20:48:39.107482Z",
+    "id": "t4ba34a27d4b5",
+    "item_ids": [
+      "fdf57d77848f5d39",
+      "a596eecb59bc4ab4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T20:14:09Z",
+    "state": "active",
+    "title": "US issues advisory saying China is riskier for business",
     "topic_id": "world-news"
   },
   {
@@ -9176,6 +9227,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T20:48:39.107482Z",
+    "id": "taf8b4fc98a1b",
+    "item_ids": [
+      "3578a798db8b95c8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T20:32:52Z",
+    "state": "pending",
+    "title": "The College Board says SAT test taker data was breached with help from AI",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-26T18:48:42.594948Z",
     "id": "tafa7f90f84ad",
     "item_ids": [
@@ -9892,10 +9955,11 @@
       "8e8494cb074db273",
       "160758c7476780ae",
       "8aa0382b5c806cdc",
-      "f07c409a9d9748ce"
+      "f07c409a9d9748ce",
+      "b56e8b95673bc5bb"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T19:29:42Z",
+    "last_item_at": "2026-11-30T20:32:17Z",
     "state": "active",
     "title": "Spain · Election · Right · Nchez",
     "topic_id": "world-news"
@@ -12231,10 +12295,12 @@
       "79b9cb849b3eb4d7",
       "8a03dd8c598e446c",
       "9f65069e1b378911",
-      "54548d32095a8c03"
+      "54548d32095a8c03",
+      "4a3e4368fe606a45",
+      "4f9209e4dafdd752"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-11-30T16:40:53Z",
+    "last_item_at": "2026-11-30T20:45:27Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -12919,6 +12985,18 @@
     "state": "pending",
     "title": "New wave of Democratic attorneys general may reshape the justice system",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-11-30T20:48:39.107482Z",
+    "id": "tf84f0f25ef6d",
+    "item_ids": [
+      "7137582ce07d7867"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T13:35:52Z",
+    "state": "pending",
+    "title": "We Must Pace the Frontier, Part 2",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-25T14:48:56.624988Z",
