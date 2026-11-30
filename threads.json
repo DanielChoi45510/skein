@@ -1808,6 +1808,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-11-30T08:13:53.230174Z",
+    "id": "t1bad4ff13000",
+    "item_ids": [
+      "d49321b6711b8220"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T08:00:00Z",
+    "state": "pending",
+    "title": "Our Alienated 14th Amendment | Interview: David Upham",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-26T03:48:47.077467Z",
     "id": "t1baf4d823527",
     "item_ids": [
@@ -2393,6 +2405,18 @@
     "topic_id": "jobs-market"
   },
   {
+    "created_at": "2026-11-30T08:13:53.230174Z",
+    "id": "t29f1cfb8c046",
+    "item_ids": [
+      "8fdf0a2020639d49"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T07:49:00Z",
+    "state": "pending",
+    "title": "UK's Standard Life unveils medium-term guidance, enhanced shareholder payouts",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T20:48:27.182294Z",
     "id": "t2a2a9571fb36",
     "item_ids": [
@@ -2804,6 +2828,18 @@
     "state": "pending",
     "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-30T08:13:53.230174Z",
+    "id": "t33101e04acc2",
+    "item_ids": [
+      "e233dd867e0f9aa7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T07:43:00Z",
+    "state": "pending",
+    "title": "Spain's swing to the right puts Vox centre stage on policy",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -3644,7 +3680,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T08:13:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "BOE · Inflation · Bailey · Sees",
     "topic_id": "world-news"
   },
