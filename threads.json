@@ -136,10 +136,11 @@
       "4f169f627531ca81",
       "5186745e68617870",
       "16b75e4f5750b378",
-      "cad7823fb7f1bc53"
+      "cad7823fb7f1bc53",
+      "8cb6ed473d59f222"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T02:11:00Z",
+    "last_item_at": "2026-11-30T07:21:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -216,10 +217,11 @@
       "792b6d077f801296",
       "b73889353b3f4328",
       "81043fcf66a7ee61",
-      "4443f26e39fbe00d"
+      "4443f26e39fbe00d",
+      "e044a15035ffde5b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-29T10:30:00Z",
+    "last_item_at": "2026-11-30T07:20:00Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -12398,6 +12400,18 @@
     "state": "pending",
     "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-11-30T07:48:37.936481Z",
+    "id": "tfdbbe09b4949",
+    "item_ids": [
+      "2d2a3f10dd19fe71"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T06:29:34Z",
+    "state": "pending",
+    "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
