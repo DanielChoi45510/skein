@@ -188,10 +188,11 @@
       "e92b4a39a2201618",
       "53689786f16ca58c",
       "ef59eb2e545dbfd8",
-      "da04e8a7e3d9713c"
+      "da04e8a7e3d9713c",
+      "fab7198c842a2b7e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-29T05:23:33Z",
+    "last_item_at": "2026-11-30T06:01:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -717,12 +718,13 @@
       "69f1cf9d15217f92",
       "efcaf0cb2767be5e",
       "99b982dd918488d1",
-      "c3e470eb3f2ed285"
+      "c3e470eb3f2ed285",
+      "80b719ceddab7fa4"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-26T14:35:00Z",
-    "state": "cooling",
-    "title": "A Coming Democratic Push for Medicare for All",
+    "last_item_at": "2026-11-30T06:01:00Z",
+    "state": "active",
+    "title": "Younger Democrats Are Poised to Shake Up the Senate",
     "topic_id": "us-politics"
   },
   {
@@ -2336,7 +2338,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T06:03:39Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Spain · Housing",
     "topic_id": "world-news"
   },
@@ -6134,6 +6136,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-30T06:48:37.854466Z",
+    "id": "t7d06582d50d5",
+    "item_ids": [
+      "fb9b0ac6230b4ba0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T06:00:00Z",
+    "state": "pending",
+    "title": "Congress Is Weak by Choice. Can It Change?",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t7db4f1910d2c",
     "item_ids": [
@@ -7549,6 +7563,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-11-30T06:48:37.854466Z",
+    "id": "t9ce328e091e0",
+    "item_ids": [
+      "082e9ac3318a377f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T06:02:00Z",
+    "state": "pending",
+    "title": "Colombia’s Armed Groups Are on the Rise Again",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T23:48:46.402939Z",
     "id": "t9d1145e4197c",
     "item_ids": [
@@ -8693,12 +8719,13 @@
       "b20f27120b84b303",
       "687e7a216ba2326b",
       "a2c7a0e2d782b16a",
-      "291da15072940bb7"
+      "291da15072940bb7",
+      "6a039af339b2b4b6"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T00:59:00Z",
+    "last_item_at": "2026-11-30T06:02:15Z",
     "state": "active",
-    "title": "Huang · Jensen · Nvidia · China",
+    "title": "Nvidia · Jensen · Huang · China",
     "topic_id": "world-news"
   },
   {
@@ -9174,10 +9201,11 @@
       "d193ebbe6d070a9c",
       "eca909abd3b8f89d",
       "8f188441fbfbc27c",
-      "3c05b676a37f537e"
+      "3c05b676a37f537e",
+      "d16923339272beea"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T05:01:07Z",
+    "last_item_at": "2026-11-30T05:19:34Z",
     "state": "active",
     "title": "Spain · Right · Election · Nchez",
     "topic_id": "world-news"
@@ -10951,6 +10979,18 @@
     "state": "pending",
     "title": "Defensive stocks lift FTSE 100 as US inflation data, tariffs loom",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-11-30T06:48:37.854466Z",
+    "id": "te459a0583524",
+    "item_ids": [
+      "cef32452f63c7b93"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T06:00:24Z",
+    "state": "pending",
+    "title": "In France, to Feast Is Political",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
