@@ -16,15 +16,15 @@
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"9f64-pWEyce96XhmZmA+fHlOQ34lKmlg\"",
+    "etag": "W/\"9ec6-jEklKHvG2ChXThnryP71T3VU0c4\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f8fa-uYnrFSaXEUvL6TZTIm5Z24FKrkE\"",
+    "etag": "W/\"f8fa-x1V6gCu29FAf9K5argzQ3O03mBI\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"cf42-aVGj9zQfLmp04YgeypRoTsQ610M\"",
+    "etag": "W/\"cf42-eWJaLW9wGZbKnr7x88cQbjRxmkE\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
@@ -41,14 +41,10 @@
   },
   "https://hnrss.org/frontpage?points=200": {
     "etag": null,
-    "last_modified": "Sun, 29 Nov 2026 18:35:02 GMT"
-  },
-  "https://latent.space/feeds/news.xml": {
-    "etag": null,
-    "last_modified": "Sun, 29 Nov 2026 23:44:11 GMT"
+    "last_modified": "Sun, 29 Nov 2026 21:46:02 GMT"
   },
   "https://newsletter.pragmaticengineer.com/feed": {
-    "etag": "W/\"b69b3-DMFdGAgCOYJKTkpQHEPm0T/bGXg\"",
+    "etag": "W/\"b69b3-nGUdEpKunfOMXp0vbZqJAOXmXxQ\"",
     "last_modified": null
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml": {
@@ -65,7 +61,7 @@
   },
   "https://simonwillison.net/atom/everything/": {
     "etag": null,
-    "last_modified": "Sun, 29 Nov 2026 22:28:22 GMT"
+    "last_modified": "Sun, 29 Nov 2026 23:58:09 GMT"
   },
   "https://sweatscience.substack.com/feed": {
     "etag": "W/\"34740-DUvqcfM85Jq+ysZUgLzzjAPnAFQ\"",
@@ -76,8 +72,8 @@
     "last_modified": "Sun, 29 Nov 2026 23:15:14 GMT"
   },
   "https://www.cochrane.org/evidence/rss": {
-    "etag": "\"1795827303-gzip\"",
-    "last_modified": "Sat, 28 Nov 2026 00:55:03 GMT"
+    "etag": "\"1795996818-gzip\"",
+    "last_modified": "Mon, 30 Nov 2026 00:00:18 GMT"
   },
   "https://www.federalreserve.gov/feeds/press_monetary.xml": {
     "etag": "W/\"de8654b467cdd1:0\"",
@@ -89,7 +85,7 @@
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Sun, 29 Nov 2026 23:48:42 GMT"
+    "last_modified": "Mon, 30 Nov 2026 00:09:39 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
     "etag": "W/\"e0f01-BKIEKJkttmDKVA5YqEDIv0zJQrg\"",
@@ -100,8 +96,8 @@
     "last_modified": null
   },
   "https://www.strongerbyscience.com/feed/": {
-    "etag": "W/\"103b325c5d0e1dc2355ee4449b6c3a4b\"",
-    "last_modified": "Thu, 12 Nov 2026 15:17:20 GMT"
+    "etag": "W/\"33198d9b0cdf1b8b446f158fc4b7f681\"",
+    "last_modified": "Mon, 30 Nov 2026 00:03:31 GMT"
   },
   "https://www.theatlantic.com/feed/all/": {
     "etag": null,
