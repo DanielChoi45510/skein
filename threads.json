@@ -1774,12 +1774,13 @@
       "f2db6b5d7760f744",
       "03eb8dde151d689a",
       "eded6eec7dbd1fd8",
-      "bd723ffb69fa57e9"
+      "bd723ffb69fa57e9",
+      "325b5c8bf4e9d9d6"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-26T11:00:00Z",
-    "state": "cooling",
-    "title": "Britain · Burnham · Reset · Brexit",
+    "last_item_at": "2026-12-01T06:00:04Z",
+    "state": "active",
+    "title": "Burnham · Reset · Britain · Brexit",
     "topic_id": "world-news"
   },
   {
@@ -3880,6 +3881,18 @@
     "state": "cooling",
     "title": "West · Bank",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T06:48:39.201242Z",
+    "id": "t404a2bc4dbbb",
+    "item_ids": [
+      "cf6f7f1e36f99297"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T06:00:00Z",
+    "state": "pending",
+    "title": "What We Got Wrong in November",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-24T15:48:51.224435Z",
@@ -8061,12 +8074,13 @@
     "created_at": "2026-12-01T01:48:27.171775Z",
     "id": "t974b96cd2a2e",
     "item_ids": [
-      "5e1b25e6778a1b55"
+      "5e1b25e6778a1b55",
+      "afe89a15e407767c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T01:36:00Z",
-    "state": "pending",
-    "title": "Canada detects unauthorized network activity linked to AI-enabled actors",
+    "last_item_at": "2026-12-01T06:07:08Z",
+    "state": "active",
+    "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
     "topic_id": "world-news"
   },
   {
@@ -9278,6 +9292,18 @@
     "state": "cooling",
     "title": "AI-generated political ads didn't sway voters but they're probably not going anywhere",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-01T06:48:39.201242Z",
+    "id": "taca1e663fcd6",
+    "item_ids": [
+      "07cf18f16e7023b4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T05:06:00Z",
+    "state": "pending",
+    "title": "UN report shows historic low in progress on human development",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-24T12:48:39.386490Z",
@@ -11346,6 +11372,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T06:48:39.201242Z",
+    "id": "td13d1cac20fb",
+    "item_ids": [
+      "53d68081365b76f3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T05:04:09Z",
+    "state": "pending",
+    "title": "FAA leader to face Congress as contractor says incompatible routers caused nationwide ground stop",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T21:26:29.842795Z",
     "id": "td156718ea295",
     "item_ids": [
@@ -12806,12 +12844,13 @@
       "202a51f4b75954e1",
       "26c04bb70cbae03c",
       "789ad182ca9dea07",
-      "908a5a2ceb5600e7"
+      "908a5a2ceb5600e7",
+      "e3f9eacfa7e0c4f5"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T23:39:47Z",
-    "state": "cooling",
-    "title": "Democrats · Federal · Contractors · Trump",
+    "last_item_at": "2026-12-01T06:02:00Z",
+    "state": "active",
+    "title": "Democrats · Congressional · Contractors · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -13448,6 +13487,18 @@
     "state": "pending",
     "title": "How safe and effective is mifepristone when used for emergency contraception?",
     "topic_id": "health-sleep"
+  },
+  {
+    "created_at": "2026-12-01T06:48:39.201242Z",
+    "id": "tf7c897f447ab",
+    "item_ids": [
+      "74ed28de1f10e06c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T06:01:00Z",
+    "state": "pending",
+    "title": "Could Ending Aid to Israel Have a Domino Effect?",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-28T10:23:02.528772Z",
