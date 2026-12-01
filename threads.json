@@ -118,10 +118,11 @@
       "6abb77823f7c7343",
       "d795a45582047467",
       "7ffa2ca61567bafc",
-      "d8021aa5ac75c45b"
+      "d8021aa5ac75c45b",
+      "5adb7ad1e67069ab"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T07:05:00Z",
+    "last_item_at": "2026-12-01T16:08:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -216,10 +217,11 @@
       "fb753230129d306e",
       "47380a6c5f7a8db1",
       "f3faf40361489db5",
-      "c4107e40b827dff9"
+      "c4107e40b827dff9",
+      "b39e577f55fe3d42"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T10:02:30Z",
+    "last_item_at": "2026-12-01T15:55:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -675,7 +677,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-21T16:03:26Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Hakeem · Jeffries",
     "topic_id": "us-politics"
   },
@@ -956,7 +958,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-17T16:11:23Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Engineering · Software",
     "topic_id": "jobs-market"
   },
@@ -1155,12 +1157,13 @@
       "0937b9a931e8e81a",
       "9b884804d22671bd",
       "fe1538973bcdf48b",
-      "441e045c4f0b8628"
+      "441e045c4f0b8628",
+      "dd949c2a18a2a6a4"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-23T17:32:00Z",
-    "state": "cooling",
-    "title": "Don’t · FAA · Air · Ground",
+    "last_item_at": "2026-12-01T16:38:00Z",
+    "state": "active",
+    "title": "Don’t · FAA · Air · Control",
     "topic_id": "us-politics"
   },
   {
@@ -1952,6 +1955,18 @@
     "state": "pending",
     "title": "The World Emperor of Debt",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T16:48:39.556753Z",
+    "id": "t195ec5971d31",
+    "item_ids": [
+      "4d97b179ed9c6260"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T15:34:05Z",
+    "state": "pending",
+    "title": "US job openings increase to highest level in nearly 2-1/2 years",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-24T19:48:37.851435Z",
@@ -2848,6 +2863,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T16:48:39.556753Z",
+    "id": "t2b95580e57db",
+    "item_ids": [
+      "736a65c2a5b70305"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T16:38:00Z",
+    "state": "pending",
+    "title": "Opinion | Putin’s Restraint on Nuclear Weapons Is Self-Interested",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T09:48:40.359719Z",
     "id": "t2c00e6c5f03b",
     "item_ids": [
@@ -2881,6 +2908,18 @@
     "last_item_at": "2026-11-30T10:04:08Z",
     "state": "pending",
     "title": "Science Can Still Save Humanity",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-01T16:48:39.556753Z",
+    "id": "t2d0d17d05f29",
+    "item_ids": [
+      "4617e51c37049eb4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T16:36:00Z",
+    "state": "pending",
+    "title": "Families Face the Wild West of Autism Care",
     "topic_id": "us-politics"
   },
   {
@@ -4917,6 +4956,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-01T16:48:39.556753Z",
+    "id": "t5352314905b1",
+    "item_ids": [
+      "be528e562cbf2f4c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T16:17:11Z",
+    "state": "pending",
+    "title": "Inside Ramp's AI Transformation",
+    "topic_id": "jobs-market"
+  },
+  {
     "created_at": "2026-11-30T13:48:39.910731Z",
     "id": "t53b7994781cd",
     "item_ids": [
@@ -6457,6 +6508,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T16:48:39.556753Z",
+    "id": "t701f52953fa2",
+    "item_ids": [
+      "e514fd8a6cd4acd2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T16:35:00Z",
+    "state": "pending",
+    "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T07:48:38.314750Z",
     "id": "t703bf2bc9dca",
     "item_ids": [
@@ -7016,12 +7079,13 @@
       "10d972a5eff7e4e8",
       "65a20f7ee8ae95ab",
       "b6212cea6c8c3642",
-      "e1c049132a5b2a87"
+      "e1c049132a5b2a87",
+      "752b7bc449587255"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T15:30:08Z",
+    "last_item_at": "2026-12-01T16:40:00Z",
     "state": "active",
-    "title": "Supreme · Gun · AR-15 · Court",
+    "title": "Supreme · Ban · Gun · Court",
     "topic_id": "us-politics"
   },
   {
@@ -7064,12 +7128,13 @@
     "created_at": "2026-11-30T06:48:37.854466Z",
     "id": "t7d06582d50d5",
     "item_ids": [
-      "fb9b0ac6230b4ba0"
+      "fb9b0ac6230b4ba0",
+      "67ba3a08b1f74736"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T06:00:00Z",
-    "state": "pending",
-    "title": "Congress Is Weak by Choice. Can It Change?",
+    "last_item_at": "2026-12-01T16:00:00Z",
+    "state": "active",
+    "title": "How Congress Can Check the Courts",
     "topic_id": "us-politics"
   },
   {
@@ -8477,10 +8542,11 @@
       "fc93fc2a923bd9ab",
       "7d51ec2e3d4c60e3",
       "73d5dada54c646a2",
-      "4c17c112e144df83"
+      "4c17c112e144df83",
+      "2902e0b8f02bac76"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T14:49:00Z",
+    "last_item_at": "2026-12-01T15:58:01Z",
     "state": "active",
     "title": "Russian · Strikes · Ukraine · Libya",
     "topic_id": "world-news"
@@ -10158,10 +10224,11 @@
       "b0aeca091fe653cd",
       "c626130a9c011cf5",
       "54209d52ef87d968",
-      "dfc174d6de76004f"
+      "dfc174d6de76004f",
+      "71d5d79bfc7d4566"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T12:29:00Z",
+    "last_item_at": "2026-12-01T16:41:00Z",
     "state": "active",
     "title": "Huang · Nvidia · Jensen · China",
     "topic_id": "world-news"
@@ -10890,6 +10957,18 @@
     "last_item_at": "2026-11-17T15:28:59Z",
     "state": "pending",
     "title": "Ars Live: What do drone strikes on data centers mean for the future? Talk at 1 pm EST today",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-01T16:48:39.556753Z",
+    "id": "tbf76f2f9a2ad",
+    "item_ids": [
+      "78487123dae8bd79"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T16:10:18Z",
+    "state": "pending",
+    "title": "Quoting Josh Dunsterville",
     "topic_id": "ai-news"
   },
   {
@@ -12104,6 +12183,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-01T16:48:39.556753Z",
+    "id": "td7fa939e0541",
+    "item_ids": [
+      "ccf4b5b5e67c94cc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T16:00:05Z",
+    "state": "pending",
+    "title": "Democrats Need a Fresh Start on Immigration",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "td826ac167620",
     "item_ids": [
@@ -12196,7 +12287,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-21T16:45:01Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Advice to Democrats: Impeach Trump’s Cabinet",
     "topic_id": "us-politics"
   },
@@ -12582,12 +12673,13 @@
     "id": "tdf5c3c1d0eff",
     "item_ids": [
       "ebd99aa9cdc69d8c",
-      "570e0e14bfdd0844"
+      "570e0e14bfdd0844",
+      "cc2ad614d404f123"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T16:11:00Z",
+    "last_item_at": "2026-12-01T16:35:00Z",
     "state": "active",
-    "title": "The AI Revolution Has to Work for Everyone",
+    "title": "AI Can Broaden Our Minds",
     "topic_id": "us-politics"
   },
   {
@@ -13266,10 +13358,11 @@
       "d13244127bb6da3d",
       "9fdfabd12b21f226",
       "9a971c975c2c13ea",
-      "0fd80fdacf16cace"
+      "0fd80fdacf16cace",
+      "e89a8c02029548f0"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-01T15:28:21Z",
+    "last_item_at": "2026-12-01T16:13:55Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -13420,6 +13513,18 @@
     "last_item_at": "2026-11-30T23:06:28Z",
     "state": "pending",
     "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-01T16:48:39.556753Z",
+    "id": "tf04864dae993",
+    "item_ids": [
+      "0578a492dd719d53"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T16:30:00Z",
+    "state": "pending",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
     "topic_id": "ai-news"
   },
   {
@@ -13690,6 +13795,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T16:48:39.556753Z",
+    "id": "tf32e3656846f",
+    "item_ids": [
+      "9f5f545806c29449"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T16:36:00Z",
+    "state": "pending",
+    "title": "Jensen Huang Demonstrates the Value of High Standards",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T05:48:42.998340Z",
     "id": "tf349e041e85e",
     "item_ids": [
@@ -13782,12 +13899,13 @@
       "c36bdab7a9d8c9f7",
       "b882a76af148166d",
       "f79fc56b6852ba62",
-      "70c36aea8110536e"
+      "70c36aea8110536e",
+      "76519bae7e9fcc64"
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T12:12:59Z",
     "state": "active",
-    "title": "Senate · Schumer · Van · Hollen",
+    "title": "Schumer · Senate · Van · Hollen",
     "topic_id": "us-politics"
   },
   {
