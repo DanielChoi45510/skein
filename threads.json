@@ -251,10 +251,11 @@
     "id": "markets--industrials",
     "item_ids": [
       "65f1ce930456a87c",
-      "1aab4d6ddc545cba"
+      "1aab4d6ddc545cba",
+      "081dc589a14e8330"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T01:38:00Z",
+    "last_item_at": "2026-12-01T08:59:41Z",
     "state": "active",
     "title": "Industrials (incl. aerospace & defense)",
     "topic_id": "markets"
@@ -401,10 +402,11 @@
       "d6df71a59113027b",
       "d23048b92656e1d4",
       "f5fdcbeba274ced2",
-      "3528382b3515687e"
+      "3528382b3515687e",
+      "c8515bc91944d137"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T08:16:54Z",
+    "last_item_at": "2026-12-01T08:48:36Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -460,10 +462,11 @@
       "7f6f5e67b3974ec5",
       "1d58514f51e2b733",
       "43b06f6f11228587",
-      "f87ea88d39341e27"
+      "f87ea88d39341e27",
+      "8a849d4f4680bd1c"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T10:02:02Z",
+    "last_item_at": "2026-12-01T08:55:27Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -3585,6 +3588,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T09:48:48.422621Z",
+    "id": "t39b023bebf52",
+    "item_ids": [
+      "efd8812ae2e130f9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T09:43:32Z",
+    "state": "pending",
+    "title": "3 new forecasts raise alarms about the federal government's financial future",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T03:51:06.410293Z",
     "id": "t39c1522980ae",
     "item_ids": [
@@ -4729,12 +4744,13 @@
     "created_at": "2026-11-29T22:48:27.244284Z",
     "id": "t51e062c09c4c",
     "item_ids": [
-      "b8ecc44442436af2"
+      "b8ecc44442436af2",
+      "18ef13c7643fd4ee"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T22:24:00Z",
-    "state": "pending",
-    "title": "Excessive Fines Return to the Supreme Court in Jouppi v. Alaska",
+    "last_item_at": "2026-12-01T09:44:55Z",
+    "state": "active",
+    "title": "SCOTUS to decide whether a pilot's plane being confiscated over beer was excessive",
     "topic_id": "us-politics"
   },
   {
@@ -8727,6 +8743,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T09:48:48.422621Z",
+    "id": "ta13e533fb9ba",
+    "item_ids": [
+      "d3584ae775ae2a6e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T09:45:42Z",
+    "state": "pending",
+    "title": "EXCLUSIVE: EU proactively addressing UK Scotch tariff dispute in its India trade talks",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-29T19:48:38.045447Z",
     "id": "ta14c9452976d",
     "item_ids": [
@@ -8971,12 +8999,14 @@
       "9e4e1154b3d7938e",
       "84be44b2ac7d9209",
       "0ad8867b0c1b924a",
-      "db21f754b6c0c95e"
+      "db21f754b6c0c95e",
+      "8c84ce0293317353",
+      "5409b399e20585e2"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T13:30:32Z",
+    "last_item_at": "2026-12-01T09:45:17Z",
     "state": "active",
-    "title": "Trump · Nvidia · Jensen · Huang",
+    "title": "Nvidia · Trump · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
