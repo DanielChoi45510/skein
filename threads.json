@@ -114,10 +114,11 @@
       "9cd2af8ed199c756",
       "6abb77823f7c7343",
       "d795a45582047467",
-      "7ffa2ca61567bafc"
+      "7ffa2ca61567bafc",
+      "d8021aa5ac75c45b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T01:21:00Z",
+    "last_item_at": "2026-12-01T07:05:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -148,10 +149,11 @@
       "16b75e4f5750b378",
       "cad7823fb7f1bc53",
       "8cb6ed473d59f222",
-      "587a05c4412ce3fb"
+      "587a05c4412ce3fb",
+      "0199c4b4b346538f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T22:32:00Z",
+    "last_item_at": "2026-12-01T07:17:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -7052,6 +7054,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T07:48:39.968780Z",
+    "id": "t81bb01b98a6b",
+    "item_ids": [
+      "d96480b50ad537cd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T07:20:00Z",
+    "state": "pending",
+    "title": "Canada imposes sanctions on Russia's missile programme",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T19:48:43.734309Z",
     "id": "t82197103ac02",
     "item_ids": [
@@ -8021,6 +8035,18 @@
     "state": "pending",
     "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-01T07:48:39.968780Z",
+    "id": "t96a7be7f272e",
+    "item_ids": [
+      "83ed808089720174"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T07:39:00Z",
+    "state": "pending",
+    "title": "China extends visa-free policy to end-2028",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-25T21:48:23.001305Z",
@@ -9797,12 +9823,14 @@
       "687e7a216ba2326b",
       "a2c7a0e2d782b16a",
       "291da15072940bb7",
-      "6a039af339b2b4b6"
+      "6a039af339b2b4b6",
+      "b0aeca091fe653cd",
+      "c626130a9c011cf5"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T06:02:15Z",
+    "last_item_at": "2026-12-01T07:27:36Z",
     "state": "active",
-    "title": "Nvidia · Jensen · Huang · China",
+    "title": "Nvidia · Huang · Jensen · China",
     "topic_id": "world-news"
   },
   {
@@ -11916,10 +11944,12 @@
       "01f63174add3a56b",
       "e8c5396e0c901a99",
       "dc065f97d4cb4b0a",
-      "f9aa5e9c1d0532d9"
+      "f9aa5e9c1d0532d9",
+      "4d78ab987067d429",
+      "c2b30e8c9df6b8b1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T03:21:48Z",
+    "last_item_at": "2026-12-01T06:40:31Z",
     "state": "active",
     "title": "Kim · Jong · Un · China",
     "topic_id": "world-news"
@@ -12376,6 +12406,18 @@
     "state": "pending",
     "title": "Powerful 6.8 magnitude earthquake rocks southern Mexico, with no major damage reported",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T07:48:39.968780Z",
+    "id": "te5bf7e93c491",
+    "item_ids": [
+      "1f7966aae685374a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T05:55:00Z",
+    "state": "pending",
+    "title": "NEWSLETTER: Modi's parliament overhaul tests political balance",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-30T16:48:37.469686Z",
