@@ -113,10 +113,11 @@
       "3eb81a8048271727",
       "9cd2af8ed199c756",
       "6abb77823f7c7343",
-      "d795a45582047467"
+      "d795a45582047467",
+      "7ffa2ca61567bafc"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T14:18:00Z",
+    "last_item_at": "2026-12-01T01:21:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -393,10 +394,11 @@
       "aa975490332a0969",
       "75e2d564edd89c11",
       "d6df71a59113027b",
-      "d23048b92656e1d4"
+      "d23048b92656e1d4",
+      "f5fdcbeba274ced2"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T18:22:00Z",
+    "last_item_at": "2026-12-01T01:34:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -2678,12 +2680,13 @@
     "id": "t2ae61748f032",
     "item_ids": [
       "e9f4e4caf32f33e0",
-      "9fc5a2b14d0ff23d"
+      "9fc5a2b14d0ff23d",
+      "13164a08d3e71357"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-21T17:00:00Z",
-    "state": "cooling",
-    "title": "The U.A.E. Is Shuttling Oil Past Iran in Risky Hormuz Operation",
+    "last_item_at": "2026-12-01T01:00:00Z",
+    "state": "active",
+    "title": "Iran · Hormuz",
     "topic_id": "world-news"
   },
   {
@@ -7955,6 +7958,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T01:48:27.171775Z",
+    "id": "t974b96cd2a2e",
+    "item_ids": [
+      "5e1b25e6778a1b55"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T01:36:00Z",
+    "state": "pending",
+    "title": "Canada detects unauthorized network activity linked to AI-enabled actors",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T11:48:42.917402Z",
     "id": "t97b9adf1aa78",
     "item_ids": [
@@ -10159,10 +10174,11 @@
       "160758c7476780ae",
       "8aa0382b5c806cdc",
       "f07c409a9d9748ce",
-      "b56e8b95673bc5bb"
+      "b56e8b95673bc5bb",
+      "739fc4006ef09a51"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T20:32:17Z",
+    "last_item_at": "2026-12-01T01:02:00Z",
     "state": "active",
     "title": "Spain · Election · Right · Nchez",
     "topic_id": "world-news"
@@ -10642,6 +10658,18 @@
     "last_item_at": "2026-11-25T00:01:11Z",
     "state": "pending",
     "title": "A federal grand jury indicts Thomas Markle on child sex abuse material charges",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-01T01:48:27.171775Z",
+    "id": "tc4cffafcbfcc",
+    "item_ids": [
+      "a33c07f9a34614a4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T00:40:46Z",
+    "state": "pending",
+    "title": "Trump administration names RFK Jr. ally to lead FDA on temporary basis",
     "topic_id": "us-politics"
   },
   {
@@ -11633,6 +11661,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T01:48:27.171775Z",
+    "id": "tda5e488e8b36",
+    "item_ids": [
+      "79fd72a2e5168db9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T00:40:19Z",
+    "state": "pending",
+    "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T19:48:35.215793Z",
     "id": "tda631f6d446c",
     "item_ids": [
@@ -12577,10 +12617,11 @@
       "4a3e4368fe606a45",
       "4f9209e4dafdd752",
       "b614134e3dea4fa3",
-      "df385125a29bf01e"
+      "df385125a29bf01e",
+      "edbd865ba7cec721"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-11-30T21:33:48Z",
+    "last_item_at": "2026-12-01T01:11:41Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -13149,12 +13190,13 @@
     "item_ids": [
       "6996b6ed493ce699",
       "a8113f9a519250f1",
-      "06b9cff2266ec6b3"
+      "06b9cff2266ec6b3",
+      "0c632f7b8217df57"
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T18:00:45Z",
     "state": "active",
-    "title": "AP · Top · 25 · Houston",
+    "title": "Louisville · AP · Top · 25",
     "topic_id": "us-politics"
   },
   {
