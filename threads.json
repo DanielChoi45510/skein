@@ -223,10 +223,11 @@
       "f3faf40361489db5",
       "c4107e40b827dff9",
       "b39e577f55fe3d42",
-      "c3f909726239eac5"
+      "c3f909726239eac5",
+      "357866ab0b6e6462"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T22:08:46Z",
+    "last_item_at": "2026-12-01T23:38:42Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -377,10 +378,11 @@
       "90360f2e46ec1680",
       "63ba3a2640bf9251",
       "17ccdc6350117f28",
-      "3aab94b82c7c23b0"
+      "3aab94b82c7c23b0",
+      "4b7a96707de2c56c"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T19:44:48Z",
+    "last_item_at": "2026-12-01T23:03:13Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -638,6 +640,18 @@
     "last_item_at": "2026-11-26T10:03:47Z",
     "state": "pending",
     "title": "Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-01T23:48:28.984623Z",
+    "id": "t0327f42b10e2",
+    "item_ids": [
+      "cbe156a00f85c9e0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T23:12:00Z",
+    "state": "pending",
+    "title": "Trump’s Latest Name-Change Obsession",
     "topic_id": "us-politics"
   },
   {
@@ -1977,6 +1991,18 @@
     "state": "pending",
     "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-01T23:48:28.984623Z",
+    "id": "t18c2a3e6fcdd",
+    "item_ids": [
+      "ca7d57a1edda2438"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T23:09:34Z",
+    "state": "pending",
+    "title": "The New Pronoun",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T14:48:38.783438Z",
@@ -5074,6 +5100,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-01T23:48:28.984623Z",
+    "id": "t4fc8f769499a",
+    "item_ids": [
+      "dd1235041ed1fb7d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T15:05:43Z",
+    "state": "pending",
+    "title": "Phoenix Tailings, St George strike rare earths pact linking Brazil mines to US",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T09:48:40.518489Z",
     "id": "t507e8728a4ee",
     "item_ids": [
@@ -5127,12 +5165,13 @@
     "item_ids": [
       "b8ecc44442436af2",
       "18ef13c7643fd4ee",
-      "dd25ab7755a87049"
+      "dd25ab7755a87049",
+      "b50de1f6ee30437c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T10:02:02Z",
+    "last_item_at": "2026-12-01T23:33:52Z",
     "state": "active",
-    "title": "Alaska · Supreme · Excessive · Court",
+    "title": "Supreme · Court · Excessive · Alaska",
     "topic_id": "us-politics"
   },
   {
@@ -6775,12 +6814,13 @@
     "created_at": "2026-12-01T16:48:39.556753Z",
     "id": "t701f52953fa2",
     "item_ids": [
-      "e514fd8a6cd4acd2"
+      "e514fd8a6cd4acd2",
+      "81438f688fd0a453"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T16:35:00Z",
-    "state": "pending",
-    "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+    "last_item_at": "2026-12-01T23:32:43Z",
+    "state": "active",
+    "title": "Boat · Capsizes · Mauritania",
     "topic_id": "world-news"
   },
   {
@@ -6976,6 +7016,19 @@
     "state": "cooling",
     "title": "The New York Times warns photographers not to update Photoshop over AI features",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-01T23:48:28.984623Z",
+    "id": "t73aac616581f",
+    "item_ids": [
+      "228043e630453390",
+      "4d03ea42fa642ada"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T23:38:13Z",
+    "state": "active",
+    "title": "House · Passes · Epstein · Bill",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-30T12:48:40.041797Z",
@@ -8281,6 +8334,18 @@
     "state": "pending",
     "title": "See how New York Times photographers covered the aftermath of Myanmar’s 2017 attacks on the Rohingya.",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T23:48:28.984623Z",
+    "id": "t900cff15d838",
+    "item_ids": [
+      "28043a1c72c1b1c1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T23:00:58Z",
+    "state": "pending",
+    "title": "Vance Says Republicans Sent Message Only ‘Communists’ Could Fix Health Care",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-25T11:48:47.899841Z",
@@ -13820,12 +13885,13 @@
       "26c04bb70cbae03c",
       "789ad182ca9dea07",
       "908a5a2ceb5600e7",
-      "e3f9eacfa7e0c4f5"
+      "e3f9eacfa7e0c4f5",
+      "f1133dc75990caec"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T06:02:00Z",
+    "last_item_at": "2026-12-01T23:06:41Z",
     "state": "active",
-    "title": "Democrats · Congressional · Contractors · Trump",
+    "title": "Democrats · House · Contractors · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -14226,6 +14292,18 @@
     "last_item_at": "2026-11-26T09:22:34Z",
     "state": "pending",
     "title": "Watch: Alaskan flying team airdrops Thanksgiving turkeys to remote communities",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T23:48:28.984623Z",
+    "id": "tf37bc17b49ff",
+    "item_ids": [
+      "09e6257931b7e219"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T19:15:07Z",
+    "state": "pending",
+    "title": "Swedish foreign minister quits politics after new government formed",
     "topic_id": "world-news"
   },
   {
