@@ -314,10 +314,11 @@
       "4d0a0e4807f4a94b",
       "0120ef4a5fc9325e",
       "dfdf58264386eaed",
-      "910ffb010946a144"
+      "910ffb010946a144",
+      "50a96176cbdfac6b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T21:53:00Z",
+    "last_item_at": "2026-12-01T00:44:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -414,10 +415,11 @@
       "22c46c7598ceb5e7",
       "0a1b4c860c792de5",
       "5294a0f8467e44c2",
-      "9b3775789fb1348c"
+      "9b3775789fb1348c",
+      "146709b1abd00020"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T16:00:00Z",
+    "last_item_at": "2026-11-30T23:59:00Z",
     "state": "active",
     "title": "Real Estate",
     "topic_id": "markets"
@@ -3137,7 +3139,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T23:57:17Z",
-    "state": "active",
+    "state": "cooling",
     "title": "datasette-charts 0.4a0",
     "topic_id": "ai-news"
   },
@@ -7831,6 +7833,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T00:48:30.028723Z",
+    "id": "t9536dd5fd235",
+    "item_ids": [
+      "44d5e5728cbde2f9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T17:23:59Z",
+    "state": "pending",
+    "title": "Netanyahu backed off from striking Iran this week after failing to get US support, officials say",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t9548eb4404f3",
     "item_ids": [
@@ -8044,10 +8058,11 @@
       "28366c256bc34d4f",
       "477ea34b4f6c5cf0",
       "410af38005ff49c8",
-      "fc93fc2a923bd9ab"
+      "fc93fc2a923bd9ab",
+      "7d51ec2e3d4c60e3"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T16:02:36Z",
+    "last_item_at": "2026-11-30T15:15:49Z",
     "state": "active",
     "title": "Russian · Ukraine · Libya · Attack",
     "topic_id": "world-news"
@@ -10484,6 +10499,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T00:48:30.028723Z",
+    "id": "tc2995621f072",
+    "item_ids": [
+      "9383f146bc891ede"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T20:35:08Z",
+    "state": "pending",
+    "title": "Behringer shuts down its German development center after 37 Years",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-30T23:48:50.321788Z",
     "id": "tc2c263e8e1cf",
     "item_ids": [
@@ -12135,6 +12162,18 @@
     "topic_id": "health-wellbeing"
   },
   {
+    "created_at": "2026-12-01T00:48:30.028723Z",
+    "id": "te5a305687cbe",
+    "item_ids": [
+      "c53f12eaa030fc77"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T15:44:34Z",
+    "state": "pending",
+    "title": "Powerful 6.8 magnitude earthquake rocks southern Mexico, with no major damage reported",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T16:48:37.469686Z",
     "id": "te634fe8e0df6",
     "item_ids": [
@@ -13109,12 +13148,13 @@
     "id": "tf5cf1d7c0239",
     "item_ids": [
       "6996b6ed493ce699",
-      "a8113f9a519250f1"
+      "a8113f9a519250f1",
+      "06b9cff2266ec6b3"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-24T01:00:07Z",
-    "state": "cooling",
-    "title": "AP · Top · 25",
+    "last_item_at": "2026-11-30T18:00:45Z",
+    "state": "active",
+    "title": "AP · Top · 25 · Houston",
     "topic_id": "us-politics"
   },
   {
@@ -13351,6 +13391,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T00:48:30.028723Z",
+    "id": "tf915abed0bf1",
+    "item_ids": [
+      "99f07f6bd7e54d37"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T16:55:45Z",
+    "state": "pending",
+    "title": "Ebola death toll in Congo exceeds 6,000 as health workers endure attacks",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T21:48:40.140351Z",
     "id": "tf92f7a38b6dc",
     "item_ids": [
@@ -13547,12 +13599,13 @@
     "created_at": "2026-11-28T12:48:40.119316Z",
     "id": "tfca4c8111bae",
     "item_ids": [
-      "ffd8fc3e8aabeb88"
+      "ffd8fc3e8aabeb88",
+      "31d2fc8c9d928f5b"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-28T12:39:24Z",
-    "state": "pending",
-    "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
+    "last_item_at": "2026-12-01T00:34:14Z",
+    "state": "active",
+    "title": "Melania Trump’s Christmas Decorations: Flowers, Ribbons and a Hologram",
     "topic_id": "us-politics"
   },
   {
