@@ -150,10 +150,11 @@
       "cad7823fb7f1bc53",
       "8cb6ed473d59f222",
       "587a05c4412ce3fb",
-      "0199c4b4b346538f"
+      "0199c4b4b346538f",
+      "9239b5e012381bf0"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T07:17:00Z",
+    "last_item_at": "2026-12-01T10:30:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -209,10 +210,11 @@
       "a22a73103d7d29a9",
       "fb753230129d306e",
       "47380a6c5f7a8db1",
-      "f3faf40361489db5"
+      "f3faf40361489db5",
+      "c4107e40b827dff9"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T20:35:00Z",
+    "last_item_at": "2026-12-01T10:02:30Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -321,10 +323,12 @@
       "910ffb010946a144",
       "50a96176cbdfac6b",
       "24f202441b683de5",
-      "31ce768879c9639d"
+      "31ce768879c9639d",
+      "2f40d564875188b2",
+      "e683e68c40decf0a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T08:46:18Z",
+    "last_item_at": "2026-12-01T10:06:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -632,12 +636,13 @@
     "created_at": "2026-12-01T05:48:42.781840Z",
     "id": "t03b9f61e8436",
     "item_ids": [
-      "72589470927ebedd"
+      "72589470927ebedd",
+      "527bc84c94ab4106"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T05:00:38Z",
-    "state": "pending",
-    "title": "Nonprofits emphasize small gifts' value as year-end fundraisers collide with persistent high prices",
+    "last_item_at": "2026-12-01T10:02:08Z",
+    "state": "active",
+    "title": "Donate This Holiday Season: Food Banks Need Your Help",
     "topic_id": "us-politics"
   },
   {
@@ -1037,12 +1042,13 @@
     "created_at": "2026-12-01T02:48:38.814682Z",
     "id": "t0992cfb68a45",
     "item_ids": [
-      "66d319c78622a914"
+      "66d319c78622a914",
+      "64a6475aededcf27"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T02:09:02Z",
-    "state": "pending",
-    "title": "U.S. Military Kills 6 in Latest Caribbean Boat Strike",
+    "last_item_at": "2026-12-01T10:00:42Z",
+    "state": "active",
+    "title": "U.S · Boat",
     "topic_id": "us-politics"
   },
   {
@@ -2737,6 +2743,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T10:48:32.145499Z",
+    "id": "t2b5e98c5c78c",
+    "item_ids": [
+      "b6a6a9ff9c5ca7ec"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T10:03:14Z",
+    "state": "pending",
+    "title": "Democrats Are Quietly Rewriting Their Climate Agenda",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-24T09:48:40.359719Z",
     "id": "t2c00e6c5f03b",
     "item_ids": [
@@ -2782,6 +2800,18 @@
     "last_item_at": "2026-11-19T22:51:55Z",
     "state": "pending",
     "title": "The Global Crackdown on Press Freedom",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T10:48:32.145499Z",
+    "id": "t2d3bb9f306df",
+    "item_ids": [
+      "167989c5241cb01a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T10:01:07Z",
+    "state": "pending",
+    "title": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges",
     "topic_id": "world-news"
   },
   {
@@ -4745,12 +4775,13 @@
     "id": "t51e062c09c4c",
     "item_ids": [
       "b8ecc44442436af2",
-      "18ef13c7643fd4ee"
+      "18ef13c7643fd4ee",
+      "dd25ab7755a87049"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T09:44:55Z",
+    "last_item_at": "2026-12-01T10:02:02Z",
     "state": "active",
-    "title": "SCOTUS to decide whether a pilot's plane being confiscated over beer was excessive",
+    "title": "Alaska · Supreme · Excessive · Court",
     "topic_id": "us-politics"
   },
   {
@@ -6002,6 +6033,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T10:48:32.145499Z",
+    "id": "t69b6e4460958",
+    "item_ids": [
+      "cc5a8e415ea1f0a3"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-01T10:03:31Z",
+    "state": "pending",
+    "title": "Flu Cases Are Rising in the U.S. Here’s What to Expect This Season.",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t69c7cd07fd80",
     "item_ids": [
@@ -6814,12 +6857,14 @@
     "item_ids": [
       "5e4f0d4d005721e4",
       "c33deb9de718d0fe",
-      "10d972a5eff7e4e8"
+      "10d972a5eff7e4e8",
+      "65a20f7ee8ae95ab",
+      "b6212cea6c8c3642"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T13:38:52Z",
+    "last_item_at": "2026-12-01T10:03:01Z",
     "state": "active",
-    "title": "Supreme · Court",
+    "title": "Supreme · AR-15 · Court · Assault",
     "topic_id": "us-politics"
   },
   {
@@ -8258,12 +8303,13 @@
       "477ea34b4f6c5cf0",
       "410af38005ff49c8",
       "fc93fc2a923bd9ab",
-      "7d51ec2e3d4c60e3"
+      "7d51ec2e3d4c60e3",
+      "73d5dada54c646a2"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T15:15:49Z",
+    "last_item_at": "2026-12-01T10:12:30Z",
     "state": "active",
-    "title": "Russian · Ukraine · Libya · Attack",
+    "title": "Ukraine · Libya · Russian · Attack",
     "topic_id": "world-news"
   },
   {
@@ -9001,10 +9047,12 @@
       "0ad8867b0c1b924a",
       "db21f754b6c0c95e",
       "8c84ce0293317353",
-      "5409b399e20585e2"
+      "5409b399e20585e2",
+      "625974da84317a23",
+      "2b01f36cf25207b0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T09:45:17Z",
+    "last_item_at": "2026-12-01T10:03:50Z",
     "state": "active",
     "title": "Nvidia · Trump · Jensen · Huang",
     "topic_id": "us-politics"
@@ -9815,7 +9863,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-28T10:23:59Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Explosion · Afghanistan",
     "topic_id": "world-news"
   },
@@ -9883,10 +9931,11 @@
       "291da15072940bb7",
       "6a039af339b2b4b6",
       "b0aeca091fe653cd",
-      "c626130a9c011cf5"
+      "c626130a9c011cf5",
+      "54209d52ef87d968"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T07:27:36Z",
+    "last_item_at": "2026-12-01T10:43:00Z",
     "state": "active",
     "title": "Nvidia · Huang · Jensen · China",
     "topic_id": "world-news"
@@ -9998,6 +10047,18 @@
     "state": "pending",
     "title": "A new Nepal, an old neighbour - Balendra Shah's India test on first visit",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T10:48:32.145499Z",
+    "id": "tb55666fd75a6",
+    "item_ids": [
+      "60dc6b33c5d54dc7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T10:04:06Z",
+    "state": "pending",
+    "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T20:48:27.182294Z",
@@ -12007,6 +12068,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T10:48:32.145499Z",
+    "id": "tdbae92475e3a",
+    "item_ids": [
+      "bd9733cdfa1b7bf9"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-01T10:00:34Z",
+    "state": "pending",
+    "title": "My ‘Health Age’ Is Younger Than I Am. What Does That Mean?",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-11-30T02:48:34.635914Z",
     "id": "tdbe788233b95",
     "item_ids": [
@@ -12667,7 +12740,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-28T10:02:18Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Millions · Children · Food · Stamps",
     "topic_id": "us-politics"
   },
@@ -13397,10 +13470,11 @@
     "id": "tf4d0f7740b97",
     "item_ids": [
       "f56fc90b25b3fffe",
-      "c36bdab7a9d8c9f7"
+      "c36bdab7a9d8c9f7",
+      "b882a76af148166d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T05:02:12Z",
+    "last_item_at": "2026-12-01T10:04:14Z",
     "state": "active",
     "title": "Schumer · Van · Hollen · Senate",
     "topic_id": "us-politics"
@@ -13799,6 +13873,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T10:48:32.145499Z",
+    "id": "tfa6298d70761",
+    "item_ids": [
+      "de7d371ee18ebd91"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T10:04:14Z",
+    "state": "pending",
+    "title": "This Is What Republicans Should Stand For",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tfa6bad495c49",
     "item_ids": [
@@ -13910,12 +13996,13 @@
     "created_at": "2026-11-30T22:48:39.012954Z",
     "id": "tfc7d5cedf31b",
     "item_ids": [
-      "4d81d86fb2d6e4e6"
+      "4d81d86fb2d6e4e6",
+      "d7cb301a545bc7a1"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T22:13:38Z",
-    "state": "pending",
-    "title": "A little-known Patriot Act provision lets the government probe Americans' finances",
+    "last_item_at": "2026-12-01T10:00:00Z",
+    "state": "active",
+    "title": "How the Trump administration is using a post-9/11 counterterrorism tool at home",
     "topic_id": "us-politics"
   },
   {
@@ -14030,6 +14117,18 @@
     "state": "pending",
     "title": "Trump Meets With the Anti-U.S. Axis",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T10:48:32.145499Z",
+    "id": "tfe4c288fba81",
+    "item_ids": [
+      "00f1beba0305ace7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T10:00:51Z",
+    "state": "pending",
+    "title": "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-28T04:48:35.820629Z",
