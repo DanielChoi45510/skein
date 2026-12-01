@@ -1112,6 +1112,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T15:48:37.430861Z",
+    "id": "t0a2e4954e13e",
+    "item_ids": [
+      "c9098ac47ad21321"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T03:08:58Z",
+    "state": "pending",
+    "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-24T11:48:45.891620Z",
     "id": "t0a4d92283e4c",
     "item_ids": [
@@ -1281,6 +1293,18 @@
     "last_item_at": "2026-11-29T12:00:13Z",
     "state": "pending",
     "title": "As a Mother, It’s My Duty to Raise Better Men",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-01T15:48:37.430861Z",
+    "id": "t0d58c004782c",
+    "item_ids": [
+      "7571c53647c46409"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T09:42:56Z",
+    "state": "pending",
+    "title": "FAA head to testify before Congress for first time since nationwide ground stop",
     "topic_id": "us-politics"
   },
   {
@@ -2068,6 +2092,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T15:48:37.430861Z",
+    "id": "t1c3a6a835775",
+    "item_ids": [
+      "0d592c2d71fecd0a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T15:28:00Z",
+    "state": "pending",
+    "title": "The Relationship at the Heart of Europe Is Being Tested Like Never Before",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T11:48:42.917402Z",
     "id": "t1c9c0625d71f",
     "item_ids": [
@@ -2151,6 +2187,18 @@
     "state": "pending",
     "title": "How to Prepare for Population Decline and an Emptier World",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T15:48:37.430861Z",
+    "id": "t1e0e99c237da",
+    "item_ids": [
+      "1c8a7979f7d76820"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T14:55:32Z",
+    "state": "pending",
+    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-23T01:41:04.329483Z",
@@ -4052,6 +4100,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T15:48:37.430861Z",
+    "id": "t40f7c9fb671e",
+    "item_ids": [
+      "5e1068fa7df24391"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T15:28:27Z",
+    "state": "pending",
+    "title": "UN chief calls US attack on Iran 'miscalculation,' sees deal possible",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t41302bcb8d76",
     "item_ids": [
@@ -4508,12 +4568,13 @@
       "fdf57d77848f5d39",
       "a596eecb59bc4ab4",
       "bcd94844405abb42",
-      "f75e5ca4387f8a1d"
+      "f75e5ca4387f8a1d",
+      "32b599053e3e8adf"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T01:55:03Z",
+    "last_item_at": "2026-12-01T13:03:59Z",
     "state": "active",
-    "title": "Issues · Warning · Business · China",
+    "title": "China · Issues · Business · Warning",
     "topic_id": "world-news"
   },
   {
@@ -5216,6 +5277,18 @@
     "state": "pending",
     "title": "Yes, 17M lines of Lean is a lot",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-01T15:48:37.430861Z",
+    "id": "t597691a1b4a5",
+    "item_ids": [
+      "c929ca5b64643a7f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T15:07:00Z",
+    "state": "pending",
+    "title": "India Votes to Expand Parliament, Reserving a Third of Seats for Women",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -6942,12 +7015,13 @@
       "c33deb9de718d0fe",
       "10d972a5eff7e4e8",
       "65a20f7ee8ae95ab",
-      "b6212cea6c8c3642"
+      "b6212cea6c8c3642",
+      "e1c049132a5b2a87"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T10:03:01Z",
+    "last_item_at": "2026-12-01T15:30:08Z",
     "state": "active",
-    "title": "Supreme · AR-15 · Court · Assault",
+    "title": "Supreme · Gun · AR-15 · Court",
     "topic_id": "us-politics"
   },
   {
@@ -7598,12 +7672,13 @@
       "e1be82f4ba5b545e",
       "345776945ef44c5e",
       "008072ded5fd88de",
-      "d5fffdf2ed8c3e8a"
+      "d5fffdf2ed8c3e8a",
+      "10f952e991b47792"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T11:20:20Z",
+    "last_item_at": "2026-12-01T14:51:50Z",
     "state": "active",
-    "title": "Israel · Government · Talks",
+    "title": "Israel · Eisenkot · Government · Talks",
     "topic_id": "world-news"
   },
   {
@@ -8401,12 +8476,13 @@
       "410af38005ff49c8",
       "fc93fc2a923bd9ab",
       "7d51ec2e3d4c60e3",
-      "73d5dada54c646a2"
+      "73d5dada54c646a2",
+      "4c17c112e144df83"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T10:12:30Z",
+    "last_item_at": "2026-12-01T14:49:00Z",
     "state": "active",
-    "title": "Ukraine · Libya · Russian · Attack",
+    "title": "Russian · Strikes · Ukraine · Libya",
     "topic_id": "world-news"
   },
   {
@@ -9043,6 +9119,18 @@
     "state": "pending",
     "title": "This Is How Much Voters Hate Inflation",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-01T15:48:37.430861Z",
+    "id": "ta4505cf59c3f",
+    "item_ids": [
+      "b68b6d13f94d9cc8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T15:16:43Z",
+    "state": "pending",
+    "title": "Iraqi prime minister discusses developments in Iraq with Trump, office says",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-23T11:48:25.998267Z",
@@ -11501,6 +11589,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-01T15:48:37.430861Z",
+    "id": "tcd952edf7283",
+    "item_ids": [
+      "669e1fd1f1e48ab6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T08:46:34Z",
+    "state": "pending",
+    "title": "Bob's Company",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-26T16:48:49.717627Z",
     "id": "tcdc8a81bd2f5",
     "item_ids": [
@@ -11955,6 +12055,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T15:48:37.430861Z",
+    "id": "td60debb1881c",
+    "item_ids": [
+      "2e6320ae98ad0d46"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T15:40:35Z",
+    "state": "pending",
+    "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - we counted over 100 tankers",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "td61646383e6a",
     "item_ids": [
@@ -12258,12 +12370,13 @@
       "4d78ab987067d429",
       "c2b30e8c9df6b8b1",
       "98918a52d77d2c33",
-      "76d0ce21a981368e"
+      "76d0ce21a981368e",
+      "28f1caf2ad7b708b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T12:34:00Z",
+    "last_item_at": "2026-12-01T15:06:25Z",
     "state": "active",
-    "title": "Kim · Jong · Un · China",
+    "title": "Jong · Kim · Un · China",
     "topic_id": "world-news"
   },
   {
@@ -13150,10 +13263,13 @@
       "b614134e3dea4fa3",
       "df385125a29bf01e",
       "edbd865ba7cec721",
-      "d13244127bb6da3d"
+      "d13244127bb6da3d",
+      "9fdfabd12b21f226",
+      "9a971c975c2c13ea",
+      "0fd80fdacf16cace"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-01T12:24:06Z",
+    "last_item_at": "2026-12-01T15:28:21Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -13798,6 +13914,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T15:48:37.430861Z",
+    "id": "tf6c2d72ebebf",
+    "item_ids": [
+      "5f19a01659d1b194"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T00:50:51Z",
+    "state": "pending",
+    "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-25T21:48:23.001305Z",
     "id": "tf6f58ecc4c30",
     "item_ids": [
@@ -14167,10 +14295,11 @@
       "9b7f0538ab934225",
       "555529a69b5d605c",
       "512e6210ed674ab4",
-      "d56ac25a47498a79"
+      "d56ac25a47498a79",
+      "ca98abee05b93965"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T15:03:11Z",
+    "last_item_at": "2026-12-01T15:21:28Z",
     "state": "active",
     "title": "Jensen · Huang · Nvidia · Trump",
     "topic_id": "ai-news"
