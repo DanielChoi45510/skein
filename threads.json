@@ -74,10 +74,12 @@
       "e7616d9286ccd585",
       "6fed823b6f022584",
       "433a6dae6db59435",
-      "bb901f4b56403986"
+      "bb901f4b56403986",
+      "4602374cdff73b8c",
+      "bc56463e65df2517"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T11:04:55Z",
+    "last_item_at": "2026-12-01T11:33:10Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -2307,6 +2309,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T12:48:43.393638Z",
+    "id": "t20e57dfc36cc",
+    "item_ids": [
+      "3961993a570e47c6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T12:02:35Z",
+    "state": "pending",
+    "title": "Ferraris and Lamborghinis linked to South African probe into fraud by foreign crime gangs",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-29T20:48:43.777103Z",
     "id": "t20f11d6567ac",
     "item_ids": [
@@ -3978,12 +3992,13 @@
     "id": "t3fb94f5d1c90",
     "item_ids": [
       "6a0f36b62cdc09e1",
-      "2a85fee8ebc07b06"
+      "2a85fee8ebc07b06",
+      "c77fbaa2a45479b7"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-23T22:49:00Z",
-    "state": "cooling",
-    "title": "West · Bank",
+    "last_item_at": "2026-12-01T11:57:09Z",
+    "state": "active",
+    "title": "Israeli · West · Bank",
     "topic_id": "world-news"
   },
   {
@@ -4360,7 +4375,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-28T12:00:15Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Silicon · Valley",
     "topic_id": "us-politics"
   },
@@ -7569,7 +7584,8 @@
       "680ed7fd763bb606",
       "e1be82f4ba5b545e",
       "345776945ef44c5e",
-      "008072ded5fd88de"
+      "008072ded5fd88de",
+      "d5fffdf2ed8c3e8a"
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T11:20:20Z",
@@ -9106,12 +9122,13 @@
       "5409b399e20585e2",
       "625974da84317a23",
       "2b01f36cf25207b0",
-      "2369d597c51406f5"
+      "2369d597c51406f5",
+      "3b6f87036e3f640a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T11:38:57Z",
+    "last_item_at": "2026-12-01T11:39:16Z",
     "state": "active",
-    "title": "Nvidia · Trump · Jensen · Huang",
+    "title": "Nvidia · Trump · Huang · Jensen",
     "topic_id": "us-politics"
   },
   {
@@ -9840,6 +9857,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T12:48:43.393638Z",
+    "id": "tb064e7e82254",
+    "item_ids": [
+      "ccddd1a4cd71f60f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T12:00:00Z",
+    "state": "pending",
+    "title": "The Return of the Living Blob",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T06:48:33.824621Z",
     "id": "tb0c0a289c3d6",
     "item_ids": [
@@ -10002,12 +10031,13 @@
       "6a039af339b2b4b6",
       "b0aeca091fe653cd",
       "c626130a9c011cf5",
-      "54209d52ef87d968"
+      "54209d52ef87d968",
+      "dfc174d6de76004f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T10:43:00Z",
+    "last_item_at": "2026-12-01T12:29:00Z",
     "state": "active",
-    "title": "Nvidia · Huang · Jensen · China",
+    "title": "Huang · Nvidia · Jensen · China",
     "topic_id": "world-news"
   },
   {
@@ -10122,12 +10152,13 @@
     "created_at": "2026-12-01T10:48:32.145499Z",
     "id": "tb55666fd75a6",
     "item_ids": [
-      "60dc6b33c5d54dc7"
+      "60dc6b33c5d54dc7",
+      "4b8254c4749974ee"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T10:04:06Z",
-    "state": "pending",
-    "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
+    "last_item_at": "2026-12-01T12:00:01Z",
+    "state": "active",
+    "title": "Ishiguro on Sam Altman’s Vision of the Future",
     "topic_id": "us-politics"
   },
   {
@@ -10216,7 +10247,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-21T12:40:15Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Trump · Conference",
     "topic_id": "us-politics"
   },
@@ -11628,6 +11659,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T12:48:43.393638Z",
+    "id": "td1a84cc6ebfa",
+    "item_ids": [
+      "d16e4ddd49d2b124"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T12:00:00Z",
+    "state": "pending",
+    "title": "How the Law Broke America",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T20:20:33.012568Z",
     "id": "td1e72eb359fa",
     "item_ids": [
@@ -11972,11 +12015,12 @@
       "bbbd66974821df38",
       "bb9d84c3ad2bac9d",
       "884d8191bee678b7",
-      "4d3e9dd329671495"
+      "4d3e9dd329671495",
+      "b00089b97eaf7a16"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-26T19:55:58Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-01T11:55:00Z",
+    "state": "active",
     "title": "China · Trump · Tariffs · Trade",
     "topic_id": "world-news"
   },
@@ -12162,10 +12206,11 @@
       "f9aa5e9c1d0532d9",
       "4d78ab987067d429",
       "c2b30e8c9df6b8b1",
-      "98918a52d77d2c33"
+      "98918a52d77d2c33",
+      "76d0ce21a981368e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T07:30:55Z",
+    "last_item_at": "2026-12-01T12:34:00Z",
     "state": "active",
     "title": "Kim · Jong · Un · China",
     "topic_id": "world-news"
@@ -13040,10 +13085,11 @@
       "4f9209e4dafdd752",
       "b614134e3dea4fa3",
       "df385125a29bf01e",
-      "edbd865ba7cec721"
+      "edbd865ba7cec721",
+      "d13244127bb6da3d"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-01T01:11:41Z",
+    "last_item_at": "2026-12-01T12:24:06Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -13555,12 +13601,13 @@
       "f56fc90b25b3fffe",
       "c36bdab7a9d8c9f7",
       "b882a76af148166d",
-      "f79fc56b6852ba62"
+      "f79fc56b6852ba62",
+      "70c36aea8110536e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T11:12:26Z",
+    "last_item_at": "2026-12-01T12:12:59Z",
     "state": "active",
-    "title": "Schumer · Van · Senate · Hollen",
+    "title": "Senate · Schumer · Van · Hollen",
     "topic_id": "us-politics"
   },
   {
