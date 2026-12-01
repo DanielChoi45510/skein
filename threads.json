@@ -337,10 +337,11 @@
       "31ce768879c9639d",
       "2f40d564875188b2",
       "e683e68c40decf0a",
-      "83b836f480456bd1"
+      "83b836f480456bd1",
+      "30535914d59965c2"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T18:36:37Z",
+    "last_item_at": "2026-12-01T20:43:48Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -8947,12 +8948,13 @@
     "created_at": "2026-11-29T13:48:40.377927Z",
     "id": "t9b9388adb1c6",
     "item_ids": [
-      "6789d29ecae39bd9"
+      "6789d29ecae39bd9",
+      "88a61f489ea007b8"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T13:11:43Z",
-    "state": "pending",
-    "title": "Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high",
+    "last_item_at": "2026-12-01T13:26:54Z",
+    "state": "active",
+    "title": "Most Gulf markets fall on naval attacks, Saudi-Houthi conflict",
     "topic_id": "world-news"
   },
   {
@@ -9501,12 +9503,13 @@
       "625974da84317a23",
       "2b01f36cf25207b0",
       "2369d597c51406f5",
-      "3b6f87036e3f640a"
+      "3b6f87036e3f640a",
+      "f0b5fe732b5b4296"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T11:39:16Z",
+    "last_item_at": "2026-12-01T20:24:21Z",
     "state": "active",
-    "title": "Nvidia · Trump · Huang · Jensen",
+    "title": "Nvidia · Jensen · Trump · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -10680,6 +10683,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-01T20:48:42.734943Z",
+    "id": "tb788d7c601fa",
+    "item_ids": [
+      "00c545b7d297ce34"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T20:26:00Z",
+    "state": "pending",
+    "title": "U.N. Maritime Group Delays Green Shipping Rules, Again",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tb7b51dc227de",
     "item_ids": [
@@ -11793,6 +11808,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T20:48:42.734943Z",
+    "id": "tcba3e8c8775b",
+    "item_ids": [
+      "0cc8ad6c16bce674"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T17:52:30Z",
+    "state": "pending",
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-27T08:25:14.654408Z",
     "id": "tcbd3c9287077",
     "item_ids": [
@@ -12834,12 +12861,13 @@
     "id": "tddd6de296961",
     "item_ids": [
       "ae5a204aaba705d5",
-      "d6fdac3c20f42b84"
+      "d6fdac3c20f42b84",
+      "a27946baa3e4cb89"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-23T17:00:00Z",
-    "state": "cooling",
-    "title": "Google · Search",
+    "last_item_at": "2026-12-01T20:45:10Z",
+    "state": "active",
+    "title": "Google · Search · AI",
     "topic_id": "ai-news"
   },
   {
@@ -13851,7 +13879,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-28T19:54:16Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Macy · Thanksgiving · Parade",
     "topic_id": "world-news"
   },
@@ -14115,12 +14143,13 @@
       "f79fc56b6852ba62",
       "70c36aea8110536e",
       "76519bae7e9fcc64",
-      "70417038a626fdce"
+      "70417038a626fdce",
+      "62291fba5eba982e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T18:10:07Z",
+    "last_item_at": "2026-12-01T20:21:16Z",
     "state": "active",
-    "title": "Schumer · Van · Senate · Leader",
+    "title": "Schumer · Senate · Majority · Leader",
     "topic_id": "us-politics"
   },
   {
@@ -14350,12 +14379,13 @@
     "created_at": "2026-12-01T06:48:39.201242Z",
     "id": "tf7c897f447ab",
     "item_ids": [
-      "74ed28de1f10e06c"
+      "74ed28de1f10e06c",
+      "320f4d02f7f4af68"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T06:01:00Z",
-    "state": "pending",
-    "title": "Could Ending Aid to Israel Have a Domino Effect?",
+    "last_item_at": "2026-12-01T20:42:00Z",
+    "state": "active",
+    "title": "The Problem Netanyahu’s Departure Won’t Solve",
     "topic_id": "us-politics"
   },
   {
