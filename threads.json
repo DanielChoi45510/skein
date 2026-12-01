@@ -316,10 +316,11 @@
       "0120ef4a5fc9325e",
       "dfdf58264386eaed",
       "910ffb010946a144",
-      "50a96176cbdfac6b"
+      "50a96176cbdfac6b",
+      "24f202441b683de5"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T00:44:00Z",
+    "last_item_at": "2026-12-01T02:10:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -349,10 +350,11 @@
       "78d9a82c7a52749b",
       "0f5581aa9009f20c",
       "90360f2e46ec1680",
-      "63ba3a2640bf9251"
+      "63ba3a2640bf9251",
+      "17ccdc6350117f28"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T15:27:43Z",
+    "last_item_at": "2026-12-01T02:16:00Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -1011,6 +1013,18 @@
     "state": "pending",
     "title": "The Forecast for Christmas Is Muddy",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T02:48:38.814682Z",
+    "id": "t0992cfb68a45",
+    "item_ids": [
+      "66d319c78622a914"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T02:09:02Z",
+    "state": "pending",
+    "title": "U.S. Military Kills 6 in Latest Caribbean Boat Strike",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -3392,6 +3406,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T02:48:38.814682Z",
+    "id": "t385590660c63",
+    "item_ids": [
+      "7472935457556e1a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-11-30T23:53:00Z",
+    "state": "pending",
+    "title": "Is Canada Taking Terrorism Seriously?",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T14:48:27.880946Z",
     "id": "t38588800ae65",
     "item_ids": [
@@ -4111,6 +4137,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-01T02:48:38.814682Z",
+    "id": "t46d4946f6b41",
+    "item_ids": [
+      "dc1bc1a54bb42e88"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T02:00:00Z",
+    "state": "pending",
+    "title": "The Unimaginable Life of Huda Abdi, the Doctor With 215,000 Patients",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T17:48:45.483947Z",
     "id": "t46e43505a667",
     "item_ids": [
@@ -4288,12 +4326,13 @@
     "item_ids": [
       "fdf57d77848f5d39",
       "a596eecb59bc4ab4",
-      "bcd94844405abb42"
+      "bcd94844405abb42",
+      "f75e5ca4387f8a1d"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T23:07:00Z",
+    "last_item_at": "2026-12-01T01:55:03Z",
     "state": "active",
-    "title": "Issues · China",
+    "title": "Issues · Warning · Business · China",
     "topic_id": "world-news"
   },
   {
@@ -9752,6 +9791,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T02:48:38.814682Z",
+    "id": "tb42b7c71a6ec",
+    "item_ids": [
+      "8efa5d81123489a4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T02:03:00Z",
+    "state": "pending",
+    "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T11:48:38.683149Z",
     "id": "tb455c8097f1b",
     "item_ids": [
@@ -10950,6 +11001,18 @@
     "state": "pending",
     "title": "OpenAI and Cisco introduce Shirudo",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-01T02:48:38.814682Z",
+    "id": "tcb8e6de7c9ac",
+    "item_ids": [
+      "41b29fc0d8b76963"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T02:21:00Z",
+    "state": "pending",
+    "title": "Southeast Asian Stocks’ Focus Shifting to Borrowing Costs",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T20:20:33.012568Z",
