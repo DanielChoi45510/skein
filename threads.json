@@ -622,6 +622,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T05:48:42.781840Z",
+    "id": "t03b9f61e8436",
+    "item_ids": [
+      "72589470927ebedd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T05:00:38Z",
+    "state": "pending",
+    "title": "Nonprofits emphasize small gifts' value as year-end fundraisers collide with persistent high prices",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T00:48:35.466642Z",
     "id": "t03d100218aa9",
     "item_ids": [
@@ -3895,6 +3907,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T05:48:42.781840Z",
+    "id": "t40e427a6d9fa",
+    "item_ids": [
+      "d3b4ef976824cd18"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T05:01:06Z",
+    "state": "pending",
+    "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t41302bcb8d76",
     "item_ids": [
@@ -4827,6 +4851,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T05:48:42.781840Z",
+    "id": "t5547d973d175",
+    "item_ids": [
+      "9eb45266f9d3b024"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T05:03:43Z",
+    "state": "pending",
+    "title": "Greens become official opposition in Australian state for first time",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T09:48:40.518489Z",
     "id": "t55add53a1967",
     "item_ids": [
@@ -4836,7 +4872,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-28T05:01:18Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
     "topic_id": "world-news"
   },
@@ -6032,12 +6068,13 @@
     "created_at": "2026-11-30T04:48:32.277860Z",
     "id": "t6bb403f4c4dc",
     "item_ids": [
-      "b3f5f20c47105fef"
+      "b3f5f20c47105fef",
+      "f9da994e80bf2790"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T03:50:00Z",
-    "state": "pending",
-    "title": "Gold poised for third monthly decline as focus shifts to US jobs data",
+    "last_item_at": "2026-12-01T04:51:00Z",
+    "state": "active",
+    "title": "Gold · Jobs · Data",
     "topic_id": "world-news"
   },
   {
@@ -10250,12 +10287,13 @@
       "8aa0382b5c806cdc",
       "f07c409a9d9748ce",
       "b56e8b95673bc5bb",
-      "739fc4006ef09a51"
+      "739fc4006ef09a51",
+      "238a9cff61c545ae"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T01:02:00Z",
+    "last_item_at": "2026-12-01T05:01:09Z",
     "state": "active",
-    "title": "Spain · Election · Right · Nchez",
+    "title": "Far · Election · Right · Spain",
     "topic_id": "world-news"
   },
   {
