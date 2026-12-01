@@ -246,10 +246,11 @@
       "4443f26e39fbe00d",
       "e044a15035ffde5b",
       "ac14e1478fe070cb",
-      "c7eb0516e24e779a"
+      "c7eb0516e24e779a",
+      "68a52f6297e5a55e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T11:39:44Z",
+    "last_item_at": "2026-12-01T12:48:38Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -8816,12 +8817,13 @@
     "created_at": "2026-11-30T10:48:37.088411Z",
     "id": "t9fe0e1211112",
     "item_ids": [
-      "481c6abf5127b7d2"
+      "481c6abf5127b7d2",
+      "62229c1a2f05f4cd"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T10:07:27Z",
+    "last_item_at": "2026-12-01T13:34:55Z",
     "state": "active",
-    "title": "Modi revives bill to dramatically redraw India's political map",
+    "title": "Modi · Redraw · India · Map",
     "topic_id": "world-news"
   },
   {
@@ -9903,6 +9905,18 @@
     "last_item_at": "2026-11-20T21:50:00Z",
     "state": "pending",
     "title": "El Salvador Takes Its Gang-Fighting Strategy to Haiti",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T13:48:41.809252Z",
+    "id": "tb14c44d29ee5",
+    "item_ids": [
+      "b08cc5bc89a99a2e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T12:08:57Z",
+    "state": "pending",
+    "title": "Foreign inflows to India stocks should stretch into 2027, BlackRock Investment Institute says",
     "topic_id": "world-news"
   },
   {
@@ -11963,6 +11977,18 @@
     "last_item_at": "2026-11-23T12:00:00Z",
     "state": "cooling",
     "title": "How the Blue Wave Missed Florida",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T13:48:41.809252Z",
+    "id": "td858f73bdd68",
+    "item_ids": [
+      "e75b50285479df69"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T13:00:00Z",
+    "state": "pending",
+    "title": "The Peace Corps’ Latest Mission? Push AI.",
     "topic_id": "world-news"
   },
   {
