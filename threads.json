@@ -319,10 +319,11 @@
       "dfdf58264386eaed",
       "910ffb010946a144",
       "50a96176cbdfac6b",
-      "24f202441b683de5"
+      "24f202441b683de5",
+      "31ce768879c9639d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T02:10:00Z",
+    "last_item_at": "2026-12-01T08:46:18Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -399,10 +400,11 @@
       "75e2d564edd89c11",
       "d6df71a59113027b",
       "d23048b92656e1d4",
-      "f5fdcbeba274ced2"
+      "f5fdcbeba274ced2",
+      "3528382b3515687e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T01:34:00Z",
+    "last_item_at": "2026-12-01T08:16:54Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -1629,12 +1631,13 @@
       "daae1f81c144fd80",
       "839eb2680edd5af9",
       "15678f975af4158d",
-      "11a4721e00946647"
+      "11a4721e00946647",
+      "fb43f0b2dbd1a903"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T15:44:11Z",
+    "last_item_at": "2026-11-30T20:30:14Z",
     "state": "active",
-    "title": "Duterte · Know · Rodrigo · Trial",
+    "title": "Know · Rodrigo · Duterte · Trial",
     "topic_id": "world-news"
   },
   {
@@ -2800,6 +2803,18 @@
     "last_item_at": "2026-11-22T20:47:00Z",
     "state": "pending",
     "title": "Opinion | America Hits the Brakes on AI",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T08:48:37.075525Z",
+    "id": "t2da9c92ee0e1",
+    "item_ids": [
+      "2d4dacba9389f15a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T08:00:00Z",
+    "state": "pending",
+    "title": "Can America Be the Good Guys Again?",
     "topic_id": "world-news"
   },
   {
@@ -5104,12 +5119,13 @@
       "70afa686bee845ff",
       "d9e3d3d835351e1a",
       "8ba70ac3827d8148",
-      "d556007d522503aa"
+      "d556007d522503aa",
+      "b9a97114a4866086"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T15:54:20Z",
+    "last_item_at": "2026-12-01T07:26:37Z",
     "state": "active",
-    "title": "AI · Wall · Street · S&P",
+    "title": "AI · Stocks · Wall · Street",
     "topic_id": "us-politics"
   },
   {
@@ -5571,6 +5587,18 @@
     "last_item_at": "2026-11-23T06:38:02Z",
     "state": "pending",
     "title": "Democrats Must Defund Trump’s War in Iran",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-01T08:48:37.075525Z",
+    "id": "t6215851a2e28",
+    "item_ids": [
+      "fbc2634d639ce2d9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T08:00:00Z",
+    "state": "pending",
+    "title": "Another Shadow Docket?",
     "topic_id": "us-politics"
   },
   {
@@ -10118,6 +10146,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T08:48:37.075525Z",
+    "id": "tb82beabf4b9d",
+    "item_ids": [
+      "2ff1191e865a977f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T07:16:00Z",
+    "state": "pending",
+    "title": "Tesla new registrations in Denmark rise 40.5% year-on-year in November",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T05:48:25.381856Z",
     "id": "tb86d71fd0b9b",
     "item_ids": [
@@ -10342,7 +10382,8 @@
       "f07c409a9d9748ce",
       "b56e8b95673bc5bb",
       "739fc4006ef09a51",
-      "238a9cff61c545ae"
+      "238a9cff61c545ae",
+      "b126597e57016cd1"
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T05:01:09Z",
@@ -11946,10 +11987,11 @@
       "dc065f97d4cb4b0a",
       "f9aa5e9c1d0532d9",
       "4d78ab987067d429",
-      "c2b30e8c9df6b8b1"
+      "c2b30e8c9df6b8b1",
+      "98918a52d77d2c33"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T06:40:31Z",
+    "last_item_at": "2026-12-01T07:30:55Z",
     "state": "active",
     "title": "Kim · Jong · Un · China",
     "topic_id": "world-news"
@@ -12857,10 +12899,11 @@
       "4f80b6053e3636eb",
       "1d1ef54d613131b5",
       "8d67f64be518be11",
-      "d14559e8bcc6a2dd"
+      "d14559e8bcc6a2dd",
+      "fb3cde89d4965306"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-11-30T13:19:06Z",
+    "last_item_at": "2026-12-01T08:00:00Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
@@ -13323,12 +13366,13 @@
     "created_at": "2026-11-30T23:48:50.321788Z",
     "id": "tf4d0f7740b97",
     "item_ids": [
-      "f56fc90b25b3fffe"
+      "f56fc90b25b3fffe",
+      "c36bdab7a9d8c9f7"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T23:19:23Z",
-    "state": "pending",
-    "title": "What the Senate Rumble Between Schumer and Van Hollen Means for Democrats",
+    "last_item_at": "2026-12-01T05:02:12Z",
+    "state": "active",
+    "title": "Schumer · Van · Hollen · Senate",
     "topic_id": "us-politics"
   },
   {
