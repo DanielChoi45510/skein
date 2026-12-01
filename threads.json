@@ -73,10 +73,11 @@
       "4b2f1de8d2745fad",
       "e7616d9286ccd585",
       "6fed823b6f022584",
-      "433a6dae6db59435"
+      "433a6dae6db59435",
+      "bb901f4b56403986"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T11:37:56Z",
+    "last_item_at": "2026-12-01T11:04:55Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -151,10 +152,12 @@
       "8cb6ed473d59f222",
       "587a05c4412ce3fb",
       "0199c4b4b346538f",
-      "9239b5e012381bf0"
+      "9239b5e012381bf0",
+      "4245ee90fb55c1ef",
+      "cf437b4c94b43152"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T10:30:00Z",
+    "last_item_at": "2026-12-01T11:34:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -240,10 +243,11 @@
       "81043fcf66a7ee61",
       "4443f26e39fbe00d",
       "e044a15035ffde5b",
-      "ac14e1478fe070cb"
+      "ac14e1478fe070cb",
+      "c7eb0516e24e779a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T23:31:00Z",
+    "last_item_at": "2026-12-01T11:39:44Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -407,10 +411,11 @@
       "d23048b92656e1d4",
       "f5fdcbeba274ced2",
       "3528382b3515687e",
-      "c8515bc91944d137"
+      "c8515bc91944d137",
+      "0d71444084bbcbf2"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T08:48:36Z",
+    "last_item_at": "2026-12-01T11:06:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -430,10 +435,11 @@
       "0a1b4c860c792de5",
       "5294a0f8467e44c2",
       "9b3775789fb1348c",
-      "146709b1abd00020"
+      "146709b1abd00020",
+      "b40cd25488655598"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T23:59:00Z",
+    "last_item_at": "2026-12-01T11:25:00Z",
     "state": "active",
     "title": "Real Estate",
     "topic_id": "markets"
@@ -1959,6 +1965,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T11:48:41.485059Z",
+    "id": "t1a64dbefdcf3",
+    "item_ids": [
+      "65efc3c1dcff4b71"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T11:03:39Z",
+    "state": "pending",
+    "title": "Trump envoys to give classified US Senate briefing as new Ukraine talks loom",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T21:48:40.140351Z",
     "id": "t1ae26ecdc3aa",
     "item_ids": [
@@ -2263,6 +2281,18 @@
     "state": "active",
     "title": "Amazon · AI",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-01T11:48:41.485059Z",
+    "id": "t2081a75f3ede",
+    "item_ids": [
+      "bdd18ea44a05c4cb"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-01T11:48:41.485059Z",
+    "state": "pending",
+    "title": "Do women with ovarian cancer live longer if poly (ADP-ribose) polymerase inhibitors (PARPi) are used in their treatment, and do PARPi cause unwanted effects?",
+    "topic_id": "health-wellbeing"
   },
   {
     "created_at": "2026-11-26T17:48:40.240159Z",
@@ -3366,6 +3396,18 @@
     "state": "pending",
     "title": "Voters oust some sheriffs who signed pacts to help Trump's immigration enforcement efforts",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T11:48:41.485059Z",
+    "id": "t369c5dd21099",
+    "item_ids": [
+      "4dc04367ce16ac68"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T11:00:00Z",
+    "state": "pending",
+    "title": "Farewell to the Department of Education, a 50-Year Failure",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-30T22:48:39.012954Z",
@@ -4605,12 +4647,13 @@
       "5625dfaad99025a5",
       "1911b31a8fad7278",
       "955194b999e7e8ef",
-      "e12fcb41ff83c98b"
+      "e12fcb41ff83c98b",
+      "e0ca8039ed2c9aa9"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-28T13:12:19Z",
+    "last_item_at": "2026-12-01T11:13:58Z",
     "state": "active",
-    "title": "Army · Bomb-making · Detonation · Iowa",
+    "title": "Army · Iowa · Lead · Detonation",
     "topic_id": "us-politics"
   },
   {
@@ -6582,6 +6625,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T11:48:41.485059Z",
+    "id": "t75dc8a7e08fb",
+    "item_ids": [
+      "c19c182e18814f74"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T11:29:49Z",
+    "state": "pending",
+    "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T20:48:35.961706Z",
     "id": "t760474964154",
     "item_ids": [
@@ -7513,10 +7568,11 @@
     "item_ids": [
       "680ed7fd763bb606",
       "e1be82f4ba5b545e",
-      "345776945ef44c5e"
+      "345776945ef44c5e",
+      "008072ded5fd88de"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T10:30:41Z",
+    "last_item_at": "2026-12-01T11:20:20Z",
     "state": "active",
     "title": "Israel · Government · Talks",
     "topic_id": "world-news"
@@ -9049,10 +9105,11 @@
       "8c84ce0293317353",
       "5409b399e20585e2",
       "625974da84317a23",
-      "2b01f36cf25207b0"
+      "2b01f36cf25207b0",
+      "2369d597c51406f5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T10:03:50Z",
+    "last_item_at": "2026-12-01T11:38:57Z",
     "state": "active",
     "title": "Nvidia · Trump · Jensen · Huang",
     "topic_id": "us-politics"
@@ -9404,12 +9461,13 @@
     "created_at": "2026-11-30T22:48:39.012954Z",
     "id": "tac5046feffb1",
     "item_ids": [
-      "c9c73bfea33d2e9f"
+      "c9c73bfea33d2e9f",
+      "bd31e26af4de2e84"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T22:19:21Z",
-    "state": "pending",
-    "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+    "last_item_at": "2026-12-01T11:48:41Z",
+    "state": "active",
+    "title": "Valve · AI · Slop",
     "topic_id": "ai-news"
   },
   {
@@ -9737,6 +9795,18 @@
     "state": "pending",
     "title": "Inside China’s $4 Billion Secondhand Luxury Boom",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T11:48:41.485059Z",
+    "id": "tafdfa5a21d60",
+    "item_ids": [
+      "59fabd4eedabfcd7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T11:00:00Z",
+    "state": "pending",
+    "title": "Why Gridlock Is Deadly",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T06:48:41.327764Z",
@@ -10474,7 +10544,8 @@
       "b56e8b95673bc5bb",
       "739fc4006ef09a51",
       "238a9cff61c545ae",
-      "b126597e57016cd1"
+      "b126597e57016cd1",
+      "15b24d164638873b"
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T05:01:09Z",
@@ -13441,6 +13512,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T11:48:41.485059Z",
+    "id": "tf41f91b77e78",
+    "item_ids": [
+      "934130f9e58c8563"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-01T11:48:41.485059Z",
+    "state": "pending",
+    "title": "What are the benefits or harms of low-dose misoprostol given by mouth compared to other methods for induction of labour?",
+    "topic_id": "health-sleep"
+  },
+  {
     "created_at": "2026-11-25T06:48:33.824621Z",
     "id": "tf434575f441a",
     "item_ids": [
@@ -13471,12 +13554,13 @@
     "item_ids": [
       "f56fc90b25b3fffe",
       "c36bdab7a9d8c9f7",
-      "b882a76af148166d"
+      "b882a76af148166d",
+      "f79fc56b6852ba62"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T10:04:14Z",
+    "last_item_at": "2026-12-01T11:12:26Z",
     "state": "active",
-    "title": "Schumer · Van · Hollen · Senate",
+    "title": "Schumer · Van · Senate · Hollen",
     "topic_id": "us-politics"
   },
   {
