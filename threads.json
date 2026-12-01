@@ -249,10 +249,11 @@
       "e044a15035ffde5b",
       "ac14e1478fe070cb",
       "c7eb0516e24e779a",
-      "68a52f6297e5a55e"
+      "68a52f6297e5a55e",
+      "cc2fd653c495e275"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T12:48:38Z",
+    "last_item_at": "2026-12-01T17:29:00Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -4882,6 +4883,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-01T17:48:48.700821Z",
+    "id": "t4fa810d7fcd5",
+    "item_ids": [
+      "44bff40c9fe9a872"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T17:01:46Z",
+    "state": "pending",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-23T09:48:40.518489Z",
     "id": "t507e8728a4ee",
     "item_ids": [
@@ -5369,6 +5382,18 @@
     "state": "pending",
     "title": "So You Want to Impeach the President",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-01T17:48:48.700821Z",
+    "id": "t5a40362048d7",
+    "item_ids": [
+      "8865f1872d6a4d13"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T16:58:29Z",
+    "state": "pending",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T03:51:06.410293Z",
@@ -7203,12 +7228,13 @@
     "item_ids": [
       "77b871659814b034",
       "b331a244d62b8fc8",
-      "8309588c20e1138e"
+      "8309588c20e1138e",
+      "c187802d395a215b"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-25T14:12:33Z",
-    "state": "cooling",
-    "title": "Meta · Muse",
+    "last_item_at": "2026-12-01T17:34:13Z",
+    "state": "active",
+    "title": "Muse · Meta · Charm",
     "topic_id": "ai-news"
   },
   {
@@ -12856,12 +12882,13 @@
     "created_at": "2026-11-30T22:48:39.012954Z",
     "id": "te497949cc0e6",
     "item_ids": [
-      "3063704d0139a27a"
+      "3063704d0139a27a",
+      "be858d46ab8a5c6b"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T22:42:53Z",
-    "state": "pending",
-    "title": "A White House Ally Could Soon Assume Watchdog Role",
+    "last_item_at": "2026-12-01T17:45:36Z",
+    "state": "active",
+    "title": "Ally · Watchdog · Role",
     "topic_id": "us-politics"
   },
   {
@@ -14017,6 +14044,18 @@
     "last_item_at": "2026-11-23T14:50:50Z",
     "state": "pending",
     "title": "Trump will address a Justice Department transformed by his pursuit of political adversaries",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-01T17:48:48.700821Z",
+    "id": "tf63e62190a2a",
+    "item_ids": [
+      "50cb20310670be53"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T17:45:59Z",
+    "state": "pending",
+    "title": "Banks Balk at Treasury Push to Handle U.S.-Controlled Venezuela Funds",
     "topic_id": "us-politics"
   },
   {
