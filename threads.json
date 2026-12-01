@@ -371,10 +371,11 @@
       "0f5581aa9009f20c",
       "90360f2e46ec1680",
       "63ba3a2640bf9251",
-      "17ccdc6350117f28"
+      "17ccdc6350117f28",
+      "3aab94b82c7c23b0"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T02:16:00Z",
+    "last_item_at": "2026-12-01T19:44:48Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -481,10 +482,11 @@
       "1d58514f51e2b733",
       "43b06f6f11228587",
       "f87ea88d39341e27",
-      "8a849d4f4680bd1c"
+      "8a849d4f4680bd1c",
+      "9086888efe53b50e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T08:55:27Z",
+    "last_item_at": "2026-12-01T19:03:13Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -1506,6 +1508,18 @@
     "state": "pending",
     "title": "Trump Ballroom and Other Projects Got $300 Million Donation Boost",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-01T19:48:47.589824Z",
+    "id": "t10849be8a5e2",
+    "item_ids": [
+      "da4df9797ce5a8a9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T19:37:00Z",
+    "state": "pending",
+    "title": "Authorities Probe Suspicious Package at U.K. Air Base After Positive Test",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T21:26:29.842795Z",
@@ -2705,6 +2719,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-01T19:48:47.589824Z",
+    "id": "t266d1b1e4750",
+    "item_ids": [
+      "f30f412afb9d45e2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T19:24:18Z",
+    "state": "pending",
+    "title": "French ISIS Propagandist Sentenced to 16 Years in Prison",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T08:48:38.242191Z",
     "id": "t26aa551626df",
     "item_ids": [
@@ -2814,6 +2840,18 @@
     "state": "pending",
     "title": "Taiwan's economy expected to grow at its fastest rate in nearly 50 years due to AI demand",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-01T19:48:47.589824Z",
+    "id": "t29a0b138d547",
+    "item_ids": [
+      "47caaf12ea237bb7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T19:17:08Z",
+    "state": "pending",
+    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T03:51:06.410293Z",
@@ -3429,6 +3467,18 @@
     "state": "cooling",
     "title": "datasette-charts 0.4a0",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-01T19:48:47.589824Z",
+    "id": "t34579f11f93e",
+    "item_ids": [
+      "c6972c0b49aa465f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T17:13:28Z",
+    "state": "pending",
+    "title": "Portugal's Rangel expects major changes to Spain's immigration policy",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T03:51:06.410293Z",
@@ -5579,6 +5629,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T19:48:47.589824Z",
+    "id": "t5cb6796515d2",
+    "item_ids": [
+      "a81f3e39e52d97c1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T18:52:14Z",
+    "state": "pending",
+    "title": "Democrats Put Climate Policy in Stealth Mode",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t5cfcf0d0ff32",
     "item_ids": [
@@ -6920,7 +6982,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-28T19:30:30Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Eight countries urge Palestinian Authority to hold elections by early 2027",
     "topic_id": "world-news"
   },
@@ -7968,6 +8030,18 @@
     "state": "pending",
     "title": "Eating for Pleasure Doesn’t Need to Stop at the Holidays",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-12-01T19:48:47.589824Z",
+    "id": "t8d5a8ef3f700",
+    "item_ids": [
+      "1ab39e578fad3277"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T19:24:34Z",
+    "state": "pending",
+    "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-26T10:48:29.270946Z",
@@ -9615,7 +9689,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-17T18:56:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "The Broken Promises Behind Trump’s Tariffs",
     "topic_id": "world-news"
   },
@@ -11315,6 +11389,18 @@
     "last_item_at": "2026-11-17T17:37:04Z",
     "state": "pending",
     "title": "Trump says US taking 'very seriously' any Iranian plot against Washington",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T19:48:47.589824Z",
+    "id": "tc3d33ff817a2",
+    "item_ids": [
+      "7e7a13b2ff605c82"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T18:45:08Z",
+    "state": "pending",
+    "title": "Western allies to weigh more ship boardings to disrupt Russia's shadow fleet",
     "topic_id": "world-news"
   },
   {
@@ -13409,10 +13495,11 @@
       "0955bc4afcfd8da1",
       "48dd6b9f4e8078fe",
       "1fd0e04ac5a14646",
-      "1d37cce6b3e38eec"
+      "1d37cce6b3e38eec",
+      "e1e70a63ffae5af9"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-01T13:59:14Z",
+    "last_item_at": "2026-12-01T19:08:40Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
