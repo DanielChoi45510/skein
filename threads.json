@@ -3670,7 +3670,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-21T13:58:04Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Can a Country Be Guilty of Genocide? Finally, the Answer Is Yes.",
     "topic_id": "us-politics"
   },
@@ -6056,6 +6056,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-01T14:48:38.108757Z",
+    "id": "t68fab4d934d1",
+    "item_ids": [
+      "c674d3ea8e0708aa"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T14:30:00Z",
+    "state": "pending",
+    "title": "Congress Is Trying to Turn America Into Texas",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T18:48:30.856667Z",
     "id": "t6957ed5da574",
     "item_ids": [
@@ -7592,6 +7604,18 @@
     "last_item_at": "2026-12-01T11:20:20Z",
     "state": "active",
     "title": "Israel · Government · Talks",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T14:48:38.108757Z",
+    "id": "t8a0d8af8c4b2",
+    "item_ids": [
+      "8b8ffa82a2b7fb2e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T14:46:05Z",
+    "state": "pending",
+    "title": "2026 Space Telescope Advent Calendar",
     "topic_id": "world-news"
   },
   {
@@ -10590,12 +10614,13 @@
       "739fc4006ef09a51",
       "238a9cff61c545ae",
       "b126597e57016cd1",
-      "15b24d164638873b"
+      "15b24d164638873b",
+      "903fe0b025cb2b15"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T05:01:09Z",
+    "last_item_at": "2026-12-01T14:30:37Z",
     "state": "active",
-    "title": "Far · Election · Right · Spain",
+    "title": "Spain · Far · Election · Right",
     "topic_id": "world-news"
   },
   {
@@ -12683,6 +12708,18 @@
     "topic_id": "health-wellbeing"
   },
   {
+    "created_at": "2026-12-01T14:48:38.108757Z",
+    "id": "te58c02ee93a1",
+    "item_ids": [
+      "add38048c75b86da"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T13:54:09Z",
+    "state": "pending",
+    "title": "Ford to end car production in Germany after more than 100 years",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-01T00:48:30.028723Z",
     "id": "te5a305687cbe",
     "item_ids": [
@@ -13040,10 +13077,11 @@
       "dcdbf01a13cd369c",
       "0955bc4afcfd8da1",
       "48dd6b9f4e8078fe",
-      "1fd0e04ac5a14646"
+      "1fd0e04ac5a14646",
+      "1d37cce6b3e38eec"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-11-30T21:51:10Z",
+    "last_item_at": "2026-12-01T13:59:14Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
