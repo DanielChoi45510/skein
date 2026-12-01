@@ -16,15 +16,15 @@
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"9d5e-moqUhGgYpoj/UV4DI2qr0AZ1U1k\"",
+    "etag": "W/\"9d5e-9JLDm6xjaZBdGxD57yNB+4ucPuA\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f716-EeKHGWnnKVHLSlStx0Qe/e/XcoM\"",
+    "etag": "W/\"f716-TH3HfJo2wUGNyaHszoP5X868bG4\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"cf0a-XzC01lTKrZIIx+gBQiZ3/VneetM\"",
+    "etag": "W/\"cf0a-7bnp1EFff4fZMUTZWRwwg9rnCm4\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
@@ -85,7 +85,7 @@
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Tue, 01 Dec 2026 10:48:40 GMT"
+    "last_modified": "Tue, 01 Dec 2026 10:53:05 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
     "etag": "W/\"e16f5-UQlikFpxBd27lO0we7/NOHciNZI\"",
@@ -112,7 +112,7 @@
     "last_modified": null
   },
   "https://www.theverge.com/rss/reviews/index.xml": {
-    "etag": "W/\"fa0e9ffa435955afc3b0796ef5c70ca9\"",
+    "etag": "W/\"03970b09f7b1a3b8e1d63c47c31981d6\"",
     "last_modified": null
   }
 }
