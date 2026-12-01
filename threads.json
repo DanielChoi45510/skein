@@ -30,10 +30,11 @@
       "79af71bc59b20ad7",
       "aebb8dc1c8ddcec3",
       "2ce223d9455e0523",
-      "bd41cad650d9c4bb"
+      "bd41cad650d9c4bb",
+      "b302f0a91c4ebb51"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-30T15:42:47Z",
+    "last_item_at": "2026-12-01T22:27:00Z",
     "state": "active",
     "title": "Consumer Discretionary",
     "topic_id": "markets"
@@ -221,10 +222,11 @@
       "47380a6c5f7a8db1",
       "f3faf40361489db5",
       "c4107e40b827dff9",
-      "b39e577f55fe3d42"
+      "b39e577f55fe3d42",
+      "c3f909726239eac5"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T15:55:00Z",
+    "last_item_at": "2026-12-01T22:08:46Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -2857,6 +2859,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T22:48:49.674337Z",
+    "id": "t297433f5d0b5",
+    "item_ids": [
+      "0aca1c7974024d5d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T22:23:00Z",
+    "state": "pending",
+    "title": "Opinion | The Jensen Huang Panic",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-27T13:48:31.049103Z",
     "id": "t29989184b538",
     "item_ids": [
@@ -2872,12 +2886,13 @@
     "created_at": "2026-12-01T19:48:47.589824Z",
     "id": "t29a0b138d547",
     "item_ids": [
-      "47caaf12ea237bb7"
+      "47caaf12ea237bb7",
+      "2611e724b328a815"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T19:17:08Z",
-    "state": "pending",
-    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+    "last_item_at": "2026-12-01T21:07:43Z",
+    "state": "active",
+    "title": "Anthropic seemed poised to end privacy — then its research dropped",
     "topic_id": "ai-news"
   },
   {
@@ -3001,6 +3016,18 @@
     "state": "pending",
     "title": "West Africa's rush to refine its own gold unleashes flood of capacity",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T22:48:49.674337Z",
+    "id": "t2c0994b44b68",
+    "item_ids": [
+      "a3011142278c2597"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T22:27:00Z",
+    "state": "pending",
+    "title": "Trump-Lutnick Enterprises Inc.",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-01T03:48:29.284399Z",
@@ -4605,6 +4632,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T22:48:49.674337Z",
+    "id": "t47cc98efe106",
+    "item_ids": [
+      "df4b855908392714"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T22:22:30Z",
+    "state": "pending",
+    "title": "NATO’s ‘Depth’ Isn’t Necessarily an Asset",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t48211cfc1ea9",
     "item_ids": [
@@ -4760,12 +4799,13 @@
     "created_at": "2026-11-26T08:48:38.242191Z",
     "id": "t4ba7e5d6653e",
     "item_ids": [
-      "8e4f0b6c952c5bfe"
+      "8e4f0b6c952c5bfe",
+      "3c2d125baeb5d4b8"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-26T08:30:12Z",
-    "state": "cooling",
-    "title": "Two screenings of Pakistani TV show cancelled in India after backlash",
+    "last_item_at": "2026-12-01T22:00:05Z",
+    "state": "active",
+    "title": "A Netflix Romance Is Caught in the Rivalry Between India and Pakistan",
     "topic_id": "world-news"
   },
   {
@@ -7304,12 +7344,13 @@
       "65a20f7ee8ae95ab",
       "b6212cea6c8c3642",
       "e1c049132a5b2a87",
-      "752b7bc449587255"
+      "752b7bc449587255",
+      "f0f571d22f7f0c89"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T16:40:00Z",
+    "last_item_at": "2026-12-01T21:29:00Z",
     "state": "active",
-    "title": "Supreme · Ban · Gun · Court",
+    "title": "AR-15 · Ban · Supreme · Court",
     "topic_id": "us-politics"
   },
   {
@@ -9021,6 +9062,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-01T22:48:49.674337Z",
+    "id": "t9be82ee80314",
+    "item_ids": [
+      "fda28edfe708ad9b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T17:46:00Z",
+    "state": "pending",
+    "title": "Turnout falls at largely peaceful public-sector marches across France",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t9bf886ed4f2c",
     "item_ids": [
@@ -9315,6 +9368,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-01T22:48:49.674337Z",
+    "id": "ta1c59f0f9b84",
+    "item_ids": [
+      "90aa7fcd4717588c"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-01T22:15:07Z",
+    "state": "pending",
+    "title": "Two Marathoners Recently Died From This Rare Muscle Condition. What Causes It?",
+    "topic_id": "health-training"
+  },
+  {
     "created_at": "2026-11-22T20:20:33.012568Z",
     "id": "ta1e436b185c5",
     "item_ids": [
@@ -9554,10 +9619,11 @@
       "2b01f36cf25207b0",
       "2369d597c51406f5",
       "3b6f87036e3f640a",
-      "f0b5fe732b5b4296"
+      "f0b5fe732b5b4296",
+      "74c6305c6365cd44"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T20:24:21Z",
+    "last_item_at": "2026-12-01T22:23:00Z",
     "state": "active",
     "title": "Nvidia · Jensen · Trump · Huang",
     "topic_id": "us-politics"
@@ -9586,6 +9652,18 @@
     "state": "pending",
     "title": "It Takes a Family",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-01T22:48:49.674337Z",
+    "id": "ta61033fc1361",
+    "item_ids": [
+      "84df6d80f3111dad"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T22:22:00Z",
+    "state": "pending",
+    "title": "Opinion | Iran Beats a Woman for Singing",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-26T06:48:30.348408Z",
@@ -12924,12 +13002,13 @@
     "item_ids": [
       "ae5a204aaba705d5",
       "d6fdac3c20f42b84",
-      "a27946baa3e4cb89"
+      "a27946baa3e4cb89",
+      "168bf55a76147ee1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T20:45:10Z",
+    "last_item_at": "2026-12-01T22:15:33Z",
     "state": "active",
-    "title": "Google · Search · AI",
+    "title": "Google · AI · Search · History",
     "topic_id": "ai-news"
   },
   {
@@ -12943,6 +13022,18 @@
     "state": "pending",
     "title": "Robo-soldier startup backed by Eric Trump misses payroll, may collapse",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-01T22:48:49.674337Z",
+    "id": "tddfef1c97536",
+    "item_ids": [
+      "2e2860feb206f944"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T17:38:50Z",
+    "state": "pending",
+    "title": "US Cyber Week shoppers jump to about 220 million, NRF data shows",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -13217,12 +13308,13 @@
     "created_at": "2026-12-01T14:48:38.108757Z",
     "id": "te58c02ee93a1",
     "item_ids": [
-      "add38048c75b86da"
+      "add38048c75b86da",
+      "4cde491c49757383"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T13:54:09Z",
-    "state": "pending",
-    "title": "Ford to end car production in Germany after more than 100 years",
+    "last_item_at": "2026-12-01T22:24:00Z",
+    "state": "active",
+    "title": "End · Ford · Germany",
     "topic_id": "world-news"
   },
   {
@@ -14208,10 +14300,11 @@
       "70c36aea8110536e",
       "76519bae7e9fcc64",
       "70417038a626fdce",
-      "62291fba5eba982e"
+      "62291fba5eba982e",
+      "4a1eda37ac7e1598"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T20:21:16Z",
+    "last_item_at": "2026-12-01T22:25:00Z",
     "state": "active",
     "title": "Schumer · Senate · Majority · Leader",
     "topic_id": "us-politics"
@@ -14349,6 +14442,18 @@
     "last_item_at": "2026-11-20T22:16:00Z",
     "state": "pending",
     "title": "Trump Case Against the New York Times Advances",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T22:48:49.674337Z",
+    "id": "tf675f4b76d51",
+    "item_ids": [
+      "264e801341ad7e5a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T20:11:56Z",
+    "state": "pending",
+    "title": "Chile, US sign agreement to improve border security",
     "topic_id": "world-news"
   },
   {
