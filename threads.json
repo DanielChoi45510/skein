@@ -1771,6 +1771,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-01T03:48:29.284399Z",
+    "id": "t17b5f274a277",
+    "item_ids": [
+      "a30fbbb33492f90d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T02:05:08Z",
+    "state": "pending",
+    "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-28T10:23:02.528772Z",
     "id": "t17c54e641cce",
     "item_ids": [
@@ -2713,6 +2725,18 @@
     "last_item_at": "2026-11-24T06:03:00Z",
     "state": "pending",
     "title": "West Africa's rush to refine its own gold unleashes flood of capacity",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-01T03:48:29.284399Z",
+    "id": "t2c84cb858283",
+    "item_ids": [
+      "f1aceeabc6ea1bad"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T03:11:00Z",
+    "state": "pending",
+    "title": "GLOBAL ECONOMY Asia's factory activity expands, outlook clouded by AI uncertainty",
     "topic_id": "world-news"
   },
   {
@@ -11815,10 +11839,11 @@
       "bab6155974c03852",
       "01f63174add3a56b",
       "e8c5396e0c901a99",
-      "dc065f97d4cb4b0a"
+      "dc065f97d4cb4b0a",
+      "f9aa5e9c1d0532d9"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T21:22:07Z",
+    "last_item_at": "2026-12-01T03:21:48Z",
     "state": "active",
     "title": "Kim · Jong · Un · China",
     "topic_id": "world-news"
@@ -12882,7 +12907,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-28T03:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Colombia · President",
     "topic_id": "world-news"
   },
