@@ -1775,6 +1775,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T22:48:44.036065Z",
+    "id": "t1355222f1669",
+    "item_ids": [
+      "74e02b99044ed63b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T12:48:43Z",
+    "state": "pending",
+    "title": "Australia win T20 marked by two spectacular collapses",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t13710d067d3f",
     "item_ids": [
@@ -1961,12 +1973,13 @@
       "603b5b3a9a99f4b1",
       "ab10e0b13048fd79",
       "c33817265957a248",
-      "d90a2e54cadfe9a6"
+      "d90a2e54cadfe9a6",
+      "a2f9515e65adbcbc"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T12:00:00Z",
-    "state": "cooling",
-    "title": "Why the New Christian Right Sounds More Like the New Atheists",
+    "last_item_at": "2026-12-02T22:18:00Z",
+    "state": "active",
+    "title": "Left · Right",
     "topic_id": "us-politics"
   },
   {
@@ -2491,12 +2504,13 @@
     "created_at": "2026-12-01T15:48:37.430861Z",
     "id": "t1e0e99c237da",
     "item_ids": [
-      "1c8a7979f7d76820"
+      "1c8a7979f7d76820",
+      "d67d6b0ca268bc53"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T14:55:32Z",
-    "state": "pending",
-    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+    "last_item_at": "2026-12-02T15:41:51Z",
+    "state": "active",
+    "title": "Nvidia · SpaceX · Launch",
     "topic_id": "ai-news"
   },
   {
@@ -2551,12 +2565,13 @@
     "created_at": "2026-12-02T21:48:22.806199Z",
     "id": "t1eefffb5e80a",
     "item_ids": [
-      "d37ec40e843bf003"
+      "d37ec40e843bf003",
+      "fdbeb5cb41893679"
     ],
     "kind": "question",
-    "last_item_at": "2026-12-02T21:36:12Z",
-    "state": "pending",
-    "title": "Trump Administration Proposals Could Lead to Broad Changes to American Diets",
+    "last_item_at": "2026-12-02T22:31:47Z",
+    "state": "active",
+    "title": "Trump · Administration",
     "topic_id": "health-nutrition"
   },
   {
@@ -2813,6 +2828,18 @@
     "state": "dormant",
     "title": "Trump · Data · Centers · Abroad",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-02T22:48:44.036065Z",
+    "id": "t22cdea9a46c8",
+    "item_ids": [
+      "874a494c24cf3607"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T22:48:01Z",
+    "state": "pending",
+    "title": "We Can’t Let This Person Run the U.N.",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-01T18:48:55.877952Z",
@@ -3584,6 +3611,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T22:48:44.036065Z",
+    "id": "t2f65297f9a69",
+    "item_ids": [
+      "0c0c7f7e6b3ef912"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T22:08:00Z",
+    "state": "pending",
+    "title": "John Bolton Doesn’t Deserve Prison",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T12:48:37.980822Z",
     "id": "t2f6c26bccbc5",
     "item_ids": [
@@ -3814,10 +3853,11 @@
       "7ad44f990f0c53ef",
       "ed36a6f663ddfbb0",
       "ee4f4765ef2148cf",
-      "b29cd02dde08de01"
+      "b29cd02dde08de01",
+      "09371aa900006e47"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T20:00:00Z",
+    "last_item_at": "2026-12-02T20:28:54Z",
     "state": "active",
     "title": "AI · Frontier",
     "topic_id": "ai-news"
@@ -4224,7 +4264,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T22:28:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Reading · Tea · Leaves · Free",
     "topic_id": "world-news"
   },
@@ -4420,7 +4460,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-18T22:32:47Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "William · Kate · Mumbai",
     "topic_id": "world-news"
   },
@@ -5781,6 +5821,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T22:48:44.036065Z",
+    "id": "t55f8e60e97f2",
+    "item_ids": [
+      "d08113e70a8c5a19"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T19:50:22Z",
+    "state": "pending",
+    "title": "New Jersey man kills daughter, stepson and a police officer, then dies in gunfight, authorities say",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T18:48:44.853502Z",
     "id": "t56143cda0d72",
     "item_ids": [
@@ -6236,12 +6288,13 @@
     "id": "t5d1bfcf0faa9",
     "item_ids": [
       "ff7833693fa2a067",
-      "a1de396d3910fa2e"
+      "a1de396d3910fa2e",
+      "1e64b36b869d8d72"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-18T00:00:00Z",
-    "state": "cooling",
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+    "last_item_at": "2026-12-02T01:05:00Z",
+    "state": "active",
+    "title": "OpenAI · Partnership · Bring · ChatGPT",
     "topic_id": "ai-news"
   },
   {
@@ -8839,6 +8892,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T22:48:44.036065Z",
+    "id": "t8b53076f8c77",
+    "item_ids": [
+      "9aafdc48c1151bb0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T22:14:00Z",
+    "state": "pending",
+    "title": "Passengers Face Challenges Beyond Airport Names",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-29T10:48:47.324522Z",
     "id": "t8bf4a25caa72",
     "item_ids": [
@@ -10030,12 +10095,13 @@
     "created_at": "2026-11-30T19:48:43.734309Z",
     "id": "t9d97099e5b15",
     "item_ids": [
-      "be0880ae65e0f87d"
+      "be0880ae65e0f87d",
+      "eb673ff6417ffdae"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T19:28:35Z",
+    "last_item_at": "2026-12-02T19:33:26Z",
     "state": "active",
-    "title": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
+    "title": "Lebanon · Former · Attacks",
     "topic_id": "world-news"
   },
   {
@@ -10345,6 +10411,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T22:48:44.036065Z",
+    "id": "ta3db1e6bd25a",
+    "item_ids": [
+      "44e4d0247b1782e4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T22:07:00Z",
+    "state": "pending",
+    "title": "A Permitting Miracle II in Congress",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T13:48:40.377927Z",
     "id": "ta3f8eda0bfd6",
     "item_ids": [
@@ -10492,12 +10570,14 @@
       "c7f75762f9f55394",
       "0baf309d52d2e1e9",
       "f2092d0ee2c16051",
-      "bda7d48ff53c4409"
+      "bda7d48ff53c4409",
+      "4b71123cecfd0a3d",
+      "d4315ffb618980dc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T14:39:43Z",
+    "last_item_at": "2026-12-02T22:19:02Z",
     "state": "active",
-    "title": "Nvidia · Trump · Jensen · Huang",
+    "title": "Trump · Nvidia · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -11524,6 +11604,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T22:48:44.036065Z",
+    "id": "tb2f9cf8e4fb7",
+    "item_ids": [
+      "4ee85fcfe392d9a2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T22:20:42Z",
+    "state": "pending",
+    "title": "US Supreme Court weighs state bans on assault-style rifles",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tb3c30073b1c5",
     "item_ids": [
@@ -11809,6 +11901,18 @@
     "topic_id": "jobs-market"
   },
   {
+    "created_at": "2026-12-02T22:48:44.036065Z",
+    "id": "tb7b6ab07d1d9",
+    "item_ids": [
+      "ab62c6efcce1155e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T21:15:00Z",
+    "state": "pending",
+    "title": "Good Riddance to the PEN America Naysayers",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tb803672a97df",
     "item_ids": [
@@ -12076,10 +12180,11 @@
       "903fe0b025cb2b15",
       "3ce9ed05fa598909",
       "e98413527bdc6fab",
-      "feb1bd994914e5e6"
+      "feb1bd994914e5e6",
+      "37ac5d2bcfe8c21c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T20:20:56Z",
+    "last_item_at": "2026-12-02T22:18:00Z",
     "state": "active",
     "title": "Spain · Far · Election · Right",
     "topic_id": "world-news"
@@ -14831,10 +14936,11 @@
       "53fbbde1ef5cd2ab",
       "1b61dfa4c047cd42",
       "bc8193dbb77a718a",
-      "585999c9b423de25"
+      "585999c9b423de25",
+      "5979feb8291128d4"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-02T13:33:58Z",
+    "last_item_at": "2026-12-02T21:52:42Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -15271,12 +15377,13 @@
       "1bae2c08e89f820b",
       "39924e2b68c6c1f8",
       "23e6339c30a35030",
-      "2b3995d48d69e46d"
+      "2b3995d48d69e46d",
+      "7ca096f1ac55a871"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T17:59:00Z",
+    "last_item_at": "2026-12-02T22:17:00Z",
     "state": "active",
-    "title": "Move · Trump",
+    "title": "Foreign · Move · Trump · Policy",
     "topic_id": "us-politics"
   },
   {
