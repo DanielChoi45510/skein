@@ -290,10 +290,11 @@
       "ac14e1478fe070cb",
       "c7eb0516e24e779a",
       "68a52f6297e5a55e",
-      "cc2fd653c495e275"
+      "cc2fd653c495e275",
+      "1ec4bcbbd12408b2"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T17:29:00Z",
+    "last_item_at": "2026-12-02T21:32:40Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -382,10 +383,12 @@
       "bd7da9bc5dcc034b",
       "c2515d589f9c62e8",
       "4cb613c93bbfe784",
-      "9066f2560ad6b442"
+      "9066f2560ad6b442",
+      "5c6ed84cfe6613b4",
+      "d8633faecacf8c56"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T10:04:20Z",
+    "last_item_at": "2026-12-02T21:45:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -1281,10 +1284,11 @@
       "9b884804d22671bd",
       "fe1538973bcdf48b",
       "441e045c4f0b8628",
-      "dd949c2a18a2a6a4"
+      "dd949c2a18a2a6a4",
+      "5c9fc3d55b3c06a3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T16:38:00Z",
+    "last_item_at": "2026-12-02T20:40:04Z",
     "state": "active",
     "title": "Don’t · FAA · Air · Control",
     "topic_id": "us-politics"
@@ -2302,12 +2306,14 @@
       "9463a8414e6ed5dc",
       "12e21d091cea9fbd",
       "fc06e7387411bef9",
-      "47a2c49bebe636d2"
+      "47a2c49bebe636d2",
+      "a06310ae16aeeb67",
+      "759269a098767477"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T15:42:00Z",
+    "last_item_at": "2026-12-02T20:38:10Z",
     "state": "active",
-    "title": "Warren · Buffett · Berkshire · Hathaway",
+    "title": "Warren · Berkshire · Buffett · Hathaway",
     "topic_id": "us-politics"
   },
   {
@@ -2540,6 +2546,18 @@
     "state": "pending",
     "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T21:48:22.806199Z",
+    "id": "t1eefffb5e80a",
+    "item_ids": [
+      "d37ec40e843bf003"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-02T21:36:12Z",
+    "state": "pending",
+    "title": "Trump Administration Proposals Could Lead to Broad Changes to American Diets",
+    "topic_id": "health-nutrition"
   },
   {
     "created_at": "2026-11-25T11:48:47.899841Z",
@@ -5972,12 +5990,13 @@
     "id": "t597691a1b4a5",
     "item_ids": [
       "c929ca5b64643a7f",
-      "453d522f072cc796"
+      "453d522f072cc796",
+      "6deadcfa50d3234e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T01:15:13Z",
+    "last_item_at": "2026-12-02T21:39:00Z",
     "state": "active",
-    "title": "India · Parliament",
+    "title": "India · Bigger · Parliament",
     "topic_id": "world-news"
   },
   {
@@ -7136,6 +7155,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-02T21:48:22.806199Z",
+    "id": "t6bafcb9d93ad",
+    "item_ids": [
+      "893fc6e5d8bfd640"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T21:31:22Z",
+    "state": "pending",
+    "title": "The U.A.E. Quits Group Aiming to End Sudan’s War",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T04:48:32.277860Z",
     "id": "t6bb403f4c4dc",
     "item_ids": [
@@ -7311,12 +7342,13 @@
     "id": "t701f52953fa2",
     "item_ids": [
       "e514fd8a6cd4acd2",
-      "81438f688fd0a453"
+      "81438f688fd0a453",
+      "bb3f8394b3c8d7f4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T23:32:43Z",
+    "last_item_at": "2026-12-02T20:42:41Z",
     "state": "active",
-    "title": "Boat · Capsizes · Mauritania",
+    "title": "Capsizes · Boat · Mauritania",
     "topic_id": "world-news"
   },
   {
@@ -7451,6 +7483,18 @@
     "last_item_at": "2026-11-30T12:29:59Z",
     "state": "pending",
     "title": "Congress' major permitting reform bill is bipartisan. Why is it so divisive?",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-02T21:48:22.806199Z",
+    "id": "t7236f43f789a",
+    "item_ids": [
+      "29886a1512b11a3e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T19:03:44Z",
+    "state": "pending",
+    "title": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked",
     "topic_id": "us-politics"
   },
   {
@@ -7979,12 +8023,13 @@
       "db8658ce2c2bf895",
       "5642adb03c02f557",
       "4fd9c4acc1d8cf97",
-      "309250a4bcdb904a"
+      "309250a4bcdb904a",
+      "583ade735349fd47"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T15:49:42Z",
+    "last_item_at": "2026-12-02T20:58:07Z",
     "state": "active",
-    "title": "Weapons · Bans · Supreme · Court",
+    "title": "Weapons · Supreme · Court · Bans",
     "topic_id": "us-politics"
   },
   {
@@ -8698,12 +8743,13 @@
       "345776945ef44c5e",
       "008072ded5fd88de",
       "d5fffdf2ed8c3e8a",
-      "10f952e991b47792"
+      "10f952e991b47792",
+      "737829d784eefc49"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T14:51:50Z",
+    "last_item_at": "2026-12-02T21:06:36Z",
     "state": "active",
-    "title": "Israel · Eisenkot · Government · Talks",
+    "title": "Israel · Eisenkot · Netanyahu · Government",
     "topic_id": "world-news"
   },
   {
@@ -9360,6 +9406,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T21:48:22.806199Z",
+    "id": "t95883e830a8d",
+    "item_ids": [
+      "5985e4917af754bc"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-02T21:10:54Z",
+    "state": "pending",
+    "title": "The Good List: 6 Things to Add Joy to Your Day",
+    "topic_id": "health-sleep"
+  },
+  {
     "created_at": "2026-11-24T21:48:40.851210Z",
     "id": "t95f45f5ff7dc",
     "item_ids": [
@@ -9580,12 +9638,13 @@
       "a4e4a0ac39c5e6f6",
       "50c4334f88c7edfe",
       "4983085a6a59c8ff",
-      "92b1995fb1474cdb"
+      "92b1995fb1474cdb",
+      "a4a1324e4c35d380"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T18:42:00Z",
+    "last_item_at": "2026-12-02T21:08:29Z",
     "state": "active",
-    "title": "Strikes · Russian · Attack · Ukraine",
+    "title": "Russian · Strikes · Attack · Ukraine",
     "topic_id": "world-news"
   },
   {
@@ -10105,6 +10164,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T21:48:22.806199Z",
+    "id": "ta025c95166a4",
+    "item_ids": [
+      "04d61743bb6eb86d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T20:47:31Z",
+    "state": "pending",
+    "title": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T18:48:44.853502Z",
     "id": "ta06dc0749332",
     "item_ids": [
@@ -10488,7 +10559,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T21:08:49Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Government · Tech",
     "topic_id": "us-politics"
   },
@@ -11064,6 +11135,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T21:48:22.806199Z",
+    "id": "taf0c54583c65",
+    "item_ids": [
+      "a650b3134e10f0cb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T21:27:18Z",
+    "state": "pending",
+    "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T21:48:26.218760Z",
     "id": "taf24147378ea",
     "item_ids": [
@@ -11419,10 +11502,11 @@
       "dfc174d6de76004f",
       "71d5d79bfc7d4566",
       "30d6ad40a339b742",
-      "f319b19d951a357d"
+      "f319b19d951a357d",
+      "77facc670641668a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T17:21:00Z",
+    "last_item_at": "2026-12-02T20:51:49Z",
     "state": "active",
     "title": "Jensen · Huang · Nvidia · China",
     "topic_id": "world-news"
@@ -13676,6 +13760,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T21:48:22.806199Z",
+    "id": "td8fbd0f35cd3",
+    "item_ids": [
+      "e762d821ea186b27"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T18:25:06Z",
+    "state": "pending",
+    "title": "Trump administration to finalize rules on airline family seating fees",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T14:48:56.624988Z",
     "id": "td94169f964a9",
     "item_ids": [
@@ -13710,6 +13806,18 @@
     "state": "pending",
     "title": "FAA opens probe after Amazon delivery drone clips cable, crashes into garage",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-02T21:48:22.806199Z",
+    "id": "td990bbed3589",
+    "item_ids": [
+      "907700564ce029d9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T18:35:20Z",
+    "state": "pending",
+    "title": "US threatens to withhold funding from UN food agency over disputed appointment",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-23T12:48:37.980822Z",
@@ -14469,7 +14577,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T21:25:49Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Houthis · Saudi · Arabia · Houthi",
     "topic_id": "world-news"
   },
@@ -14836,10 +14944,12 @@
       "ed83f96261730865",
       "261b09ba2ac2a247",
       "beb0d5f3a2f1732e",
-      "577b79fa95c448c8"
+      "577b79fa95c448c8",
+      "004942235aedf601",
+      "82720dda48f9af5a"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-02T19:19:03Z",
+    "last_item_at": "2026-12-02T21:03:38Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -15413,10 +15523,11 @@
       "76519bae7e9fcc64",
       "70417038a626fdce",
       "62291fba5eba982e",
-      "4a1eda37ac7e1598"
+      "4a1eda37ac7e1598",
+      "b680093eb862bfa4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T22:25:00Z",
+    "last_item_at": "2026-12-02T21:25:27Z",
     "state": "active",
     "title": "Schumer · Senate · Majority · Leader",
     "topic_id": "us-politics"
