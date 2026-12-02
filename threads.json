@@ -91,10 +91,11 @@
       "944671123f8f9fdd",
       "60853c1526e479d4",
       "431ff857213e0cd1",
-      "6639d5b5aeef4a4b"
+      "6639d5b5aeef4a4b",
+      "23330f43f0b5b5ea"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T17:38:00Z",
+    "last_item_at": "2026-12-02T19:44:20Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -3029,6 +3030,19 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-02T19:48:40.326529Z",
+    "id": "t284b25f87150",
+    "item_ids": [
+      "d7a4a1e1febff055",
+      "ace6b6732f4a34e3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T19:21:36Z",
+    "state": "active",
+    "title": "Google · Gemini · 4",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t285a596b0564",
     "item_ids": [
@@ -4308,6 +4322,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-02T19:48:40.326529Z",
+    "id": "t3ba0f4266646",
+    "item_ids": [
+      "46855218303907a7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T00:00:00Z",
+    "state": "pending",
+    "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t3c082a0682e5",
     "item_ids": [
@@ -4757,7 +4783,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T18:51:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "WSJ · Democrats",
     "topic_id": "world-news"
   },
@@ -7123,6 +7149,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T19:48:40.326529Z",
+    "id": "t6bff1910d3b4",
+    "item_ids": [
+      "6336ab0abb931959"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T18:00:36Z",
+    "state": "pending",
+    "title": "US House set to vote on Chinese car ban next week",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T00:48:37.877410Z",
     "id": "t6c35aacf6075",
     "item_ids": [
@@ -7321,12 +7359,13 @@
     "created_at": "2026-12-02T10:48:38.078152Z",
     "id": "t7131111e4d60",
     "item_ids": [
-      "c6e530b1e2c20730"
+      "c6e530b1e2c20730",
+      "faffd107a0ee6a03"
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T10:12:34Z",
-    "state": "pending",
-    "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+    "state": "active",
+    "title": "Injured · Fire · African · Facility",
     "topic_id": "world-news"
   },
   {
@@ -7505,12 +7544,13 @@
       "228043e630453390",
       "4d03ea42fa642ada",
       "78c29591344e67f3",
-      "26d958f1c133e9f5"
+      "26d958f1c133e9f5",
+      "087aeb0400f2b57a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T17:13:04Z",
+    "last_item_at": "2026-12-02T19:11:42Z",
     "state": "active",
-    "title": "House · Passes · Epstein · Bill",
+    "title": "House · Epstein · Passes · Bill",
     "topic_id": "us-politics"
   },
   {
@@ -8711,7 +8751,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-22T19:44:32Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Court · Law · Pregnant · Workers",
     "topic_id": "us-politics"
   },
@@ -9759,12 +9799,13 @@
     "id": "t9b9388adb1c6",
     "item_ids": [
       "6789d29ecae39bd9",
-      "88a61f489ea007b8"
+      "88a61f489ea007b8",
+      "ae9729fbfc426f9c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T13:26:54Z",
+    "last_item_at": "2026-12-02T12:50:10Z",
     "state": "active",
-    "title": "Most Gulf markets fall on naval attacks, Saudi-Houthi conflict",
+    "title": "Gulf · Markets · Conflict",
     "topic_id": "world-news"
   },
   {
@@ -11165,12 +11206,13 @@
       "ade3eaa824625fd3",
       "0866f51516d59b56",
       "17592ef682e98806",
-      "b8812718c073399e"
+      "b8812718c073399e",
+      "91aeccdfd5270ab5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T09:42:54Z",
+    "last_item_at": "2026-12-02T19:08:50Z",
     "state": "active",
-    "title": "Nvidia · AI · Chips · China",
+    "title": "Nvidia · Great · AI · Chips",
     "topic_id": "us-politics"
   },
   {
@@ -11375,12 +11417,13 @@
       "54209d52ef87d968",
       "dfc174d6de76004f",
       "71d5d79bfc7d4566",
-      "30d6ad40a339b742"
+      "30d6ad40a339b742",
+      "f319b19d951a357d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T04:45:43Z",
+    "last_item_at": "2026-12-02T17:21:00Z",
     "state": "active",
-    "title": "Nvidia · Jensen · Huang · China",
+    "title": "Jensen · Huang · Nvidia · China",
     "topic_id": "world-news"
   },
   {
@@ -14777,10 +14820,11 @@
       "a82d3ffa1da71c16",
       "ed83f96261730865",
       "261b09ba2ac2a247",
-      "beb0d5f3a2f1732e"
+      "beb0d5f3a2f1732e",
+      "577b79fa95c448c8"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-02T18:44:42Z",
+    "last_item_at": "2026-12-02T19:19:03Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
