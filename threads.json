@@ -82,10 +82,11 @@
       "a8a24ab9e2826cf6",
       "5b657d0b8bb6df1d",
       "ea53a197914080de",
-      "ffb72102dbf3e26a"
+      "ffb72102dbf3e26a",
+      "b997a5f8468a4670"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T01:07:00Z",
+    "last_item_at": "2026-12-02T08:15:15Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -3416,6 +3417,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T08:48:47.445153Z",
+    "id": "t2fc40356e8af",
+    "item_ids": [
+      "84d86166aee0ec1f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T05:01:37Z",
+    "state": "pending",
+    "title": "Iranian drone that killed 6 soldiers in Kuwait evaded US defenses, Army inquiry says",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-29T19:48:38.045447Z",
     "id": "t2fc76b91cc6d",
     "item_ids": [
@@ -4921,12 +4934,13 @@
     "id": "t4ba7e5d6653e",
     "item_ids": [
       "8e4f0b6c952c5bfe",
-      "3c2d125baeb5d4b8"
+      "3c2d125baeb5d4b8",
+      "14b5f98cb77a4632"
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T22:00:05Z",
     "state": "active",
-    "title": "A Netflix Romance Is Caught in the Rivalry Between India and Pakistan",
+    "title": "Netflix · India · Pakistan",
     "topic_id": "world-news"
   },
   {
@@ -10989,12 +11003,13 @@
     "id": "tb59ae8829ae3",
     "item_ids": [
       "db0e6a8b169a8ed7",
-      "6fea7a123d901d39"
+      "6fea7a123d901d39",
+      "cc0f587805cbd796"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-20T20:31:00Z",
-    "state": "cooling",
-    "title": "Russian · Poland",
+    "last_item_at": "2026-12-02T08:06:03Z",
+    "state": "active",
+    "title": "Poland · NATO · Russian · Europe",
     "topic_id": "world-news"
   },
   {
@@ -13863,6 +13878,18 @@
     "state": "active",
     "title": "Cuts · Food · Stamps · Children",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-02T08:48:47.445153Z",
+    "id": "tea08f65f955d",
+    "item_ids": [
+      "84b35fb08badc64d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T08:23:26Z",
+    "state": "pending",
+    "title": "Chinese cuisine gains Unesco cultural heritage status",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-26T09:48:36.356682Z",
