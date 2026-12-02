@@ -249,10 +249,12 @@
       "487b19bdc3afbf77",
       "6bd06f7e8d6ecc25",
       "e058417b89c36d73",
-      "6dbd74215a33dd9b"
+      "6dbd74215a33dd9b",
+      "6c90dd1d765cdfd2",
+      "f2d33410ba72ce6f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T14:26:53Z",
+    "last_item_at": "2026-12-02T15:43:06Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -2265,10 +2267,11 @@
       "02bf00994acc7ea9",
       "9463a8414e6ed5dc",
       "12e21d091cea9fbd",
-      "fc06e7387411bef9"
+      "fc06e7387411bef9",
+      "47a2c49bebe636d2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T12:00:38Z",
+    "last_item_at": "2026-12-02T15:42:00Z",
     "state": "active",
     "title": "Warren · Buffett · Berkshire · Hathaway",
     "topic_id": "us-politics"
@@ -3480,6 +3483,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T15:48:44.961767Z",
+    "id": "t2f137db0b239",
+    "item_ids": [
+      "4bc39c89ee4dcf98"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T15:01:25Z",
+    "state": "pending",
+    "title": "Who are the lawyers arguing the case?",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-26T07:48:33.797897Z",
     "id": "t2f55cd11516b",
     "item_ids": [
@@ -3795,12 +3810,13 @@
     "created_at": "2026-11-29T19:48:38.045447Z",
     "id": "t34d2cfad8829",
     "item_ids": [
-      "7675d1e03746b8f3"
+      "7675d1e03746b8f3",
+      "b803f2d79698cbaf"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T11:00:08Z",
-    "state": "pending",
-    "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
+    "last_item_at": "2026-12-02T14:55:56Z",
+    "state": "active",
+    "title": "California Is in a Perpetual State of Disaster",
     "topic_id": "us-politics"
   },
   {
@@ -4187,6 +4203,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T15:48:44.961767Z",
+    "id": "t3b06303f9b65",
+    "item_ids": [
+      "334b23decb7c8ce7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T15:11:00Z",
+    "state": "pending",
+    "title": "Defining Victory--and Failure--in Iran",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-26T12:48:42.229036Z",
     "id": "t3b2d7f4d6854",
     "item_ids": [
@@ -4263,7 +4291,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-22T15:00:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Anthropic · IPO · Future · AI",
     "topic_id": "us-politics"
   },
@@ -6360,6 +6388,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T15:48:44.961767Z",
+    "id": "t608eb2a81f68",
+    "item_ids": [
+      "ab8aa3015f9c7a10"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T11:52:13Z",
+    "state": "pending",
+    "title": "The Bitter Lesson Ate Your AI Factory",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T03:51:06.410293Z",
     "id": "t60c6b0327f81",
     "item_ids": [
@@ -6820,10 +6860,11 @@
     "id": "t68fab4d934d1",
     "item_ids": [
       "c674d3ea8e0708aa",
-      "a4f47161eb709097"
+      "a4f47161eb709097",
+      "0124d9667803ddf8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T11:00:00Z",
+    "last_item_at": "2026-12-02T15:19:19Z",
     "state": "active",
     "title": "Congress · America",
     "topic_id": "us-politics"
@@ -6946,7 +6987,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T23:13:40Z",
-    "state": "pending",
+    "state": "active",
     "title": "Paraguay arrests former first lady in probe of bank collapse that toppled her husband",
     "topic_id": "world-news"
   },
@@ -7823,12 +7864,15 @@
       "756bf1ff96a88f24",
       "0983889e34a0b639",
       "ee2d24a07485c362",
-      "6bff4383dac38b51"
+      "6bff4383dac38b51",
+      "db8658ce2c2bf895",
+      "5642adb03c02f557",
+      "4fd9c4acc1d8cf97"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T14:16:04Z",
+    "last_item_at": "2026-12-02T15:27:31Z",
     "state": "active",
-    "title": "Supreme · Court · Bans · Assault",
+    "title": "Supreme · Court · Bans · Gun",
     "topic_id": "us-politics"
   },
   {
@@ -10223,12 +10267,13 @@
       "f0b5fe732b5b4296",
       "74c6305c6365cd44",
       "c7f75762f9f55394",
-      "0baf309d52d2e1e9"
+      "0baf309d52d2e1e9",
+      "f2092d0ee2c16051"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T12:06:30Z",
+    "last_item_at": "2026-12-02T14:39:43Z",
     "state": "active",
-    "title": "Jensen · Huang · Nvidia · Trump",
+    "title": "Nvidia · Trump · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -13182,12 +13227,14 @@
     "id": "td55a525cfaa0",
     "item_ids": [
       "b0e04fb1697c9fc4",
-      "38a1ffc207ff7c6e"
+      "38a1ffc207ff7c6e",
+      "09b600d6dd73aedd",
+      "3686c9ae1ffb9ce1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T11:49:14Z",
+    "last_item_at": "2026-12-02T15:39:51Z",
     "state": "active",
-    "title": "Rubio · War",
+    "title": "Rubio · NATO · Ukraine · War",
     "topic_id": "world-news"
   },
   {
@@ -13315,6 +13362,18 @@
     "last_item_at": "2026-11-25T19:23:03Z",
     "state": "cooling",
     "title": "Army · Lead · Azide · Iowa",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T15:48:44.961767Z",
+    "id": "td88098620f5a",
+    "item_ids": [
+      "2ee41d5310db412f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T14:45:38Z",
+    "state": "pending",
+    "title": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions",
     "topic_id": "world-news"
   },
   {
@@ -14516,10 +14575,11 @@
       "9a971c975c2c13ea",
       "0fd80fdacf16cace",
       "e89a8c02029548f0",
-      "a82d3ffa1da71c16"
+      "a82d3ffa1da71c16",
+      "ed83f96261730865"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-01T21:41:31Z",
+    "last_item_at": "2026-12-02T15:05:40Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
