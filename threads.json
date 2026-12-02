@@ -440,10 +440,11 @@
       "3528382b3515687e",
       "c8515bc91944d137",
       "0d71444084bbcbf2",
-      "66ddbbc5681ef550"
+      "66ddbbc5681ef550",
+      "76eeeecbdba5b9a5"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T02:16:00Z",
+    "last_item_at": "2026-12-02T04:23:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -502,10 +503,11 @@
       "43b06f6f11228587",
       "f87ea88d39341e27",
       "8a849d4f4680bd1c",
-      "9086888efe53b50e"
+      "9086888efe53b50e",
+      "ef0fb7bceea28405"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T19:03:13Z",
+    "last_item_at": "2026-12-02T04:07:00Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -821,6 +823,18 @@
     "state": "pending",
     "title": "Board of Peace officials are briefing Trump and UN on Gaza developments",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-02T04:48:42.751088Z",
+    "id": "t05f4c1e2e296",
+    "item_ids": [
+      "4904f563f1dfce38"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T04:17:13Z",
+    "state": "pending",
+    "title": "China tested a new space-based weapon, Pentagon says",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-25T18:48:30.856667Z",
@@ -2158,10 +2172,11 @@
     "id": "t1b73991b5754",
     "item_ids": [
       "17f67fc1730aaf63",
-      "02bf00994acc7ea9"
+      "02bf00994acc7ea9",
+      "9463a8414e6ed5dc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T00:22:35Z",
+    "last_item_at": "2026-12-02T04:15:36Z",
     "state": "active",
     "title": "Warren · Buffett",
     "topic_id": "us-politics"
@@ -3473,12 +3488,13 @@
     "created_at": "2026-11-30T23:48:50.321788Z",
     "id": "t31717ec861c4",
     "item_ids": [
-      "56f2e5ad2e1108b2"
+      "56f2e5ad2e1108b2",
+      "7cdcffbaad6464b7"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T23:14:58Z",
-    "state": "pending",
-    "title": "Nusseibeh gains ground but UN chief race remains deadlocked",
+    "last_item_at": "2026-12-01T22:25:00Z",
+    "state": "active",
+    "title": "UN · Chief · Race · Nusseibeh",
     "topic_id": "world-news"
   },
   {
@@ -6769,12 +6785,13 @@
     "id": "t6bb403f4c4dc",
     "item_ids": [
       "b3f5f20c47105fef",
-      "f9da994e80bf2790"
+      "f9da994e80bf2790",
+      "e8436e3eb2ce8e20"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T04:51:00Z",
+    "last_item_at": "2026-12-02T03:14:00Z",
     "state": "active",
-    "title": "Gold · Jobs · Data",
+    "title": "Gold · Jobs · Data · Focus",
     "topic_id": "world-news"
   },
   {
@@ -7999,7 +8016,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T04:13:52Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use",
     "topic_id": "us-politics"
   },
