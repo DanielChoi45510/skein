@@ -256,10 +256,11 @@
       "6dbd74215a33dd9b",
       "6c90dd1d765cdfd2",
       "f2d33410ba72ce6f",
-      "6dcfefef10333ba0"
+      "6dcfefef10333ba0",
+      "38d1673941630c07"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T17:26:00Z",
+    "last_item_at": "2026-12-02T18:33:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -302,10 +303,11 @@
     "item_ids": [
       "65f1ce930456a87c",
       "1aab4d6ddc545cba",
-      "081dc589a14e8330"
+      "081dc589a14e8330",
+      "e71264944c69bcd5"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T08:59:41Z",
+    "last_item_at": "2026-12-02T18:09:04Z",
     "state": "active",
     "title": "Industrials (incl. aerospace & defense)",
     "topic_id": "markets"
@@ -2021,12 +2023,13 @@
     "created_at": "2026-12-01T03:48:29.284399Z",
     "id": "t17b5f274a277",
     "item_ids": [
-      "a30fbbb33492f90d"
+      "a30fbbb33492f90d",
+      "ed56d8d84e9d5806"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T02:05:08Z",
-    "state": "pending",
-    "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+    "last_item_at": "2026-12-02T17:56:16Z",
+    "state": "active",
+    "title": "Photos: Southern California Flooding",
     "topic_id": "world-news"
   },
   {
@@ -2199,6 +2202,18 @@
     "state": "pending",
     "title": "Donald Hooton Sr., Who Crusaded Against Steroids in Sports, Has Died",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-12-02T18:48:28.277541Z",
+    "id": "t1a2b8ad45f25",
+    "item_ids": [
+      "e16d234269f1dad8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T18:17:48Z",
+    "state": "pending",
+    "title": "California Judge Likely to Rule Against Tesla in Racism Case",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-26T06:48:30.348408Z",
@@ -2452,6 +2467,18 @@
     "state": "pending",
     "title": "How to Prepare for Population Decline and an Emptier World",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T18:48:28.277541Z",
+    "id": "t1e00bea41aee",
+    "item_ids": [
+      "a45a602b2bdf005a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T18:02:00Z",
+    "state": "pending",
+    "title": "The Wrong Way to Shrink the Racial Wealth Gap",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-01T15:48:37.430861Z",
@@ -3932,6 +3959,18 @@
     "state": "pending",
     "title": "Voters oust some sheriffs who signed pacts to help Trump's immigration enforcement efforts",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T18:48:28.277541Z",
+    "id": "t368e12ac8df9",
+    "item_ids": [
+      "1d3d23b2928114b9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T18:00:00Z",
+    "state": "pending",
+    "title": "You’ve Heard Second-Hand Smoke Kills. So Does Radon",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-01T11:48:41.485059Z",
@@ -7601,6 +7640,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-02T18:48:28.277541Z",
+    "id": "t7682b2170026",
+    "item_ids": [
+      "9a7b21c8f1efcc48"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T17:46:46Z",
+    "state": "pending",
+    "title": "When You Can’t Abide a Relative’s Politics",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T05:48:35.559781Z",
     "id": "t768e2753660e",
     "item_ids": [
@@ -9158,6 +9209,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-02T18:48:28.277541Z",
+    "id": "t940d5b0e2289",
+    "item_ids": [
+      "5b09b191a5268a70"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T18:01:00Z",
+    "state": "pending",
+    "title": "Opinion | True Conservatism on Both Sides of the Pond",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T23:48:45.220720Z",
     "id": "t94193303f5a5",
     "item_ids": [
@@ -9475,10 +9538,11 @@
       "2902e0b8f02bac76",
       "a4e4a0ac39c5e6f6",
       "50c4334f88c7edfe",
-      "4983085a6a59c8ff"
+      "4983085a6a59c8ff",
+      "92b1995fb1474cdb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T16:31:39Z",
+    "last_item_at": "2026-12-02T18:42:00Z",
     "state": "active",
     "title": "Strikes · Russian · Attack · Ukraine",
     "topic_id": "world-news"
@@ -9669,11 +9733,12 @@
     "item_ids": [
       "b56239a4da2ec66c",
       "28cc1ec33c3bad07",
-      "4aad2bdf1fe7ed5f"
+      "4aad2bdf1fe7ed5f",
+      "430f1452d0cb97f8"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-24T16:00:00Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-02T17:00:00Z",
+    "state": "active",
     "title": "See · Builders · Making · Gemini",
     "topic_id": "ai-news"
   },
@@ -9772,7 +9837,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-22T18:26:06Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "North · Carolina",
     "topic_id": "us-politics"
   },
@@ -10676,6 +10741,18 @@
     "state": "pending",
     "title": "Fiscal Reality Interrupts Everyone’s Social Security Fairy Tales",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-02T18:48:28.277541Z",
+    "id": "tab8f5f7dc513",
+    "item_ids": [
+      "a5ac67e9069d8105"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-02T18:26:03Z",
+    "state": "pending",
+    "title": "Tiny Love Stories: ‘He Kissed Me Under the Clock’",
+    "topic_id": "health-sleep"
   },
   {
     "created_at": "2026-12-02T14:48:31.588161Z",
@@ -12659,6 +12736,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T18:48:28.277541Z",
+    "id": "tca8a93d7d9d2",
+    "item_ids": [
+      "e06bafd62f8e5471"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T18:00:00Z",
+    "state": "pending",
+    "title": "How Trump Got So Rich, So Fast",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T12:48:38.475626Z",
     "id": "tca9cc0f73379",
     "item_ids": [
@@ -14524,6 +14613,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T18:48:28.277541Z",
+    "id": "tecd93f55e494",
+    "item_ids": [
+      "319b597c32323cd4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T18:29:42Z",
+    "state": "pending",
+    "title": "U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-26T11:48:42.917402Z",
     "id": "tecef7d0cab96",
     "item_ids": [
@@ -14675,10 +14776,11 @@
       "e89a8c02029548f0",
       "a82d3ffa1da71c16",
       "ed83f96261730865",
-      "261b09ba2ac2a247"
+      "261b09ba2ac2a247",
+      "beb0d5f3a2f1732e"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-02T16:33:27Z",
+    "last_item_at": "2026-12-02T18:44:42Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -14998,12 +15100,13 @@
       "738889d5311c33a3",
       "1bae2c08e89f820b",
       "39924e2b68c6c1f8",
-      "23e6339c30a35030"
+      "23e6339c30a35030",
+      "2b3995d48d69e46d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T11:00:00Z",
+    "last_item_at": "2026-12-02T17:59:00Z",
     "state": "active",
-    "title": "Trump · Move",
+    "title": "Move · Trump",
     "topic_id": "us-politics"
   },
   {
