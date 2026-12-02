@@ -2321,12 +2321,13 @@
       "fc06e7387411bef9",
       "47a2c49bebe636d2",
       "a06310ae16aeeb67",
-      "759269a098767477"
+      "759269a098767477",
+      "dd6b5922bde6729f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T20:38:10Z",
+    "last_item_at": "2026-12-02T23:43:57Z",
     "state": "active",
-    "title": "Warren · Berkshire · Buffett · Hathaway",
+    "title": "Warren · Buffett · Berkshire · Hathaway",
     "topic_id": "us-politics"
   },
   {
@@ -4838,12 +4839,13 @@
       "5071cad85fccd006",
       "8ded4bccf2111a44",
       "0f7967f6adbaf52f",
-      "3b912de4a95039fa"
+      "3b912de4a95039fa",
+      "4fb2653740dbb8a1"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T18:51:00Z",
-    "state": "cooling",
-    "title": "WSJ · Democrats",
+    "last_item_at": "2026-12-02T23:31:00Z",
+    "state": "active",
+    "title": "WSJ · Trump · Democrats",
     "topic_id": "world-news"
   },
   {
@@ -6456,6 +6458,18 @@
     "state": "pending",
     "title": "An Intriguing Approach to Slow Alzheimer’s Shows Mixed Results",
     "topic_id": "health-sleep"
+  },
+  {
+    "created_at": "2026-12-02T23:48:28.306750Z",
+    "id": "t5f8118a62fe2",
+    "item_ids": [
+      "a3c7b36db7949872"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T22:27:50Z",
+    "state": "pending",
+    "title": "Russian drone attack kills orchestra member, Ukrainian opera suspends activity",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -9104,12 +9118,13 @@
     "created_at": "2026-12-01T23:48:28.984623Z",
     "id": "t900cff15d838",
     "item_ids": [
-      "28043a1c72c1b1c1"
+      "28043a1c72c1b1c1",
+      "a8b770a4c4648968"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T23:00:58Z",
-    "state": "pending",
-    "title": "Vance Says Republicans Sent Message Only ‘Communists’ Could Fix Health Care",
+    "last_item_at": "2026-12-02T23:10:35Z",
+    "state": "active",
+    "title": "Vance · Health · Care",
     "topic_id": "us-politics"
   },
   {
@@ -9704,10 +9719,11 @@
       "50c4334f88c7edfe",
       "4983085a6a59c8ff",
       "92b1995fb1474cdb",
-      "a4a1324e4c35d380"
+      "a4a1324e4c35d380",
+      "feff99a9084a935f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T21:08:29Z",
+    "last_item_at": "2026-12-02T23:08:03Z",
     "state": "active",
     "title": "Russian · Strikes · Attack · Ukraine",
     "topic_id": "world-news"
@@ -10572,10 +10588,11 @@
       "f2092d0ee2c16051",
       "bda7d48ff53c4409",
       "4b71123cecfd0a3d",
-      "d4315ffb618980dc"
+      "d4315ffb618980dc",
+      "64d6dada1d4a33fa"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T22:19:02Z",
+    "last_item_at": "2026-12-02T22:44:26Z",
     "state": "active",
     "title": "Trump · Nvidia · Jensen · Huang",
     "topic_id": "us-politics"
@@ -11779,12 +11796,13 @@
     "created_at": "2026-12-01T21:48:30.512113Z",
     "id": "tb64b8b33c252",
     "item_ids": [
-      "1211dfe3a7ba651f"
+      "1211dfe3a7ba651f",
+      "eeed85ebda0b582c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T21:03:49Z",
-    "state": "pending",
-    "title": "In Defense of Billionaires",
+    "last_item_at": "2026-12-02T23:03:26Z",
+    "state": "active",
+    "title": "There’s No Such Thing as the Billionaire Class",
     "topic_id": "us-politics"
   },
   {
@@ -15052,10 +15070,11 @@
       "beb0d5f3a2f1732e",
       "577b79fa95c448c8",
       "004942235aedf601",
-      "82720dda48f9af5a"
+      "82720dda48f9af5a",
+      "27deb853aa4e69ce"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-02T21:03:38Z",
+    "last_item_at": "2026-12-02T22:55:00Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
