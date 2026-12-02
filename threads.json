@@ -88,7 +88,8 @@
       "36e3d0af3e9fe5c6",
       "abb1aad7b5eec5ca",
       "944671123f8f9fdd",
-      "60853c1526e479d4"
+      "60853c1526e479d4",
+      "431ff857213e0cd1"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-02T11:49:00Z",
@@ -135,10 +136,11 @@
       "87f57104661e6b6b",
       "fc5310d27f26c118",
       "70b29ffe9210d5b8",
-      "918a9aad53415904"
+      "918a9aad53415904",
+      "d5eeafaf9366b614"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T11:03:18Z",
+    "last_item_at": "2026-12-02T16:06:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -1085,7 +1087,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-22T16:42:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Stephen · Miller",
     "topic_id": "us-politics"
   },
@@ -7867,12 +7869,13 @@
       "6bff4383dac38b51",
       "db8658ce2c2bf895",
       "5642adb03c02f557",
-      "4fd9c4acc1d8cf97"
+      "4fd9c4acc1d8cf97",
+      "309250a4bcdb904a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T15:27:31Z",
+    "last_item_at": "2026-12-02T15:49:42Z",
     "state": "active",
-    "title": "Supreme · Court · Bans · Gun",
+    "title": "Weapons · Bans · Supreme · Court",
     "topic_id": "us-politics"
   },
   {
@@ -8944,6 +8947,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T16:48:44.051110Z",
+    "id": "t91bfbaa452bb",
+    "item_ids": [
+      "fb4eda3eaf377e58"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T16:38:24Z",
+    "state": "pending",
+    "title": "How Trump Made Buying American Weapons a Bad Deal",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T23:48:46.402939Z",
     "id": "t91c433087bbf",
     "item_ids": [
@@ -9430,12 +9445,13 @@
       "4c17c112e144df83",
       "2902e0b8f02bac76",
       "a4e4a0ac39c5e6f6",
-      "50c4334f88c7edfe"
+      "50c4334f88c7edfe",
+      "4983085a6a59c8ff"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T09:12:58Z",
+    "last_item_at": "2026-12-02T16:31:39Z",
     "state": "active",
-    "title": "Russian · Strikes · Ukraine · Attack",
+    "title": "Strikes · Russian · Attack · Ukraine",
     "topic_id": "world-news"
   },
   {
@@ -10268,7 +10284,8 @@
       "74c6305c6365cd44",
       "c7f75762f9f55394",
       "0baf309d52d2e1e9",
-      "f2092d0ee2c16051"
+      "f2092d0ee2c16051",
+      "bda7d48ff53c4409"
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T14:39:43Z",
@@ -10522,6 +10539,18 @@
     "state": "cooling",
     "title": "John Simpson: Ukraine is bowed but still unbroken as freezing weather sets in",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T16:48:44.051110Z",
+    "id": "taa2498009e28",
+    "item_ids": [
+      "8f76750868ed567a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T16:00:00Z",
+    "state": "pending",
+    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -14249,7 +14278,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T15:57:06Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Airstrikes in Myanmar kill more than 70 people, opposition groups say",
     "topic_id": "world-news"
   },
@@ -14576,10 +14605,11 @@
       "0fd80fdacf16cace",
       "e89a8c02029548f0",
       "a82d3ffa1da71c16",
-      "ed83f96261730865"
+      "ed83f96261730865",
+      "261b09ba2ac2a247"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-02T15:05:40Z",
+    "last_item_at": "2026-12-02T16:33:27Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -14611,10 +14641,11 @@
       "1d1ef54d613131b5",
       "8d67f64be518be11",
       "d14559e8bcc6a2dd",
-      "fb3cde89d4965306"
+      "fb3cde89d4965306",
+      "f6d4d7ebbcc6825e"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-01T08:00:00Z",
+    "last_item_at": "2026-12-02T16:35:34Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
@@ -14972,11 +15003,12 @@
     "id": "tf29a2445495c",
     "item_ids": [
       "fc07d27aadfe7bde",
-      "c4f864918677af99"
+      "c4f864918677af99",
+      "1d259db1c41c7450"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-20T21:43:22Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-02T15:05:11Z",
+    "state": "active",
     "title": "UK-EU · Deal · Mean",
     "topic_id": "world-news"
   },
