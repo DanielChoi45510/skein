@@ -134,10 +134,11 @@
       "5adb7ad1e67069ab",
       "87f57104661e6b6b",
       "fc5310d27f26c118",
-      "70b29ffe9210d5b8"
+      "70b29ffe9210d5b8",
+      "918a9aad53415904"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T10:30:00Z",
+    "last_item_at": "2026-12-02T11:03:18Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -246,10 +247,11 @@
       "332d97a1844d1473",
       "abe3f548aca363b1",
       "487b19bdc3afbf77",
-      "6bd06f7e8d6ecc25"
+      "6bd06f7e8d6ecc25",
+      "e058417b89c36d73"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T12:34:00Z",
+    "last_item_at": "2026-12-02T13:29:26Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -2237,12 +2239,13 @@
       "17f67fc1730aaf63",
       "02bf00994acc7ea9",
       "9463a8414e6ed5dc",
-      "12e21d091cea9fbd"
+      "12e21d091cea9fbd",
+      "fc06e7387411bef9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T05:01:06Z",
+    "last_item_at": "2026-12-02T12:00:38Z",
     "state": "active",
-    "title": "Warren · Buffett",
+    "title": "Warren · Buffett · Berkshire · Hathaway",
     "topic_id": "us-politics"
   },
   {
@@ -6523,7 +6526,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-18T13:04:48Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Kuwait says it repelled first Iranian attack in two months after US strikes island",
     "topic_id": "world-news"
   },
@@ -7756,12 +7759,13 @@
       "f0f571d22f7f0c89",
       "02070423679d7061",
       "756bf1ff96a88f24",
-      "0983889e34a0b639"
+      "0983889e34a0b639",
+      "ee2d24a07485c362"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T10:03:12Z",
+    "last_item_at": "2026-12-02T12:31:29Z",
     "state": "active",
-    "title": "Supreme · Court · Gun · Bans",
+    "title": "Supreme · Court · Assault · Gun",
     "topic_id": "us-politics"
   },
   {
@@ -13126,6 +13130,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T13:48:47.229719Z",
+    "id": "td620952d67ea",
+    "item_ids": [
+      "abaaeafa0c75f6c7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T11:04:54Z",
+    "state": "pending",
+    "title": "Lawmakers set to grill Nvidia general counsel on chip smuggling to China",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T11:48:38.683149Z",
     "id": "td67f2a70a7f9",
     "item_ids": [
@@ -13432,12 +13448,13 @@
       "28f1caf2ad7b708b",
       "f19eeb48ccc94002",
       "62667d41ca2a284b",
-      "bc918ceb505e5c9e"
+      "bc918ceb505e5c9e",
+      "84505d6b84427e40"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T08:23:31Z",
+    "last_item_at": "2026-12-02T08:36:11Z",
     "state": "active",
-    "title": "China · North · Jong · Kim",
+    "title": "North · Kim · Jong · China",
     "topic_id": "world-news"
   },
   {
@@ -14290,10 +14307,11 @@
       "000c993f88cf7917",
       "53fbbde1ef5cd2ab",
       "1b61dfa4c047cd42",
-      "bc8193dbb77a718a"
+      "bc8193dbb77a718a",
+      "585999c9b423de25"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-01T21:27:51Z",
+    "last_item_at": "2026-12-02T13:33:58Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -14414,10 +14432,11 @@
       "0af7401b5a3894e5",
       "f83cfed049decf0e",
       "4f3ec132f13fb8d5",
-      "0900853d5041d86b"
+      "0900853d5041d86b",
+      "90d1a7fa58d0768c"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-11-28T14:20:00Z",
+    "last_item_at": "2026-12-02T12:52:33Z",
     "state": "active",
     "title": "Tablets",
     "topic_id": "tech-trackers"
