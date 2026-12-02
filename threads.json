@@ -79,10 +79,11 @@
       "bb901f4b56403986",
       "4602374cdff73b8c",
       "bc56463e65df2517",
-      "a8a24ab9e2826cf6"
+      "a8a24ab9e2826cf6",
+      "5b657d0b8bb6df1d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T18:01:00Z",
+    "last_item_at": "2026-12-01T23:59:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -224,10 +225,11 @@
       "c4107e40b827dff9",
       "b39e577f55fe3d42",
       "c3f909726239eac5",
-      "357866ab0b6e6462"
+      "357866ab0b6e6462",
+      "e60ec0f6300d77d4"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T23:38:42Z",
+    "last_item_at": "2026-12-02T00:31:48Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -1812,6 +1814,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T00:48:53.836988Z",
+    "id": "t1645b216e3e5",
+    "item_ids": [
+      "8fdf28f61edc302e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T23:59:01Z",
+    "state": "pending",
+    "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T12:34:08.686149Z",
     "id": "t16713e66703b",
     "item_ids": [
@@ -2127,6 +2141,18 @@
     "state": "pending",
     "title": "datasette 1.0a45",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-02T00:48:53.836988Z",
+    "id": "t1b73991b5754",
+    "item_ids": [
+      "17f67fc1730aaf63"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T23:54:55Z",
+    "state": "pending",
+    "title": "Warren Buffett's children already have decades of experience running their family's foundations",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T18:48:42.826335Z",
@@ -8049,6 +8075,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T00:48:53.836988Z",
+    "id": "t89405d04b9f1",
+    "item_ids": [
+      "3711e0520cffc7e1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T00:00:05Z",
+    "state": "pending",
+    "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-29T09:48:36.799992Z",
     "id": "t89d73d3f5d55",
     "item_ids": [
@@ -8485,6 +8523,18 @@
     "state": "pending",
     "title": "Inkling-2-Mini in 5.4 GB Memory",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-02T00:48:53.836988Z",
+    "id": "t92374503d143",
+    "item_ids": [
+      "6d3ed30d7fb9aa0b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T00:03:52Z",
+    "state": "pending",
+    "title": "Trump Removes Longtime Sanctions on Azerbaijan",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-26T11:48:42.917402Z",
@@ -9611,7 +9661,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-22T00:03:40Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Judge · Blocks · Trump",
     "topic_id": "us-politics"
   },
@@ -12016,12 +12066,13 @@
     "created_at": "2026-12-01T20:48:42.734943Z",
     "id": "tcba3e8c8775b",
     "item_ids": [
-      "0cc8ad6c16bce674"
+      "0cc8ad6c16bce674",
+      "d5f9bacdb37fd7d5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T17:52:30Z",
-    "state": "pending",
-    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "last_item_at": "2026-12-02T00:02:51Z",
+    "state": "active",
+    "title": "Amazon · Ergo",
     "topic_id": "ai-news"
   },
   {
@@ -13331,6 +13382,18 @@
     "last_item_at": "2026-11-19T08:00:00Z",
     "state": "pending",
     "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-02T00:48:53.836988Z",
+    "id": "te5235713f545",
+    "item_ids": [
+      "8b5e5c90fed6a947"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T19:07:37Z",
+    "state": "pending",
+    "title": "ATProto's private data protocol is now in beta",
     "topic_id": "ai-news"
   },
   {

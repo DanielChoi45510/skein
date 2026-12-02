@@ -1,30 +1,30 @@
 {
   "https://9to5mac.com/feed/": {
-    "etag": "W/\"c4c47ca221caefa59f9a51e980a09539\"",
-    "last_modified": "Tue, 01 Dec 2026 21:41:33 GMT"
+    "etag": "W/\"2ad7e7b43413eee2de1766158c50e49d\"",
+    "last_modified": "Wed, 02 Dec 2026 00:04:56 GMT"
   },
   "https://antigravity.google/blog/rss.xml": {
     "etag": null,
-    "last_modified": "Tue, 01 Dec 2026 19:33:00 GMT"
+    "last_modified": "Tue, 01 Dec 2026 21:23:50 GMT"
   },
   "https://arstechnica.com/ai/feed/": {
     "etag": "\"a3677c17d8eb1183edfdaeac6f2de953\"",
     "last_modified": "Tue, 01 Dec 2026 23:28:38 GMT"
   },
   "https://deepmind.google/blog/rss.xml": {
-    "etag": "\"adMv9g\"",
+    "etag": "\"Gb_KnQ\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"9b90-/rXAp5cp0he56lFcMlaLVOc3Euo\"",
+    "etag": "W/\"9c53-UuBBfyNd+c7gS7uGfJ8/3cT7iy0\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f6b8-iobt6na+aCxzC6CNimi9wOJUw1w\"",
+    "etag": "W/\"f6b8-pF1ncJq0auCdEuVn2ZqtW6fKVtc\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"c731-W+j4Tvzhnw3G1ZlSB86E9jGKDhE\"",
+    "etag": "W/\"c731-4QdUhzfrpiLg6q9I258oc7ywPs8\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
@@ -32,23 +32,23 @@
     "last_modified": "Tue, 01 Dec 2026 16:25:32 GMT"
   },
   "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss": {
-    "etag": "W/\"b662-ZMmBEJWDKVePJq06oLcbhMDY0ro\"",
+    "etag": "W/\"b655-9Vbbd1TkPuOFbHRosoFAH3yRLDg\"",
     "last_modified": null
   },
   "https://flipboard.com/@associatedpress/u.s.-news-lhl4uphvz.rss": {
-    "etag": "W/\"b323-sxznUJYF8yhainvhnPa2IWIKQLk\"",
+    "etag": "W/\"b2f3-xK67fmHvjRXplNFSYmcpRm9fAyk\"",
     "last_modified": null
   },
   "https://hnrss.org/frontpage?points=200": {
     "etag": null,
-    "last_modified": "Tue, 01 Dec 2026 17:52:30 GMT"
+    "last_modified": "Tue, 01 Dec 2026 23:04:12 GMT"
   },
   "https://latent.space/feeds/news.xml": {
     "etag": null,
-    "last_modified": "Tue, 01 Dec 2026 23:45:45 GMT"
+    "last_modified": "Wed, 02 Dec 2026 00:47:53 GMT"
   },
   "https://newsletter.pragmaticengineer.com/feed": {
-    "etag": "W/\"b156f-AGF5dJo9pfZbNBU1/CFPNFyGAus\"",
+    "etag": "W/\"b156f-IHm5w0CjnwsVzK3e2zsS0iFtCS4\"",
     "last_modified": null
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml": {
@@ -65,7 +65,7 @@
   },
   "https://simonwillison.net/atom/everything/": {
     "etag": null,
-    "last_modified": "Tue, 01 Dec 2026 21:53:09 GMT"
+    "last_modified": "Tue, 01 Dec 2026 23:59:01 GMT"
   },
   "https://sweatscience.substack.com/feed": {
     "etag": "W/\"34727-i3ZcorrHYbhqr+Sscj3v/IC/vzc\"",
@@ -89,10 +89,10 @@
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Tue, 01 Dec 2026 23:48:34 GMT"
+    "last_modified": "Wed, 02 Dec 2026 00:49:00 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
-    "etag": "W/\"e16f5-tTqRO9FpS7rZwi8GFQkqHnDhe7M\"",
+    "etag": "W/\"e16f5-Zx6qwa13go64tQOeSvN6hmAkQOM\"",
     "last_modified": null
   },
   "https://www.rtings.com/latest-rss.xml": {
@@ -105,18 +105,18 @@
   },
   "https://www.theatlantic.com/feed/all/": {
     "etag": null,
-    "last_modified": "Tue, 01 Dec 2026 23:40:23 GMT"
+    "last_modified": "Wed, 02 Dec 2026 00:17:19 GMT"
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
     "etag": "W/\"db393516bd4e16f843558d2a84c28726\"",
     "last_modified": null
   },
   "https://www.theverge.com/rss/installer-newsletter/index.xml": {
-    "etag": "W/\"a1c19ac1e93592afb400b8608bb258b0\"",
+    "etag": "W/\"db393516bd4e16f843558d2a84c28726\"",
     "last_modified": null
   },
   "https://www.theverge.com/rss/reviews/index.xml": {
-    "etag": "W/\"3c5e32b4bfe34570398784ea85d5c2e9\"",
+    "etag": "W/\"1000ab628969082cbc6b398cfe949ecf\"",
     "last_modified": null
   }
 }
