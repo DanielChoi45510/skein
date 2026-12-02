@@ -11,10 +11,11 @@
       "38e98e84f3626b0f",
       "5444c3dd7848e264",
       "4d19a548ed671aaa",
-      "f049d077a5e2eb21"
+      "f049d077a5e2eb21",
+      "2681fac9bc7e7b8e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T11:39:43Z",
+    "last_item_at": "2026-12-02T17:27:00Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -89,10 +90,11 @@
       "abb1aad7b5eec5ca",
       "944671123f8f9fdd",
       "60853c1526e479d4",
-      "431ff857213e0cd1"
+      "431ff857213e0cd1",
+      "6639d5b5aeef4a4b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T11:49:00Z",
+    "last_item_at": "2026-12-02T17:38:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -253,10 +255,11 @@
       "e058417b89c36d73",
       "6dbd74215a33dd9b",
       "6c90dd1d765cdfd2",
-      "f2d33410ba72ce6f"
+      "f2d33410ba72ce6f",
+      "6dcfefef10333ba0"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T15:43:06Z",
+    "last_item_at": "2026-12-02T17:26:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -466,10 +469,11 @@
       "0d71444084bbcbf2",
       "66ddbbc5681ef550",
       "76eeeecbdba5b9a5",
-      "b74dd8b9be2f1dfb"
+      "b74dd8b9be2f1dfb",
+      "7734ee896b548dfb"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T04:23:00Z",
+    "last_item_at": "2026-12-02T16:51:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -1051,6 +1055,18 @@
     "last_item_at": "2026-11-23T09:47:43Z",
     "state": "pending",
     "title": "Denmark to propose mobile phone ban in schools in 2027",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-02T17:48:44.079029Z",
+    "id": "t0877750ff6b8",
+    "item_ids": [
+      "ad188eada5993ec2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T17:16:12Z",
+    "state": "pending",
+    "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
     "topic_id": "us-politics"
   },
   {
@@ -3977,7 +3993,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T16:51:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "How AI Can Prevent More System Outages",
     "topic_id": "us-politics"
   },
@@ -7449,12 +7465,13 @@
     "item_ids": [
       "228043e630453390",
       "4d03ea42fa642ada",
-      "78c29591344e67f3"
+      "78c29591344e67f3",
+      "26d958f1c133e9f5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T00:14:27Z",
+    "last_item_at": "2026-12-02T17:13:04Z",
     "state": "active",
-    "title": "House · Passes · Bill · Epstein",
+    "title": "House · Passes · Epstein · Bill",
     "topic_id": "us-politics"
   },
   {
@@ -8695,6 +8712,18 @@
     "state": "active",
     "title": "Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-02T17:48:44.079029Z",
+    "id": "t8d14a596d8e4",
+    "item_ids": [
+      "83895c6133abfd54"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T13:09:20Z",
+    "state": "pending",
+    "title": "Slammed by \"China shock,\" a North Carolina area is growing again as rural areas rebound",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-23T10:43:53.978530Z",
@@ -10577,6 +10606,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-02T17:48:44.079029Z",
+    "id": "taaab340fd5a1",
+    "item_ids": [
+      "293f74d57abcc775"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T17:30:29Z",
+    "state": "pending",
+    "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-27T13:48:31.049103Z",
     "id": "taacd69df15e8",
     "item_ids": [
@@ -11046,12 +11087,13 @@
       "ec5014e5ceb8b5be",
       "ade3eaa824625fd3",
       "0866f51516d59b56",
-      "17592ef682e98806"
+      "17592ef682e98806",
+      "b8812718c073399e"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-26T07:19:00Z",
-    "state": "cooling",
-    "title": "Nvidia · Chinese · Chips · AI",
+    "last_item_at": "2026-12-02T09:42:54Z",
+    "state": "active",
+    "title": "Nvidia · AI · Chips · China",
     "topic_id": "us-politics"
   },
   {
@@ -11827,10 +11869,11 @@
       "b126597e57016cd1",
       "15b24d164638873b",
       "903fe0b025cb2b15",
-      "3ce9ed05fa598909"
+      "3ce9ed05fa598909",
+      "e98413527bdc6fab"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T03:00:00Z",
+    "last_item_at": "2026-12-02T17:43:47Z",
     "state": "active",
     "title": "Far · Election · Right · Spain",
     "topic_id": "world-news"
@@ -12102,6 +12145,18 @@
     "state": "cooling",
     "title": "Guinea-Bissau · Military · Elections · Extending",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T17:48:44.079029Z",
+    "id": "tc0fe14b59bfa",
+    "item_ids": [
+      "a123b505405e0531"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T17:14:00Z",
+    "state": "pending",
+    "title": "Democrats’ Unaffordable Medicaid Agenda",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T03:51:06.410293Z",
@@ -12970,6 +13025,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T17:48:44.079029Z",
+    "id": "td07af1c78e12",
+    "item_ids": [
+      "056b3ceaad78ff41"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T16:42:04Z",
+    "state": "pending",
+    "title": "Trump clears Syria to receive US military assistance in latest step towards normalising ties",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "td12d3a79ca4c",
     "item_ids": [
@@ -13147,10 +13214,11 @@
       "392e64f8c0231d11",
       "596cc50988815b56",
       "a2ffc72d8fea86ff",
-      "76d768548bd1199c"
+      "76d768548bd1199c",
+      "3edf563066b246f1"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T12:40:53Z",
+    "last_item_at": "2026-12-02T15:54:46Z",
     "state": "active",
     "title": "Morocco · Senegal · Afcon · Final",
     "topic_id": "world-news"
@@ -13875,12 +13943,13 @@
     "item_ids": [
       "ebd99aa9cdc69d8c",
       "570e0e14bfdd0844",
-      "cc2ad614d404f123"
+      "cc2ad614d404f123",
+      "0f97693b700f99a1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T16:35:00Z",
+    "last_item_at": "2026-12-02T17:16:00Z",
     "state": "active",
-    "title": "AI Can Broaden Our Minds",
+    "title": "The Talkies’ Lesson for AI",
     "topic_id": "us-politics"
   },
   {
@@ -15605,6 +15674,18 @@
     "last_item_at": "2026-11-25T16:04:44Z",
     "state": "pending",
     "title": "A timeline of key events in Kilmar Ábrego García's fight with the Trump administration",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-02T17:48:44.079029Z",
+    "id": "tf982412c6b9c",
+    "item_ids": [
+      "b861fbc3b5268bfd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T17:30:23Z",
+    "state": "pending",
+    "title": "Which gun groups helped bring these lawsuits?",
     "topic_id": "us-politics"
   },
   {
