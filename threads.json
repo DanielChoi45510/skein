@@ -87,10 +87,11 @@
       "b997a5f8468a4670",
       "36e3d0af3e9fe5c6",
       "abb1aad7b5eec5ca",
-      "944671123f8f9fdd"
+      "944671123f8f9fdd",
+      "60853c1526e479d4"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T11:25:14Z",
+    "last_item_at": "2026-12-02T11:49:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -244,10 +245,11 @@
       "177f47f0b49e92af",
       "332d97a1844d1473",
       "abe3f548aca363b1",
-      "487b19bdc3afbf77"
+      "487b19bdc3afbf77",
+      "6bd06f7e8d6ecc25"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T11:41:00Z",
+    "last_item_at": "2026-12-02T12:34:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -1678,10 +1680,11 @@
     "id": "t11f3e90d13f4",
     "item_ids": [
       "09c35eb7c6857f45",
-      "b39c3fa391498ce2"
+      "b39c3fa391498ce2",
+      "b851170a5fd4e93c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T09:37:40Z",
+    "last_item_at": "2026-12-02T12:31:42Z",
     "state": "active",
     "title": "Warren · Buffett · 96",
     "topic_id": "world-news"
@@ -1908,7 +1911,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T12:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Why the New Christian Right Sounds More Like the New Atheists",
     "topic_id": "us-politics"
   },
@@ -5280,12 +5283,13 @@
     "created_at": "2026-12-01T17:48:48.700821Z",
     "id": "t4fa810d7fcd5",
     "item_ids": [
-      "44bff40c9fe9a872"
+      "44bff40c9fe9a872",
+      "96fba965dd9d1806"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T17:01:46Z",
-    "state": "pending",
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "last_item_at": "2026-12-02T08:41:23Z",
+    "state": "active",
+    "title": "CellGemma · Help · Accelerate · Cancer",
     "topic_id": "ai-news"
   },
   {
@@ -5438,6 +5442,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T12:48:46.699939Z",
+    "id": "t542c0e50e25d",
+    "item_ids": [
+      "d29bf7fade1a2e31"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T12:19:47Z",
+    "state": "pending",
+    "title": "Why a campaign for children to pray at dawn is dividing Algeria",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-28T18:48:39.793940Z",
     "id": "t543e5d4922b9",
     "item_ids": [
@@ -5541,6 +5557,18 @@
     "last_item_at": "2026-12-02T06:19:42Z",
     "state": "active",
     "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T12:48:46.699939Z",
+    "id": "t5568705172d3",
+    "item_ids": [
+      "956dc49e65c0e891"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T11:43:45Z",
+    "state": "pending",
+    "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
     "topic_id": "world-news"
   },
   {
@@ -9665,6 +9693,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T12:48:46.699939Z",
+    "id": "t9d74e05df961",
+    "item_ids": [
+      "0a21c9c08ca7a2be"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T03:49:59Z",
+    "state": "pending",
+    "title": "TinyGo 0.45.0",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-30T19:48:43.734309Z",
     "id": "t9d97099e5b15",
     "item_ids": [
@@ -10115,12 +10155,13 @@
       "3b6f87036e3f640a",
       "f0b5fe732b5b4296",
       "74c6305c6365cd44",
-      "c7f75762f9f55394"
+      "c7f75762f9f55394",
+      "0baf309d52d2e1e9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T11:30:15Z",
+    "last_item_at": "2026-12-02T12:06:30Z",
     "state": "active",
-    "title": "Nvidia · Jensen · Huang · Trump",
+    "title": "Jensen · Huang · Nvidia · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -13037,12 +13078,13 @@
     "created_at": "2026-12-02T06:48:31.971909Z",
     "id": "td55a525cfaa0",
     "item_ids": [
-      "b0e04fb1697c9fc4"
+      "b0e04fb1697c9fc4",
+      "38a1ffc207ff7c6e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T05:03:00Z",
-    "state": "pending",
-    "title": "Rubio heads to NATO amid growing frustration over US handling of Ukraine war",
+    "last_item_at": "2026-12-02T11:49:14Z",
+    "state": "active",
+    "title": "Rubio · War",
     "topic_id": "world-news"
   },
   {
@@ -13566,12 +13608,13 @@
       "ae5a204aaba705d5",
       "d6fdac3c20f42b84",
       "a27946baa3e4cb89",
-      "168bf55a76147ee1"
+      "168bf55a76147ee1",
+      "731707b9a398e77e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T22:15:33Z",
+    "last_item_at": "2026-12-02T12:27:57Z",
     "state": "active",
-    "title": "Google · AI · Search · History",
+    "title": "Google · Search · History · AI",
     "topic_id": "ai-news"
   },
   {
@@ -15479,12 +15522,13 @@
       "555529a69b5d605c",
       "512e6210ed674ab4",
       "d56ac25a47498a79",
-      "ca98abee05b93965"
+      "ca98abee05b93965",
+      "0834003b9a9c3910"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T15:21:28Z",
+    "last_item_at": "2026-12-02T12:00:00Z",
     "state": "active",
-    "title": "Jensen · Huang · Nvidia · Trump",
+    "title": "Jensen · Nvidia · Huang · Trump",
     "topic_id": "ai-news"
   },
   {
