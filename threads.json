@@ -10,10 +10,11 @@
       "20c5775f189aefaa",
       "38e98e84f3626b0f",
       "5444c3dd7848e264",
-      "4d19a548ed671aaa"
+      "4d19a548ed671aaa",
+      "f049d077a5e2eb21"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T21:37:05Z",
+    "last_item_at": "2026-12-02T11:39:43Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -84,10 +85,12 @@
       "ea53a197914080de",
       "ffb72102dbf3e26a",
       "b997a5f8468a4670",
-      "36e3d0af3e9fe5c6"
+      "36e3d0af3e9fe5c6",
+      "abb1aad7b5eec5ca",
+      "944671123f8f9fdd"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T09:50:00Z",
+    "last_item_at": "2026-12-02T11:25:14Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -239,10 +242,12 @@
       "9fc64c4c5b279324",
       "70b47f484028b0c7",
       "177f47f0b49e92af",
-      "332d97a1844d1473"
+      "332d97a1844d1473",
+      "abe3f548aca363b1",
+      "487b19bdc3afbf77"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T10:30:00Z",
+    "last_item_at": "2026-12-02T11:41:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -1150,7 +1155,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-22T11:00:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Grand · Theft · Auto · VI",
     "topic_id": "us-politics"
   },
@@ -2969,6 +2974,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T11:48:44.911641Z",
+    "id": "t28b6201315f7",
+    "item_ids": [
+      "bb916061678db5f9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T11:02:00Z",
+    "state": "pending",
+    "title": "How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-27T03:48:41.308049Z",
     "id": "t28f2eaf8b3b5",
     "item_ids": [
@@ -3139,6 +3156,18 @@
     "last_item_at": "2026-12-02T02:00:00Z",
     "state": "active",
     "title": "Iran · Oil · Hormuz",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T11:48:44.911641Z",
+    "id": "t2b40f5b56aee",
+    "item_ids": [
+      "47b04fe7ed7f8e2f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T07:26:22Z",
+    "state": "pending",
+    "title": "MLB lockout begins after failure to agree deal",
     "topic_id": "world-news"
   },
   {
@@ -6697,12 +6726,13 @@
     "created_at": "2026-12-01T14:48:38.108757Z",
     "id": "t68fab4d934d1",
     "item_ids": [
-      "c674d3ea8e0708aa"
+      "c674d3ea8e0708aa",
+      "a4f47161eb709097"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T14:30:00Z",
-    "state": "pending",
-    "title": "Congress Is Trying to Turn America Into Texas",
+    "last_item_at": "2026-12-02T11:00:00Z",
+    "state": "active",
+    "title": "Congress · America",
     "topic_id": "us-politics"
   },
   {
@@ -7106,6 +7136,18 @@
     "last_item_at": "2026-12-02T10:12:34Z",
     "state": "pending",
     "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T11:48:44.911641Z",
+    "id": "t7133c86ca2da",
+    "item_ids": [
+      "6e23c68f9642f8c9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T11:20:30Z",
+    "state": "pending",
+    "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
     "topic_id": "world-news"
   },
   {
@@ -7513,6 +7555,18 @@
     "last_item_at": "2026-11-22T17:16:03Z",
     "state": "pending",
     "title": "US intelligence chief says Putin is 'not America's friend in Ukraine'",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T11:48:44.911641Z",
+    "id": "t788a96c4cd8a",
+    "item_ids": [
+      "8399d832110a668d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T11:00:00Z",
+    "state": "pending",
+    "title": "The Enduring Lessons of Epic Fury",
     "topic_id": "world-news"
   },
   {
@@ -10060,12 +10114,13 @@
       "2369d597c51406f5",
       "3b6f87036e3f640a",
       "f0b5fe732b5b4296",
-      "74c6305c6365cd44"
+      "74c6305c6365cd44",
+      "c7f75762f9f55394"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T22:23:00Z",
+    "last_item_at": "2026-12-02T11:30:15Z",
     "state": "active",
-    "title": "Nvidia · Jensen · Trump · Huang",
+    "title": "Nvidia · Jensen · Huang · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -13334,12 +13389,25 @@
       "76d0ce21a981368e",
       "28f1caf2ad7b708b",
       "f19eeb48ccc94002",
-      "62667d41ca2a284b"
+      "62667d41ca2a284b",
+      "bc918ceb505e5c9e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T06:16:00Z",
+    "last_item_at": "2026-12-02T08:23:31Z",
     "state": "active",
-    "title": "North · Jong · Kim · China",
+    "title": "China · North · Jong · Kim",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T11:48:44.911641Z",
+    "id": "tdc0d4ed83e0a",
+    "item_ids": [
+      "2420518eb645f37e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T11:00:00Z",
+    "state": "pending",
+    "title": "Looking at Taiwanese Democracy from the Inside",
     "topic_id": "world-news"
   },
   {
@@ -14596,10 +14664,11 @@
       "52e3372205e7971b",
       "738889d5311c33a3",
       "1bae2c08e89f820b",
-      "39924e2b68c6c1f8"
+      "39924e2b68c6c1f8",
+      "23e6339c30a35030"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T10:03:19Z",
+    "last_item_at": "2026-12-02T11:00:00Z",
     "state": "active",
     "title": "Trump · Move",
     "topic_id": "us-politics"
