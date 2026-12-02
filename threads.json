@@ -351,10 +351,11 @@
       "e683e68c40decf0a",
       "83b836f480456bd1",
       "30535914d59965c2",
-      "bd7da9bc5dcc034b"
+      "bd7da9bc5dcc034b",
+      "c2515d589f9c62e8"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T02:16:00Z",
+    "last_item_at": "2026-12-02T03:00:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -388,10 +389,11 @@
       "17ccdc6350117f28",
       "3aab94b82c7c23b0",
       "4b7a96707de2c56c",
-      "aa46bbd3607444a8"
+      "aa46bbd3607444a8",
+      "a3b72872ed8813d4"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T01:41:00Z",
+    "last_item_at": "2026-12-02T03:03:00Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -5185,6 +5187,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T03:48:37.705842Z",
+    "id": "t5110db9daaf0",
+    "item_ids": [
+      "88b4c65ab4053231"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T23:34:00Z",
+    "state": "pending",
+    "title": "US says Taiwan must be able to exercise its democracy free from Chinese intimidation",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T17:48:40.108094Z",
     "id": "t5132ff4623d9",
     "item_ids": [
@@ -9408,6 +9422,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T03:48:37.705842Z",
+    "id": "t9ea631bf85c2",
+    "item_ids": [
+      "0f19d45a6c68b0be"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T00:04:00Z",
+    "state": "pending",
+    "title": "Vance lays out early 2028 pitch, signaling path beyond Trump",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T19:48:37.851435Z",
     "id": "t9ed67608826d",
     "item_ids": [
@@ -11300,12 +11326,13 @@
       "238a9cff61c545ae",
       "b126597e57016cd1",
       "15b24d164638873b",
-      "903fe0b025cb2b15"
+      "903fe0b025cb2b15",
+      "3ce9ed05fa598909"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T14:30:37Z",
+    "last_item_at": "2026-12-02T03:00:00Z",
     "state": "active",
-    "title": "Spain · Far · Election · Right",
+    "title": "Far · Election · Right · Spain",
     "topic_id": "world-news"
   },
   {
