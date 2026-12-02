@@ -248,10 +248,11 @@
       "abe3f548aca363b1",
       "487b19bdc3afbf77",
       "6bd06f7e8d6ecc25",
-      "e058417b89c36d73"
+      "e058417b89c36d73",
+      "6dbd74215a33dd9b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T13:29:26Z",
+    "last_item_at": "2026-12-02T14:26:53Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -1023,6 +1024,18 @@
     "state": "pending",
     "title": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-02T14:48:31.588161Z",
+    "id": "t07e02caf31a8",
+    "item_ids": [
+      "29db251d8badb5af"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T14:09:29Z",
+    "state": "pending",
+    "title": "Here’s What Happened to the Semiautomatic Weapons Ban",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T10:43:53.978530Z",
@@ -1798,6 +1811,18 @@
     "last_item_at": "2026-12-02T10:04:13Z",
     "state": "active",
     "title": "Know · Rodrigo · Duterte · Trial",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T14:48:31.588161Z",
+    "id": "t14dd80144ac5",
+    "item_ids": [
+      "21a72319e8a950ce"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T14:00:00Z",
+    "state": "pending",
+    "title": "Why Behind-the-Scenes Footage Is Taking Over Your Social Feeds",
     "topic_id": "world-news"
   },
   {
@@ -3588,6 +3613,18 @@
     "topic_id": "jobs-market"
   },
   {
+    "created_at": "2026-12-02T14:48:31.588161Z",
+    "id": "t3151558d601a",
+    "item_ids": [
+      "254e591c9af0d452"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T13:02:51Z",
+    "state": "pending",
+    "title": "Nvidia has told US government it will cooperate with investigations, Rubio says",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T15:48:36.867713Z",
     "id": "t316d3d1db706",
     "item_ids": [
@@ -4418,12 +4455,13 @@
     "created_at": "2026-12-01T18:48:55.877952Z",
     "id": "t3f1fb5fff4d8",
     "item_ids": [
-      "697e2f2b658fa57f"
+      "697e2f2b658fa57f",
+      "a9f1f9c87db5c298"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T17:47:29Z",
-    "state": "pending",
-    "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+    "last_item_at": "2026-12-02T11:44:12Z",
+    "state": "active",
+    "title": "UN · Israel · Hezbollah",
     "topic_id": "world-news"
   },
   {
@@ -4661,6 +4699,18 @@
     "state": "pending",
     "title": "How Much Does My Fitness Decline After a Break From Exercise?",
     "topic_id": "health-training"
+  },
+  {
+    "created_at": "2026-12-02T14:48:31.588161Z",
+    "id": "t44cff9fe1be4",
+    "item_ids": [
+      "925502aab20d7ebe"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T14:32:46Z",
+    "state": "pending",
+    "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -5791,6 +5841,18 @@
     "last_item_at": "2026-11-23T05:00:49Z",
     "state": "pending",
     "title": "Yes, 17M lines of Lean is a lot",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-02T14:48:31.588161Z",
+    "id": "t5948be50ac42",
+    "item_ids": [
+      "ec5f5e52f3dab25a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T00:00:00Z",
+    "state": "pending",
+    "title": "Run Claude on premises via AWS AI Factories",
     "topic_id": "ai-news"
   },
   {
@@ -7760,12 +7822,13 @@
       "02070423679d7061",
       "756bf1ff96a88f24",
       "0983889e34a0b639",
-      "ee2d24a07485c362"
+      "ee2d24a07485c362",
+      "6bff4383dac38b51"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T12:31:29Z",
+    "last_item_at": "2026-12-02T14:16:04Z",
     "state": "active",
-    "title": "Supreme · Court · Assault · Gun",
+    "title": "Supreme · Court · Bans · Assault",
     "topic_id": "us-politics"
   },
   {
@@ -10500,6 +10563,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T14:48:31.588161Z",
+    "id": "tabc1693f55af",
+    "item_ids": [
+      "056fa1be8b007179"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T14:30:00Z",
+    "state": "pending",
+    "title": "OpenAI just dropped the cost of Dots by $80 a month",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tac30d65a5265",
     "item_ids": [
@@ -10953,6 +11028,18 @@
     "state": "pending",
     "title": "El Salvador Takes Its Gang-Fighting Strategy to Haiti",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T14:48:31.588161Z",
+    "id": "tb1138e931ed1",
+    "item_ids": [
+      "68509083ab3851dc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T14:25:45Z",
+    "state": "pending",
+    "title": "The ground stop underscored chronic vulnerabilities in America’s air traffic system.",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-01T13:48:41.809252Z",
@@ -12760,6 +12847,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T14:48:31.588161Z",
+    "id": "td01ace3fbb3c",
+    "item_ids": [
+      "cc47bbb7e1f0fd37"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T14:00:07Z",
+    "state": "pending",
+    "title": "Jack Smith to Write Book About His Investigations of Trump as Special Counsel",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T00:36:38.487419Z",
     "id": "td03a9bd09013",
     "item_ids": [
@@ -13614,7 +13713,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T14:09:46Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Arms · Rules",
     "topic_id": "world-news"
   },
@@ -14637,6 +14736,18 @@
     "state": "cooling",
     "title": "Colombia · President",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T14:48:31.588161Z",
+    "id": "tf11a0fa1f116",
+    "item_ids": [
+      "faaae9959125f611"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T14:18:13Z",
+    "state": "pending",
+    "title": "Here’s the latest.",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T05:03:30.236987Z",
