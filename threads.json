@@ -231,10 +231,11 @@
       "357866ab0b6e6462",
       "e60ec0f6300d77d4",
       "f1faf1dcd320a492",
-      "9fc64c4c5b279324"
+      "9fc64c4c5b279324",
+      "70b47f484028b0c7"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T02:03:00Z",
+    "last_item_at": "2026-12-02T04:59:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -441,7 +442,8 @@
       "c8515bc91944d137",
       "0d71444084bbcbf2",
       "66ddbbc5681ef550",
-      "76eeeecbdba5b9a5"
+      "76eeeecbdba5b9a5",
+      "b74dd8b9be2f1dfb"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-02T04:23:00Z",
@@ -547,6 +549,18 @@
     "state": "pending",
     "title": "Trump initially accepted the midterm results, but most GOP voters doubt they were fair",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-02T05:48:31.709811Z",
+    "id": "t010496455753",
+    "item_ids": [
+      "a1594f6820389fab"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T05:21:23Z",
+    "state": "pending",
+    "title": "The Indiana Trucker Documenting Life as a Wife Under the Taliban",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T22:48:39.012954Z",
@@ -2173,10 +2187,11 @@
     "item_ids": [
       "17f67fc1730aaf63",
       "02bf00994acc7ea9",
-      "9463a8414e6ed5dc"
+      "9463a8414e6ed5dc",
+      "12e21d091cea9fbd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T04:15:36Z",
+    "last_item_at": "2026-12-02T05:01:06Z",
     "state": "active",
     "title": "Warren · Buffett",
     "topic_id": "us-politics"
@@ -7516,12 +7531,13 @@
       "b6212cea6c8c3642",
       "e1c049132a5b2a87",
       "752b7bc449587255",
-      "f0f571d22f7f0c89"
+      "f0f571d22f7f0c89",
+      "02070423679d7061"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T21:29:00Z",
+    "last_item_at": "2026-12-02T05:09:59Z",
     "state": "active",
-    "title": "AR-15 · Ban · Supreme · Court",
+    "title": "Supreme · AR-15 · Ban · Court",
     "topic_id": "us-politics"
   },
   {
@@ -9462,6 +9478,18 @@
     "state": "cooling",
     "title": "An unclassified CIA system was breached in a cyberattack, AP source says",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-02T05:48:31.709811Z",
+    "id": "t9f31af8b73ef",
+    "item_ids": [
+      "204b2e7428f7e6a3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T05:00:00Z",
+    "state": "pending",
+    "title": "Russian Experts Are Helping Iran With ICBM Technologies",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-25T04:48:48.459198Z",
@@ -11974,6 +12002,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T05:48:31.709811Z",
+    "id": "tc83b1d674931",
+    "item_ids": [
+      "5f563204d3329f30"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T05:01:05Z",
+    "state": "pending",
+    "title": "Commission Pushes to Create a National Museum on Asian American History",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T01:41:04.329483Z",
     "id": "tc85ea3ff5836",
     "item_ids": [
@@ -13062,12 +13102,13 @@
       "c2b30e8c9df6b8b1",
       "98918a52d77d2c33",
       "76d0ce21a981368e",
-      "28f1caf2ad7b708b"
+      "28f1caf2ad7b708b",
+      "f19eeb48ccc94002"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T15:06:25Z",
+    "last_item_at": "2026-12-02T05:04:02Z",
     "state": "active",
-    "title": "Jong · Kim · Un · China",
+    "title": "North · Jong · China · Kim",
     "topic_id": "world-news"
   },
   {
@@ -14591,6 +14632,18 @@
     "last_item_at": "2026-11-28T16:10:23Z",
     "state": "pending",
     "title": "Violent Protests in Albania: What to Know",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T05:48:31.709811Z",
+    "id": "tf57d2a4c2ee5",
+    "item_ids": [
+      "db5129f705a3c26d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T05:01:07Z",
+    "state": "pending",
+    "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
     "topic_id": "world-news"
   },
   {
