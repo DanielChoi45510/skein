@@ -230,10 +230,11 @@
       "c3f909726239eac5",
       "357866ab0b6e6462",
       "e60ec0f6300d77d4",
-      "f1faf1dcd320a492"
+      "f1faf1dcd320a492",
+      "9fc64c4c5b279324"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T01:29:14Z",
+    "last_item_at": "2026-12-02T02:03:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -349,10 +350,11 @@
       "2f40d564875188b2",
       "e683e68c40decf0a",
       "83b836f480456bd1",
-      "30535914d59965c2"
+      "30535914d59965c2",
+      "bd7da9bc5dcc034b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T20:43:48Z",
+    "last_item_at": "2026-12-02T02:16:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -435,10 +437,11 @@
       "f5fdcbeba274ced2",
       "3528382b3515687e",
       "c8515bc91944d137",
-      "0d71444084bbcbf2"
+      "0d71444084bbcbf2",
+      "66ddbbc5681ef550"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T11:06:00Z",
+    "last_item_at": "2026-12-02T02:16:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -1634,7 +1637,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T02:17:31Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Taiwan · Elections · Beijing · China",
     "topic_id": "world-news"
   },
@@ -2783,6 +2786,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T02:48:34.437791Z",
+    "id": "t25f53e87bf61",
+    "item_ids": [
+      "44b60fbca6faa62c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T02:28:59Z",
+    "state": "pending",
+    "title": "A civil rights coalition asks the new Congress to prioritize its causes",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T20:20:33.012568Z",
     "id": "t25fc875003bd",
     "item_ids": [
@@ -3032,12 +3047,13 @@
     "item_ids": [
       "e9f4e4caf32f33e0",
       "9fc5a2b14d0ff23d",
-      "13164a08d3e71357"
+      "13164a08d3e71357",
+      "0753f3b8b3f7a9f3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T01:00:00Z",
+    "last_item_at": "2026-12-02T02:00:00Z",
     "state": "active",
-    "title": "Iran · Hormuz",
+    "title": "Iran · Oil · Hormuz",
     "topic_id": "world-news"
   },
   {
@@ -5597,12 +5613,13 @@
     "created_at": "2026-12-01T15:48:37.430861Z",
     "id": "t597691a1b4a5",
     "item_ids": [
-      "c929ca5b64643a7f"
+      "c929ca5b64643a7f",
+      "453d522f072cc796"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T15:07:00Z",
-    "state": "pending",
-    "title": "India Votes to Expand Parliament, Reserving a Third of Seats for Women",
+    "last_item_at": "2026-12-02T01:15:13Z",
+    "state": "active",
+    "title": "India · Parliament",
     "topic_id": "world-news"
   },
   {
@@ -6417,6 +6434,18 @@
     "state": "pending",
     "title": "As Russia Seizes More Private Assets, Even Loyalists Are No Longer Safe",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T02:48:34.437791Z",
+    "id": "t66cfeb5f0e14",
+    "item_ids": [
+      "ca3916755af21f0c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T02:13:42Z",
+    "state": "pending",
+    "title": "Warren Buffett, R.I.P.",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
