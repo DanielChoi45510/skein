@@ -3795,10 +3795,11 @@
       "58da586369f33999",
       "7ad44f990f0c53ef",
       "ed36a6f663ddfbb0",
-      "ee4f4765ef2148cf"
+      "ee4f4765ef2148cf",
+      "b29cd02dde08de01"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T22:03:20Z",
+    "last_item_at": "2026-12-02T20:00:00Z",
     "state": "active",
     "title": "AI · Frontier",
     "topic_id": "ai-news"
@@ -6753,7 +6754,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T20:27:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Huang 2.0, AI Stocks Yo-Yo, Oh My",
     "topic_id": "us-politics"
   },
@@ -11631,7 +11632,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T19:52:03Z",
-    "state": "active",
+    "state": "cooling",
     "title": "OPEC · 2027",
     "topic_id": "world-news"
   },
@@ -11990,12 +11991,13 @@
       "15b24d164638873b",
       "903fe0b025cb2b15",
       "3ce9ed05fa598909",
-      "e98413527bdc6fab"
+      "e98413527bdc6fab",
+      "feb1bd994914e5e6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T17:43:47Z",
+    "last_item_at": "2026-12-02T20:20:56Z",
     "state": "active",
-    "title": "Far · Election · Right · Spain",
+    "title": "Spain · Far · Election · Right",
     "topic_id": "world-news"
   },
   {
@@ -13082,6 +13084,18 @@
     "state": "pending",
     "title": "The return of the wolf divides the densely populated Netherlands",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T20:48:44.555355Z",
+    "id": "tcf9a045627ca",
+    "item_ids": [
+      "69c8469ed2b81b0c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T19:24:44Z",
+    "state": "pending",
+    "title": "NAACP eyes lawsuits against at least three AI companies, urges investment in diverse talent",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-27T15:48:29.653356Z",
@@ -14417,12 +14431,13 @@
     "created_at": "2026-12-02T10:48:38.078152Z",
     "id": "te7234bc56052",
     "item_ids": [
-      "265034f8b17f251e"
+      "265034f8b17f251e",
+      "bf5a91f0033220f9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T10:02:23Z",
-    "state": "pending",
-    "title": "The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting.",
+    "last_item_at": "2026-12-02T20:42:32Z",
+    "state": "active",
+    "title": "U.S · Hormuz",
     "topic_id": "us-politics"
   },
   {
@@ -14857,10 +14872,11 @@
       "8d67f64be518be11",
       "d14559e8bcc6a2dd",
       "fb3cde89d4965306",
-      "f6d4d7ebbcc6825e"
+      "f6d4d7ebbcc6825e",
+      "fd78320281ae7a8a"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-02T16:35:34Z",
+    "last_item_at": "2026-12-02T19:55:12Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
@@ -15955,6 +15971,18 @@
     "last_item_at": "2026-11-28T15:45:00Z",
     "state": "pending",
     "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T20:48:44.555355Z",
+    "id": "tfbc2e0f56fad",
+    "item_ids": [
+      "9fd0f51551b8ecac"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T19:15:00Z",
+    "state": "pending",
+    "title": "NEWSLETTER: Is the US-Saudi bond starting to crack?",
     "topic_id": "world-news"
   },
   {
