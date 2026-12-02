@@ -2123,12 +2123,13 @@
     "created_at": "2026-12-01T21:48:30.512113Z",
     "id": "t1a4386c61772",
     "item_ids": [
-      "a9908ecc3cf3866b"
+      "a9908ecc3cf3866b",
+      "58809903d7b2c8a1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T20:47:19Z",
-    "state": "pending",
-    "title": "The Bukeleization of the Americas",
+    "last_item_at": "2026-12-02T06:06:28Z",
+    "state": "active",
+    "title": "Bukele Has Outgrown El Salvador",
     "topic_id": "world-news"
   },
   {
@@ -2938,6 +2939,18 @@
     "last_item_at": "2026-11-27T06:03:39Z",
     "state": "cooling",
     "title": "Spain · Housing",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T06:48:31.971909Z",
+    "id": "t2907e9ebe5e6",
+    "item_ids": [
+      "68d77f78e64c8777"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T19:43:01Z",
+    "state": "pending",
+    "title": "Trump given ‘magnificent’ rug with his face on it",
     "topic_id": "world-news"
   },
   {
@@ -5427,12 +5440,13 @@
     "created_at": "2026-12-01T05:48:42.781840Z",
     "id": "t5547d973d175",
     "item_ids": [
-      "9eb45266f9d3b024"
+      "9eb45266f9d3b024",
+      "1775e45679fc0e5c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T05:03:43Z",
-    "state": "pending",
-    "title": "Greens become official opposition in Australian state for first time",
+    "last_item_at": "2026-12-02T06:19:42Z",
+    "state": "active",
+    "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
     "topic_id": "world-news"
   },
   {
@@ -5796,12 +5810,13 @@
     "created_at": "2026-11-30T02:48:34.635914Z",
     "id": "t5bf221dcdb00",
     "item_ids": [
-      "bc31a7fe6925da21"
+      "bc31a7fe6925da21",
+      "c5a0988d4ad2e9b7"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T02:00:00Z",
-    "state": "pending",
-    "title": "Xi Jinping Has Made His Government Afraid to Govern",
+    "last_item_at": "2026-12-02T06:01:00Z",
+    "state": "active",
+    "title": "Xi · Jinping",
     "topic_id": "world-news"
   },
   {
@@ -5910,6 +5925,18 @@
     "state": "cooling",
     "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-02T06:48:31.971909Z",
+    "id": "t5d3acd726f61",
+    "item_ids": [
+      "84c5ecc2a02f9788"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T06:01:00Z",
+    "state": "pending",
+    "title": "How Russia Has Elevated Its Propaganda Tactics",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-23T15:48:33.493735Z",
@@ -7325,6 +7352,18 @@
     "last_item_at": "2026-11-20T15:20:14Z",
     "state": "cooling",
     "title": "Inside COP31: Part Trade Show, Part Climate Therapy Session",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T06:48:31.971909Z",
+    "id": "t7823f0984290",
+    "item_ids": [
+      "3a863573b99efeee"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T00:23:36Z",
+    "state": "pending",
+    "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
     "topic_id": "world-news"
   },
   {
@@ -9045,12 +9084,13 @@
       "7d51ec2e3d4c60e3",
       "73d5dada54c646a2",
       "4c17c112e144df83",
-      "2902e0b8f02bac76"
+      "2902e0b8f02bac76",
+      "a4e4a0ac39c5e6f6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T15:58:01Z",
+    "last_item_at": "2026-12-02T01:54:24Z",
     "state": "active",
-    "title": "Russian · Strikes · Ukraine · Libya",
+    "title": "Strikes · Ukraine · Russian · Attack",
     "topic_id": "world-news"
   },
   {
@@ -10802,12 +10842,13 @@
       "c626130a9c011cf5",
       "54209d52ef87d968",
       "dfc174d6de76004f",
-      "71d5d79bfc7d4566"
+      "71d5d79bfc7d4566",
+      "30d6ad40a339b742"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T16:41:00Z",
+    "last_item_at": "2026-12-02T04:45:43Z",
     "state": "active",
-    "title": "Huang · Nvidia · Jensen · China",
+    "title": "Nvidia · Jensen · Huang · China",
     "topic_id": "world-news"
   },
   {
@@ -12271,6 +12312,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T06:48:31.971909Z",
+    "id": "tccd1344f4808",
+    "item_ids": [
+      "32d85e527d8e87bb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T06:30:48Z",
+    "state": "pending",
+    "title": "Tanzania: Father and priest sentenced to death over murder of girl with albinism",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T00:48:38.780474Z",
     "id": "tcce42cf59fbf",
     "item_ids": [
@@ -12758,6 +12811,18 @@
     "last_item_at": "2026-11-23T10:43:19Z",
     "state": "pending",
     "title": "Hundreds of German schools received bomb threats, Bild reports",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T06:48:31.971909Z",
+    "id": "td55a525cfaa0",
+    "item_ids": [
+      "b0e04fb1697c9fc4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T05:03:00Z",
+    "state": "pending",
+    "title": "Rubio heads to NATO amid growing frustration over US handling of Ukraine war",
     "topic_id": "world-news"
   },
   {
