@@ -80,10 +80,12 @@
       "4602374cdff73b8c",
       "bc56463e65df2517",
       "a8a24ab9e2826cf6",
-      "5b657d0b8bb6df1d"
+      "5b657d0b8bb6df1d",
+      "ea53a197914080de",
+      "ffb72102dbf3e26a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T23:59:00Z",
+    "last_item_at": "2026-12-02T01:07:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -123,10 +125,11 @@
       "d795a45582047467",
       "7ffa2ca61567bafc",
       "d8021aa5ac75c45b",
-      "5adb7ad1e67069ab"
+      "5adb7ad1e67069ab",
+      "87f57104661e6b6b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T16:08:00Z",
+    "last_item_at": "2026-12-02T01:28:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -226,10 +229,11 @@
       "b39e577f55fe3d42",
       "c3f909726239eac5",
       "357866ab0b6e6462",
-      "e60ec0f6300d77d4"
+      "e60ec0f6300d77d4",
+      "f1faf1dcd320a492"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T00:31:48Z",
+    "last_item_at": "2026-12-02T01:29:14Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -381,10 +385,11 @@
       "63ba3a2640bf9251",
       "17ccdc6350117f28",
       "3aab94b82c7c23b0",
-      "4b7a96707de2c56c"
+      "4b7a96707de2c56c",
+      "aa46bbd3607444a8"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T23:03:13Z",
+    "last_item_at": "2026-12-02T01:41:00Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -1534,12 +1539,13 @@
     "created_at": "2026-12-01T19:48:47.589824Z",
     "id": "t10849be8a5e2",
     "item_ids": [
-      "da4df9797ce5a8a9"
+      "da4df9797ce5a8a9",
+      "317aa705b2dbbe17"
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T19:37:00Z",
-    "state": "pending",
-    "title": "Authorities Probe Suspicious Package at U.K. Air Base After Positive Test",
+    "state": "active",
+    "title": "Suspicious · Package",
     "topic_id": "world-news"
   },
   {
@@ -2146,12 +2152,13 @@
     "created_at": "2026-12-02T00:48:53.836988Z",
     "id": "t1b73991b5754",
     "item_ids": [
-      "17f67fc1730aaf63"
+      "17f67fc1730aaf63",
+      "02bf00994acc7ea9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T23:54:55Z",
-    "state": "pending",
-    "title": "Warren Buffett's children already have decades of experience running their family's foundations",
+    "last_item_at": "2026-12-02T00:22:35Z",
+    "state": "active",
+    "title": "Warren · Buffett",
     "topic_id": "us-politics"
   },
   {
@@ -5700,6 +5707,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T01:48:37.108104Z",
+    "id": "t5b9cfa3fcdb3",
+    "item_ids": [
+      "88720d8a61884e72"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T01:14:25Z",
+    "state": "pending",
+    "title": "Trump and Hegseth’s comments could help the Fort Hood shooter avoid execution",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T23:48:45.220720Z",
     "id": "t5bd3a1ee9d48",
     "item_ids": [
@@ -6631,6 +6650,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T01:48:37.108104Z",
+    "id": "t6b1f141aeaab",
+    "item_ids": [
+      "2c947bf5e5050593"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T23:13:40Z",
+    "state": "pending",
+    "title": "Paraguay arrests former first lady in probe of bank collapse that toppled her husband",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t6b20eb9557b4",
     "item_ids": [
@@ -7048,12 +7079,13 @@
     "id": "t73aac616581f",
     "item_ids": [
       "228043e630453390",
-      "4d03ea42fa642ada"
+      "4d03ea42fa642ada",
+      "78c29591344e67f3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T23:38:13Z",
+    "last_item_at": "2026-12-02T00:14:27Z",
     "state": "active",
-    "title": "House · Passes · Epstein · Bill",
+    "title": "House · Passes · Bill · Epstein",
     "topic_id": "us-politics"
   },
   {
@@ -8218,12 +8250,13 @@
     "created_at": "2026-12-01T19:48:47.589824Z",
     "id": "t8d5a8ef3f700",
     "item_ids": [
-      "1ab39e578fad3277"
+      "1ab39e578fad3277",
+      "2ca27d4765a36281"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T19:24:34Z",
-    "state": "pending",
-    "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+    "last_item_at": "2026-12-01T22:35:31Z",
+    "state": "active",
+    "title": "UN · Cameroon",
     "topic_id": "world-news"
   },
   {
@@ -12446,12 +12479,13 @@
     "created_at": "2026-11-29T17:47:44.702759Z",
     "id": "td2b2dbf3cb6b",
     "item_ids": [
-      "f8a3d7fb857feb73"
+      "f8a3d7fb857feb73",
+      "19062bddc7b72974"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T16:54:00Z",
-    "state": "pending",
-    "title": "Why Major League Baseball Barrels Toward a Lockout",
+    "last_item_at": "2026-12-02T00:30:18Z",
+    "state": "active",
+    "title": "MLB says it is locking out players, advancing labor fight that risks 2027 season",
     "topic_id": "us-politics"
   },
   {
@@ -14708,6 +14742,18 @@
     "last_item_at": "2026-11-28T10:00:00Z",
     "state": "pending",
     "title": "New wave of Democratic attorneys general may reshape the justice system",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-02T01:48:37.108104Z",
+    "id": "tf7ff78db0f58",
+    "item_ids": [
+      "1244d47de048b56b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T23:47:21Z",
+    "state": "pending",
+    "title": "House passes bill to speed up permitting reviews for energy and infrastructure projects",
     "topic_id": "us-politics"
   },
   {
