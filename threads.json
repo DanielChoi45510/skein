@@ -83,10 +83,11 @@
       "5b657d0b8bb6df1d",
       "ea53a197914080de",
       "ffb72102dbf3e26a",
-      "b997a5f8468a4670"
+      "b997a5f8468a4670",
+      "36e3d0af3e9fe5c6"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T08:15:15Z",
+    "last_item_at": "2026-12-02T09:50:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -127,10 +128,12 @@
       "7ffa2ca61567bafc",
       "d8021aa5ac75c45b",
       "5adb7ad1e67069ab",
-      "87f57104661e6b6b"
+      "87f57104661e6b6b",
+      "fc5310d27f26c118",
+      "70b29ffe9210d5b8"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T01:28:00Z",
+    "last_item_at": "2026-12-02T10:30:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -166,10 +169,11 @@
       "9239b5e012381bf0",
       "4245ee90fb55c1ef",
       "cf437b4c94b43152",
-      "7b4b8f91d9c7c259"
+      "7b4b8f91d9c7c259",
+      "5293f54b7684469f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T21:38:00Z",
+    "last_item_at": "2026-12-02T10:04:07Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -233,10 +237,12 @@
       "e60ec0f6300d77d4",
       "f1faf1dcd320a492",
       "9fc64c4c5b279324",
-      "70b47f484028b0c7"
+      "70b47f484028b0c7",
+      "177f47f0b49e92af",
+      "332d97a1844d1473"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T04:59:00Z",
+    "last_item_at": "2026-12-02T10:30:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -354,10 +360,12 @@
       "83b836f480456bd1",
       "30535914d59965c2",
       "bd7da9bc5dcc034b",
-      "c2515d589f9c62e8"
+      "c2515d589f9c62e8",
+      "4cb613c93bbfe784",
+      "9066f2560ad6b442"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T03:00:00Z",
+    "last_item_at": "2026-12-02T10:04:20Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -468,10 +476,12 @@
       "5294a0f8467e44c2",
       "9b3775789fb1348c",
       "146709b1abd00020",
-      "b40cd25488655598"
+      "b40cd25488655598",
+      "8129c8e022f4c870",
+      "a78d5ee063e1bee1"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T11:25:00Z",
+    "last_item_at": "2026-12-02T10:04:20Z",
     "state": "active",
     "title": "Real Estate",
     "topic_id": "markets"
@@ -481,10 +491,12 @@
     "id": "markets--staples",
     "item_ids": [
       "c4ff3195c3d8cde0",
-      "d77348f11814633d"
+      "d77348f11814633d",
+      "54a106d1d2ffeb6f",
+      "1f0b73830774f548"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-26T16:30:58Z",
+    "last_item_at": "2026-12-02T10:01:12Z",
     "state": "active",
     "title": "Consumer Staples",
     "topic_id": "markets"
@@ -692,7 +704,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-22T10:02:15Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Is Annie Andrews Too Real for the Senate? South Carolinians Are About to Find Out.",
     "topic_id": "us-politics"
   },
@@ -910,10 +922,11 @@
       "99b982dd918488d1",
       "c3e470eb3f2ed285",
       "80b719ceddab7fa4",
-      "1634b4ac7ede7188"
+      "1634b4ac7ede7188",
+      "e5cf5ccfa3d15ef1"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T10:03:01Z",
+    "last_item_at": "2026-12-02T10:04:07Z",
     "state": "active",
     "title": "Democrats · Don’t",
     "topic_id": "us-politics"
@@ -1651,8 +1664,21 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T10:00:49Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Gold · Fueling",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T10:48:38.078152Z",
+    "id": "t11f3e90d13f4",
+    "item_ids": [
+      "09c35eb7c6857f45",
+      "b39c3fa391498ce2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T09:37:40Z",
+    "state": "active",
+    "title": "Warren · Buffett · 96",
     "topic_id": "world-news"
   },
   {
@@ -1755,10 +1781,11 @@
       "839eb2680edd5af9",
       "15678f975af4158d",
       "11a4721e00946647",
-      "fb43f0b2dbd1a903"
+      "fb43f0b2dbd1a903",
+      "613dd8dd0cc2c22e"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T20:30:14Z",
+    "last_item_at": "2026-12-02T10:04:13Z",
     "state": "active",
     "title": "Know · Rodrigo · Duterte · Trial",
     "topic_id": "world-news"
@@ -1891,6 +1918,18 @@
     "state": "pending",
     "title": "AI may soon change what it means to be a theoretical physicist",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-02T10:48:38.078152Z",
+    "id": "t16fcb97393c0",
+    "item_ids": [
+      "d9fe760ea163f561"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T07:25:46Z",
+    "state": "pending",
+    "title": "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -5160,6 +5199,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-02T10:48:38.078152Z",
+    "id": "t4f4472ff0798",
+    "item_ids": [
+      "23d6630c78ea6b30"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-02T10:00:23Z",
+    "state": "pending",
+    "title": "She Was Expected to Die as a Toddler. She’s 13 Now.",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-11-23T11:48:25.998267Z",
     "id": "t4f494769778b",
     "item_ids": [
@@ -6887,6 +6938,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T10:48:38.078152Z",
+    "id": "t6cac2e7e07f2",
+    "item_ids": [
+      "74331d8b1f8c716c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T02:54:00Z",
+    "state": "pending",
+    "title": "Canada eyes G20 summit as window for US tariff deal, Globe and Mail says",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T16:48:53.011391Z",
     "id": "t6d04614914b7",
     "item_ids": [
@@ -7031,6 +7094,18 @@
     "last_item_at": "2026-11-27T04:52:00Z",
     "state": "cooling",
     "title": "Zealand · Election",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-02T10:48:38.078152Z",
+    "id": "t7131111e4d60",
+    "item_ids": [
+      "c6e530b1e2c20730"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T10:12:34Z",
+    "state": "pending",
+    "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
     "topic_id": "world-news"
   },
   {
@@ -7369,6 +7444,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-02T10:48:38.078152Z",
+    "id": "t781c316d78a3",
+    "item_ids": [
+      "a866ed0d38af2fcf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T09:00:09Z",
+    "state": "pending",
+    "title": "A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-02T06:48:31.971909Z",
     "id": "t7823f0984290",
     "item_ids": [
@@ -7585,12 +7672,14 @@
       "e1c049132a5b2a87",
       "752b7bc449587255",
       "f0f571d22f7f0c89",
-      "02070423679d7061"
+      "02070423679d7061",
+      "756bf1ff96a88f24",
+      "0983889e34a0b639"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T05:09:59Z",
+    "last_item_at": "2026-12-02T10:03:12Z",
     "state": "active",
-    "title": "Supreme · AR-15 · Ban · Court",
+    "title": "Supreme · Court · Gun · Bans",
     "topic_id": "us-politics"
   },
   {
@@ -7616,6 +7705,18 @@
     "state": "pending",
     "title": "New Mexico will start to pay lawmakers, but some question if standards will also rise",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-02T10:48:38.078152Z",
+    "id": "t7c6b3890d1a0",
+    "item_ids": [
+      "400f8e36bde47d38"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T10:18:44Z",
+    "state": "pending",
+    "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-29T10:48:47.324522Z",
@@ -7679,6 +7780,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-02T10:48:38.078152Z",
+    "id": "t7e026ccc13e9",
+    "item_ids": [
+      "bda366a313577c45"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T10:03:05Z",
+    "state": "pending",
+    "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T17:48:41.578622Z",
     "id": "t7e415e09ff10",
     "item_ids": [
@@ -7716,6 +7829,18 @@
     "state": "active",
     "title": "Muse · Meta · Charm",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-02T10:48:38.078152Z",
+    "id": "t7e7851e9609f",
+    "item_ids": [
+      "1014a7d2702cb723"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-02T10:03:58Z",
+    "state": "pending",
+    "title": "Why Boys and Men Are Floundering, According to the Relationship Therapist Terry Real (Encore)",
+    "topic_id": "health-sleep"
   },
   {
     "created_at": "2026-11-24T18:48:44.911441Z",
@@ -7954,6 +8079,18 @@
     "state": "pending",
     "title": "Hollywood Needs a New Pixar",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-02T10:48:38.078152Z",
+    "id": "t8329e24aa4b1",
+    "item_ids": [
+      "61960270705f5cbb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T10:03:07Z",
+    "state": "pending",
+    "title": "Every Nation Has ‘Buried Giants’",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-29T18:48:32.824192Z",
@@ -9099,12 +9236,13 @@
       "73d5dada54c646a2",
       "4c17c112e144df83",
       "2902e0b8f02bac76",
-      "a4e4a0ac39c5e6f6"
+      "a4e4a0ac39c5e6f6",
+      "50c4334f88c7edfe"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T01:54:24Z",
+    "last_item_at": "2026-12-02T09:12:58Z",
     "state": "active",
-    "title": "Strikes · Ukraine · Russian · Attack",
+    "title": "Russian · Strikes · Ukraine · Attack",
     "topic_id": "world-news"
   },
   {
@@ -11679,6 +11817,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-02T10:48:38.078152Z",
+    "id": "tc0b97aafbd04",
+    "item_ids": [
+      "422e5d36f6747d69"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T10:02:09Z",
+    "state": "pending",
+    "title": "A.I. Has a Terrorism Problem",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T18:48:42.594948Z",
     "id": "tc0e98cfcefa5",
     "item_ids": [
@@ -13748,6 +13898,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-02T10:48:38.078152Z",
+    "id": "te7234bc56052",
+    "item_ids": [
+      "265034f8b17f251e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T10:02:23Z",
+    "state": "pending",
+    "title": "The U.S. Is Trying to Keep the Strait of Hormuz Open. China Is Benefiting.",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T20:20:33.012568Z",
     "id": "te7fbb70efc77",
     "item_ids": [
@@ -13871,10 +14033,11 @@
     "item_ids": [
       "8578729ade34f948",
       "ec5b0cbdb41c19ba",
-      "a9f7fdac0f70b9f3"
+      "a9f7fdac0f70b9f3",
+      "03d9e1b78f441647"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T18:17:52Z",
+    "last_item_at": "2026-12-02T10:00:00Z",
     "state": "active",
     "title": "Cuts · Food · Stamps · Children",
     "topic_id": "us-politics"
@@ -14432,10 +14595,11 @@
       "504532c5d3c830d3",
       "52e3372205e7971b",
       "738889d5311c33a3",
-      "1bae2c08e89f820b"
+      "1bae2c08e89f820b",
+      "39924e2b68c6c1f8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T18:15:08Z",
+    "last_item_at": "2026-12-02T10:03:19Z",
     "state": "active",
     "title": "Trump · Move",
     "topic_id": "us-politics"
