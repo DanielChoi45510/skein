@@ -102,10 +102,11 @@
       "d22112f8b733d9cd",
       "03c5c562c15d07d2",
       "67b7123d41b0b692",
-      "1a1aa5a267918364"
+      "1a1aa5a267918364",
+      "e01910c803d857cc"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T13:47:00Z",
+    "last_item_at": "2026-12-03T17:03:08Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -153,10 +154,11 @@
       "d5eeafaf9366b614",
       "828f85b0f2e69e58",
       "3149f52bb06d684c",
-      "5b7cc90e13fa0824"
+      "5b7cc90e13fa0824",
+      "dcc42d0c8e041803"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T15:10:00Z",
+    "last_item_at": "2026-12-03T17:00:23Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -921,6 +923,18 @@
     "last_item_at": "2026-12-02T04:17:13Z",
     "state": "pending",
     "title": "China tested a new space-based weapon, Pentagon says",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T17:48:25.286611Z",
+    "id": "t06435fa9cf81",
+    "item_ids": [
+      "11cd5f30e2185ad8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T17:13:00Z",
+    "state": "pending",
+    "title": "Canada’s Carney Reveals Climate Plan Focused on Clean-Energy Incentives",
     "topic_id": "world-news"
   },
   {
@@ -1992,6 +2006,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-03T17:48:25.286611Z",
+    "id": "t15c3d18d819c",
+    "item_ids": [
+      "2838e7d42f08b0fc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T17:27:22Z",
+    "state": "pending",
+    "title": "The True Movie Event of the Season",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T08:13:19.923330Z",
     "id": "t15d6f62a11dc",
     "item_ids": [
@@ -2435,10 +2461,11 @@
       "d2707143dd7db923",
       "c99d295a54f9f128",
       "acb7be9c76087201",
-      "34f1e40996a40034"
+      "34f1e40996a40034",
+      "2c5cbe7cf47acee3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T15:41:00Z",
+    "last_item_at": "2026-12-03T17:47:00Z",
     "state": "active",
     "title": "Warren · Buffett · Right · Street",
     "topic_id": "us-politics"
@@ -2688,6 +2715,18 @@
     "state": "active",
     "title": "Trump · Administration",
     "topic_id": "health-nutrition"
+  },
+  {
+    "created_at": "2026-12-03T17:48:25.286611Z",
+    "id": "t1efa15f8cf06",
+    "item_ids": [
+      "340c11fca074d0d3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T16:51:43Z",
+    "state": "pending",
+    "title": "Russia summons UK and French ambassadors over alleged Burnham-Macron call",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-25T11:48:47.899841Z",
@@ -4537,7 +4576,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-19T17:24:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "This Election Proves What We Knew on Race",
     "topic_id": "world-news"
   },
@@ -5128,6 +5167,18 @@
     "last_item_at": "2026-11-25T23:44:58Z",
     "state": "pending",
     "title": "Plane crash off the coast of Mississippi kills extended family of 6 on fishing trip",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T17:48:25.286611Z",
+    "id": "t4290c2c576bc",
+    "item_ids": [
+      "b8368c775181b6e6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T15:51:12Z",
+    "state": "pending",
+    "title": "Mexico in talks with Russia over citizens recruited for Ukraine war, president says",
     "topic_id": "world-news"
   },
   {
@@ -5861,7 +5912,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-19T17:44:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "U.S. Consortium Wins Bid to Prospect at $62 Billion Kenyan Rare-Earth Deposit",
     "topic_id": "world-news"
   },
@@ -8584,12 +8635,13 @@
       "d688f21e1563a7ef",
       "fc6fe18eb13878b2",
       "8b0d2b72cd1eedcb",
-      "187752789f78de29"
+      "187752789f78de29",
+      "3dacba0347fa5505"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T12:24:02Z",
+    "last_item_at": "2026-12-03T17:01:53Z",
     "state": "active",
-    "title": "Supreme · Court · Gun · Bans",
+    "title": "Supreme · AR-15 · Court · Gun",
     "topic_id": "us-politics"
   },
   {
@@ -9921,6 +9973,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-03T17:48:25.286611Z",
+    "id": "t934ff778d9b1",
+    "item_ids": [
+      "3a55634afaae50a0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T16:50:00Z",
+    "state": "pending",
+    "title": "EU Losses From 2026’s Extreme Summer Weather Top $120 Billion, Study Says",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T19:48:39.350743Z",
     "id": "t935921fb1b0f",
     "item_ids": [
@@ -10856,12 +10920,13 @@
     "created_at": "2026-12-03T15:48:44.220321Z",
     "id": "ta01b7bddcec1",
     "item_ids": [
-      "fc82813754a63db7"
+      "fc82813754a63db7",
+      "cabf02dc7a7161b2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T15:07:00Z",
-    "state": "pending",
-    "title": "Syrian Navy Head Dies in Incident at Saudi Military Base",
+    "last_item_at": "2026-12-03T17:09:12Z",
+    "state": "active",
+    "title": "Syrian · Military · Incident · Saudi",
     "topic_id": "world-news"
   },
   {
@@ -11218,12 +11283,13 @@
       "0c02a72ddd5e8e33",
       "6d527c9b577d8f49",
       "3f88ded369ea9b47",
-      "03ca7dfb9790f481"
+      "03ca7dfb9790f481",
+      "6f7d0ac91a13051f"
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T16:15:04Z",
     "state": "active",
-    "title": "Trump · Nvidia · Jensen · Huang",
+    "title": "Trump · Jensen · Huang · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -12282,10 +12348,11 @@
       "f319b19d951a357d",
       "77facc670641668a",
       "30c18379487d4600",
-      "ad574360d4ec0c7a"
+      "ad574360d4ec0c7a",
+      "b050999715219a45"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T05:14:35Z",
+    "last_item_at": "2026-12-03T17:17:29Z",
     "state": "active",
     "title": "Jensen · Nvidia · Huang · China",
     "topic_id": "world-news"
@@ -14424,12 +14491,13 @@
       "b0e04fb1697c9fc4",
       "38a1ffc207ff7c6e",
       "09b600d6dd73aedd",
-      "3686c9ae1ffb9ce1"
+      "3686c9ae1ffb9ce1",
+      "845428efb4907e59"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T15:39:51Z",
+    "last_item_at": "2026-12-03T17:38:00Z",
     "state": "active",
-    "title": "Rubio · NATO · Ukraine · War",
+    "title": "Rubio · NATO · War · Ukraine",
     "topic_id": "world-news"
   },
   {
@@ -14721,7 +14789,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-23T17:33:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Artificial Intelligence Can’t Replace a Doctor",
     "topic_id": "us-politics"
   },
@@ -15120,10 +15188,11 @@
       "0f97693b700f99a1",
       "06837fb8caf97ed1",
       "299eae03e6d2790b",
-      "45000cf07506ace6"
+      "45000cf07506ace6",
+      "553213157b76941a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T16:27:42Z",
+    "last_item_at": "2026-12-03T17:26:00Z",
     "state": "active",
     "title": "AI · Work",
     "topic_id": "us-politics"
@@ -15187,6 +15256,18 @@
     "state": "pending",
     "title": "Schumer accuses Nvidia CEO of violating US export control law",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T17:48:25.286611Z",
+    "id": "te159b5fc5736",
+    "item_ids": [
+      "de15f1ab776ef946"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T17:20:57Z",
+    "state": "pending",
+    "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+    "topic_id": "jobs-market"
   },
   {
     "created_at": "2026-11-29T14:48:36.175381Z",
@@ -16956,6 +17037,18 @@
     "state": "pending",
     "title": "Which gun groups helped bring these lawsuits?",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T17:48:25.286611Z",
+    "id": "tf99ffe49e211",
+    "item_ids": [
+      "d44ee207c5415fbe"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T17:30:05Z",
+    "state": "pending",
+    "title": "LinkedIn still has a ton of AI posts",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-23T11:48:25.998267Z",
