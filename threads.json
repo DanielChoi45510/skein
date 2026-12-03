@@ -99,10 +99,11 @@
       "c5801a5351b9de69",
       "6dadd6efd9e3dfe6",
       "d22112f8b733d9cd",
-      "03c5c562c15d07d2"
+      "03c5c562c15d07d2",
+      "67b7123d41b0b692"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T12:47:00Z",
+    "last_item_at": "2026-12-03T13:47:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -407,10 +408,11 @@
       "7d1fd625d21b27dd",
       "edbe696dc2a1a388",
       "9370045ddff32ea8",
-      "5024137f866a98a4"
+      "5024137f866a98a4",
+      "344fc63317a28287"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T12:23:37Z",
+    "last_item_at": "2026-12-03T14:21:32Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -1370,6 +1372,18 @@
     "state": "pending",
     "title": "EU Lays out Plan to Boost Quantum Technology",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T14:48:24.489328Z",
+    "id": "t0bcf2c05d347",
+    "item_ids": [
+      "e273e5661bfa5dd6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T12:22:50Z",
+    "state": "pending",
+    "title": "Anthropic to launch applied frontier AI lab in India in early 2027",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-24T01:48:34.521603Z",
@@ -2739,6 +2753,18 @@
     "state": "pending",
     "title": "FBI investigating apparent hack of its key national criminal justice database, AP source says",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T14:48:24.489328Z",
+    "id": "t2073b2a8a845",
+    "item_ids": [
+      "4cb875fa8c036c79"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T14:00:00Z",
+    "state": "pending",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-03T01:48:30.637670Z",
@@ -4374,6 +4400,18 @@
     "state": "pending",
     "title": "EU Inks Trade Deal With Indonesia to Cut Tariffs, Catalyze Investment",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T14:48:24.489328Z",
+    "id": "t37b5f9601211",
+    "item_ids": [
+      "eaff04c93c00b2cb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T14:00:08Z",
+    "state": "pending",
+    "title": "From oil field storage to climate tool, the salt caverns now swallowing sewage sludge",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -7763,12 +7801,13 @@
     "item_ids": [
       "e514fd8a6cd4acd2",
       "81438f688fd0a453",
-      "bb3f8394b3c8d7f4"
+      "bb3f8394b3c8d7f4",
+      "225b2e61f072c4a1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T20:42:41Z",
+    "last_item_at": "2026-12-03T13:58:20Z",
     "state": "active",
-    "title": "Capsizes · Boat · Mauritania",
+    "title": "Senegal · Capsizes · Boat · Mauritania",
     "topic_id": "world-news"
   },
   {
@@ -10931,7 +10970,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T14:28:39Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Ukraine · Press · Freedom",
     "topic_id": "world-news"
   },
@@ -12745,12 +12784,13 @@
       "3ce9ed05fa598909",
       "e98413527bdc6fab",
       "feb1bd994914e5e6",
-      "37ac5d2bcfe8c21c"
+      "37ac5d2bcfe8c21c",
+      "409aab3a032626cb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T22:18:00Z",
+    "last_item_at": "2026-12-03T13:28:39Z",
     "state": "active",
-    "title": "Spain · Far · Election · Right",
+    "title": "Spain · Far · Right · Election",
     "topic_id": "world-news"
   },
   {
@@ -15668,10 +15708,11 @@
       "48dd6b9f4e8078fe",
       "1fd0e04ac5a14646",
       "1d37cce6b3e38eec",
-      "e1e70a63ffae5af9"
+      "e1e70a63ffae5af9",
+      "8884c4a57de1a47d"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-01T19:08:40Z",
+    "last_item_at": "2026-12-03T14:41:30Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
@@ -15753,10 +15794,11 @@
       "004942235aedf601",
       "82720dda48f9af5a",
       "27deb853aa4e69ce",
-      "d615a868187090c2"
+      "d615a868187090c2",
+      "8f7e02548cc73c44"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-03T04:13:11Z",
+    "last_item_at": "2026-12-03T14:00:00Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -15791,10 +15833,11 @@
       "d14559e8bcc6a2dd",
       "fb3cde89d4965306",
       "f6d4d7ebbcc6825e",
-      "fd78320281ae7a8a"
+      "fd78320281ae7a8a",
+      "783339d5e3297bf1"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-02T19:55:12Z",
+    "last_item_at": "2026-12-03T14:00:00Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
@@ -16283,6 +16326,18 @@
     "state": "pending",
     "title": "The Desolate Wilderness",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T14:48:24.489328Z",
+    "id": "tf41504e4e9e0",
+    "item_ids": [
+      "f629b24bf8f2c0ac"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T14:20:47Z",
+    "state": "pending",
+    "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-01T11:48:41.485059Z",
