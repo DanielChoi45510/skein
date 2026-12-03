@@ -279,10 +279,11 @@
       "38d1673941630c07",
       "48465f3608fdd092",
       "1b3a18de36092f89",
-      "cbe103cce854eeba"
+      "cbe103cce854eeba",
+      "48f8e48f10bddd2b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T11:13:00Z",
+    "last_item_at": "2026-12-03T17:56:11Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -1802,6 +1803,18 @@
     "last_item_at": "2026-11-29T10:00:49Z",
     "state": "cooling",
     "title": "Gold · Fueling",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T18:48:40.454621Z",
+    "id": "t11f0eaf9ff42",
+    "item_ids": [
+      "0e10621a6327d395"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T18:28:26Z",
+    "state": "pending",
+    "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
     "topic_id": "world-news"
   },
   {
@@ -3595,6 +3608,18 @@
     "state": "pending",
     "title": "Democrats Are Quietly Rewriting Their Climate Agenda",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T18:48:40.454621Z",
+    "id": "t2b7589a099dc",
+    "item_ids": [
+      "24af64d4f7847109"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T18:39:59Z",
+    "state": "pending",
+    "title": "America’s Other Christmas Tradition",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-01T16:48:39.556753Z",
@@ -5945,12 +5970,13 @@
     "created_at": "2026-12-03T01:48:30.637670Z",
     "id": "t4fb9bda3e1c5",
     "item_ids": [
-      "111e3940d1d768d8"
+      "111e3940d1d768d8",
+      "26b0a8993aacdbeb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T21:18:49Z",
-    "state": "pending",
-    "title": "Judge tosses Trump lawsuit against Maine over transgender athletes",
+    "last_item_at": "2026-12-03T17:36:13Z",
+    "state": "active",
+    "title": "Judge · Transgender · Athletes",
     "topic_id": "us-politics"
   },
   {
@@ -6024,6 +6050,18 @@
     "state": "pending",
     "title": "Net Migration to U.K. Falls to Lowest Level Since 1997, Excluding Pandemic",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T18:48:40.454621Z",
+    "id": "t515d5df29a2c",
+    "item_ids": [
+      "45c049357acb491d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T18:41:57Z",
+    "state": "pending",
+    "title": "DEI’s Return and the Definition of Insanity",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-29T22:48:27.244284Z",
@@ -6126,6 +6164,18 @@
     "state": "cooling",
     "title": "People report Claude sabotages any ML-related projects/tasks",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-03T18:48:40.454621Z",
+    "id": "t548b52afd5b4",
+    "item_ids": [
+      "bd12d14daf2854f1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T18:41:00Z",
+    "state": "pending",
+    "title": "Moscow Threatens the West Over a Call the U.K. and France Say Didn’t Happen",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-23T07:48:38.314750Z",
@@ -8636,12 +8686,13 @@
       "fc6fe18eb13878b2",
       "8b0d2b72cd1eedcb",
       "187752789f78de29",
-      "3dacba0347fa5505"
+      "3dacba0347fa5505",
+      "b89852ee5d21375d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T17:01:53Z",
+    "last_item_at": "2026-12-03T18:38:36Z",
     "state": "active",
-    "title": "Supreme · AR-15 · Court · Gun",
+    "title": "AR-15 · Supreme · Court · Gun",
     "topic_id": "us-politics"
   },
   {
@@ -9077,6 +9128,18 @@
     "state": "pending",
     "title": "Every Nation Has ‘Buried Giants’",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T18:48:40.454621Z",
+    "id": "t832c54ab6a5e",
+    "item_ids": [
+      "e80007847ac4e2bd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T18:00:00Z",
+    "state": "pending",
+    "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-29T18:48:32.824192Z",
@@ -10400,6 +10463,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T18:48:40.454621Z",
+    "id": "t98fdfd527170",
+    "item_ids": [
+      "c0e839210a2ef955"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T18:08:40Z",
+    "state": "pending",
+    "title": "Trump and Jeffries Talk Health Care and Immigration in Cordial Call",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T22:48:27.815057Z",
     "id": "t9909da0e747e",
     "item_ids": [
@@ -10597,6 +10672,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T18:48:40.454621Z",
+    "id": "t9bd031788e6f",
+    "item_ids": [
+      "0650c97d517b76a0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T08:07:51Z",
+    "state": "pending",
+    "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-25T04:48:48.459198Z",
     "id": "t9bd35cc47fcf",
     "item_ids": [
@@ -10770,12 +10857,13 @@
     "created_at": "2026-12-02T12:48:46.699939Z",
     "id": "t9d74e05df961",
     "item_ids": [
-      "0a21c9c08ca7a2be"
+      "0a21c9c08ca7a2be",
+      "5e91394e5e1853ad"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T03:49:59Z",
-    "state": "pending",
-    "title": "TinyGo 0.45.0",
+    "last_item_at": "2026-12-03T15:52:34Z",
+    "state": "active",
+    "title": "Introducing MiniMax M4",
     "topic_id": "ai-news"
   },
   {
@@ -12678,6 +12766,18 @@
     "state": "pending",
     "title": "Good Riddance to the PEN America Naysayers",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T18:48:40.454621Z",
+    "id": "tb7e4db75d530",
+    "item_ids": [
+      "cc81c93ee0e11daa"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T17:42:52Z",
+    "state": "pending",
+    "title": "My AI shopping agent failed me on Black Friday",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -14653,6 +14753,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T18:48:40.454621Z",
+    "id": "td86b4b07893a",
+    "item_ids": [
+      "a147fed5afbcc73d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T15:24:40Z",
+    "state": "pending",
+    "title": "Prosecutors want safeguards to stop AI chatbots from encouraging gun violence",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-02T15:48:44.961767Z",
     "id": "td88098620f5a",
     "item_ids": [
@@ -15793,6 +15905,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T18:48:40.454621Z",
+    "id": "tec59da61a274",
+    "item_ids": [
+      "3ee5f190543ad5c6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T16:08:10Z",
+    "state": "pending",
+    "title": "US-backed deal for assets of Russia's Lukoil may produce billions but take a year, officials tell AP",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-24T20:48:44.254125Z",
     "id": "tec790f0fbbaa",
     "item_ids": [
@@ -16688,7 +16812,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T18:00:45Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Louisville · AP · Top · 25",
     "topic_id": "us-politics"
   },
@@ -17333,6 +17457,18 @@
     "state": "pending",
     "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T18:48:40.454621Z",
+    "id": "tfe3cc7961aa7",
+    "item_ids": [
+      "945434b71ed25cba"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T12:00:00Z",
+    "state": "pending",
+    "title": "How we measure alignment",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
