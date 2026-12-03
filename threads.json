@@ -95,10 +95,11 @@
       "431ff857213e0cd1",
       "6639d5b5aeef4a4b",
       "23330f43f0b5b5ea",
-      "0e1cf56a4833df25"
+      "0e1cf56a4833df25",
+      "c5801a5351b9de69"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T19:44:20Z",
+    "last_item_at": "2026-12-03T09:59:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -183,10 +184,11 @@
       "4245ee90fb55c1ef",
       "cf437b4c94b43152",
       "7b4b8f91d9c7c259",
-      "5293f54b7684469f"
+      "5293f54b7684469f",
+      "a58d2cecbdf647ee"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T10:04:07Z",
+    "last_item_at": "2026-12-03T09:53:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -262,10 +264,11 @@
       "f2d33410ba72ce6f",
       "6dcfefef10333ba0",
       "38d1673941630c07",
-      "48465f3608fdd092"
+      "48465f3608fdd092",
+      "1b3a18de36092f89"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T01:00:00Z",
+    "last_item_at": "2026-12-03T10:00:40Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -295,10 +298,11 @@
       "c7eb0516e24e779a",
       "68a52f6297e5a55e",
       "cc2fd653c495e275",
-      "1ec4bcbbd12408b2"
+      "1ec4bcbbd12408b2",
+      "46b599658040941a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T21:32:40Z",
+    "last_item_at": "2026-12-03T10:30:00Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -392,10 +396,12 @@
       "d8633faecacf8c56",
       "5a9128575cfbd1ff",
       "8bf807034a679ce9",
-      "7d1fd625d21b27dd"
+      "7d1fd625d21b27dd",
+      "edbe696dc2a1a388",
+      "9370045ddff32ea8"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T08:28:28Z",
+    "last_item_at": "2026-12-03T10:04:43Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -2361,10 +2367,11 @@
       "759269a098767477",
       "dd6b5922bde6729f",
       "d2707143dd7db923",
-      "c99d295a54f9f128"
+      "c99d295a54f9f128",
+      "acb7be9c76087201"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T06:02:00Z",
+    "last_item_at": "2026-12-03T10:04:32Z",
     "state": "active",
     "title": "Warren · Buffett · Right · Street",
     "topic_id": "us-politics"
@@ -2734,6 +2741,18 @@
     "state": "pending",
     "title": "Do women with ovarian cancer live longer if poly (ADP-ribose) polymerase inhibitors (PARPi) are used in their treatment, and do PARPi cause unwanted effects?",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-12-03T10:48:42.909586Z",
+    "id": "t20b8848f65fc",
+    "item_ids": [
+      "9bd44d44122616c9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T10:01:12Z",
+    "state": "pending",
+    "title": "Germany summons Russian ambassador after Kyiv drone incident",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-26T17:48:40.240159Z",
@@ -3313,12 +3332,13 @@
     "id": "t29a0b138d547",
     "item_ids": [
       "47caaf12ea237bb7",
-      "2611e724b328a815"
+      "2611e724b328a815",
+      "dc589743ac394968"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T21:07:43Z",
+    "last_item_at": "2026-12-03T10:28:30Z",
     "state": "active",
-    "title": "Anthropic seemed poised to end privacy — then its research dropped",
+    "title": "Anthropic · Encryption",
     "topic_id": "ai-news"
   },
   {
@@ -3805,6 +3825,18 @@
     "state": "pending",
     "title": "US arrears leave chemical weapons watchdog facing budget crisis",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T10:48:42.909586Z",
+    "id": "t304bec67fe05",
+    "item_ids": [
+      "2747b04310a01e28"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T10:00:00Z",
+    "state": "pending",
+    "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -6081,6 +6113,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-03T10:48:42.909586Z",
+    "id": "t565a10646426",
+    "item_ids": [
+      "5a5a0a11687c2337"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T10:04:13Z",
+    "state": "pending",
+    "title": "Donald Trump Has Ruined Conspiracy Theories",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t567767702621",
     "item_ids": [
@@ -6255,12 +6299,13 @@
     "item_ids": [
       "c929ca5b64643a7f",
       "453d522f072cc796",
-      "6deadcfa50d3234e"
+      "6deadcfa50d3234e",
+      "44a4cead9e019767"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T21:39:00Z",
+    "last_item_at": "2026-12-03T10:41:17Z",
     "state": "active",
-    "title": "India · Bigger · Parliament",
+    "title": "India · Bigger · Expand · Parliament",
     "topic_id": "world-news"
   },
   {
@@ -7376,12 +7421,13 @@
     "created_at": "2026-12-02T01:48:37.108104Z",
     "id": "t6b1f141aeaab",
     "item_ids": [
-      "2c947bf5e5050593"
+      "2c947bf5e5050593",
+      "93fabf3557f4d5f4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T23:13:40Z",
+    "last_item_at": "2026-12-02T17:52:15Z",
     "state": "active",
-    "title": "Paraguay arrests former first lady in probe of bank collapse that toppled her husband",
+    "title": "Paraguay · Lady",
     "topic_id": "world-news"
   },
   {
@@ -8329,10 +8375,11 @@
       "309250a4bcdb904a",
       "583ade735349fd47",
       "041a92ac685e9356",
-      "d688f21e1563a7ef"
+      "d688f21e1563a7ef",
+      "fc6fe18eb13878b2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T08:00:00Z",
+    "last_item_at": "2026-12-03T10:04:25Z",
     "state": "active",
     "title": "Supreme · Court · Weapons · Gun",
     "topic_id": "us-politics"
@@ -9214,7 +9261,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T10:04:20Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.",
     "topic_id": "us-politics"
   },
@@ -10908,12 +10955,13 @@
       "e16e5d11d82b4046",
       "ff051366e080de1c",
       "221e0206079e82ef",
-      "c09bc90d6aee4cd8"
+      "c09bc90d6aee4cd8",
+      "654ccd35bcc3f5bf"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T09:42:25Z",
+    "last_item_at": "2026-12-03T10:00:00Z",
     "state": "active",
-    "title": "Trump · Nvidia · Jensen · Huang",
+    "title": "Nvidia · Trump · Huang · Jensen",
     "topic_id": "us-politics"
   },
   {
@@ -11743,12 +11791,13 @@
       "0866f51516d59b56",
       "17592ef682e98806",
       "b8812718c073399e",
-      "91aeccdfd5270ab5"
+      "91aeccdfd5270ab5",
+      "d84a407eb6992f0f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T19:08:50Z",
+    "last_item_at": "2026-12-03T10:04:07Z",
     "state": "active",
-    "title": "Nvidia · Great · AI · Chips",
+    "title": "Nvidia · AI · Chips · China",
     "topic_id": "us-politics"
   },
   {
@@ -14645,6 +14694,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-03T10:48:42.909586Z",
+    "id": "tdd92153cb9f8",
+    "item_ids": [
+      "d583485d6ba5dfa2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T10:14:34Z",
+    "state": "pending",
+    "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-29T12:48:33.857224Z",
     "id": "tddcfe904f8b5",
     "item_ids": [
@@ -15965,12 +16026,13 @@
     "created_at": "2026-12-01T16:48:39.556753Z",
     "id": "tf32e3656846f",
     "item_ids": [
-      "9f5f545806c29449"
+      "9f5f545806c29449",
+      "5a91b684e0813e1c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T16:36:00Z",
-    "state": "pending",
-    "title": "Jensen Huang Demonstrates the Value of High Standards",
+    "last_item_at": "2026-12-03T10:04:31Z",
+    "state": "active",
+    "title": "Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
