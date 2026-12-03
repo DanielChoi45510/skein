@@ -12,10 +12,11 @@
       "5444c3dd7848e264",
       "4d19a548ed671aaa",
       "f049d077a5e2eb21",
-      "2681fac9bc7e7b8e"
+      "2681fac9bc7e7b8e",
+      "da001cd0d77afbfd"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T17:27:00Z",
+    "last_item_at": "2026-12-03T00:32:08Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -385,10 +386,11 @@
       "4cb613c93bbfe784",
       "9066f2560ad6b442",
       "5c6ed84cfe6613b4",
-      "d8633faecacf8c56"
+      "d8633faecacf8c56",
+      "5a9128575cfbd1ff"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T21:45:00Z",
+    "last_item_at": "2026-12-03T00:41:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -1773,6 +1775,18 @@
     "state": "cooling",
     "title": "How a Thanksgiving Tradition Connects to Presidential Powers",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T00:48:37.793432Z",
+    "id": "t130cf5ffa88a",
+    "item_ids": [
+      "cb268dfcb2ffdabc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T20:00:00Z",
+    "state": "pending",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-02T22:48:44.036065Z",
@@ -3636,6 +3650,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-03T00:48:37.793432Z",
+    "id": "t2f6f7020a3f1",
+    "item_ids": [
+      "07e7b65d7f16d61d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T00:18:28Z",
+    "state": "pending",
+    "title": "Several U.S. Deportees Injured in Fire at Building in Africa",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t2fae688d19b3",
     "item_ids": [
@@ -3893,12 +3919,13 @@
     "item_ids": [
       "d26bd4b314a87a65",
       "e0577f40419a647d",
-      "bedee2e9acb0a56a"
+      "bedee2e9acb0a56a",
+      "70f15eaf69d2d8ff"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T23:57:17Z",
-    "state": "cooling",
-    "title": "datasette-charts 0.4a0",
+    "last_item_at": "2026-12-02T23:59:03Z",
+    "state": "active",
+    "title": "Datasette Charts: Datasette Advent Day 2",
     "topic_id": "ai-news"
   },
   {
@@ -3985,6 +4012,18 @@
     "state": "pending",
     "title": "Lions' Commentary on Unix: Why It Was Secretly Copied for 20 Years",
     "topic_id": "jobs-market"
+  },
+  {
+    "created_at": "2026-12-03T00:48:37.793432Z",
+    "id": "t35ea0b6e7a66",
+    "item_ids": [
+      "a6771f2e7ac4e85e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T00:31:39Z",
+    "state": "pending",
+    "title": "Malawi fuel crisis: 'I have waited a week just to get back to work'",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-24T23:48:31.030224Z",
@@ -8091,12 +8130,13 @@
       "5642adb03c02f557",
       "4fd9c4acc1d8cf97",
       "309250a4bcdb904a",
-      "583ade735349fd47"
+      "583ade735349fd47",
+      "041a92ac685e9356"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T20:58:07Z",
+    "last_item_at": "2026-12-02T23:53:57Z",
     "state": "active",
-    "title": "Weapons · Supreme · Court · Bans",
+    "title": "Supreme · Court · Weapons · Gun",
     "topic_id": "us-politics"
   },
   {
@@ -14081,10 +14121,11 @@
       "f19eeb48ccc94002",
       "62667d41ca2a284b",
       "bc918ceb505e5c9e",
-      "84505d6b84427e40"
+      "84505d6b84427e40",
+      "b75d4058495db92b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T08:36:11Z",
+    "last_item_at": "2026-12-02T22:55:35Z",
     "state": "active",
     "title": "North · Kim · Jong · China",
     "topic_id": "world-news"
