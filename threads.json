@@ -96,7 +96,9 @@
       "6639d5b5aeef4a4b",
       "23330f43f0b5b5ea",
       "0e1cf56a4833df25",
-      "c5801a5351b9de69"
+      "c5801a5351b9de69",
+      "6dadd6efd9e3dfe6",
+      "d22112f8b733d9cd"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-03T09:59:00Z",
@@ -144,10 +146,12 @@
       "fc5310d27f26c118",
       "70b29ffe9210d5b8",
       "918a9aad53415904",
-      "d5eeafaf9366b614"
+      "d5eeafaf9366b614",
+      "828f85b0f2e69e58",
+      "3149f52bb06d684c"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T16:06:00Z",
+    "last_item_at": "2026-12-03T12:43:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -185,10 +189,11 @@
       "cf437b4c94b43152",
       "7b4b8f91d9c7c259",
       "5293f54b7684469f",
-      "a58d2cecbdf647ee"
+      "a58d2cecbdf647ee",
+      "cd2469d8eb66eb43"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T09:53:00Z",
+    "last_item_at": "2026-12-03T11:38:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -399,10 +404,11 @@
       "8bf807034a679ce9",
       "7d1fd625d21b27dd",
       "edbe696dc2a1a388",
-      "9370045ddff32ea8"
+      "9370045ddff32ea8",
+      "5024137f866a98a4"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T10:04:43Z",
+    "last_item_at": "2026-12-03T12:23:37Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -495,10 +501,11 @@
       "79fd6ad4a2f7e567",
       "83b66b529a90f6c7",
       "719259aa933d30d7",
-      "4b72066dd6623904"
+      "4b72066dd6623904",
+      "995d78734be2e419"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T07:19:00Z",
+    "last_item_at": "2026-12-03T12:21:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -1985,6 +1992,18 @@
     "state": "pending",
     "title": "US declassifies more UFO footage filmed in the Middle East",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T12:48:38.359677Z",
+    "id": "t15e703eb582f",
+    "item_ids": [
+      "9714d52764eb1819"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-03T12:48:38.359677Z",
+    "state": "pending",
+    "title": "Do programmes led by community health workers help people manage high blood pressure?",
+    "topic_id": "health-wellbeing"
   },
   {
     "created_at": "2026-11-25T18:48:30.856667Z",
@@ -5405,6 +5424,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-03T12:48:38.359677Z",
+    "id": "t4aa4a12f2f13",
+    "item_ids": [
+      "e87b2200b3a5b513"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T12:00:00Z",
+    "state": "pending",
+    "title": "The Atlantic 10",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t4ad73f30fbf8",
     "item_ids": [
@@ -5930,7 +5961,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T12:09:28Z",
-    "state": "active",
+    "state": "cooling",
     "title": "People report Claude sabotages any ML-related projects/tasks",
     "topic_id": "ai-news"
   },
@@ -6230,7 +6261,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T12:00:08Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Medicaid recipients face uncertainty over new work requirements despite states’ option to delay",
     "topic_id": "us-politics"
   },
@@ -7687,6 +7718,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-03T12:48:38.359677Z",
+    "id": "t6ff951f3b6c9",
+    "item_ids": [
+      "3d53e8506e743a6f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T21:52:43Z",
+    "state": "pending",
+    "title": "After a year of tinkering, my factory is finally running smoothly",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t6ffb3203250b",
     "item_ids": [
@@ -7809,6 +7852,18 @@
     "state": "pending",
     "title": "To Negotiate With Putin Is to Concede Defeat",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T12:48:38.359677Z",
+    "id": "t7193e5fe6234",
+    "item_ids": [
+      "65993dfedaf64184"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T11:44:45Z",
+    "state": "pending",
+    "title": "Congress’ Historic Permitting Overhaul",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-25T07:48:38.321733Z",
@@ -8402,10 +8457,11 @@
       "041a92ac685e9356",
       "d688f21e1563a7ef",
       "fc6fe18eb13878b2",
-      "8b0d2b72cd1eedcb"
+      "8b0d2b72cd1eedcb",
+      "187752789f78de29"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T11:00:00Z",
+    "last_item_at": "2026-12-03T12:24:02Z",
     "state": "active",
     "title": "Supreme · Court · Gun · Bans",
     "topic_id": "us-politics"
@@ -9171,12 +9227,13 @@
       "008072ded5fd88de",
       "d5fffdf2ed8c3e8a",
       "10f952e991b47792",
-      "737829d784eefc49"
+      "737829d784eefc49",
+      "b7a8a9efd33280a6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T21:06:36Z",
+    "last_item_at": "2026-12-03T12:09:24Z",
     "state": "active",
-    "title": "Israel · Eisenkot · Netanyahu · Government",
+    "title": "Eisenkot · Israel · Government · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -10995,12 +11052,14 @@
       "221e0206079e82ef",
       "c09bc90d6aee4cd8",
       "654ccd35bcc3f5bf",
-      "0c02a72ddd5e8e33"
+      "0c02a72ddd5e8e33",
+      "6d527c9b577d8f49",
+      "3f88ded369ea9b47"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T11:00:10Z",
+    "last_item_at": "2026-12-03T12:00:12Z",
     "state": "active",
-    "title": "Trump · Huang · Nvidia · Jensen",
+    "title": "Trump · Nvidia · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -13946,6 +14005,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T12:48:38.359677Z",
+    "id": "td20199cf1674",
+    "item_ids": [
+      "87e38cf4d0402398"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-01T16:01:40Z",
+    "state": "pending",
+    "title": "Ask HN: Who is hiring? (December 2026)",
+    "topic_id": "jobs-market"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "td22a45d70354",
     "item_ids": [
@@ -14243,6 +14314,30 @@
     "state": "pending",
     "title": "What to Do About the Epidemic of Bad Dogs",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T12:48:38.359677Z",
+    "id": "td67fa4673682",
+    "item_ids": [
+      "0c2a37a3851ca649"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T11:55:16Z",
+    "state": "pending",
+    "title": "Tech companies back US call to upgrade encryption systems as cybersecurity fears mount",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T12:48:38.359677Z",
+    "id": "td6f11277ef0a",
+    "item_ids": [
+      "009428cb6a9b2b42"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T12:05:37Z",
+    "state": "pending",
+    "title": "India's parliament approves landmark bills to expand legislatures, redraw electoral map",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -14589,10 +14684,11 @@
       "62667d41ca2a284b",
       "bc918ceb505e5c9e",
       "84505d6b84427e40",
-      "b75d4058495db92b"
+      "b75d4058495db92b",
+      "9508bd1686e4bd8a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T22:55:35Z",
+    "last_item_at": "2026-12-03T10:18:26Z",
     "state": "active",
     "title": "North · Kim · Jong · China",
     "topic_id": "world-news"
@@ -15645,10 +15741,11 @@
       "f83cfed049decf0e",
       "4f3ec132f13fb8d5",
       "0900853d5041d86b",
-      "90d1a7fa58d0768c"
+      "90d1a7fa58d0768c",
+      "9530b892c6659971"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-02T12:52:33Z",
+    "last_item_at": "2026-12-03T12:21:00Z",
     "state": "active",
     "title": "Tablets",
     "topic_id": "tech-trackers"
@@ -16495,12 +16592,13 @@
     "id": "tf7ff78db0f58",
     "item_ids": [
       "1244d47de048b56b",
-      "7802a59072dbb173"
+      "7802a59072dbb173",
+      "eb5160b319797e10"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T05:02:49Z",
+    "last_item_at": "2026-12-03T12:07:37Z",
     "state": "active",
-    "title": "Energy · Permitting",
+    "title": "Bill · Speed · Permitting · Energy",
     "topic_id": "us-politics"
   },
   {
@@ -17003,6 +17101,18 @@
     "last_item_at": "2026-11-22T13:00:00Z",
     "state": "pending",
     "title": "My Apology to American Democracy",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T12:48:38.359677Z",
+    "id": "tffefd3316da6",
+    "item_ids": [
+      "a77137ac9ba8d882"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T10:11:05Z",
+    "state": "pending",
+    "title": "Mindful of EU, Argentina golden passport advisers recommend limiting who can apply",
     "topic_id": "world-news"
   }
 ]
