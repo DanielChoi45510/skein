@@ -5926,6 +5926,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T03:48:48.279259Z",
+    "id": "t55a2d3d081b5",
+    "item_ids": [
+      "8d15993f9bbb1787"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T03:41:00Z",
+    "state": "pending",
+    "title": "Japan says it will stay alert after China cites 'provocations' for air patrols",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T09:48:40.518489Z",
     "id": "t55add53a1967",
     "item_ids": [
@@ -8172,6 +8184,18 @@
     "last_item_at": "2026-11-26T02:00:00Z",
     "state": "pending",
     "title": "Chinese firms pose growing competitive threat to Japanese firms, JETRO survey shows",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T03:48:48.279259Z",
+    "id": "t7a600463b358",
+    "item_ids": [
+      "27cf8379eb9e8e01"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T19:49:16Z",
+    "state": "pending",
+    "title": "Colombia amends regulation to streamline licensing for oil, mining, and energy projects",
     "topic_id": "us-politics"
   },
   {
@@ -13020,6 +13044,18 @@
     "state": "pending",
     "title": "Weather, supply uncertainties may accelerate India inflation, report says",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T03:48:48.279259Z",
+    "id": "tc7f4f60a8b6b",
+    "item_ids": [
+      "cba3f94f09c0de7d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T03:00:00Z",
+    "state": "pending",
+    "title": "European Leaders See New Dangers in U.S.-Owned Social-Media Companies",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-02T05:48:31.709811Z",
