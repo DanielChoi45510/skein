@@ -3122,6 +3122,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T07:48:40.318382Z",
+    "id": "t269cd5d39bee",
+    "item_ids": [
+      "9146d6f1a96bd417"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T07:15:29Z",
+    "state": "pending",
+    "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T08:48:38.242191Z",
     "id": "t26aa551626df",
     "item_ids": [
@@ -11394,6 +11406,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-03T07:48:40.318382Z",
+    "id": "tae0f74a26761",
+    "item_ids": [
+      "8bbb28f6c6aad89a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T04:58:00Z",
+    "state": "pending",
+    "title": "US is not inviting IMF, World Bank heads to G20 summit, Bloomberg News reports",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-29T10:48:47.324522Z",
     "id": "tae1095fe35af",
     "item_ids": [
@@ -15050,6 +15074,18 @@
     "state": "cooling",
     "title": "Houthis · Saudi · Arabia · Houthi",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T07:48:40.318382Z",
+    "id": "te8854bb38a66",
+    "item_ids": [
+      "a4a28dc948afc41f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T20:45:28Z",
+    "state": "pending",
+    "title": "Mexico lawmakers camp inside electoral authority, nationwide protests planned",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-28T08:48:32.236766Z",
