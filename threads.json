@@ -265,10 +265,11 @@
       "6dcfefef10333ba0",
       "38d1673941630c07",
       "48465f3608fdd092",
-      "1b3a18de36092f89"
+      "1b3a18de36092f89",
+      "cbe103cce854eeba"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T10:00:40Z",
+    "last_item_at": "2026-12-03T11:13:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -1514,6 +1515,18 @@
     "last_item_at": "2026-11-28T05:19:36Z",
     "state": "pending",
     "title": "Trump’s Embrace of Xi and Huang Stuns China Critics in Washington",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T11:32:31.815757Z",
+    "id": "t0de8ee53789f",
+    "item_ids": [
+      "1ca5e7147eba669b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T11:00:00Z",
+    "state": "pending",
+    "title": "Math Is for Machines Now",
     "topic_id": "us-politics"
   },
   {
@@ -3400,6 +3413,18 @@
     "state": "pending",
     "title": "Marsha Linehan Has Died. She Transformed Treatment for Personality Disorder.",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-12-03T11:32:31.815757Z",
+    "id": "t2aa4a5d2bf5a",
+    "item_ids": [
+      "2ae9a0308cbef70d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T11:00:00Z",
+    "state": "pending",
+    "title": "Not Just Another Episode in Catholicism’s Liturgy Wars",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-27T10:48:43.377378Z",
@@ -8376,12 +8401,13 @@
       "583ade735349fd47",
       "041a92ac685e9356",
       "d688f21e1563a7ef",
-      "fc6fe18eb13878b2"
+      "fc6fe18eb13878b2",
+      "8b0d2b72cd1eedcb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T10:04:25Z",
+    "last_item_at": "2026-12-03T11:00:00Z",
     "state": "active",
-    "title": "Supreme · Court · Weapons · Gun",
+    "title": "Supreme · Court · Gun · Bans",
     "topic_id": "us-politics"
   },
   {
@@ -9121,6 +9147,18 @@
     "last_item_at": "2026-12-03T07:01:13Z",
     "state": "active",
     "title": "Record-breaking El Niño pushes global temperatures to new heights",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T11:32:31.815757Z",
+    "id": "t895624cb8dd9",
+    "item_ids": [
+      "e33f089b807d8352"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T10:47:00Z",
+    "state": "pending",
+    "title": "Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage",
     "topic_id": "world-news"
   },
   {
@@ -10956,12 +10994,13 @@
       "ff051366e080de1c",
       "221e0206079e82ef",
       "c09bc90d6aee4cd8",
-      "654ccd35bcc3f5bf"
+      "654ccd35bcc3f5bf",
+      "0c02a72ddd5e8e33"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T10:00:00Z",
+    "last_item_at": "2026-12-03T11:00:10Z",
     "state": "active",
-    "title": "Nvidia · Trump · Huang · Jensen",
+    "title": "Trump · Huang · Nvidia · Jensen",
     "topic_id": "us-politics"
   },
   {
@@ -12005,7 +12044,8 @@
       "30d6ad40a339b742",
       "f319b19d951a357d",
       "77facc670641668a",
-      "30c18379487d4600"
+      "30c18379487d4600",
+      "ad574360d4ec0c7a"
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T05:14:35Z",
@@ -12393,7 +12433,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T11:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Abortion · Warning",
     "topic_id": "us-politics"
   },
@@ -13700,6 +13740,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T11:32:31.815757Z",
+    "id": "tce7c1fc0ce95",
+    "item_ids": [
+      "4fb66bf6b6d2625e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T11:00:00Z",
+    "state": "pending",
+    "title": "The Declining Labor Share Is Real",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-24T10:48:41.839815Z",
     "id": "tce7fad5092dc",
     "item_ids": [
@@ -14931,6 +14983,18 @@
     "state": "pending",
     "title": "The Nine Circles of Holiday Travel Hell",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T11:32:31.815757Z",
+    "id": "te384a923044f",
+    "item_ids": [
+      "a2e9cbe861cadccb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T06:58:00Z",
+    "state": "pending",
+    "title": "India flags positive signs from US trade talks in New Delhi",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-26T14:48:40.987353Z",
@@ -16405,12 +16469,13 @@
     "id": "tf7c897f447ab",
     "item_ids": [
       "74ed28de1f10e06c",
-      "320f4d02f7f4af68"
+      "320f4d02f7f4af68",
+      "9193887d98523ec0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T20:42:00Z",
+    "last_item_at": "2026-12-03T11:00:00Z",
     "state": "active",
-    "title": "The Problem Netanyahu’s Departure Won’t Solve",
+    "title": "The End of the Netanyahu Era?",
     "topic_id": "us-politics"
   },
   {
