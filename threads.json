@@ -936,12 +936,13 @@
     "created_at": "2026-12-03T17:48:25.286611Z",
     "id": "t06435fa9cf81",
     "item_ids": [
-      "11cd5f30e2185ad8"
+      "11cd5f30e2185ad8",
+      "f5ab1a653a45609c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T17:13:00Z",
-    "state": "pending",
-    "title": "Canada’s Carney Reveals Climate Plan Focused on Clean-Energy Incentives",
+    "last_item_at": "2026-12-03T22:01:10Z",
+    "state": "active",
+    "title": "Carney · Climate",
     "topic_id": "world-news"
   },
   {
@@ -1908,12 +1909,13 @@
     "created_at": "2026-12-02T22:48:44.036065Z",
     "id": "t1355222f1669",
     "item_ids": [
-      "74e02b99044ed63b"
+      "74e02b99044ed63b",
+      "4f03f3f491ab73c3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T12:48:43Z",
-    "state": "pending",
-    "title": "Australia win T20 marked by two spectacular collapses",
+    "last_item_at": "2026-12-03T09:16:36Z",
+    "state": "active",
+    "title": "England 'asked cameras to look for 2017-18 Ashes ball-tampering'",
     "topic_id": "world-news"
   },
   {
@@ -3346,6 +3348,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T22:48:39.012636Z",
+    "id": "t26ee2ab6a345",
+    "item_ids": [
+      "36831ad506b01968"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T11:58:48Z",
+    "state": "pending",
+    "title": "Audi, Volkswagen to hold crunch talks on planned US plant next week, sources say",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T20:48:39.107482Z",
     "id": "t2704e80b8857",
     "item_ids": [
@@ -4064,6 +4078,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T22:48:39.012636Z",
+    "id": "t31135c568ae7",
+    "item_ids": [
+      "f43581ba71d5cd4c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T21:55:01Z",
+    "state": "pending",
+    "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T09:48:41.326343Z",
     "id": "t311bca76d6f8",
     "item_ids": [
@@ -4160,6 +4186,18 @@
     "state": "cooling",
     "title": "Opinion | Why We Must Defeat China",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T22:48:39.012636Z",
+    "id": "t31e2701c1c57",
+    "item_ids": [
+      "7adad70aa3e52aec"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T21:33:44Z",
+    "state": "pending",
+    "title": "SEC and LSU strike deal to avert expulsion threat after player eligibility dispute",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-03T06:48:28.734938Z",
@@ -5492,6 +5530,18 @@
     "state": "pending",
     "title": "Europe loses its loudest left-wing leader as Spain's Sanchez defeated",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T22:48:39.012636Z",
+    "id": "t4771aff91fd3",
+    "item_ids": [
+      "8cf1d59f24292f9e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T22:16:57Z",
+    "state": "pending",
+    "title": "Mississippi Republicans Approve Redrawn State Supreme Court Map",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-01T22:48:49.674337Z",
@@ -7427,6 +7477,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T22:48:39.012636Z",
+    "id": "t667230beb239",
+    "item_ids": [
+      "30cf6463f952f925"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T21:23:24Z",
+    "state": "pending",
+    "title": "Trump says he spoke with Fed Chair Warsh about strong US economy",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T00:48:35.466642Z",
     "id": "t66809f70cf25",
     "item_ids": [
@@ -8315,6 +8377,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T22:48:39.012636Z",
+    "id": "t7512bb5b404a",
+    "item_ids": [
+      "317fde76d39b9385"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T22:45:00Z",
+    "state": "pending",
+    "title": "Education Savings Accounts Will Save America",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T17:48:33.628781Z",
     "id": "t752acf282f0a",
     "item_ids": [
@@ -8974,12 +9048,13 @@
       "ff492375fb2018d3",
       "58a5e641d971db9d",
       "5f96e607b56ae8a1",
-      "0ad42cc470ec465f"
+      "0ad42cc470ec465f",
+      "bdfc5dd2d7027945"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T21:48:00Z",
-    "state": "cooling",
-    "title": "Putin · Summit · Xi · Trump",
+    "last_item_at": "2026-12-03T21:54:03Z",
+    "state": "active",
+    "title": "Summit · Xi · Trump · Putin",
     "topic_id": "world-news"
   },
   {
@@ -9480,6 +9555,18 @@
     "state": "pending",
     "title": "Justice Department and Alabama agree to a settlement over the state's troubled prison system",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T22:48:39.012636Z",
+    "id": "t88ed65fb4408",
+    "item_ids": [
+      "d6b6a32a1b442e60"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T17:00:00Z",
+    "state": "pending",
+    "title": "The latest AI news we announced in November 2026",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -11478,12 +11565,13 @@
       "43d5839fde28dec6",
       "078c8816d1e52517",
       "d7fba0bce7afaef2",
-      "ea392efb74998d58"
+      "ea392efb74998d58",
+      "423ddce95919833b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T20:57:00Z",
+    "last_item_at": "2026-12-03T22:21:43Z",
     "state": "active",
-    "title": "Trump · Jensen · Huang · Nvidia",
+    "title": "Jensen · Trump · Huang · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -11767,6 +11855,18 @@
     "last_item_at": "2026-11-27T15:18:51Z",
     "state": "cooling",
     "title": "John Simpson: Ukraine is bowed but still unbroken as freezing weather sets in",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T22:48:39.012636Z",
+    "id": "taa1c26750006",
+    "item_ids": [
+      "ceb1a89483fdb56d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T21:57:50Z",
+    "state": "pending",
+    "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
     "topic_id": "world-news"
   },
   {
@@ -12146,6 +12246,18 @@
     "state": "cooling",
     "title": "France's ex-President Sarkozy: what legal battles has he faced?",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T22:48:39.012636Z",
+    "id": "taeb777d61a4b",
+    "item_ids": [
+      "1e69748a52fcbee4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T22:39:19Z",
+    "state": "pending",
+    "title": "The War Party",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-27T16:48:42.026525Z",
@@ -13208,12 +13320,13 @@
       "e98413527bdc6fab",
       "feb1bd994914e5e6",
       "37ac5d2bcfe8c21c",
-      "409aab3a032626cb"
+      "409aab3a032626cb",
+      "824769f3a4eef9d3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T13:28:39Z",
+    "last_item_at": "2026-12-03T22:28:00Z",
     "state": "active",
-    "title": "Spain · Far · Right · Election",
+    "title": "Far · Right · Spain · Election",
     "topic_id": "world-news"
   },
   {
@@ -13910,6 +14023,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-03T22:48:39.012636Z",
+    "id": "tc861a660598a",
+    "item_ids": [
+      "9b83022124cec426"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T22:36:22Z",
+    "state": "pending",
+    "title": "Kushner Sues Author and Publisher of New Book, Calling It a ‘Work of Fiction’",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T04:48:48.459198Z",
     "id": "tc8ac423211b8",
     "item_ids": [
@@ -14396,6 +14521,18 @@
     "state": "pending",
     "title": "Show HN: I made a tiny live replica of SFO",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-03T22:48:39.012636Z",
+    "id": "td03b930554a3",
+    "item_ids": [
+      "125508635f372022"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T22:28:00Z",
+    "state": "pending",
+    "title": "Opinion | Antisemitism Moves to Thailand",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-23T05:03:30.236987Z",
@@ -15457,6 +15594,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-03T22:48:39.012636Z",
+    "id": "tdfe41cc5c5f8",
+    "item_ids": [
+      "c8aff69a3677d779"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T22:28:00Z",
+    "state": "pending",
+    "title": "The End of Big Green",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T19:48:39.734367Z",
     "id": "tdff5fb63a559",
     "item_ids": [
@@ -15805,7 +15954,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-23T22:40:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "The Case for Capitalism: Your Thanksgiving Meal",
     "topic_id": "us-politics"
   },
@@ -16167,10 +16316,11 @@
       "bc8193dbb77a718a",
       "585999c9b423de25",
       "5979feb8291128d4",
-      "4458ee0e5a3f4710"
+      "4458ee0e5a3f4710",
+      "ccc1d872ce8e8736"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-03T19:29:22Z",
+    "last_item_at": "2026-12-03T22:12:10Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -16288,10 +16438,11 @@
       "d615a868187090c2",
       "8f7e02548cc73c44",
       "1e0a41a9dfe653dc",
-      "86c2cc27469bad4c"
+      "86c2cc27469bad4c",
+      "a9babd10ecbb306a"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-03T19:11:18Z",
+    "last_item_at": "2026-12-03T21:57:00Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -16546,7 +16697,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T22:03:24Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Estonia · Border · Russia",
     "topic_id": "world-news"
   },
@@ -16752,10 +16903,11 @@
     "id": "tf32e3656846f",
     "item_ids": [
       "9f5f545806c29449",
-      "5a91b684e0813e1c"
+      "5a91b684e0813e1c",
+      "51846ea0a7698672"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T10:04:31Z",
+    "last_item_at": "2026-12-03T22:37:00Z",
     "state": "active",
     "title": "Jensen · Huang",
     "topic_id": "us-politics"
