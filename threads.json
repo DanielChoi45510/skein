@@ -4646,12 +4646,13 @@
     "created_at": "2026-11-27T01:48:35.580742Z",
     "id": "t3e2a261254f7",
     "item_ids": [
-      "6fbf2480a7e2c0b5"
+      "6fbf2480a7e2c0b5",
+      "a98fdda2473875af"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T00:47:43Z",
-    "state": "cooling",
-    "title": "Death-sentenced Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind",
+    "last_item_at": "2026-12-03T03:44:00Z",
+    "state": "active",
+    "title": "Bangladesh · Hasina · Planned · Return",
     "topic_id": "world-news"
   },
   {
@@ -11073,6 +11074,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T04:48:40.589407Z",
+    "id": "taacba18fa9a1",
+    "item_ids": [
+      "5ed43954c084865e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T03:48:50Z",
+    "state": "pending",
+    "title": "Justice Dept. Argues Second-Home Tax Violates U.S. Constitution",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T13:48:31.049103Z",
     "id": "taacd69df15e8",
     "item_ids": [
@@ -15301,10 +15314,11 @@
       "577b79fa95c448c8",
       "004942235aedf601",
       "82720dda48f9af5a",
-      "27deb853aa4e69ce"
+      "27deb853aa4e69ce",
+      "d615a868187090c2"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-02T22:55:00Z",
+    "last_item_at": "2026-12-03T04:13:11Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
