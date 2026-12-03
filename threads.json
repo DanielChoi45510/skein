@@ -388,10 +388,11 @@
       "9066f2560ad6b442",
       "5c6ed84cfe6613b4",
       "d8633faecacf8c56",
-      "5a9128575cfbd1ff"
+      "5a9128575cfbd1ff",
+      "8bf807034a679ce9"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T00:41:00Z",
+    "last_item_at": "2026-12-03T02:23:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -426,10 +427,11 @@
       "3aab94b82c7c23b0",
       "4b7a96707de2c56c",
       "aa46bbd3607444a8",
-      "a3b72872ed8813d4"
+      "a3b72872ed8813d4",
+      "63e45eaec148ae96"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T03:03:00Z",
+    "last_item_at": "2026-12-03T02:00:00Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -2784,6 +2786,18 @@
     "last_item_at": "2026-11-20T14:00:00Z",
     "state": "pending",
     "title": "The Taylor Swift Museum Exhibition Is an SOS Call",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T02:48:30.624896Z",
+    "id": "t212f5fa03b52",
+    "item_ids": [
+      "36bd8ee6b6046fd1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T01:44:00Z",
+    "state": "pending",
+    "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large",
     "topic_id": "world-news"
   },
   {
@@ -10730,12 +10744,13 @@
       "4b71123cecfd0a3d",
       "d4315ffb618980dc",
       "64d6dada1d4a33fa",
-      "fffc7ad9d00f5782"
+      "fffc7ad9d00f5782",
+      "e16e5d11d82b4046"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T22:44:41Z",
+    "last_item_at": "2026-12-03T02:12:25Z",
     "state": "active",
-    "title": "Trump · Jensen · Nvidia · Huang",
+    "title": "Nvidia · Trump · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -14604,6 +14619,18 @@
     "last_item_at": "2026-11-23T23:13:02Z",
     "state": "cooling",
     "title": "Mexico nabs yet another top drug lord, but history of 'Kingpin Strategy' mixed",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T02:48:30.624896Z",
+    "id": "te334c60ca5f6",
+    "item_ids": [
+      "5e18655f66a28c76"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T02:27:00Z",
+    "state": "pending",
+    "title": "China's central bank to assess AI impact, keep policy supportive, governor says",
     "topic_id": "us-politics"
   },
   {
