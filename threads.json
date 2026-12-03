@@ -34,10 +34,11 @@
       "aebb8dc1c8ddcec3",
       "2ce223d9455e0523",
       "bd41cad650d9c4bb",
-      "b302f0a91c4ebb51"
+      "b302f0a91c4ebb51",
+      "de2f96ecb45cb1d2"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-01T22:27:00Z",
+    "last_item_at": "2026-12-03T09:29:56Z",
     "state": "active",
     "title": "Consumer Discretionary",
     "topic_id": "markets"
@@ -486,10 +487,11 @@
       "7734ee896b548dfb",
       "79fd6ad4a2f7e567",
       "83b66b529a90f6c7",
-      "719259aa933d30d7"
+      "719259aa933d30d7",
+      "4b72066dd6623904"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T05:24:00Z",
+    "last_item_at": "2026-12-03T07:19:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -5334,6 +5336,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T09:48:35.619453Z",
+    "id": "t4a69aa90bd04",
+    "item_ids": [
+      "0ff41f247481b267"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T09:43:25Z",
+    "state": "pending",
+    "title": "Survey of foreign service officers reveals strain within State Department",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t4ad73f30fbf8",
     "item_ids": [
@@ -5469,7 +5483,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-23T09:45:06Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Republicans · Debate",
     "topic_id": "us-politics"
   },
@@ -6258,12 +6272,13 @@
       "d9e3d3d835351e1a",
       "8ba70ac3827d8148",
       "d556007d522503aa",
-      "b9a97114a4866086"
+      "b9a97114a4866086",
+      "f66c793c3c739acd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T07:26:37Z",
+    "last_item_at": "2026-12-03T06:48:58Z",
     "state": "active",
-    "title": "AI · Stocks · Wall · Street",
+    "title": "Stocks · AI · Wall · Street",
     "topic_id": "us-politics"
   },
   {
@@ -7865,12 +7880,13 @@
       "4d03ea42fa642ada",
       "78c29591344e67f3",
       "26d958f1c133e9f5",
-      "087aeb0400f2b57a"
+      "087aeb0400f2b57a",
+      "cd393fb2c3120de2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T19:11:42Z",
+    "last_item_at": "2026-12-03T09:42:47Z",
     "state": "active",
-    "title": "House · Epstein · Passes · Bill",
+    "title": "Bill · House · Passes · Epstein",
     "topic_id": "us-politics"
   },
   {
@@ -9180,12 +9196,13 @@
     "created_at": "2026-12-03T06:48:28.734938Z",
     "id": "t8bf278886719",
     "item_ids": [
-      "297cadcab0c4e2cc"
+      "297cadcab0c4e2cc",
+      "6890a86a97520d73"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T06:21:46Z",
-    "state": "pending",
-    "title": "Nepal confirms thousands more deaths from August floods",
+    "last_item_at": "2026-12-03T08:08:05Z",
+    "state": "active",
+    "title": "Nepal · Thousands · August · Floods",
     "topic_id": "world-news"
   },
   {
@@ -9992,12 +10009,13 @@
       "92b1995fb1474cdb",
       "a4a1324e4c35d380",
       "feff99a9084a935f",
-      "93dac6d0b45d90a2"
+      "93dac6d0b45d90a2",
+      "e61dad652089a29b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T05:11:47Z",
+    "last_item_at": "2026-12-03T08:42:30Z",
     "state": "active",
-    "title": "Russian · Strikes · Kyiv · Ukraine",
+    "title": "Russian · Strikes · Ukraine · Kyiv",
     "topic_id": "world-news"
   },
   {
@@ -10887,12 +10905,15 @@
       "d4315ffb618980dc",
       "64d6dada1d4a33fa",
       "fffc7ad9d00f5782",
-      "e16e5d11d82b4046"
+      "e16e5d11d82b4046",
+      "ff051366e080de1c",
+      "221e0206079e82ef",
+      "c09bc90d6aee4cd8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T02:12:25Z",
+    "last_item_at": "2026-12-03T09:42:25Z",
     "state": "active",
-    "title": "Nvidia · Trump · Jensen · Huang",
+    "title": "Trump · Nvidia · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -11934,12 +11955,13 @@
       "71d5d79bfc7d4566",
       "30d6ad40a339b742",
       "f319b19d951a357d",
-      "77facc670641668a"
+      "77facc670641668a",
+      "30c18379487d4600"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T20:51:49Z",
+    "last_item_at": "2026-12-03T05:14:35Z",
     "state": "active",
-    "title": "Jensen · Huang · Nvidia · China",
+    "title": "Jensen · Nvidia · Huang · China",
     "topic_id": "world-news"
   },
   {
