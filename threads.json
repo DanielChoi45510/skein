@@ -35,10 +35,11 @@
       "2ce223d9455e0523",
       "bd41cad650d9c4bb",
       "b302f0a91c4ebb51",
-      "de2f96ecb45cb1d2"
+      "de2f96ecb45cb1d2",
+      "af2fa7e79b3c221b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T09:29:56Z",
+    "last_item_at": "2026-12-03T16:41:50Z",
     "state": "active",
     "title": "Consumer Discretionary",
     "topic_id": "markets"
@@ -100,7 +101,8 @@
       "6dadd6efd9e3dfe6",
       "d22112f8b733d9cd",
       "03c5c562c15d07d2",
-      "67b7123d41b0b692"
+      "67b7123d41b0b692",
+      "1a1aa5a267918364"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-03T13:47:00Z",
@@ -1565,7 +1567,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-19T16:04:47Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "MAGA Is Dead. A Cult of Personality Remains.",
     "topic_id": "world-news"
   },
@@ -2446,12 +2448,13 @@
     "id": "t1ba42751f10c",
     "item_ids": [
       "533f6df34f5c0c1f",
-      "8e7d89d8ee2bceb2"
+      "8e7d89d8ee2bceb2",
+      "9a532622b2072887"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-24T12:00:00Z",
-    "state": "cooling",
-    "title": "‘Our History Is Better Than Anybody Else’s’",
+    "last_item_at": "2026-12-03T16:12:00Z",
+    "state": "active",
+    "title": "Marco · Rubio · Foreign · Policy",
     "topic_id": "world-news"
   },
   {
@@ -3588,6 +3591,18 @@
     "last_item_at": "2026-12-01T22:27:00Z",
     "state": "pending",
     "title": "Trump-Lutnick Enterprises Inc.",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T16:48:42.723713Z",
+    "id": "t2c1f35f56848",
+    "item_ids": [
+      "9fc2b080ea2968bf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T16:30:58Z",
+    "state": "pending",
+    "title": "Top State Department Lawyer Abruptly Resigns",
     "topic_id": "us-politics"
   },
   {
@@ -5007,6 +5022,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-03T16:48:42.723713Z",
+    "id": "t40c661a91c10",
+    "item_ids": [
+      "d9f9c1f77d530f18"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T13:25:18Z",
+    "state": "pending",
+    "title": "Workers' share of economic pie has slid to less than 50%",
+    "topic_id": "jobs-market"
+  },
+  {
     "created_at": "2026-12-01T05:48:42.781840Z",
     "id": "t40e427a6d9fa",
     "item_ids": [
@@ -6071,12 +6098,13 @@
       "5ca24160586a5219",
       "95da0fde7d56c751",
       "a913764b1be35e0f",
-      "bee434900b5ec6c4"
+      "bee434900b5ec6c4",
+      "6787b7db3b94e615"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-25T04:29:07Z",
-    "state": "cooling",
-    "title": "Gemini · 4 · Neon · GDM",
+    "last_item_at": "2026-12-03T00:00:00Z",
+    "state": "active",
+    "title": "Gemini · Google · 4 · Neon",
     "topic_id": "ai-news"
   },
   {
@@ -7832,12 +7860,13 @@
       "e514fd8a6cd4acd2",
       "81438f688fd0a453",
       "bb3f8394b3c8d7f4",
-      "225b2e61f072c4a1"
+      "225b2e61f072c4a1",
+      "3afdad2b4cc53215"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T13:58:20Z",
+    "last_item_at": "2026-12-03T16:26:47Z",
     "state": "active",
-    "title": "Senegal · Capsizes · Boat · Mauritania",
+    "title": "Senegal · Migrant · Boat · Mauritania",
     "topic_id": "world-news"
   },
   {
@@ -8149,6 +8178,18 @@
     "state": "pending",
     "title": "A George Floyd Musical: What Could Go Wrong?",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T16:48:42.723713Z",
+    "id": "t74fe681c3e86",
+    "item_ids": [
+      "f09ba441dac82fdc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T16:09:00Z",
+    "state": "pending",
+    "title": "The Great SS United States Lies in Davy Jones’s Locker",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T17:48:33.628781Z",
@@ -9673,6 +9714,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T16:48:42.723713Z",
+    "id": "t90cce516d341",
+    "item_ids": [
+      "ec7310aae10d9a16"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T12:26:38Z",
+    "state": "pending",
+    "title": "Cloudflare will be fully post-quantum in 2027",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t90e265b38595",
     "item_ids": [
@@ -9705,7 +9758,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T16:10:05Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Nonprofit that runs the SAT says some of its student accounts were hacked",
     "topic_id": "us-politics"
   },
@@ -11164,10 +11217,11 @@
       "654ccd35bcc3f5bf",
       "0c02a72ddd5e8e33",
       "6d527c9b577d8f49",
-      "3f88ded369ea9b47"
+      "3f88ded369ea9b47",
+      "03ca7dfb9790f481"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T12:00:12Z",
+    "last_item_at": "2026-12-03T16:15:04Z",
     "state": "active",
     "title": "Trump · Nvidia · Jensen · Huang",
     "topic_id": "us-politics"
@@ -11308,6 +11362,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-03T16:48:42.723713Z",
+    "id": "ta7b03ed97693",
+    "item_ids": [
+      "815c74b277236821"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T14:43:06Z",
+    "state": "pending",
+    "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T03:51:06.410293Z",
     "id": "ta7b7860ea02e",
     "item_ids": [
@@ -11423,12 +11489,13 @@
     "created_at": "2026-12-02T16:48:44.051110Z",
     "id": "taa2498009e28",
     "item_ids": [
-      "8f76750868ed567a"
+      "8f76750868ed567a",
+      "4f25c40a108b53be"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T16:00:00Z",
-    "state": "pending",
-    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+    "last_item_at": "2026-12-03T16:24:27Z",
+    "state": "active",
+    "title": "Bans · AI",
     "topic_id": "ai-news"
   },
   {
@@ -11459,12 +11526,13 @@
     "created_at": "2026-12-02T17:48:44.079029Z",
     "id": "taaab340fd5a1",
     "item_ids": [
-      "293f74d57abcc775"
+      "293f74d57abcc775",
+      "af7c10f1d8b3bbbe"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T17:30:29Z",
+    "last_item_at": "2026-12-03T16:03:29Z",
     "state": "active",
-    "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
+    "title": "Nobel · Chair · Peace · Prize",
     "topic_id": "world-news"
   },
   {
@@ -11790,7 +11858,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T16:13:18Z",
-    "state": "active",
+    "state": "cooling",
     "title": "France's ex-President Sarkozy: what legal battles has he faced?",
     "topic_id": "us-politics"
   },
@@ -13126,7 +13194,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-19T16:27:27Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "The Rohingya Crisis Over the Years",
     "topic_id": "world-news"
   },
@@ -14466,12 +14534,13 @@
     "created_at": "2026-12-01T16:48:39.556753Z",
     "id": "td7fa939e0541",
     "item_ids": [
-      "ccf4b5b5e67c94cc"
+      "ccf4b5b5e67c94cc",
+      "968987204ec07142"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T16:00:05Z",
-    "state": "pending",
-    "title": "Democrats Need a Fresh Start on Immigration",
+    "last_item_at": "2026-12-03T16:11:00Z",
+    "state": "active",
+    "title": "Progressive Policies Drive Out State Residents",
     "topic_id": "world-news"
   },
   {
@@ -15049,10 +15118,12 @@
       "570e0e14bfdd0844",
       "cc2ad614d404f123",
       "0f97693b700f99a1",
-      "06837fb8caf97ed1"
+      "06837fb8caf97ed1",
+      "299eae03e6d2790b",
+      "45000cf07506ace6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T06:00:00Z",
+    "last_item_at": "2026-12-03T16:27:42Z",
     "state": "active",
     "title": "AI · Work",
     "topic_id": "us-politics"
