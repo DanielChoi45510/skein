@@ -98,10 +98,11 @@
       "0e1cf56a4833df25",
       "c5801a5351b9de69",
       "6dadd6efd9e3dfe6",
-      "d22112f8b733d9cd"
+      "d22112f8b733d9cd",
+      "03c5c562c15d07d2"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T09:59:00Z",
+    "last_item_at": "2026-12-03T12:47:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -190,10 +191,11 @@
       "7b4b8f91d9c7c259",
       "5293f54b7684469f",
       "a58d2cecbdf647ee",
-      "cd2469d8eb66eb43"
+      "cd2469d8eb66eb43",
+      "70fcb00ce3ad30fa"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T11:38:00Z",
+    "last_item_at": "2026-12-03T13:22:21Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -502,10 +504,11 @@
       "83b66b529a90f6c7",
       "719259aa933d30d7",
       "4b72066dd6623904",
-      "995d78734be2e419"
+      "995d78734be2e419",
+      "37d4aed335016a6b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T12:21:00Z",
+    "last_item_at": "2026-12-03T13:24:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -2778,12 +2781,13 @@
     "created_at": "2026-12-03T10:48:42.909586Z",
     "id": "t20b8848f65fc",
     "item_ids": [
-      "9bd44d44122616c9"
+      "9bd44d44122616c9",
+      "344b39102bcdcc9c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T10:01:12Z",
-    "state": "pending",
-    "title": "Germany summons Russian ambassador after Kyiv drone incident",
+    "last_item_at": "2026-12-03T11:36:04Z",
+    "state": "active",
+    "title": "Kyiv · Drone · Incident",
     "topic_id": "world-news"
   },
   {
@@ -4026,7 +4030,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T13:27:57Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Gaza · Mideast",
     "topic_id": "world-news"
   },
@@ -5056,6 +5060,18 @@
     "last_item_at": "2026-11-18T18:39:00Z",
     "state": "pending",
     "title": "The (Low) Reconciliation Odds",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T13:48:35.499939Z",
+    "id": "t4357a22d5f93",
+    "item_ids": [
+      "596ebc6beeef72cf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T12:44:57Z",
+    "state": "pending",
+    "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
     "topic_id": "world-news"
   },
   {
@@ -8428,7 +8444,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-19T13:31:23Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Venezuela · Military · Deal",
     "topic_id": "world-news"
   },
@@ -9985,6 +10001,18 @@
     "last_item_at": "2026-11-25T14:59:45Z",
     "state": "pending",
     "title": "Ecuador minister says talks with US focused on reviewing operations in the country",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T13:48:35.499939Z",
+    "id": "t96f2d9908ce7",
+    "item_ids": [
+      "d7c667b6944ceee1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T11:22:28Z",
+    "state": "pending",
+    "title": "Euro zone services growth constrained by high costs and political uncertainty, PMI shows",
     "topic_id": "world-news"
   },
   {
@@ -15027,7 +15055,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T13:07:58Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Explainer · Modi",
     "topic_id": "us-politics"
   },
