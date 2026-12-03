@@ -520,10 +520,11 @@
       "4b72066dd6623904",
       "995d78734be2e419",
       "37d4aed335016a6b",
-      "b9bb4d4a105d8e7e"
+      "b9bb4d4a105d8e7e",
+      "31c1f7106ea8e404"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T21:28:00Z",
+    "last_item_at": "2026-12-03T23:47:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -813,6 +814,18 @@
     "last_item_at": "2026-11-21T16:03:26Z",
     "state": "dormant",
     "title": "Hakeem · Jeffries",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T23:48:44.783815Z",
+    "id": "t03e1edf7cc38",
+    "item_ids": [
+      "5ce02dd3947324be"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T23:32:08Z",
+    "state": "pending",
+    "title": "The Unrecognizable Republican Party",
     "topic_id": "us-politics"
   },
   {
@@ -3041,6 +3054,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T23:48:44.783815Z",
+    "id": "t2258f059e75c",
+    "item_ids": [
+      "22622c3629e7116a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T22:49:00Z",
+    "state": "pending",
+    "title": "A Lame-Duck Congress S.O.S.",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T23:48:37.286305Z",
     "id": "t22883cf25cdd",
     "item_ids": [
@@ -3799,6 +3824,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T23:48:44.783815Z",
+    "id": "t2db80f101646",
+    "item_ids": [
+      "ab09283efa5ed0ce"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T22:59:14Z",
+    "state": "pending",
+    "title": "Rumors of the encryption AI apocalypse keep coming",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-30T22:48:39.012954Z",
     "id": "t2dd6a396cd16",
     "item_ids": [
@@ -4081,12 +4118,13 @@
     "created_at": "2026-12-03T22:48:39.012636Z",
     "id": "t31135c568ae7",
     "item_ids": [
-      "f43581ba71d5cd4c"
+      "f43581ba71d5cd4c",
+      "c05a5486c361e2c1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T21:55:01Z",
-    "state": "pending",
-    "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+    "last_item_at": "2026-12-03T22:48:00Z",
+    "state": "active",
+    "title": "In Maine, Anti-Religious Bigotry Persists",
     "topic_id": "us-politics"
   },
   {
@@ -4760,7 +4798,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-23T23:35:54Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Trump Toasted a Troubled Boxer as a V.I.P. at Crypto Gala",
     "topic_id": "us-politics"
   },
@@ -6041,12 +6079,13 @@
     "id": "t4fb9bda3e1c5",
     "item_ids": [
       "111e3940d1d768d8",
-      "26b0a8993aacdbeb"
+      "26b0a8993aacdbeb",
+      "0f98c9e908e309c1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T17:36:13Z",
+    "last_item_at": "2026-12-03T23:41:39Z",
     "state": "active",
-    "title": "Judge · Transgender · Athletes",
+    "title": "Judge · Washington · Transgender · Sports",
     "topic_id": "us-politics"
   },
   {
@@ -6134,6 +6173,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-03T23:48:44.783815Z",
+    "id": "t518da435520a",
+    "item_ids": [
+      "30259c62e402fe0b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-02T21:49:00Z",
+    "state": "pending",
+    "title": "The Ballot Box Is the Term Limit",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T22:48:27.244284Z",
     "id": "t51e062c09c4c",
     "item_ids": [
@@ -6181,7 +6232,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T22:52:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Med School Discrimination Recalls Bigotry of the Past",
     "topic_id": "us-politics"
   },
@@ -6240,12 +6291,13 @@
     "id": "t548b52afd5b4",
     "item_ids": [
       "bd12d14daf2854f1",
-      "8dc76ee04e5261c4"
+      "8dc76ee04e5261c4",
+      "d237c08e534d9d69"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T18:48:17Z",
+    "last_item_at": "2026-12-03T23:31:14Z",
     "state": "active",
-    "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+    "title": "Russia · Call",
     "topic_id": "world-news"
   },
   {
@@ -7873,12 +7925,13 @@
     "created_at": "2026-12-02T19:48:40.326529Z",
     "id": "t6bff1910d3b4",
     "item_ids": [
-      "6336ab0abb931959"
+      "6336ab0abb931959",
+      "1d4ee51d8ce2537e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T18:00:36Z",
-    "state": "pending",
-    "title": "US House set to vote on Chinese car ban next week",
+    "last_item_at": "2026-12-03T22:25:06Z",
+    "state": "active",
+    "title": "Ban · Chinese",
     "topic_id": "us-politics"
   },
   {
@@ -8417,12 +8470,13 @@
     "created_at": "2026-12-03T21:48:47.565198Z",
     "id": "t757c243126b8",
     "item_ids": [
-      "e16b50e94e80a6a4"
+      "e16b50e94e80a6a4",
+      "077d669e182317c2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T20:55:26Z",
-    "state": "pending",
-    "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
+    "last_item_at": "2026-12-03T23:39:30Z",
+    "state": "active",
+    "title": "Pardons · Clean · Air · Act",
     "topic_id": "us-politics"
   },
   {
@@ -12682,10 +12736,11 @@
       "ad574360d4ec0c7a",
       "b050999715219a45",
       "e6df5e6c477acd58",
-      "6fad443b9da0d4f8"
+      "6fad443b9da0d4f8",
+      "181aaaa7ee6ee32c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T20:11:57Z",
+    "last_item_at": "2026-12-03T22:51:00Z",
     "state": "active",
     "title": "Jensen · Huang · Nvidia · China",
     "topic_id": "world-news"
@@ -14604,7 +14659,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T23:25:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Opinion | Trump Makes a Strategic Play for Central Asia",
     "topic_id": "world-news"
   },
@@ -15329,12 +15384,13 @@
       "bc918ceb505e5c9e",
       "84505d6b84427e40",
       "b75d4058495db92b",
-      "9508bd1686e4bd8a"
+      "9508bd1686e4bd8a",
+      "515d51b73b1d0345"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T10:18:26Z",
+    "last_item_at": "2026-12-03T22:24:49Z",
     "state": "active",
-    "title": "North · Kim · Jong · China",
+    "title": "North · Kim · China · Visit",
     "topic_id": "world-news"
   },
   {
@@ -15735,7 +15791,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-23T23:13:02Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Mexico nabs yet another top drug lord, but history of 'Kingpin Strategy' mixed",
     "topic_id": "us-politics"
   },
@@ -17649,10 +17705,11 @@
       "512e6210ed674ab4",
       "d56ac25a47498a79",
       "ca98abee05b93965",
-      "0834003b9a9c3910"
+      "0834003b9a9c3910",
+      "1d455940003fd120"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T12:00:00Z",
+    "last_item_at": "2026-12-03T23:15:00Z",
     "state": "active",
     "title": "Jensen · Nvidia · Huang · Trump",
     "topic_id": "ai-news"
