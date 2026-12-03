@@ -150,10 +150,11 @@
       "918a9aad53415904",
       "d5eeafaf9366b614",
       "828f85b0f2e69e58",
-      "3149f52bb06d684c"
+      "3149f52bb06d684c",
+      "5b7cc90e13fa0824"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T12:43:00Z",
+    "last_item_at": "2026-12-03T15:10:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -409,10 +410,11 @@
       "edbe696dc2a1a388",
       "9370045ddff32ea8",
       "5024137f866a98a4",
-      "344fc63317a28287"
+      "344fc63317a28287",
+      "0a66dfa34533c4fb"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T14:21:32Z",
+    "last_item_at": "2026-12-03T14:52:43Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -574,10 +576,11 @@
       "f87ea88d39341e27",
       "8a849d4f4680bd1c",
       "9086888efe53b50e",
-      "ef0fb7bceea28405"
+      "ef0fb7bceea28405",
+      "7215e96d87f36613"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T04:07:00Z",
+    "last_item_at": "2026-12-03T14:40:12Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -2111,6 +2114,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T15:48:44.220321Z",
+    "id": "t1731db08609a",
+    "item_ids": [
+      "045c048635f63d28"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T14:47:09Z",
+    "state": "pending",
+    "title": "Edward Taub Has Died. He Helped Stroke Victims and Enraged Animal Rights Activists.",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t173adf0ef47a",
     "item_ids": [
@@ -2417,10 +2432,11 @@
       "dd6b5922bde6729f",
       "d2707143dd7db923",
       "c99d295a54f9f128",
-      "acb7be9c76087201"
+      "acb7be9c76087201",
+      "34f1e40996a40034"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T10:04:32Z",
+    "last_item_at": "2026-12-03T15:41:00Z",
     "state": "active",
     "title": "Warren · Buffett · Right · Street",
     "topic_id": "us-politics"
@@ -3008,6 +3024,18 @@
     "last_item_at": "2026-12-01T18:10:24Z",
     "state": "pending",
     "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T15:48:44.220321Z",
+    "id": "t23f6602cf9da",
+    "item_ids": [
+      "86836f91366cc550"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T15:03:18Z",
+    "state": "active",
+    "title": "Trump Administration Urges California Not to Ban Quartz Countertops",
     "topic_id": "us-politics"
   },
   {
@@ -5156,12 +5184,13 @@
     "created_at": "2026-12-02T14:48:31.588161Z",
     "id": "t44cff9fe1be4",
     "item_ids": [
-      "925502aab20d7ebe"
+      "925502aab20d7ebe",
+      "250a59170c3a0121"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T14:32:46Z",
-    "state": "pending",
-    "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+    "last_item_at": "2026-12-03T14:58:00Z",
+    "state": "active",
+    "title": "Hezbollah Protests Spark Violence in Standoff With Lebanese Government",
     "topic_id": "world-news"
   },
   {
@@ -5633,12 +5662,13 @@
     "created_at": "2026-12-03T06:48:28.734938Z",
     "id": "t4d18c78f9e1c",
     "item_ids": [
-      "4b7a3d5c885b7ca6"
+      "4b7a3d5c885b7ca6",
+      "ba70fe8a3d568fa4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T06:03:43Z",
-    "state": "pending",
-    "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+    "last_item_at": "2026-12-03T15:16:24Z",
+    "state": "active",
+    "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
     "topic_id": "ai-news"
   },
   {
@@ -5978,7 +6008,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T15:17:42Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Former Philippines President Duterte pleads not guilty to crimes against humanity at ICC",
     "topic_id": "us-politics"
   },
@@ -8192,7 +8222,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T15:10:04Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Anthropic · Put · AI",
     "topic_id": "ai-news"
   },
@@ -9295,12 +9325,13 @@
     "created_at": "2026-12-01T14:48:38.108757Z",
     "id": "t8a0d8af8c4b2",
     "item_ids": [
-      "8b8ffa82a2b7fb2e"
+      "8b8ffa82a2b7fb2e",
+      "3fb85815085701a2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T14:46:05Z",
-    "state": "pending",
-    "title": "2026 Space Telescope Advent Calendar",
+    "last_item_at": "2026-12-03T15:38:28Z",
+    "state": "active",
+    "title": "A Bright View of Saturn",
     "topic_id": "world-news"
   },
   {
@@ -10767,6 +10798,18 @@
     "state": "pending",
     "title": "Things Cost What They Cost",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T15:48:44.220321Z",
+    "id": "ta01b7bddcec1",
+    "item_ids": [
+      "fc82813754a63db7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T15:07:00Z",
+    "state": "pending",
+    "title": "Syrian Navy Head Dies in Incident at Saudi Military Base",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-02T21:48:22.806199Z",
@@ -15192,7 +15235,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T14:59:36Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Unions Put Health Care Atop Wish List for Democrats in Congress",
     "topic_id": "us-politics"
   },
@@ -15795,10 +15838,11 @@
       "82720dda48f9af5a",
       "27deb853aa4e69ce",
       "d615a868187090c2",
-      "8f7e02548cc73c44"
+      "8f7e02548cc73c44",
+      "1e0a41a9dfe653dc"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-03T14:00:00Z",
+    "last_item_at": "2026-12-03T15:00:49Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -16419,6 +16463,18 @@
     "last_item_at": "2026-11-19T20:43:57Z",
     "state": "pending",
     "title": "PostgreSQL 19 Released",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-03T15:48:44.220321Z",
+    "id": "tf4f21796ccbe",
+    "item_ids": [
+      "7753810c8e083fb3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T15:00:00Z",
+    "state": "pending",
+    "title": "The head of Zocdoc is preparing for a world without websites",
     "topic_id": "ai-news"
   },
   {
