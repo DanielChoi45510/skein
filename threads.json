@@ -280,10 +280,12 @@
       "48465f3608fdd092",
       "1b3a18de36092f89",
       "cbe103cce854eeba",
-      "48f8e48f10bddd2b"
+      "48f8e48f10bddd2b",
+      "68f5f2cc2729d659",
+      "84d6df5581e68765"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T17:56:11Z",
+    "last_item_at": "2026-12-03T19:00:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -1065,6 +1067,18 @@
     "state": "pending",
     "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-03T19:48:39.734367Z",
+    "id": "t0767cc4dfd99",
+    "item_ids": [
+      "4cb4082e9e86f4bd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T18:53:03Z",
+    "state": "pending",
+    "title": "China seeks to regulate relationships between humans and robots",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-28T00:48:35.466642Z",
@@ -2010,12 +2024,13 @@
       "105d8c8463a32652",
       "2d29c896af95865c",
       "f77e1d8f315657dd",
-      "a8bec43c4a555382"
+      "a8bec43c4a555382",
+      "cd03d99bb93318ae"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-25T09:40:19Z",
-    "state": "cooling",
-    "title": "House · Democrats · Largest · Majority",
+    "last_item_at": "2026-12-03T18:32:03Z",
+    "state": "active",
+    "title": "Democrats · House · Largest · Majority",
     "topic_id": "us-politics"
   },
   {
@@ -4159,12 +4174,13 @@
     "id": "t32d989a120cf",
     "item_ids": [
       "524b1f976e0635f0",
-      "e4fd97f775565ece"
+      "e4fd97f775565ece",
+      "27bf8c73f24f90f7"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T13:27:57Z",
-    "state": "cooling",
-    "title": "Gaza · Mideast",
+    "last_item_at": "2026-12-03T17:37:00Z",
+    "state": "active",
+    "title": "Troops · Gaza · Mideast",
     "topic_id": "world-news"
   },
   {
@@ -6169,12 +6185,13 @@
     "created_at": "2026-12-03T18:48:40.454621Z",
     "id": "t548b52afd5b4",
     "item_ids": [
-      "bd12d14daf2854f1"
+      "bd12d14daf2854f1",
+      "8dc76ee04e5261c4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T18:41:00Z",
-    "state": "pending",
-    "title": "Moscow Threatens the West Over a Call the U.K. and France Say Didn’t Happen",
+    "last_item_at": "2026-12-03T18:48:17Z",
+    "state": "active",
+    "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
     "topic_id": "world-news"
   },
   {
@@ -7629,12 +7646,13 @@
     "id": "t69c7cd07fd80",
     "item_ids": [
       "20764b914590be9e",
-      "04c37937c5ee63b7"
+      "04c37937c5ee63b7",
+      "c476b777a46d9197"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-23T18:49:19Z",
-    "state": "cooling",
-    "title": "Christmas · Tree",
+    "last_item_at": "2026-12-03T18:37:16Z",
+    "state": "active",
+    "title": "Trump · Christmas · Tree",
     "topic_id": "world-news"
   },
   {
@@ -8401,7 +8419,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T19:14:07Z",
-    "state": "active",
+    "state": "cooling",
     "title": "OpenAI · Apple",
     "topic_id": "ai-news"
   },
@@ -8687,12 +8705,13 @@
       "8b0d2b72cd1eedcb",
       "187752789f78de29",
       "3dacba0347fa5505",
-      "b89852ee5d21375d"
+      "b89852ee5d21375d",
+      "73dbc2ab27ddfc38"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T18:38:36Z",
+    "last_item_at": "2026-12-03T18:47:04Z",
     "state": "active",
-    "title": "AR-15 · Supreme · Court · Gun",
+    "title": "Supreme · AR-15 · Court · Gun",
     "topic_id": "us-politics"
   },
   {
@@ -8988,12 +9007,13 @@
     "created_at": "2026-12-03T01:48:30.637670Z",
     "id": "t80b6c75c8100",
     "item_ids": [
-      "d26daab463532b33"
+      "d26daab463532b33",
+      "ecd46c5f790036b7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T21:26:01Z",
-    "state": "pending",
-    "title": "Church court says Anglican leader violated vows with a pattern of insults, verbal manipulation",
+    "last_item_at": "2026-12-03T14:53:21Z",
+    "state": "active",
+    "title": "Vatican finds 'exploding' caseload of nuns and friars in religious orders abused by superiors",
     "topic_id": "us-politics"
   },
   {
@@ -9438,12 +9458,13 @@
     "id": "t89405d04b9f1",
     "item_ids": [
       "3711e0520cffc7e1",
-      "aaacf0ac7c584a2f"
+      "aaacf0ac7c584a2f",
+      "99a812f1663ef231"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T07:01:13Z",
+    "last_item_at": "2026-12-03T18:50:45Z",
     "state": "active",
-    "title": "Record-breaking El Niño pushes global temperatures to new heights",
+    "title": "Just How Hot Could It Get?",
     "topic_id": "world-news"
   },
   {
@@ -10194,6 +10215,18 @@
     "topic_id": "health-sleep"
   },
   {
+    "created_at": "2026-12-03T19:48:39.734367Z",
+    "id": "t95ab28ee4f3c",
+    "item_ids": [
+      "30db554b6557e91b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T17:32:51Z",
+    "state": "pending",
+    "title": "Prelude 9B open European model",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-24T21:48:40.851210Z",
     "id": "t95f45f5ff7dc",
     "item_ids": [
@@ -10430,10 +10463,11 @@
       "a4a1324e4c35d380",
       "feff99a9084a935f",
       "93dac6d0b45d90a2",
-      "e61dad652089a29b"
+      "e61dad652089a29b",
+      "6faf391a3bdea36d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T08:42:30Z",
+    "last_item_at": "2026-12-03T15:36:56Z",
     "state": "active",
     "title": "Russian · Strikes · Ukraine · Kyiv",
     "topic_id": "world-news"
@@ -10770,6 +10804,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-03T19:48:39.734367Z",
+    "id": "t9cdf3c3b0fcd",
+    "item_ids": [
+      "9fb5fdae11f3212e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T19:05:02Z",
+    "state": "pending",
+    "title": "Hegseth Faces a Battle Over His Budget Request as Political Reality Shifts",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T06:48:37.854466Z",
     "id": "t9ce328e091e0",
     "item_ids": [
@@ -11009,12 +11055,14 @@
     "id": "ta01b7bddcec1",
     "item_ids": [
       "fc82813754a63db7",
-      "cabf02dc7a7161b2"
+      "cabf02dc7a7161b2",
+      "e3fef690cb176af4",
+      "f8eba47cd56996cb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T17:09:12Z",
+    "last_item_at": "2026-12-03T19:10:57Z",
     "state": "active",
-    "title": "Syrian · Military · Incident · Saudi",
+    "title": "Navy · Killed · Saudi · Syrian",
     "topic_id": "world-news"
   },
   {
@@ -11260,6 +11308,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-03T19:48:39.734367Z",
+    "id": "ta4785295d31c",
+    "item_ids": [
+      "6c54eaa1795d28a1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T16:22:57Z",
+    "state": "pending",
+    "title": "How Far Behind Are Open-Weight Models?",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "ta48e8227e673",
     "item_ids": [
@@ -11372,12 +11432,14 @@
       "6d527c9b577d8f49",
       "3f88ded369ea9b47",
       "03ca7dfb9790f481",
-      "6f7d0ac91a13051f"
+      "6f7d0ac91a13051f",
+      "b0b3245974305649",
+      "43d5839fde28dec6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T16:15:04Z",
+    "last_item_at": "2026-12-03T19:17:02Z",
     "state": "active",
-    "title": "Trump · Jensen · Huang · Nvidia",
+    "title": "Trump · Nvidia · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -11538,6 +11600,18 @@
     "state": "pending",
     "title": "A Chinese Tech Hub Offers a Peek at the Electric Cars Headed for Canada",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-03T19:48:39.734367Z",
+    "id": "ta7ca3dd584ae",
+    "item_ids": [
+      "3e66faa090f5761e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T08:00:00Z",
+    "state": "pending",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-23T01:41:04.329483Z",
@@ -14666,12 +14740,13 @@
     "created_at": "2026-12-03T12:48:38.359677Z",
     "id": "td67fa4673682",
     "item_ids": [
-      "0c2a37a3851ca649"
+      "0c2a37a3851ca649",
+      "0207e0a9f12a4b12"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T11:55:16Z",
-    "state": "pending",
-    "title": "Tech companies back US call to upgrade encryption systems as cybersecurity fears mount",
+    "last_item_at": "2026-12-03T16:58:57Z",
+    "state": "active",
+    "title": "Why the digital locks protecting modern life may not hold forever",
     "topic_id": "us-politics"
   },
   {
@@ -14756,12 +14831,13 @@
     "created_at": "2026-12-03T18:48:40.454621Z",
     "id": "td86b4b07893a",
     "item_ids": [
-      "a147fed5afbcc73d"
+      "a147fed5afbcc73d",
+      "bfc3c395a9909b62"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T15:24:40Z",
-    "state": "pending",
-    "title": "Prosecutors want safeguards to stop AI chatbots from encouraging gun violence",
+    "last_item_at": "2026-12-03T18:59:28Z",
+    "state": "active",
+    "title": "How Terrorists Are Weaponizing A.I.",
     "topic_id": "us-politics"
   },
   {
@@ -15308,6 +15384,18 @@
     "state": "active",
     "title": "AI · Work",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T19:48:39.734367Z",
+    "id": "tdff5fb63a559",
+    "item_ids": [
+      "d8096dfe459ac5d0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T19:18:51Z",
+    "state": "pending",
+    "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-25T10:48:44.901744Z",
@@ -15995,10 +16083,11 @@
       "1b61dfa4c047cd42",
       "bc8193dbb77a718a",
       "585999c9b423de25",
-      "5979feb8291128d4"
+      "5979feb8291128d4",
+      "4458ee0e5a3f4710"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-02T21:52:42Z",
+    "last_item_at": "2026-12-03T19:29:22Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -16115,10 +16204,11 @@
       "27deb853aa4e69ce",
       "d615a868187090c2",
       "8f7e02548cc73c44",
-      "1e0a41a9dfe653dc"
+      "1e0a41a9dfe653dc",
+      "86c2cc27469bad4c"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-03T15:00:49Z",
+    "last_item_at": "2026-12-03T19:11:18Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
