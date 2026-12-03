@@ -198,10 +198,11 @@
       "5293f54b7684469f",
       "a58d2cecbdf647ee",
       "cd2469d8eb66eb43",
-      "70fcb00ce3ad30fa"
+      "70fcb00ce3ad30fa",
+      "083d0c657144759a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T13:22:21Z",
+    "last_item_at": "2026-12-03T21:13:16Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -282,10 +283,11 @@
       "cbe103cce854eeba",
       "48f8e48f10bddd2b",
       "68f5f2cc2729d659",
-      "84d6df5581e68765"
+      "84d6df5581e68765",
+      "e0dbb97dae21e2d3"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T19:00:00Z",
+    "last_item_at": "2026-12-03T21:00:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -418,10 +420,11 @@
       "9370045ddff32ea8",
       "5024137f866a98a4",
       "344fc63317a28287",
-      "0a66dfa34533c4fb"
+      "0a66dfa34533c4fb",
+      "541683fe6eb88fbb"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T14:52:43Z",
+    "last_item_at": "2026-12-03T21:23:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -516,10 +519,11 @@
       "719259aa933d30d7",
       "4b72066dd6623904",
       "995d78734be2e419",
-      "37d4aed335016a6b"
+      "37d4aed335016a6b",
+      "b9bb4d4a105d8e7e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T13:24:00Z",
+    "last_item_at": "2026-12-03T21:28:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -8336,6 +8340,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-03T21:48:47.565198Z",
+    "id": "t757c243126b8",
+    "item_ids": [
+      "e16b50e94e80a6a4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T20:55:26Z",
+    "state": "pending",
+    "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-01T11:48:41.485059Z",
     "id": "t75dc8a7e08fb",
     "item_ids": [
@@ -11460,12 +11476,14 @@
       "6f7d0ac91a13051f",
       "b0b3245974305649",
       "43d5839fde28dec6",
-      "078c8816d1e52517"
+      "078c8816d1e52517",
+      "d7fba0bce7afaef2",
+      "ea392efb74998d58"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T20:06:00Z",
+    "last_item_at": "2026-12-03T20:57:00Z",
     "state": "active",
-    "title": "Nvidia · Trump · Jensen · Huang",
+    "title": "Trump · Jensen · Huang · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -11756,12 +11774,13 @@
     "id": "taa2498009e28",
     "item_ids": [
       "8f76750868ed567a",
-      "4f25c40a108b53be"
+      "4f25c40a108b53be",
+      "a644c4e08a673cd6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T16:24:27Z",
+    "last_item_at": "2026-12-03T21:38:30Z",
     "state": "active",
-    "title": "Bans · AI",
+    "title": "Amazon · Bans · AI · Toys",
     "topic_id": "ai-news"
   },
   {
@@ -12666,6 +12685,18 @@
     "state": "pending",
     "title": "EXCLUSIVE: Volkswagen drags rivals Mercedes, BMW into $1.2 billion India tax fight",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-03T21:48:47.565198Z",
+    "id": "tb475ecdf4267",
+    "item_ids": [
+      "7f0ee577d7133e34"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T19:05:51Z",
+    "state": "pending",
+    "title": "Lawsuit seeks $31 billion in refunds from US for expired global tariffs",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
