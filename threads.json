@@ -1783,6 +1783,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T19:48:43.164152Z",
+    "id": "t0f05bb064697",
+    "item_ids": [
+      "db7efc621fd04727"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T19:38:00Z",
+    "state": "pending",
+    "title": "Is New York’s Government Wasteful? All Signs Point to Yes",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T16:48:37.469686Z",
     "id": "t0f119b21d125",
     "item_ids": [
@@ -1864,7 +1876,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T19:37:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Suspicious · Package",
     "topic_id": "world-news"
   },
@@ -1959,10 +1971,11 @@
     "item_ids": [
       "09c35eb7c6857f45",
       "b39c3fa391498ce2",
-      "b851170a5fd4e93c"
+      "b851170a5fd4e93c",
+      "b2be1ada32916f8d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T12:31:42Z",
+    "last_item_at": "2026-12-04T19:12:37Z",
     "state": "active",
     "title": "Warren · Buffett · 96",
     "topic_id": "world-news"
@@ -6560,6 +6573,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T19:48:43.164152Z",
+    "id": "t51420fb96e17",
+    "item_ids": [
+      "a328c3f8eff9c0da"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T10:09:43Z",
+    "state": "pending",
+    "title": "OECD raises its growth forecasts for the UK economy",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T18:48:40.454621Z",
     "id": "t515d5df29a2c",
     "item_ids": [
@@ -8358,6 +8383,18 @@
     "state": "pending",
     "title": "Andrey Zvyagintsev Showed Us What Russia Is, and We Didn’t Realize",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T19:48:43.164152Z",
+    "id": "t6b822ff3a9d5",
+    "item_ids": [
+      "1b0bbe80e486157d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T18:50:57Z",
+    "state": "pending",
+    "title": "Senator Blumenthal’s Court-Packing Threat Is Extortion, Not Reform",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-27T22:48:27.815057Z",
@@ -12234,10 +12271,12 @@
       "a83e7d40e53e124c",
       "b3da1b591b289970",
       "f4e8d99866e13b25",
-      "7ad16acf6ff82fbb"
+      "7ad16acf6ff82fbb",
+      "cc2f58044596e892",
+      "9fdd2ac0a2ad87d3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T17:35:51Z",
+    "last_item_at": "2026-12-04T19:41:52Z",
     "state": "active",
     "title": "Nvidia · Trump · Jensen · Huang",
     "topic_id": "us-politics"
@@ -13036,6 +13075,18 @@
     "state": "pending",
     "title": "Kremlin says Europe hindering Ukraine peace prospects",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T19:48:43.164152Z",
+    "id": "taf323dd16182",
+    "item_ids": [
+      "817c8d6a80728a34"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T19:38:00Z",
+    "state": "pending",
+    "title": "Higher Education’s Leader of the Opposition",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-24T22:48:41.692861Z",
@@ -17466,10 +17517,11 @@
       "fb3cde89d4965306",
       "f6d4d7ebbcc6825e",
       "fd78320281ae7a8a",
-      "783339d5e3297bf1"
+      "783339d5e3297bf1",
+      "037dbf65adaf9d67"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-03T14:00:00Z",
+    "last_item_at": "2026-12-04T19:36:24Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
@@ -17529,6 +17581,18 @@
     "state": "pending",
     "title": "Jared Kushner’s Strategic Pixie Dust",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T19:48:43.164152Z",
+    "id": "tef16ff65c01a",
+    "item_ids": [
+      "3b30c8abc8c2eb38"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T18:48:52Z",
+    "state": "pending",
+    "title": "November sponsors-only newsletter",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-23T07:48:38.314750Z",
@@ -18049,10 +18113,11 @@
       "70417038a626fdce",
       "62291fba5eba982e",
       "4a1eda37ac7e1598",
-      "b680093eb862bfa4"
+      "b680093eb862bfa4",
+      "27ed744fc75aedfc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T21:25:27Z",
+    "last_item_at": "2026-12-04T19:30:52Z",
     "state": "active",
     "title": "Schumer · Senate · Majority · Leader",
     "topic_id": "us-politics"
