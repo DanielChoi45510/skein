@@ -160,10 +160,11 @@
       "3149f52bb06d684c",
       "5b7cc90e13fa0824",
       "dcc42d0c8e041803",
-      "5de2bd8a0c1fb9f2"
+      "5de2bd8a0c1fb9f2",
+      "5059587ae94ef4ef"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T02:02:00Z",
+    "last_item_at": "2026-12-04T14:48:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -1020,6 +1021,18 @@
     "last_item_at": "2026-12-03T22:01:10Z",
     "state": "active",
     "title": "Carney · Climate",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T14:48:44.239809Z",
+    "id": "t0657a6ae7be8",
+    "item_ids": [
+      "6eedc72b07360df1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T14:00:00Z",
+    "state": "pending",
+    "title": "Photos of the Week: Meat Bags, Tom Turkey, Gingerbread Village",
     "topic_id": "world-news"
   },
   {
@@ -4783,6 +4796,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T14:48:44.239809Z",
+    "id": "t3760e47fd335",
+    "item_ids": [
+      "9c25cc8e68c582e1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T14:10:11Z",
+    "state": "pending",
+    "title": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0%",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T05:03:30.236987Z",
     "id": "t379964aaef85",
     "item_ids": [
@@ -7870,6 +7895,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T14:48:44.239809Z",
+    "id": "t671839610ad9",
+    "item_ids": [
+      "6815bcf7f4836610"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T11:52:30Z",
+    "state": "pending",
+    "title": "Top ally distances himself from Lebanon's Hezbollah as US and Saudi up pressure",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T06:48:28.734938Z",
     "id": "t67a6d3b09748",
     "item_ids": [
@@ -10719,6 +10756,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-04T14:48:44.239809Z",
+    "id": "t95c5387df504",
+    "item_ids": [
+      "729972e04353fad9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T13:37:02Z",
+    "state": "pending",
+    "title": "Remains of another 21 infants found at former mother-and-baby home",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T21:48:40.851210Z",
     "id": "t95f45f5ff7dc",
     "item_ids": [
@@ -13118,12 +13167,13 @@
       "6cee337fb1eaca6c",
       "bf28c1b0b3ea733b",
       "fc7d73bc4f300ed5",
-      "9026e09afbbefae9"
+      "9026e09afbbefae9",
+      "31584dcc015cb7d9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T10:46:37Z",
+    "last_item_at": "2026-12-04T14:36:12Z",
     "state": "active",
-    "title": "Jensen · Nvidia · Huang · China",
+    "title": "Jensen · Huang · Nvidia · China",
     "topic_id": "world-news"
   },
   {
@@ -13357,6 +13407,18 @@
     "last_item_at": "2026-11-24T13:50:09Z",
     "state": "pending",
     "title": "EU members lean toward including British EVs in 'Made in Europe' scheme",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T14:48:44.239809Z",
+    "id": "tb656d8129a36",
+    "item_ids": [
+      "27d39fb7674961f6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T12:14:01Z",
+    "state": "pending",
+    "title": "Weekly inflows return to global equity funds, led by purchases in Europe",
     "topic_id": "world-news"
   },
   {
@@ -15490,6 +15552,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T14:48:44.239809Z",
+    "id": "td6ad97f7ca23",
+    "item_ids": [
+      "371a3d6cc2d0bd7f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T14:35:13Z",
+    "state": "pending",
+    "title": "When City Planning Goes Too Far",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T12:48:38.359677Z",
     "id": "td6f11277ef0a",
     "item_ids": [
@@ -16120,12 +16194,13 @@
       "299eae03e6d2790b",
       "45000cf07506ace6",
       "553213157b76941a",
-      "7f1dcc6283d5d7ea"
+      "7f1dcc6283d5d7ea",
+      "35ed7f9eae03e038"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T11:00:00Z",
+    "last_item_at": "2026-12-04T14:00:00Z",
     "state": "active",
-    "title": "AI · Work",
+    "title": "AI · Use · Work",
     "topic_id": "us-politics"
   },
   {
