@@ -554,10 +554,11 @@
       "146709b1abd00020",
       "b40cd25488655598",
       "8129c8e022f4c870",
-      "a78d5ee063e1bee1"
+      "a78d5ee063e1bee1",
+      "940fa4c62b8aced4"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T10:04:20Z",
+    "last_item_at": "2026-12-04T05:40:46Z",
     "state": "active",
     "title": "Real Estate",
     "topic_id": "markets"
@@ -2248,7 +2249,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T06:00:04Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Burnham · Reset · Britain · Brexit",
     "topic_id": "world-news"
   },
@@ -5583,12 +5584,13 @@
       "891c2af98efa22c2",
       "058d83d6e59a3359",
       "afd1f365ec23a283",
-      "f369ea64ceaa2ef7"
+      "f369ea64ceaa2ef7",
+      "48ff8100ef0bae8d"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T12:30:50Z",
-    "state": "cooling",
-    "title": "Administration · Tariffs · Trump",
+    "last_item_at": "2026-12-04T06:00:00Z",
+    "state": "active",
+    "title": "Tariffs · Administration · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -8959,12 +8961,13 @@
       "187752789f78de29",
       "3dacba0347fa5505",
       "b89852ee5d21375d",
-      "73dbc2ab27ddfc38"
+      "73dbc2ab27ddfc38",
+      "c209fa27a992fa31"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T18:47:04Z",
+    "last_item_at": "2026-12-04T06:00:00Z",
     "state": "active",
-    "title": "Supreme · AR-15 · Court · Gun",
+    "title": "Supreme · Court · AR-15 · Gun",
     "topic_id": "us-politics"
   },
   {
@@ -10647,7 +10650,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T06:07:08Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
     "topic_id": "world-news"
   },
@@ -11640,12 +11643,13 @@
     "id": "ta4a10ce70917",
     "item_ids": [
       "c2a5088c704a775e",
-      "40a0d4e3b8cff0ee"
+      "40a0d4e3b8cff0ee",
+      "e70a43e8f3dfa740"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-22T00:03:40Z",
-    "state": "dormant",
-    "title": "Judge · Blocks · Trump",
+    "last_item_at": "2026-12-04T06:35:03Z",
+    "state": "active",
+    "title": "Federal · Judge · Blocks · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -12863,10 +12867,11 @@
       "6fad443b9da0d4f8",
       "181aaaa7ee6ee32c",
       "6cee337fb1eaca6c",
-      "bf28c1b0b3ea733b"
+      "bf28c1b0b3ea733b",
+      "fc7d73bc4f300ed5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T22:57:43Z",
+    "last_item_at": "2026-12-04T06:30:00Z",
     "state": "active",
     "title": "Jensen · Huang · Nvidia · China",
     "topic_id": "world-news"
@@ -17012,12 +17017,13 @@
       "39924e2b68c6c1f8",
       "23e6339c30a35030",
       "2b3995d48d69e46d",
-      "7ca096f1ac55a871"
+      "7ca096f1ac55a871",
+      "ecee445433b1b94d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T22:17:00Z",
+    "last_item_at": "2026-12-04T06:01:00Z",
     "state": "active",
-    "title": "Foreign · Move · Trump · Policy",
+    "title": "Republicans · Foreign · Move · Trump",
     "topic_id": "us-politics"
   },
   {
