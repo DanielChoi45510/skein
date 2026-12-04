@@ -199,10 +199,11 @@
       "a58d2cecbdf647ee",
       "cd2469d8eb66eb43",
       "70fcb00ce3ad30fa",
-      "083d0c657144759a"
+      "083d0c657144759a",
+      "7393333959a6871d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T21:13:16Z",
+    "last_item_at": "2026-12-04T01:32:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -2057,12 +2058,13 @@
       "2d29c896af95865c",
       "f77e1d8f315657dd",
       "a8bec43c4a555382",
-      "cd03d99bb93318ae"
+      "cd03d99bb93318ae",
+      "98edf07dc1dc8917"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T18:32:03Z",
+    "last_item_at": "2026-12-04T01:03:32Z",
     "state": "active",
-    "title": "Democrats · House · Largest · Majority",
+    "title": "Democrats · House · Seats · Largest",
     "topic_id": "us-politics"
   },
   {
@@ -2523,10 +2525,11 @@
       "c99d295a54f9f128",
       "acb7be9c76087201",
       "34f1e40996a40034",
-      "2c5cbe7cf47acee3"
+      "2c5cbe7cf47acee3",
+      "a3cac6b399d065c2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T17:47:00Z",
+    "last_item_at": "2026-12-04T01:48:03Z",
     "state": "active",
     "title": "Warren · Buffett · Right · Street",
     "topic_id": "us-politics"
@@ -9691,12 +9694,13 @@
     "item_ids": [
       "3711e0520cffc7e1",
       "aaacf0ac7c584a2f",
-      "99a812f1663ef231"
+      "99a812f1663ef231",
+      "e3c6fbb11fb88558"
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T18:50:45Z",
     "state": "active",
-    "title": "Just How Hot Could It Get?",
+    "title": "El · Ni · Global",
     "topic_id": "world-news"
   },
   {
@@ -11671,12 +11675,13 @@
       "078c8816d1e52517",
       "d7fba0bce7afaef2",
       "ea392efb74998d58",
-      "423ddce95919833b"
+      "423ddce95919833b",
+      "2c47436b836eac9e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T22:21:43Z",
+    "last_item_at": "2026-12-04T01:46:45Z",
     "state": "active",
-    "title": "Jensen · Trump · Huang · Nvidia",
+    "title": "Trump · Jensen · Huang · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -12788,10 +12793,12 @@
       "b050999715219a45",
       "e6df5e6c477acd58",
       "6fad443b9da0d4f8",
-      "181aaaa7ee6ee32c"
+      "181aaaa7ee6ee32c",
+      "6cee337fb1eaca6c",
+      "bf28c1b0b3ea733b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T22:51:00Z",
+    "last_item_at": "2026-12-03T22:57:43Z",
     "state": "active",
     "title": "Jensen · Huang · Nvidia · China",
     "topic_id": "world-news"
@@ -13627,6 +13634,18 @@
     "state": "pending",
     "title": "Quoting Josh Dunsterville",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-04T01:48:35.804228Z",
+    "id": "tbf9c62747a82",
+    "item_ids": [
+      "f1b0355300df0ccf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T19:09:42Z",
+    "state": "pending",
+    "title": "Morocco seeks to avoid 'collateral damage' from EU's Made in Europe push",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-27T16:48:42.026525Z",
@@ -16558,10 +16577,11 @@
       "8f7e02548cc73c44",
       "1e0a41a9dfe653dc",
       "86c2cc27469bad4c",
-      "a9babd10ecbb306a"
+      "a9babd10ecbb306a",
+      "ad20c79c07e478dd"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-03T21:57:00Z",
+    "last_item_at": "2026-12-04T01:05:01Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
