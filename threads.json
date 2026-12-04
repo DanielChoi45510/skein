@@ -288,10 +288,11 @@
       "48f8e48f10bddd2b",
       "68f5f2cc2729d659",
       "84d6df5581e68765",
-      "e0dbb97dae21e2d3"
+      "e0dbb97dae21e2d3",
+      "faabc0188e69a88e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T21:00:00Z",
+    "last_item_at": "2026-12-04T05:37:44Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -638,6 +639,18 @@
     "state": "pending",
     "title": "Trump initially accepted the midterm results, but most GOP voters doubt they were fair",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T05:48:40.916850Z",
+    "id": "t00ddb3e90a80",
+    "item_ids": [
+      "d40283d8f006c20b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T05:01:14Z",
+    "state": "pending",
+    "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-02T05:48:31.709811Z",
@@ -4157,6 +4170,18 @@
     "last_item_at": "2026-11-23T10:03:20Z",
     "state": "pending",
     "title": "They Loved Their Proximity to Trump. They Won’t Like What Comes Next.",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T05:48:40.916850Z",
+    "id": "t3103d3cae747",
+    "item_ids": [
+      "276e9c346e39dfc4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T01:28:40Z",
+    "state": "pending",
+    "title": "Germany's ties with Taiwan are not up to China, top diplomat in Taipei says",
     "topic_id": "world-news"
   },
   {
