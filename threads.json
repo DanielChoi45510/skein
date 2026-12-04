@@ -104,7 +104,8 @@
       "67b7123d41b0b692",
       "1a1aa5a267918364",
       "e01910c803d857cc",
-      "b81a56e9bc01999d"
+      "b81a56e9bc01999d",
+      "c3c9c7f9af88d815"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-04T02:04:00Z",
@@ -425,10 +426,11 @@
       "344fc63317a28287",
       "0a66dfa34533c4fb",
       "541683fe6eb88fbb",
-      "738fae04fdd40377"
+      "738fae04fdd40377",
+      "7073cd99454b9761"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T00:33:00Z",
+    "last_item_at": "2026-12-04T03:28:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -2732,6 +2734,18 @@
     "state": "pending",
     "title": "How to Kill a Bull Market",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T03:48:36.494635Z",
+    "id": "t1e6487cda74a",
+    "item_ids": [
+      "7336e134310d935f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T13:49:32Z",
+    "state": "pending",
+    "title": "Greece and Europe need to help migrants after surge in arrivals on Crete, UN says",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-23T18:48:42.826335Z",
@@ -14041,6 +14055,18 @@
     "state": "pending",
     "title": "French Former President Loses Appeal in Graft Case",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T03:48:36.494635Z",
+    "id": "tc559a45ceaff",
+    "item_ids": [
+      "1552a66ed49c4daa"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T03:30:39Z",
+    "state": "pending",
+    "title": "Panel Advances Trump Golf Course and Sculpture Garden Site for Potomac Parks",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-24T18:48:44.911441Z",
