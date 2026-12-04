@@ -432,10 +432,11 @@
       "0a66dfa34533c4fb",
       "541683fe6eb88fbb",
       "738fae04fdd40377",
-      "7073cd99454b9761"
+      "7073cd99454b9761",
+      "73495b43359bb5b5"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T03:28:00Z",
+    "last_item_at": "2026-12-04T09:32:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -6169,10 +6170,11 @@
       "111e3940d1d768d8",
       "26b0a8993aacdbeb",
       "0f98c9e908e309c1",
-      "2a65f9c38c789387"
+      "2a65f9c38c789387",
+      "11cf765adec7cdb7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T00:04:01Z",
+    "last_item_at": "2026-12-04T09:42:25Z",
     "state": "active",
     "title": "Judge · Washington · Transgender · Ban",
     "topic_id": "us-politics"
@@ -6187,6 +6189,18 @@
     "last_item_at": "2026-12-01T15:05:43Z",
     "state": "pending",
     "title": "Phoenix Tailings, St George strike rare earths pact linking Brazil mines to US",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T09:48:34.326897Z",
+    "id": "t5030d7ac73d2",
+    "item_ids": [
+      "3336f633fb3cd2ec"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T09:28:32Z",
+    "state": "pending",
+    "title": "Young Africans increasingly keen to study and work in China, report shows",
     "topic_id": "world-news"
   },
   {
@@ -9937,12 +9951,13 @@
     "id": "t8bf278886719",
     "item_ids": [
       "297cadcab0c4e2cc",
-      "6890a86a97520d73"
+      "6890a86a97520d73",
+      "f066e2aee55db9f4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T08:08:05Z",
+    "last_item_at": "2026-12-04T09:31:57Z",
     "state": "active",
-    "title": "Nepal · Thousands · August · Floods",
+    "title": "Nepal · Death · August · Floods",
     "topic_id": "world-news"
   },
   {
@@ -13701,6 +13716,18 @@
     "topic_id": "health-nutrition"
   },
   {
+    "created_at": "2026-12-04T09:48:34.326897Z",
+    "id": "tbe9f9ad209db",
+    "item_ids": [
+      "3c4256a50864bb4b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T23:09:47Z",
+    "state": "pending",
+    "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-27T19:48:40.898196Z",
     "id": "tbf17da1674fe",
     "item_ids": [
@@ -15886,10 +15913,11 @@
     "id": "tdff5fb63a559",
     "item_ids": [
       "d8096dfe459ac5d0",
-      "e5929b4fe0492937"
+      "e5929b4fe0492937",
+      "0815310afc7ec1cc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T04:22:31Z",
+    "last_item_at": "2026-12-04T05:55:12Z",
     "state": "active",
     "title": "Edmundo · Gonz · Lez · Venezuela",
     "topic_id": "world-news"
