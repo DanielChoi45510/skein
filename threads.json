@@ -3099,6 +3099,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T04:48:40.158121Z",
+    "id": "t2279d2c3ed8b",
+    "item_ids": [
+      "23975f90e8151bd7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T20:30:54Z",
+    "state": "pending",
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-28T23:48:37.286305Z",
     "id": "t22883cf25cdd",
     "item_ids": [
@@ -7255,12 +7267,13 @@
     "created_at": "2026-12-02T15:48:44.961767Z",
     "id": "t608eb2a81f68",
     "item_ids": [
-      "ab8aa3015f9c7a10"
+      "ab8aa3015f9c7a10",
+      "7e2258c27f963b23"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T11:52:13Z",
-    "state": "pending",
-    "title": "The Bitter Lesson Ate Your AI Factory",
+    "last_item_at": "2026-12-04T00:55:48Z",
+    "state": "active",
+    "title": "I quit big tech to build with AI",
     "topic_id": "ai-news"
   },
   {
@@ -8927,6 +8940,18 @@
     "last_item_at": "2026-12-03T18:47:04Z",
     "state": "active",
     "title": "Supreme · AR-15 · Court · Gun",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T04:48:40.158121Z",
+    "id": "t7b248c29e327",
+    "item_ids": [
+      "bfbbab9cceb97e00"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T03:47:35Z",
+    "state": "pending",
+    "title": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
     "topic_id": "us-politics"
   },
   {
@@ -12135,12 +12160,13 @@
     "created_at": "2026-12-02T14:48:31.588161Z",
     "id": "tabc1693f55af",
     "item_ids": [
-      "056fa1be8b007179"
+      "056fa1be8b007179",
+      "122d7921fcafc6a2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T14:30:00Z",
-    "state": "pending",
-    "title": "OpenAI just dropped the cost of Dots by $80 a month",
+    "last_item_at": "2026-12-04T04:47:10Z",
+    "state": "active",
+    "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
     "topic_id": "ai-news"
   },
   {
@@ -15189,12 +15215,13 @@
     "created_at": "2026-12-01T13:48:41.809252Z",
     "id": "td858f73bdd68",
     "item_ids": [
-      "e75b50285479df69"
+      "e75b50285479df69",
+      "f855ee9dfe57f807"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T13:00:00Z",
-    "state": "pending",
-    "title": "The Peace Corps’ Latest Mission? Push AI.",
+    "last_item_at": "2026-12-04T03:05:15Z",
+    "state": "active",
+    "title": "US administration officials met with signers of AI accord on Thursday",
     "topic_id": "world-news"
   },
   {
@@ -15788,12 +15815,13 @@
     "created_at": "2026-12-03T19:48:39.734367Z",
     "id": "tdff5fb63a559",
     "item_ids": [
-      "d8096dfe459ac5d0"
+      "d8096dfe459ac5d0",
+      "e5929b4fe0492937"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T19:18:51Z",
-    "state": "pending",
-    "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home",
+    "last_item_at": "2026-12-04T04:22:31Z",
+    "state": "active",
+    "title": "Edmundo · Gonz · Lez · Venezuela",
     "topic_id": "world-news"
   },
   {
@@ -17702,6 +17730,18 @@
     "state": "pending",
     "title": "Donald Trump’s Lame-Duck Foreign Policy",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T04:48:40.158121Z",
+    "id": "tf9dc8a2bdca6",
+    "item_ids": [
+      "479aad624a0c9377"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T02:12:12Z",
+    "state": "pending",
+    "title": "Qwen4-35B-A3B",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-28T13:48:30.413540Z",
