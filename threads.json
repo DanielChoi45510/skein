@@ -106,10 +106,11 @@
       "e01910c803d857cc",
       "b81a56e9bc01999d",
       "c3c9c7f9af88d815",
-      "dc38f51097d7304e"
+      "dc38f51097d7304e",
+      "f305d452e146c763"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T02:04:00Z",
+    "last_item_at": "2026-12-04T08:12:22Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -291,10 +292,11 @@
       "68f5f2cc2729d659",
       "84d6df5581e68765",
       "e0dbb97dae21e2d3",
-      "faabc0188e69a88e"
+      "faabc0188e69a88e",
+      "04dbf99b70060cd3"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T05:37:44Z",
+    "last_item_at": "2026-12-04T07:58:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -6725,6 +6727,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T08:48:31.977448Z",
+    "id": "t58166bc8e2a9",
+    "item_ids": [
+      "ff0fdf452cdb8194"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T22:55:02Z",
+    "state": "pending",
+    "title": "US hopes to move soon on defense licensing mechanism for partners",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T07:48:38.314750Z",
     "id": "t581c45a8445f",
     "item_ids": [
@@ -9759,6 +9773,18 @@
     "state": "pending",
     "title": "Asian American women feel the impact of Nvidia CEO affair scandal and 'spy' accusations",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T08:48:31.977448Z",
+    "id": "t892122403435",
+    "item_ids": [
+      "65e55742fa1db049"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T08:34:20Z",
+    "state": "pending",
+    "title": "From Adidas to the UN: Why a tile is fuelling a row between Morocco and Algeria",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-02T00:48:53.836988Z",
@@ -17044,12 +17070,13 @@
       "23e6339c30a35030",
       "2b3995d48d69e46d",
       "7ca096f1ac55a871",
-      "ecee445433b1b94d"
+      "ecee445433b1b94d",
+      "101e111e50d30695"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T06:01:00Z",
+    "last_item_at": "2026-12-04T08:00:00Z",
     "state": "active",
-    "title": "Republicans · Foreign · Move · Trump",
+    "title": "Nvidia · Republicans · Foreign · Trump",
     "topic_id": "us-politics"
   },
   {
