@@ -421,10 +421,11 @@
       "5024137f866a98a4",
       "344fc63317a28287",
       "0a66dfa34533c4fb",
-      "541683fe6eb88fbb"
+      "541683fe6eb88fbb",
+      "738fae04fdd40377"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T21:23:00Z",
+    "last_item_at": "2026-12-04T00:33:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -944,6 +945,18 @@
     "state": "pending",
     "title": "China tested a new space-based weapon, Pentagon says",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T00:48:57.190767Z",
+    "id": "t06219ceefd24",
+    "item_ids": [
+      "fa56aac0a053d446"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-04T00:48:57.190767Z",
+    "state": "pending",
+    "title": "Do vaginal energy-based devices help relieve symptoms affecting the vagina and bladder after menopause (genitourinary syndrome of menopause)?",
+    "topic_id": "health-sleep"
   },
   {
     "created_at": "2026-12-03T17:48:25.286611Z",
@@ -2128,12 +2141,13 @@
     "created_at": "2026-12-02T00:48:53.836988Z",
     "id": "t1645b216e3e5",
     "item_ids": [
-      "8fdf28f61edc302e"
+      "8fdf28f61edc302e",
+      "be1b86c481c302c6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T23:59:01Z",
-    "state": "pending",
-    "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+    "last_item_at": "2026-12-03T23:59:21Z",
+    "state": "active",
+    "title": "Datasette · Advent",
     "topic_id": "ai-news"
   },
   {
@@ -4432,6 +4446,18 @@
     "topic_id": "jobs-market"
   },
   {
+    "created_at": "2026-12-04T00:48:57.190767Z",
+    "id": "t35c6edd9ccb9",
+    "item_ids": [
+      "7e5e84926d670ec5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T00:00:00Z",
+    "state": "pending",
+    "title": "See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T00:48:37.793432Z",
     "id": "t35ea0b6e7a66",
     "item_ids": [
@@ -6080,12 +6106,13 @@
     "item_ids": [
       "111e3940d1d768d8",
       "26b0a8993aacdbeb",
-      "0f98c9e908e309c1"
+      "0f98c9e908e309c1",
+      "2a65f9c38c789387"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T23:41:39Z",
+    "last_item_at": "2026-12-04T00:04:01Z",
     "state": "active",
-    "title": "Judge · Washington · Transgender · Sports",
+    "title": "Judge · Washington · Transgender · Ban",
     "topic_id": "us-politics"
   },
   {
@@ -7461,6 +7488,18 @@
     "state": "pending",
     "title": "A Glorious Man",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T00:48:57.190767Z",
+    "id": "t659e6d19ba9d",
+    "item_ids": [
+      "1de3c9e46699c271"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T00:00:53Z",
+    "state": "pending",
+    "title": "Trump administration is investigating 28 US colleges over 'affinity' housing based on race",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -9426,6 +9465,18 @@
     "state": "pending",
     "title": "Trump's accounts traded Nvidia shares 44 times this year, records show",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T00:48:57.190767Z",
+    "id": "t857e06f31088",
+    "item_ids": [
+      "6f7391b19c2ccb3a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T23:56:06Z",
+    "state": "pending",
+    "title": "Democrats’ 2028 Presidential Primary Has a Wild-Card State",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-26T09:48:36.356682Z",
@@ -14030,6 +14081,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T00:48:57.190767Z",
+    "id": "tc7abd19d2b19",
+    "item_ids": [
+      "f6f73289489a0bc7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T00:48:00Z",
+    "state": "pending",
+    "title": "What the AIDS Crisis Left Behind",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-28T09:48:30.232082Z",
     "id": "tc7eb430bd74b",
     "item_ids": [
@@ -17760,7 +17823,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T00:34:14Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Melania Trump’s Christmas Decorations: Flowers, Ribbons and a Hologram",
     "topic_id": "us-politics"
   },
