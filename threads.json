@@ -4077,6 +4077,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T23:48:42.286426Z",
+    "id": "t2d6d7c39ff5d",
+    "item_ids": [
+      "5752029f4b9e3458"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T22:57:00Z",
+    "state": "pending",
+    "title": "Isn’t This News?",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T01:41:04.329483Z",
     "id": "t2d83d2589075",
     "item_ids": [
@@ -4978,12 +4990,13 @@
     "created_at": "2026-12-03T14:48:24.489328Z",
     "id": "t37b5f9601211",
     "item_ids": [
-      "eaff04c93c00b2cb"
+      "eaff04c93c00b2cb",
+      "19936946010e4deb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T14:00:08Z",
-    "state": "pending",
-    "title": "From oil field storage to climate tool, the salt caverns now swallowing sewage sludge",
+    "last_item_at": "2026-12-04T22:38:36Z",
+    "state": "active",
+    "title": "New Mexico says 2,600 drums of radioactive waste at US lab pose a significant risk",
     "topic_id": "us-politics"
   },
   {
@@ -5241,7 +5254,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-20T23:11:05Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Rescue Mission",
     "topic_id": "world-news"
   },
@@ -6677,7 +6690,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T23:33:52Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Supreme · Court · Excessive · Alaska",
     "topic_id": "us-politics"
   },
@@ -7822,6 +7835,18 @@
     "state": "pending",
     "title": "EXCLUSIVE: US discussing military training for Syrian forces",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T23:48:42.286426Z",
+    "id": "t61cf77ef73bf",
+    "item_ids": [
+      "cd6763e6f00b68e6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T23:28:59Z",
+    "state": "pending",
+    "title": "10 years on, how 'Pizzagate' changed political discourse in the U.S.",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T06:48:41.327764Z",
@@ -9448,12 +9473,13 @@
       "b89852ee5d21375d",
       "73dbc2ab27ddfc38",
       "c209fa27a992fa31",
-      "14f6a9d9b6416f6d"
+      "14f6a9d9b6416f6d",
+      "ca42fd00d2778d6e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T16:23:00Z",
+    "last_item_at": "2026-12-04T21:29:00Z",
     "state": "active",
-    "title": "Supreme · Court · AR-15 · Gun",
+    "title": "Supreme · AR-15 · Court · Gun",
     "topic_id": "us-politics"
   },
   {
@@ -12362,12 +12388,13 @@
       "9fdd2ac0a2ad87d3",
       "d6ac039676f1ebec",
       "5076895df78a79ed",
-      "c83b50e718040bdd"
+      "c83b50e718040bdd",
+      "d946d8e100caf5a8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T22:18:46Z",
+    "last_item_at": "2026-12-04T23:12:59Z",
     "state": "active",
-    "title": "Nvidia · Trump · Jensen · Huang",
+    "title": "Huang · Trump · Jensen · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -13604,7 +13631,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-20T23:11:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Opinion | Why China Wants to Control a Yacht Maker",
     "topic_id": "world-news"
   },
@@ -15961,6 +15988,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T23:48:42.286426Z",
+    "id": "td5360d2b462a",
+    "item_ids": [
+      "4433753d7865367b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T22:49:00Z",
+    "state": "pending",
+    "title": "Opinion | Congress Can Make a Deal on Tariffs",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T06:48:31.971909Z",
     "id": "td55a525cfaa0",
     "item_ids": [
@@ -17159,6 +17198,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T23:48:42.286426Z",
+    "id": "te7b20e359d22",
+    "item_ids": [
+      "7e5da0b07a5c91c5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T22:56:00Z",
+    "state": "pending",
+    "title": "F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T20:20:33.012568Z",
     "id": "te7fbb70efc77",
     "item_ids": [
@@ -17990,10 +18041,11 @@
       "2b3995d48d69e46d",
       "7ca096f1ac55a871",
       "ecee445433b1b94d",
-      "101e111e50d30695"
+      "101e111e50d30695",
+      "0efd2245fe026c4c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T08:00:00Z",
+    "last_item_at": "2026-12-04T22:59:44Z",
     "state": "active",
     "title": "Nvidia · Republicans · Foreign · Trump",
     "topic_id": "us-politics"
@@ -19010,6 +19062,18 @@
     "state": "pending",
     "title": "FIFA picks US to co-host 2031 Women's World Cup and UK for 2035 edition",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T23:48:42.286426Z",
+    "id": "tfd11746184a3",
+    "item_ids": [
+      "d5586bff1aad9fb6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T00:00:00Z",
+    "state": "pending",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
