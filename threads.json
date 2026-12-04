@@ -296,10 +296,11 @@
       "faabc0188e69a88e",
       "04dbf99b70060cd3",
       "854108268f682181",
-      "a637a3faedef46f5"
+      "a637a3faedef46f5",
+      "b878f767878a7b5e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T11:25:00Z",
+    "last_item_at": "2026-12-04T12:00:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -570,10 +571,11 @@
       "b40cd25488655598",
       "8129c8e022f4c870",
       "a78d5ee063e1bee1",
-      "940fa4c62b8aced4"
+      "940fa4c62b8aced4",
+      "c1004dd3f3a2d3ee"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T05:40:46Z",
+    "last_item_at": "2026-12-04T12:43:00Z",
     "state": "active",
     "title": "Real Estate",
     "topic_id": "markets"
@@ -2489,6 +2491,18 @@
     "state": "pending",
     "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
     "topic_id": "jobs-market"
+  },
+  {
+    "created_at": "2026-12-04T12:48:27.881669Z",
+    "id": "t19f29c65c916",
+    "item_ids": [
+      "cd608e8a102e31e0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T12:00:00Z",
+    "state": "pending",
+    "title": "The Mass Appeal of The Departed",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T20:20:33.012568Z",
@@ -4448,12 +4462,14 @@
       "ed36a6f663ddfbb0",
       "ee4f4765ef2148cf",
       "b29cd02dde08de01",
-      "09371aa900006e47"
+      "09371aa900006e47",
+      "838c23a05f14a2db",
+      "ba6e84b552ffe317"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T20:28:54Z",
+    "last_item_at": "2026-12-04T07:24:44Z",
     "state": "active",
-    "title": "AI · Frontier",
+    "title": "OpenAI · Frontier · AI",
     "topic_id": "ai-news"
   },
   {
@@ -6277,6 +6293,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T12:48:27.881669Z",
+    "id": "t4ff442fd2a9a",
+    "item_ids": [
+      "980e45b61e0cd591"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T10:04:37Z",
+    "state": "pending",
+    "title": "South America's Mercosur leaders gather amid Milei-Lula tensions, trade disputes",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-04T09:48:34.326897Z",
     "id": "t5030d7ac73d2",
     "item_ids": [
@@ -6480,10 +6508,11 @@
     "item_ids": [
       "bd12d14daf2854f1",
       "8dc76ee04e5261c4",
-      "d237c08e534d9d69"
+      "d237c08e534d9d69",
+      "7e2990c44b0acb7b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T23:31:14Z",
+    "last_item_at": "2026-12-04T11:50:04Z",
     "state": "active",
     "title": "Russia · Call",
     "topic_id": "world-news"
@@ -7356,6 +7385,18 @@
     "last_item_at": "2026-11-21T11:00:00Z",
     "state": "cooling",
     "title": "JD Vance Should Not Be Finger-Pointing in the Midst of War",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T12:48:27.881669Z",
+    "id": "t5fe0d15ba258",
+    "item_ids": [
+      "9df2cde2d96a9302"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T12:03:22Z",
+    "state": "pending",
+    "title": "Jensen Huang’s Congressional Grilling",
     "topic_id": "world-news"
   },
   {
@@ -9855,12 +9896,13 @@
     "created_at": "2026-12-03T22:48:39.012636Z",
     "id": "t88ed65fb4408",
     "item_ids": [
-      "d6b6a32a1b442e60"
+      "d6b6a32a1b442e60",
+      "48f4bde22a126992"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T17:00:00Z",
-    "state": "pending",
-    "title": "The latest AI news we announced in November 2026",
+    "last_item_at": "2026-12-04T12:00:00Z",
+    "state": "active",
+    "title": "Reframing reality",
     "topic_id": "ai-news"
   },
   {
@@ -12387,7 +12429,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T11:48:41Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Valve · AI · Slop",
     "topic_id": "ai-news"
   },
@@ -12803,12 +12845,13 @@
       "17592ef682e98806",
       "b8812718c073399e",
       "91aeccdfd5270ab5",
-      "d84a407eb6992f0f"
+      "d84a407eb6992f0f",
+      "d428c30b5251c4aa"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T10:04:07Z",
+    "last_item_at": "2026-12-04T10:50:55Z",
     "state": "active",
-    "title": "Nvidia · AI · Chips · China",
+    "title": "Nvidia · Chinese · AI · Chips",
     "topic_id": "us-politics"
   },
   {
@@ -12943,6 +12986,18 @@
     "last_item_at": "2026-11-28T10:23:59Z",
     "state": "cooling",
     "title": "Explosion · Afghanistan",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T12:48:27.881669Z",
+    "id": "tb24b805f6b9a",
+    "item_ids": [
+      "8f176a0d1bbc9bf0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T11:26:52Z",
+    "state": "pending",
+    "title": "Kremlin says it is hard to imagine negotiating with Europeans as 'transcript' dispute escalates with UK and France",
     "topic_id": "world-news"
   },
   {
@@ -13186,7 +13241,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T12:00:01Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Ishiguro on Sam Altman’s Vision of the Future",
     "topic_id": "us-politics"
   },
@@ -15539,7 +15594,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T11:55:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "China · Trump · Tariffs · Trade",
     "topic_id": "world-news"
   },
@@ -16039,12 +16094,13 @@
     "created_at": "2026-12-04T10:48:44.667928Z",
     "id": "tdf6e257a70f1",
     "item_ids": [
-      "d88f0863189396fd"
+      "d88f0863189396fd",
+      "3d9ad95ba3ba36c5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T10:03:52Z",
-    "state": "pending",
-    "title": "How to Help Hundreds of Billions of Animals",
+    "last_item_at": "2026-12-04T12:00:01Z",
+    "state": "active",
+    "title": "Why Factory Farming Still Exists",
     "topic_id": "us-politics"
   },
   {
@@ -16797,10 +16853,11 @@
       "585999c9b423de25",
       "5979feb8291128d4",
       "4458ee0e5a3f4710",
-      "ccc1d872ce8e8736"
+      "ccc1d872ce8e8736",
+      "e5ec1ceb3a797cfc"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-03T22:12:10Z",
+    "last_item_at": "2026-12-04T12:16:54Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
