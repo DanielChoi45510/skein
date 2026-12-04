@@ -811,12 +811,13 @@
     "created_at": "2026-12-04T10:48:44.667928Z",
     "id": "t031c063dbfbf",
     "item_ids": [
-      "9acae0bef61acea7"
+      "9acae0bef61acea7",
+      "82f0f65b2d455fc8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T10:02:41Z",
-    "state": "pending",
-    "title": "Do You Know What a Neocloud Is? Your Retirement Fund Might.",
+    "last_item_at": "2026-12-04T19:58:14Z",
+    "state": "active",
+    "title": "The A.I. Debt Pile, Explained",
     "topic_id": "us-politics"
   },
   {
@@ -6967,6 +6968,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T20:48:49.136702Z",
+    "id": "t566c47b6a0db",
+    "item_ids": [
+      "cdf584a89a3258ef"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T20:37:21Z",
+    "state": "pending",
+    "title": "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t567767702621",
     "item_ids": [
@@ -7594,6 +7607,18 @@
     "state": "cooling",
     "title": "In France’s Angry Autumn, TV News Channels Are Accused of Stirring the Pot",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T20:48:49.136702Z",
+    "id": "t5fb985abe519",
+    "item_ids": [
+      "7de95de3e09f202a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T20:37:49Z",
+    "state": "pending",
+    "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-01T18:48:55.877952Z",
@@ -9644,10 +9669,11 @@
       "58a5e641d971db9d",
       "5f96e607b56ae8a1",
       "0ad42cc470ec465f",
-      "bdfc5dd2d7027945"
+      "bdfc5dd2d7027945",
+      "d25eba122fb6fa10"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T21:54:03Z",
+    "last_item_at": "2026-12-04T20:08:00Z",
     "state": "active",
     "title": "Summit · Xi · Trump · Putin",
     "topic_id": "world-news"
@@ -10051,6 +10077,18 @@
     "last_item_at": "2026-12-04T13:35:38Z",
     "state": "pending",
     "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-04T20:48:49.136702Z",
+    "id": "t875d36ceac21",
+    "item_ids": [
+      "f2210d108895ddba"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T19:48:39Z",
+    "state": "pending",
+    "title": "Ars Live: How to make sure AI benefits society",
     "topic_id": "ai-news"
   },
   {
@@ -11779,12 +11817,13 @@
     "id": "t9ed67608826d",
     "item_ids": [
       "a49d6fcbb25cd20f",
-      "cdb2f28a850e9635"
+      "cdb2f28a850e9635",
+      "715e43e265163a04"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-24T22:55:15Z",
-    "state": "cooling",
-    "title": "An unclassified CIA system was breached in a cyberattack, AP source says",
+    "last_item_at": "2026-12-04T20:22:24Z",
+    "state": "active",
+    "title": "Unclassified · U.S · Agencies",
     "topic_id": "us-politics"
   },
   {
@@ -12341,6 +12380,18 @@
     "state": "pending",
     "title": "Unexpected Forces Closing ’Round You",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T20:48:49.136702Z",
+    "id": "ta68899f90961",
+    "item_ids": [
+      "f929cbd0d3804b87"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T19:11:20Z",
+    "state": "pending",
+    "title": "Chinese neuroscience researcher from Princeton University is released from ICE detention",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -13462,10 +13513,11 @@
       "9026e09afbbefae9",
       "31584dcc015cb7d9",
       "b048303ee97c6005",
-      "570dcf3408d3f9cc"
+      "570dcf3408d3f9cc",
+      "e8e8959d690ca3f7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T18:43:00Z",
+    "last_item_at": "2026-12-04T20:03:12Z",
     "state": "active",
     "title": "Jensen · Huang · Nvidia · China",
     "topic_id": "world-news"
@@ -17477,10 +17529,11 @@
       "a9babd10ecbb306a",
       "ad20c79c07e478dd",
       "c7ccad7ffc321235",
-      "dd3a89bd422719d5"
+      "dd3a89bd422719d5",
+      "4a56183052703199"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-04T18:36:59Z",
+    "last_item_at": "2026-12-04T20:15:29Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
