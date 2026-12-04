@@ -107,10 +107,12 @@
       "b81a56e9bc01999d",
       "c3c9c7f9af88d815",
       "dc38f51097d7304e",
-      "f305d452e146c763"
+      "f305d452e146c763",
+      "0b46c8d04935649b",
+      "98da64080d68ab46"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T08:12:22Z",
+    "last_item_at": "2026-12-04T22:26:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -453,10 +455,11 @@
       "d7f2698d36fe7c12",
       "761617397c069379",
       "05af2368eb7c4655",
-      "108c78ef24353a5f"
+      "108c78ef24353a5f",
+      "c9cf9d6a9e73caaf"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T21:27:00Z",
+    "last_item_at": "2026-12-04T22:18:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -498,10 +501,11 @@
       "f15c61b6f91079ba",
       "d295c9543f15a371",
       "efadfabd6c0f3bae",
-      "8c948c69785ca7a6"
+      "8c948c69785ca7a6",
+      "da443d45199d94a7"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T18:17:50Z",
+    "last_item_at": "2026-12-04T22:27:00Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -1113,12 +1117,13 @@
       "80b719ceddab7fa4",
       "1634b4ac7ede7188",
       "e5cf5ccfa3d15ef1",
-      "dc584abc65a47f9b"
+      "dc584abc65a47f9b",
+      "e1339eeac2a7d204"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T16:00:02Z",
+    "last_item_at": "2026-12-04T22:16:55Z",
     "state": "active",
-    "title": "Don’t · Opportunity · Democrats",
+    "title": "Democrats · Don’t · Opportunity · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -3631,6 +3636,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T22:48:29.878620Z",
+    "id": "t2719dbac9e8a",
+    "item_ids": [
+      "d612321e8f161cb7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T21:59:07Z",
+    "state": "pending",
+    "title": "San Antonio police say ‘preliminary information’ indicates ICE officer shot someone",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T20:48:27.182294Z",
     "id": "t27f58013906a",
     "item_ids": [
@@ -4230,6 +4247,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T22:48:29.878620Z",
+    "id": "t2ee001748bf4",
+    "item_ids": [
+      "1d29f07f48732dee"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T21:55:00Z",
+    "state": "pending",
+    "title": "A Fight Over Money Is Pitting Europe’s Past Against Its Future",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t2efcd097eff6",
     "item_ids": [
@@ -4271,12 +4300,14 @@
     "item_ids": [
       "0c0c7f7e6b3ef912",
       "2828cc005a52ce2b",
-      "34ed310d152901dc"
+      "34ed310d152901dc",
+      "cc96aeb28fd95623",
+      "025fc46674bbb4ac"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T18:47:35Z",
+    "last_item_at": "2026-12-04T22:43:13Z",
     "state": "active",
-    "title": "John · Bolton · Sentenced",
+    "title": "John · Bolton · Sentenced · Classified",
     "topic_id": "us-politics"
   },
   {
@@ -4484,7 +4515,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T22:25:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "UN · Chief · Race · Nusseibeh",
     "topic_id": "world-news"
   },
@@ -4892,6 +4923,18 @@
     "last_item_at": "2026-11-23T09:26:00Z",
     "state": "cooling",
     "title": "Kim · Jong · Un",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T22:48:29.878620Z",
+    "id": "t372872345bb0",
+    "item_ids": [
+      "f88b363b380aa27a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T22:22:34Z",
+    "state": "pending",
+    "title": "Top Rubio aide becomes the latest senior official to leave US State Department",
     "topic_id": "world-news"
   },
   {
@@ -6132,7 +6175,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T22:00:05Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Netflix · India · Pakistan",
     "topic_id": "world-news"
   },
@@ -9672,12 +9715,13 @@
       "5f96e607b56ae8a1",
       "0ad42cc470ec465f",
       "bdfc5dd2d7027945",
-      "d25eba122fb6fa10"
+      "d25eba122fb6fa10",
+      "d621b5915fa42035"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T20:08:00Z",
+    "last_item_at": "2026-12-04T22:10:00Z",
     "state": "active",
-    "title": "Summit · Xi · Trump · Putin",
+    "title": "Putin · Summit · Xi · Trump",
     "topic_id": "world-news"
   },
   {
@@ -12316,10 +12360,12 @@
       "7ad16acf6ff82fbb",
       "cc2f58044596e892",
       "9fdd2ac0a2ad87d3",
-      "d6ac039676f1ebec"
+      "d6ac039676f1ebec",
+      "5076895df78a79ed",
+      "c83b50e718040bdd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T21:06:00Z",
+    "last_item_at": "2026-12-04T22:18:46Z",
     "state": "active",
     "title": "Nvidia · Trump · Jensen · Huang",
     "topic_id": "us-politics"
@@ -14207,12 +14253,13 @@
       "feb1bd994914e5e6",
       "37ac5d2bcfe8c21c",
       "409aab3a032626cb",
-      "824769f3a4eef9d3"
+      "824769f3a4eef9d3",
+      "85883e13b056a936"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T22:28:00Z",
+    "last_item_at": "2026-12-04T22:11:00Z",
     "state": "active",
-    "title": "Far · Right · Spain · Election",
+    "title": "Right · Far · Spain · Election",
     "topic_id": "world-news"
   },
   {
@@ -14949,12 +14996,25 @@
     "id": "tc722a64e3ad2",
     "item_ids": [
       "90e2fbec7c1f3599",
-      "f7074e453b38e0ec"
+      "f7074e453b38e0ec",
+      "21e1aac48bb86fa5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T18:12:00Z",
+    "last_item_at": "2026-12-04T21:35:41Z",
     "state": "active",
-    "title": "Drops · Leaflets · Calling",
+    "title": "Plane · Drops · Leaflets · Calling",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T22:48:29.878620Z",
+    "id": "tc781c560d794",
+    "item_ids": [
+      "86a29638237afc1a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T22:00:50Z",
+    "state": "pending",
+    "title": "Flu is surging across the US, fueled by shopping and holiday gatherings",
     "topic_id": "world-news"
   },
   {
@@ -15186,6 +15246,18 @@
     "last_item_at": "2026-11-23T13:00:00Z",
     "state": "pending",
     "title": "Why I Changed My Mind About the Death Penalty",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T22:48:29.878620Z",
+    "id": "tcb13af6f4b6b",
+    "item_ids": [
+      "05b09e6d624e97fc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T21:57:00Z",
+    "state": "pending",
+    "title": "16 Books We Read This Week",
     "topic_id": "us-politics"
   },
   {
@@ -16004,6 +16076,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T22:48:29.878620Z",
+    "id": "td6cce330cfbf",
+    "item_ids": [
+      "0930f88c664f096e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T22:40:00Z",
+    "state": "pending",
+    "title": "Last Chance for a Military Rebuild",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T12:48:38.359677Z",
     "id": "td6f11277ef0a",
     "item_ids": [
@@ -16636,10 +16720,11 @@
       "45000cf07506ace6",
       "553213157b76941a",
       "7f1dcc6283d5d7ea",
-      "35ed7f9eae03e038"
+      "35ed7f9eae03e038",
+      "41af74bc6171e583"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T14:00:00Z",
+    "last_item_at": "2026-12-04T22:43:48Z",
     "state": "active",
     "title": "AI · Use · Work",
     "topic_id": "us-politics"
@@ -16983,7 +17068,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T22:24:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "End · Ford · Germany",
     "topic_id": "world-news"
   },
@@ -17214,6 +17299,18 @@
     "state": "pending",
     "title": "An Anticommunist’s Long Road to U.S. Citizenship",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T22:48:29.878620Z",
+    "id": "te9f500002188",
+    "item_ids": [
+      "ccdefce6091435d2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T22:32:58Z",
+    "state": "pending",
+    "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-28T10:23:02.528772Z",
