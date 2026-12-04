@@ -445,10 +445,12 @@
       "74392f6153941532",
       "b3d4ac012d8a33bd",
       "0ce266c04f3fdb0f",
-      "38a0a4a5e2606637"
+      "38a0a4a5e2606637",
+      "d7f2698d36fe7c12",
+      "761617397c069379"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T12:55:00Z",
+    "last_item_at": "2026-12-04T16:46:12Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -1098,12 +1100,13 @@
       "c3e470eb3f2ed285",
       "80b719ceddab7fa4",
       "1634b4ac7ede7188",
-      "e5cf5ccfa3d15ef1"
+      "e5cf5ccfa3d15ef1",
+      "dc584abc65a47f9b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T10:04:07Z",
+    "last_item_at": "2026-12-04T16:00:02Z",
     "state": "active",
-    "title": "Democrats · Don’t",
+    "title": "Don’t · Opportunity · Democrats",
     "topic_id": "us-politics"
   },
   {
@@ -2641,12 +2644,25 @@
       "34f1e40996a40034",
       "2c5cbe7cf47acee3",
       "a3cac6b399d065c2",
-      "24894198a32aea73"
+      "24894198a32aea73",
+      "ab2ab4a9cb3a69c8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T10:04:05Z",
+    "last_item_at": "2026-12-04T16:18:00Z",
     "state": "active",
-    "title": "Warren · Buffett · Right · Street",
+    "title": "Warren · Buffett · Right · Legacy",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T16:48:37.185810Z",
+    "id": "t1b81934c8be3",
+    "item_ids": [
+      "0a0ea3bc4f53473e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T16:19:00Z",
+    "state": "pending",
+    "title": "The Case for Pass/Fail Grades in Medical School",
     "topic_id": "us-politics"
   },
   {
@@ -3993,6 +4009,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T16:48:37.185810Z",
+    "id": "t2d87b94cfb7d",
+    "item_ids": [
+      "7dd96501f27b5a89"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T16:00:00Z",
+    "state": "pending",
+    "title": "Expanding AI access for California’s public servants",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-01T08:48:37.075525Z",
     "id": "t2da9c92ee0e1",
     "item_ids": [
@@ -4773,6 +4801,18 @@
     "state": "cooling",
     "title": "How AI Can Prevent More System Outages",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T16:48:37.185810Z",
+    "id": "t370d7b3f8985",
+    "item_ids": [
+      "8bb43884b6a380a2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T16:18:03Z",
+    "state": "pending",
+    "title": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -6209,6 +6249,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T16:48:37.185810Z",
+    "id": "t4e1f4a8dea75",
+    "item_ids": [
+      "203775669057c5a6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T16:00:32Z",
+    "state": "pending",
+    "title": "How deadly riots in Indonesia's Papua region unfolded",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T12:48:38.475626Z",
     "id": "t4e7f8bce89da",
     "item_ids": [
@@ -6567,6 +6619,18 @@
     "state": "cooling",
     "title": "People report Claude sabotages any ML-related projects/tasks",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-04T16:48:37.185810Z",
+    "id": "t547e7506d49d",
+    "item_ids": [
+      "e558f05f20d8cadf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T15:32:51Z",
+    "state": "pending",
+    "title": "Pakistan PM offers to host Iran, US talks in Islamabad",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-03T18:48:40.454621Z",
@@ -8735,7 +8799,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-24T15:57:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Survivor Benefits Must Be Fixed by Congress",
     "topic_id": "us-politics"
   },
@@ -9198,10 +9262,11 @@
       "3dacba0347fa5505",
       "b89852ee5d21375d",
       "73dbc2ab27ddfc38",
-      "c209fa27a992fa31"
+      "c209fa27a992fa31",
+      "14f6a9d9b6416f6d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T06:00:00Z",
+    "last_item_at": "2026-12-04T16:23:00Z",
     "state": "active",
     "title": "Supreme · Court · AR-15 · Gun",
     "topic_id": "us-politics"
@@ -9210,12 +9275,13 @@
     "created_at": "2026-12-04T04:48:40.158121Z",
     "id": "t7b248c29e327",
     "item_ids": [
-      "bfbbab9cceb97e00"
+      "bfbbab9cceb97e00",
+      "5ca1303dc53366e6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T03:47:35Z",
-    "state": "pending",
-    "title": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
+    "last_item_at": "2026-12-04T16:24:06Z",
+    "state": "active",
+    "title": "Super · PAC · Cash",
     "topic_id": "us-politics"
   },
   {
@@ -9275,7 +9341,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T16:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "How Congress Can Check the Courts",
     "topic_id": "us-politics"
   },
@@ -9811,6 +9877,18 @@
     "state": "cooling",
     "title": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T16:48:37.185810Z",
+    "id": "t866c9a26bde1",
+    "item_ids": [
+      "698443d3dbac497c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T13:26:00Z",
+    "state": "pending",
+    "title": "Wall Street to launch all-night share trading",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-03T01:48:30.637670Z",
@@ -10442,6 +10520,18 @@
     "state": "pending",
     "title": "The Call for Civility in a Divided Government",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T16:48:37.185810Z",
+    "id": "t9102cf118cf9",
+    "item_ids": [
+      "f303c6ece0a541bc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T12:37:52Z",
+    "state": "pending",
+    "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-30T22:48:39.012954Z",
@@ -12050,12 +12140,13 @@
       "50610ef0b8feec9a",
       "87be3c35af338e4c",
       "a83e7d40e53e124c",
-      "b3da1b591b289970"
+      "b3da1b591b289970",
+      "f4e8d99866e13b25"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T13:22:42Z",
+    "last_item_at": "2026-12-04T16:32:40Z",
     "state": "active",
-    "title": "Nvidia · Trump · Jensen · Huang",
+    "title": "Huang · Nvidia · Trump · Jensen",
     "topic_id": "us-politics"
   },
   {
@@ -15337,12 +15428,13 @@
     "id": "td2b2dbf3cb6b",
     "item_ids": [
       "f8a3d7fb857feb73",
-      "19062bddc7b72974"
+      "19062bddc7b72974",
+      "0ec83af289276e3f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T00:30:18Z",
+    "last_item_at": "2026-12-04T16:23:00Z",
     "state": "active",
-    "title": "MLB says it is locking out players, advancing labor fight that risks 2027 season",
+    "title": "Labor · Major · League · Baseball",
     "topic_id": "us-politics"
   },
   {
@@ -17036,10 +17128,11 @@
       "5979feb8291128d4",
       "4458ee0e5a3f4710",
       "ccc1d872ce8e8736",
-      "e5ec1ceb3a797cfc"
+      "e5ec1ceb3a797cfc",
+      "adfd18f46a8415a6"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-04T12:16:54Z",
+    "last_item_at": "2026-12-04T16:42:01Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -17177,10 +17270,11 @@
       "4f3ec132f13fb8d5",
       "0900853d5041d86b",
       "90d1a7fa58d0768c",
-      "9530b892c6659971"
+      "9530b892c6659971",
+      "0b4acab2c6df5b82"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-03T12:21:00Z",
+    "last_item_at": "2026-12-04T16:33:00Z",
     "state": "active",
     "title": "Tablets",
     "topic_id": "tech-trackers"
