@@ -103,10 +103,11 @@
       "03c5c562c15d07d2",
       "67b7123d41b0b692",
       "1a1aa5a267918364",
-      "e01910c803d857cc"
+      "e01910c803d857cc",
+      "b81a56e9bc01999d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T17:03:08Z",
+    "last_item_at": "2026-12-04T02:04:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -155,10 +156,11 @@
       "828f85b0f2e69e58",
       "3149f52bb06d684c",
       "5b7cc90e13fa0824",
-      "dcc42d0c8e041803"
+      "dcc42d0c8e041803",
+      "5de2bd8a0c1fb9f2"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T17:00:23Z",
+    "last_item_at": "2026-12-04T02:02:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -8626,12 +8628,13 @@
     "created_at": "2026-12-02T10:48:38.078152Z",
     "id": "t781c316d78a3",
     "item_ids": [
-      "a866ed0d38af2fcf"
+      "a866ed0d38af2fcf",
+      "48fbc7a8ab9390cb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T09:00:09Z",
-    "state": "pending",
-    "title": "A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny",
+    "last_item_at": "2026-12-04T02:30:30Z",
+    "state": "active",
+    "title": "Woman detained along with her father by ICE at Seattle airport details the confrontation",
     "topic_id": "us-politics"
   },
   {
@@ -14956,6 +14959,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T02:48:51.138648Z",
+    "id": "td48cd288bc3c",
+    "item_ids": [
+      "1a8573310b74de56"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T02:00:00Z",
+    "state": "pending",
+    "title": "The 48 Hours When Iran’s Future Hung in the Balance",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T17:48:45.483947Z",
     "id": "td49664950b34",
     "item_ids": [
@@ -16300,6 +16315,18 @@
     "last_item_at": "2026-12-02T08:23:26Z",
     "state": "pending",
     "title": "Chinese cuisine gains Unesco cultural heritage status",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T02:48:51.138648Z",
+    "id": "teac5b77da5f0",
+    "item_ids": [
+      "09fb35027fc6871d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T01:51:56Z",
+    "state": "pending",
+    "title": "Number of billionaires hits record high, banking giant says",
     "topic_id": "world-news"
   },
   {
