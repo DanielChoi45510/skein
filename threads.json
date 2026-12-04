@@ -206,10 +206,11 @@
       "70fcb00ce3ad30fa",
       "083d0c657144759a",
       "7393333959a6871d",
-      "eaf74305718ff9f4"
+      "eaf74305718ff9f4",
+      "f89ce6c3a0933135"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T07:10:00Z",
+    "last_item_at": "2026-12-04T10:44:59Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -293,10 +294,11 @@
       "84d6df5581e68765",
       "e0dbb97dae21e2d3",
       "faabc0188e69a88e",
-      "04dbf99b70060cd3"
+      "04dbf99b70060cd3",
+      "854108268f682181"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T07:58:00Z",
+    "last_item_at": "2026-12-04T10:02:06Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -327,10 +329,11 @@
       "68a52f6297e5a55e",
       "cc2fd653c495e275",
       "1ec4bcbbd12408b2",
-      "46b599658040941a"
+      "46b599658040941a",
+      "445eb682f39a67ba"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T10:30:00Z",
+    "last_item_at": "2026-12-04T10:30:00Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -433,10 +436,13 @@
       "541683fe6eb88fbb",
       "738fae04fdd40377",
       "7073cd99454b9761",
-      "73495b43359bb5b5"
+      "73495b43359bb5b5",
+      "0a4121f267ac7a95",
+      "74392f6153941532",
+      "b3d4ac012d8a33bd"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T09:32:00Z",
+    "last_item_at": "2026-12-04T10:21:45Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -533,10 +539,11 @@
       "995d78734be2e419",
       "37d4aed335016a6b",
       "b9bb4d4a105d8e7e",
-      "31c1f7106ea8e404"
+      "31c1f7106ea8e404",
+      "2cc9ba5621c11d32"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T23:47:00Z",
+    "last_item_at": "2026-12-04T09:50:20Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -575,10 +582,12 @@
       "c4ff3195c3d8cde0",
       "d77348f11814633d",
       "54a106d1d2ffeb6f",
-      "1f0b73830774f548"
+      "1f0b73830774f548",
+      "82db1e6fd37b17b7",
+      "bb02b99ca261f06b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T10:01:12Z",
+    "last_item_at": "2026-12-04T10:00:28Z",
     "state": "active",
     "title": "Consumer Staples",
     "topic_id": "markets"
@@ -779,6 +788,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T10:48:44.667928Z",
+    "id": "t031c063dbfbf",
+    "item_ids": [
+      "9acae0bef61acea7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T10:02:41Z",
+    "state": "pending",
+    "title": "Do You Know What a Neocloud Is? Your Retirement Fund Might.",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-01T23:48:28.984623Z",
     "id": "t0327f42b10e2",
     "item_ids": [
@@ -812,7 +833,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T10:02:08Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Donate This Holiday Season: Food Banks Need Your Help",
     "topic_id": "us-politics"
   },
@@ -1304,7 +1325,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T10:00:42Z",
-    "state": "active",
+    "state": "cooling",
     "title": "U.S · Boat",
     "topic_id": "us-politics"
   },
@@ -2296,6 +2317,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T10:48:44.667928Z",
+    "id": "t17cc9c5a0a85",
+    "item_ids": [
+      "a964331429b6beb7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T07:46:27Z",
+    "state": "pending",
+    "title": "How an Omani smugglers' cove became front line in Iran's war on shipping",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t17d6a3f02dce",
     "item_ids": [
@@ -2549,10 +2582,11 @@
       "acb7be9c76087201",
       "34f1e40996a40034",
       "2c5cbe7cf47acee3",
-      "a3cac6b399d065c2"
+      "a3cac6b399d065c2",
+      "24894198a32aea73"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T01:48:03Z",
+    "last_item_at": "2026-12-04T10:04:05Z",
     "state": "active",
     "title": "Warren · Buffett · Right · Street",
     "topic_id": "us-politics"
@@ -3754,6 +3788,18 @@
     "state": "pending",
     "title": "Opinion | Putin’s Restraint on Nuclear Weapons Is Self-Interested",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T10:48:44.667928Z",
+    "id": "t2be453ca6b43",
+    "item_ids": [
+      "0dd468745803ee45"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-04T10:04:09Z",
+    "state": "pending",
+    "title": "Lillordag: the Nordic ritual that can brighten your week",
+    "topic_id": "health-sleep"
   },
   {
     "created_at": "2026-11-24T09:48:40.359719Z",
@@ -6040,6 +6086,18 @@
     "state": "pending",
     "title": "US rapper Don Toliver postpones London show after Manchester gig evacuation",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T10:48:44.667928Z",
+    "id": "t4e0513d3526c",
+    "item_ids": [
+      "61a172b9b1d4d574"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T10:04:00Z",
+    "state": "pending",
+    "title": "Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T01:41:04.329483Z",
@@ -13123,7 +13181,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-24T10:02:22Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "I Was Disabled in Middle Age. It Opened Up the World.",
     "topic_id": "us-politics"
   },
@@ -13641,6 +13699,18 @@
     "state": "pending",
     "title": "Trump vows to work with Democrats to cap credit card interest rates at 10%",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T10:48:44.667928Z",
+    "id": "tbd6762bce5eb",
+    "item_ids": [
+      "a99e557c24cd1101"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T10:02:55Z",
+    "state": "pending",
+    "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T20:20:33.012568Z",
@@ -15897,6 +15967,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T10:48:44.667928Z",
+    "id": "tdf6e257a70f1",
+    "item_ids": [
+      "d88f0863189396fd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T10:03:52Z",
+    "state": "pending",
+    "title": "How to Help Hundreds of Billions of Animals",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T22:48:39.012636Z",
     "id": "tdfe41cc5c5f8",
     "item_ids": [
@@ -17002,7 +17084,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T14:18:13Z",
-    "state": "pending",
+    "state": "active",
     "title": "Here’s the latest.",
     "topic_id": "us-politics"
   },
@@ -17639,12 +17721,13 @@
     "item_ids": [
       "74ed28de1f10e06c",
       "320f4d02f7f4af68",
-      "9193887d98523ec0"
+      "9193887d98523ec0",
+      "3aeacbf842de33b5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T11:00:00Z",
+    "last_item_at": "2026-12-04T10:04:03Z",
     "state": "active",
-    "title": "The End of the Netanyahu Era?",
+    "title": "Israel · Netanyahu",
     "topic_id": "us-politics"
   },
   {
@@ -18023,7 +18106,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T10:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "How the Trump administration is using a post-9/11 counterterrorism tool at home",
     "topic_id": "us-politics"
   },
