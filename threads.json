@@ -208,10 +208,11 @@
       "083d0c657144759a",
       "7393333959a6871d",
       "eaf74305718ff9f4",
-      "f89ce6c3a0933135"
+      "f89ce6c3a0933135",
+      "7aaeb23e226fd9f4"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T10:44:59Z",
+    "last_item_at": "2026-12-04T13:55:06Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -484,10 +485,12 @@
       "aa46bbd3607444a8",
       "a3b72872ed8813d4",
       "63e45eaec148ae96",
-      "484e271bb6a01be7"
+      "484e271bb6a01be7",
+      "044d34476541ec82",
+      "f15c61b6f91079ba"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T11:32:28Z",
+    "last_item_at": "2026-12-04T15:40:30Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -3860,12 +3863,13 @@
     "created_at": "2026-12-04T10:48:44.667928Z",
     "id": "t2be453ca6b43",
     "item_ids": [
-      "0dd468745803ee45"
+      "0dd468745803ee45",
+      "f2df7774ef3f230c"
     ],
     "kind": "question",
-    "last_item_at": "2026-12-04T10:04:09Z",
-    "state": "pending",
-    "title": "Lillordag: the Nordic ritual that can brighten your week",
+    "last_item_at": "2026-12-04T14:54:25Z",
+    "state": "active",
+    "title": "Nordic · Ritual · Brighten",
     "topic_id": "health-sleep"
   },
   {
@@ -5709,6 +5713,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T15:48:46.825284Z",
+    "id": "t466d25dfbca1",
+    "item_ids": [
+      "cba0fc5d3061be8c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T14:51:45Z",
+    "state": "pending",
+    "title": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-24T16:48:53.011391Z",
     "id": "t466ddda3d7c1",
     "item_ids": [
@@ -6436,6 +6452,18 @@
     "last_item_at": "2026-12-02T21:49:00Z",
     "state": "pending",
     "title": "The Ballot Box Is the Term Limit",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T15:48:46.825284Z",
+    "id": "t519b5d829499",
+    "item_ids": [
+      "1706c4fab833c53e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T15:44:47Z",
+    "state": "pending",
+    "title": "A Misguided Effort to Add Government Regulation of the Internet",
     "topic_id": "us-politics"
   },
   {
@@ -8882,7 +8910,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-20T15:20:14Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Inside COP31: Part Trade Show, Part Climate Therapy Session",
     "topic_id": "world-news"
   },
@@ -9809,6 +9837,18 @@
     "topic_id": "health-wellbeing"
   },
   {
+    "created_at": "2026-12-04T15:48:46.825284Z",
+    "id": "t86c64486ea12",
+    "item_ids": [
+      "9b1494fde5c4d1ea"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T13:35:38Z",
+    "state": "pending",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t877953abeed0",
     "item_ids": [
@@ -10031,12 +10071,13 @@
     "id": "t8a0d8af8c4b2",
     "item_ids": [
       "8b8ffa82a2b7fb2e",
-      "3fb85815085701a2"
+      "3fb85815085701a2",
+      "e0c27f51ff188889"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T15:38:28Z",
+    "last_item_at": "2026-12-04T15:43:31Z",
     "state": "active",
-    "title": "A Bright View of Saturn",
+    "title": "A Nebula Close-Up",
     "topic_id": "world-news"
   },
   {
@@ -11728,6 +11769,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T15:48:46.825284Z",
+    "id": "ta28d0fe08a4e",
+    "item_ids": [
+      "c352bb26f99dbc4c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T15:17:29Z",
+    "state": "pending",
+    "title": "Coetze reclaims 50m backstroke world record as US freestyle teams dominate in Beijing",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "ta296c6f7e2c9",
     "item_ids": [
@@ -11996,7 +12049,8 @@
       "2c47436b836eac9e",
       "50610ef0b8feec9a",
       "87be3c35af338e4c",
-      "a83e7d40e53e124c"
+      "a83e7d40e53e124c",
+      "b3da1b591b289970"
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T13:22:42Z",
@@ -12252,12 +12306,13 @@
     "created_at": "2026-12-04T07:48:38.284168Z",
     "id": "ta8d99a71a462",
     "item_ids": [
-      "c0a9f6f3b530e891"
+      "c0a9f6f3b530e891",
+      "c2bb20cfdcfee0e3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T05:04:08Z",
-    "state": "pending",
-    "title": "Slower pace of US job growth anticipated in November after October's surge",
+    "last_item_at": "2026-12-04T14:59:42Z",
+    "state": "active",
+    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
     "topic_id": "world-news"
   },
   {
@@ -12933,12 +12988,13 @@
       "b8812718c073399e",
       "91aeccdfd5270ab5",
       "d84a407eb6992f0f",
-      "d428c30b5251c4aa"
+      "d428c30b5251c4aa",
+      "9e62180ad1faab16"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T10:50:55Z",
+    "last_item_at": "2026-12-04T14:49:24Z",
     "state": "active",
-    "title": "Nvidia · Chinese · AI · Chips",
+    "title": "Chinese · Nvidia · Chips · AI",
     "topic_id": "us-politics"
   },
   {
@@ -13538,12 +13594,13 @@
     "created_at": "2026-12-03T18:48:40.454621Z",
     "id": "tb7e4db75d530",
     "item_ids": [
-      "cc81c93ee0e11daa"
+      "cc81c93ee0e11daa",
+      "c2b076fcd4c63414"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T17:42:52Z",
-    "state": "pending",
-    "title": "My AI shopping agent failed me on Black Friday",
+    "last_item_at": "2026-12-04T13:57:34Z",
+    "state": "active",
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
     "topic_id": "ai-news"
   },
   {
@@ -15527,6 +15584,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T15:48:46.825284Z",
+    "id": "td62edf53f7c1",
+    "item_ids": [
+      "14775bc85b2cadb9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T13:21:58Z",
+    "state": "pending",
+    "title": "Why Aren't We Working Less?",
+    "topic_id": "jobs-market"
+  },
+  {
     "created_at": "2026-11-27T11:48:38.683149Z",
     "id": "td67f2a70a7f9",
     "item_ids": [
@@ -17090,10 +17159,11 @@
       "1e0a41a9dfe653dc",
       "86c2cc27469bad4c",
       "a9babd10ecbb306a",
-      "ad20c79c07e478dd"
+      "ad20c79c07e478dd",
+      "c7ccad7ffc321235"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-04T01:05:01Z",
+    "last_item_at": "2026-12-04T15:10:23Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -17160,10 +17230,11 @@
       "789ad182ca9dea07",
       "908a5a2ceb5600e7",
       "e3f9eacfa7e0c4f5",
-      "f1133dc75990caec"
+      "f1133dc75990caec",
+      "4d5f5485002d4dda"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T23:06:41Z",
+    "last_item_at": "2026-12-04T15:30:39Z",
     "state": "active",
     "title": "Democrats · House · Contractors · Trump",
     "topic_id": "us-politics"
@@ -18474,6 +18545,18 @@
     "state": "pending",
     "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-04T15:48:46.825284Z",
+    "id": "tfda9f04c0981",
+    "item_ids": [
+      "75649de9a09d10cb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T13:00:05Z",
+    "state": "pending",
+    "title": "King Charles unveiling 'human-centered' AI principles with tech giants",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-30T07:48:37.936481Z",
