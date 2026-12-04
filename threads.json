@@ -209,10 +209,11 @@
       "7393333959a6871d",
       "eaf74305718ff9f4",
       "f89ce6c3a0933135",
-      "7aaeb23e226fd9f4"
+      "7aaeb23e226fd9f4",
+      "2f10d30c4aea03e8"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T13:55:06Z",
+    "last_item_at": "2026-12-04T17:01:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -299,10 +300,12 @@
       "04dbf99b70060cd3",
       "854108268f682181",
       "a637a3faedef46f5",
-      "b878f767878a7b5e"
+      "b878f767878a7b5e",
+      "2a938257db3f8162",
+      "9de41487fc6752d8"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T12:00:00Z",
+    "last_item_at": "2026-12-04T17:23:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -490,10 +493,13 @@
       "63e45eaec148ae96",
       "484e271bb6a01be7",
       "044d34476541ec82",
-      "f15c61b6f91079ba"
+      "f15c61b6f91079ba",
+      "d295c9543f15a371",
+      "efadfabd6c0f3bae",
+      "8c948c69785ca7a6"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T15:40:30Z",
+    "last_item_at": "2026-12-04T18:17:50Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -552,10 +558,11 @@
       "37d4aed335016a6b",
       "b9bb4d4a105d8e7e",
       "31c1f7106ea8e404",
-      "2cc9ba5621c11d32"
+      "2cc9ba5621c11d32",
+      "970c95b25af83ba3"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T09:50:20Z",
+    "last_item_at": "2026-12-04T14:51:58Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -996,12 +1003,13 @@
     "created_at": "2026-12-02T04:48:42.751088Z",
     "id": "t05f4c1e2e296",
     "item_ids": [
-      "4904f563f1dfce38"
+      "4904f563f1dfce38",
+      "f47c203a8c2c263e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T04:17:13Z",
-    "state": "pending",
-    "title": "China tested a new space-based weapon, Pentagon says",
+    "last_item_at": "2026-12-04T18:00:37Z",
+    "state": "active",
+    "title": "China · Weapon",
     "topic_id": "world-news"
   },
   {
@@ -3036,12 +3044,13 @@
     "created_at": "2026-12-03T01:48:30.637670Z",
     "id": "t207485c710e1",
     "item_ids": [
-      "0e25b8c2d3e8b87b"
+      "0e25b8c2d3e8b87b",
+      "505a8ba095b4653b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T23:10:35Z",
-    "state": "pending",
-    "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+    "last_item_at": "2026-12-04T18:19:19Z",
+    "state": "active",
+    "title": "Ultraprocessed · Food",
     "topic_id": "us-politics"
   },
   {
@@ -3215,6 +3224,30 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T18:48:38.820920Z",
+    "id": "t223eee0d581f",
+    "item_ids": [
+      "a8cd8625f91398a0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T17:45:48Z",
+    "state": "pending",
+    "title": "Congress Is Suddenly Remembering How to Do Its Job",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T18:48:38.820920Z",
+    "id": "t224c8b601c06",
+    "item_ids": [
+      "b68ba080446732dc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T17:05:55Z",
+    "state": "pending",
+    "title": "Spotify found your faraway musical twin. Users want to find them in real life",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T23:48:44.783815Z",
     "id": "t2258f059e75c",
     "item_ids": [
@@ -3224,6 +3257,18 @@
     "last_item_at": "2026-12-03T22:49:00Z",
     "state": "pending",
     "title": "A Lame-Duck Congress S.O.S.",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T18:48:38.820920Z",
+    "id": "t227638c3d7bc",
+    "item_ids": [
+      "41478a20ad9384f0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T18:09:03Z",
+    "state": "pending",
+    "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
     "topic_id": "us-politics"
   },
   {
@@ -3832,12 +3877,13 @@
     "created_at": "2026-12-02T11:48:44.911641Z",
     "id": "t2b40f5b56aee",
     "item_ids": [
-      "47b04fe7ed7f8e2f"
+      "47b04fe7ed7f8e2f",
+      "f34bbed5848a6c94"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T07:26:22Z",
-    "state": "pending",
-    "title": "MLB lockout begins after failure to agree deal",
+    "last_item_at": "2026-12-04T11:00:07Z",
+    "state": "active",
+    "title": "There's no baseball, but MLB owners and players are pitching hard to sway fans during labor fight",
     "topic_id": "world-news"
   },
   {
@@ -4207,12 +4253,14 @@
     "created_at": "2026-12-02T22:48:44.036065Z",
     "id": "t2f65297f9a69",
     "item_ids": [
-      "0c0c7f7e6b3ef912"
+      "0c0c7f7e6b3ef912",
+      "2828cc005a52ce2b",
+      "34ed310d152901dc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T22:08:00Z",
-    "state": "pending",
-    "title": "John Bolton Doesn’t Deserve Prison",
+    "last_item_at": "2026-12-04T18:47:35Z",
+    "state": "active",
+    "title": "John · Bolton · Sentenced",
     "topic_id": "us-politics"
   },
   {
@@ -4304,12 +4352,13 @@
     "id": "t306a3b98f413",
     "item_ids": [
       "bd083d05025e6ec5",
-      "b17ec80ea053585a"
+      "b17ec80ea053585a",
+      "83830003a82d9733"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-24T12:05:47Z",
-    "state": "cooling",
-    "title": "Slide · Tech",
+    "last_item_at": "2026-12-04T18:33:59Z",
+    "state": "active",
+    "title": "Shares · Tech · Markets · Slide",
     "topic_id": "world-news"
   },
   {
@@ -4341,12 +4390,13 @@
     "id": "t31135c568ae7",
     "item_ids": [
       "f43581ba71d5cd4c",
-      "c05a5486c361e2c1"
+      "c05a5486c361e2c1",
+      "64769ef51265e409"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T22:48:00Z",
+    "last_item_at": "2026-12-04T16:30:43Z",
     "state": "active",
-    "title": "In Maine, Anti-Religious Bigotry Persists",
+    "title": "Supreme · Court · Religious · Maine",
     "topic_id": "us-politics"
   },
   {
@@ -4844,12 +4894,13 @@
     "created_at": "2026-12-04T14:48:44.239809Z",
     "id": "t3760e47fd335",
     "item_ids": [
-      "9c25cc8e68c582e1"
+      "9c25cc8e68c582e1",
+      "d9c64acfd3566200"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T14:10:11Z",
-    "state": "pending",
-    "title": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0%",
+    "last_item_at": "2026-12-04T15:46:46Z",
+    "state": "active",
+    "title": "Jobs · Unemployment · Falls",
     "topic_id": "us-politics"
   },
   {
@@ -5966,6 +6017,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T18:48:38.820920Z",
+    "id": "t4a580524b2e1",
+    "item_ids": [
+      "224c852a14ba4b13"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T17:28:55Z",
+    "state": "pending",
+    "title": "Israel Says It Killed Armed Militants in Southern Syria",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t4a60303e4833",
     "item_ids": [
@@ -5982,12 +6045,13 @@
     "created_at": "2026-12-03T09:48:35.619453Z",
     "id": "t4a69aa90bd04",
     "item_ids": [
-      "0ff41f247481b267"
+      "0ff41f247481b267",
+      "d196ce677b103bd3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T09:43:25Z",
-    "state": "pending",
-    "title": "Survey of foreign service officers reveals strain within State Department",
+    "last_item_at": "2026-12-04T17:42:40Z",
+    "state": "active",
+    "title": "FBI interviews former USAID officials about documents newly posted on agency website",
     "topic_id": "us-politics"
   },
   {
@@ -6448,6 +6512,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T18:48:38.820920Z",
+    "id": "t50a4449fd210",
+    "item_ids": [
+      "c87298a6599e2105"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T18:03:24Z",
+    "state": "pending",
+    "title": "What to know about Fort Hood shooter Nidal Hasan's execution in US",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T03:48:37.705842Z",
     "id": "t5110db9daaf0",
     "item_ids": [
@@ -6640,12 +6716,13 @@
       "bd12d14daf2854f1",
       "8dc76ee04e5261c4",
       "d237c08e534d9d69",
-      "7e2990c44b0acb7b"
+      "7e2990c44b0acb7b",
+      "19e9f8e9983c8948"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T11:50:04Z",
+    "last_item_at": "2026-12-04T18:34:47Z",
     "state": "active",
-    "title": "Russia · Call",
+    "title": "Russia · Burnham-Macron · Call · Say",
     "topic_id": "world-news"
   },
   {
@@ -9429,7 +9506,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T17:34:13Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Muse · Meta · Charm",
     "topic_id": "ai-news"
   },
@@ -9444,6 +9521,18 @@
     "state": "pending",
     "title": "Why Boys and Men Are Floundering, According to the Relationship Therapist Terry Real (Encore)",
     "topic_id": "health-sleep"
+  },
+  {
+    "created_at": "2026-12-04T18:48:38.820920Z",
+    "id": "t7e9209fc5459",
+    "item_ids": [
+      "b9017c68347501e5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T11:50:20Z",
+    "state": "pending",
+    "title": "Got PQC?",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-24T18:48:44.911441Z",
@@ -10137,12 +10226,14 @@
       "10f952e991b47792",
       "737829d784eefc49",
       "b7a8a9efd33280a6",
-      "1814308640da75e2"
+      "1814308640da75e2",
+      "b5eaa9af6dd80650",
+      "093719590ef1e1f9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T19:02:19Z",
+    "last_item_at": "2026-12-04T18:43:00Z",
     "state": "active",
-    "title": "Eisenkot · Government · Netanyahu · Israel",
+    "title": "Eisenkot · Government · Israel · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -12142,12 +12233,13 @@
       "87be3c35af338e4c",
       "a83e7d40e53e124c",
       "b3da1b591b289970",
-      "f4e8d99866e13b25"
+      "f4e8d99866e13b25",
+      "7ad16acf6ff82fbb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T16:32:40Z",
+    "last_item_at": "2026-12-04T17:35:51Z",
     "state": "active",
-    "title": "Huang · Nvidia · Trump · Jensen",
+    "title": "Nvidia · Trump · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -13081,12 +13173,13 @@
       "91aeccdfd5270ab5",
       "d84a407eb6992f0f",
       "d428c30b5251c4aa",
-      "9e62180ad1faab16"
+      "9e62180ad1faab16",
+      "8034c8061a82790b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T14:49:24Z",
+    "last_item_at": "2026-12-04T15:21:13Z",
     "state": "active",
-    "title": "Chinese · Nvidia · Chips · AI",
+    "title": "Chinese · Chips · AI · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -13316,10 +13409,12 @@
       "bf28c1b0b3ea733b",
       "fc7d73bc4f300ed5",
       "9026e09afbbefae9",
-      "31584dcc015cb7d9"
+      "31584dcc015cb7d9",
+      "b048303ee97c6005",
+      "570dcf3408d3f9cc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T14:36:12Z",
+    "last_item_at": "2026-12-04T18:43:00Z",
     "state": "active",
     "title": "Jensen · Huang · Nvidia · China",
     "topic_id": "world-news"
@@ -13806,6 +13901,19 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T18:48:38.820920Z",
+    "id": "tb971a3642f22",
+    "item_ids": [
+      "3b31d9a6ce902c63",
+      "0f3cf269393033fd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T18:45:00Z",
+    "state": "active",
+    "title": "World · Economic · Forum · Lagarde",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T18:48:44.853502Z",
     "id": "tb9c1c8010e2f",
     "item_ids": [
@@ -13881,6 +13989,18 @@
     "state": "pending",
     "title": "How Gemini is changing the game for Golden State's organization and fans.",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-04T18:48:38.820920Z",
+    "id": "tbb09b2277303",
+    "item_ids": [
+      "f7bddb9a1e7b3060"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T16:55:36Z",
+    "state": "pending",
+    "title": "US unveils prediction market rules for sports, war, affirming support for industry",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-03T01:48:30.637670Z",
@@ -14059,6 +14179,18 @@
     "state": "pending",
     "title": "Trump vows to work with Democrats to cap credit card interest rates at 10%",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T18:48:38.820920Z",
+    "id": "tbd5cf843f199",
+    "item_ids": [
+      "2e89b088d6c95c98"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-04T17:26:04Z",
+    "state": "pending",
+    "title": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
+    "topic_id": "health-wellbeing"
   },
   {
     "created_at": "2026-12-04T10:48:44.667928Z",
@@ -14550,6 +14682,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T18:48:38.820920Z",
+    "id": "tc4a358f8cb52",
+    "item_ids": [
+      "fba5250897eacecc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T17:19:31Z",
+    "state": "pending",
+    "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T18:48:30.856667Z",
     "id": "tc4b1b8391087",
     "item_ids": [
@@ -14622,6 +14766,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T18:48:38.820920Z",
+    "id": "tc57ac10ef182",
+    "item_ids": [
+      "423a6d055a0fc96e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T13:22:22Z",
+    "state": "pending",
+    "title": "EU imposes anti-subsidy duties on some China tyre and paper products",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-24T18:48:44.911441Z",
     "id": "tc593c4478b25",
     "item_ids": [
@@ -14680,6 +14836,19 @@
     "state": "pending",
     "title": "Capping Credit-Card Interest Rates Will Hurt the Poor Most",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T18:48:38.820920Z",
+    "id": "tc722a64e3ad2",
+    "item_ids": [
+      "90e2fbec7c1f3599",
+      "f7074e453b38e0ec"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T18:12:00Z",
+    "state": "active",
+    "title": "Drops · Leaflets · Calling",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-04T00:48:57.190767Z",
@@ -15554,12 +15723,13 @@
     "created_at": "2026-12-04T02:48:51.138648Z",
     "id": "td48cd288bc3c",
     "item_ids": [
-      "1a8573310b74de56"
+      "1a8573310b74de56",
+      "936f9b26474ac0c4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T02:00:00Z",
-    "state": "pending",
-    "title": "The 48 Hours When Iran’s Future Hung in the Balance",
+    "last_item_at": "2026-12-04T17:26:00Z",
+    "state": "active",
+    "title": "‘Like the Walking Dead’: Life After Iran’s Bloody Crackdown",
     "topic_id": "world-news"
   },
   {
@@ -16632,7 +16802,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T17:45:36Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Ally · Watchdog · Role",
     "topic_id": "us-politics"
   },
@@ -17255,10 +17425,11 @@
       "86c2cc27469bad4c",
       "a9babd10ecbb306a",
       "ad20c79c07e478dd",
-      "c7ccad7ffc321235"
+      "c7ccad7ffc321235",
+      "dd3a89bd422719d5"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-04T15:10:23Z",
+    "last_item_at": "2026-12-04T18:36:59Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -18520,12 +18691,13 @@
       "d56ac25a47498a79",
       "ca98abee05b93965",
       "0834003b9a9c3910",
-      "1d455940003fd120"
+      "1d455940003fd120",
+      "215836d68b712716"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T23:15:00Z",
+    "last_item_at": "2026-12-04T18:45:03Z",
     "state": "active",
-    "title": "Jensen · Nvidia · Huang · Trump",
+    "title": "Trump · Jensen · Nvidia · Huang",
     "topic_id": "ai-news"
   },
   {
