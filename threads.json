@@ -295,10 +295,11 @@
       "e0dbb97dae21e2d3",
       "faabc0188e69a88e",
       "04dbf99b70060cd3",
-      "854108268f682181"
+      "854108268f682181",
+      "a637a3faedef46f5"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T10:02:06Z",
+    "last_item_at": "2026-12-04T11:25:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -439,10 +440,11 @@
       "73495b43359bb5b5",
       "0a4121f267ac7a95",
       "74392f6153941532",
-      "b3d4ac012d8a33bd"
+      "b3d4ac012d8a33bd",
+      "0ce266c04f3fdb0f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T10:21:45Z",
+    "last_item_at": "2026-12-04T11:30:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -478,10 +480,11 @@
       "4b7a96707de2c56c",
       "aa46bbd3607444a8",
       "a3b72872ed8813d4",
-      "63e45eaec148ae96"
+      "63e45eaec148ae96",
+      "484e271bb6a01be7"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T02:00:00Z",
+    "last_item_at": "2026-12-04T11:32:28Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -1532,6 +1535,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T11:48:30.363237Z",
+    "id": "t0c771d948f03",
+    "item_ids": [
+      "4035c94d2440d98f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T11:19:33Z",
+    "state": "pending",
+    "title": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T16:48:53.011391Z",
     "id": "t0c794278b554",
     "item_ids": [
@@ -2235,6 +2250,18 @@
     "state": "pending",
     "title": "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T11:48:30.363237Z",
+    "id": "t1706e8feea64",
+    "item_ids": [
+      "1899927ab19c5d97"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T11:00:00Z",
+    "state": "pending",
+    "title": "JD Vance Imports a European Political Tradition",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -6071,7 +6098,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T11:13:58Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Army · Iowa · Lead · Detonation",
     "topic_id": "us-politics"
   },
@@ -6883,10 +6910,11 @@
       "8ba70ac3827d8148",
       "d556007d522503aa",
       "b9a97114a4866086",
-      "f66c793c3c739acd"
+      "f66c793c3c739acd",
+      "c0511d8df051ee01"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T06:48:58Z",
+    "last_item_at": "2026-12-04T10:52:22Z",
     "state": "active",
     "title": "Stocks · AI · Wall · Street",
     "topic_id": "us-politics"
@@ -7670,12 +7698,13 @@
       "d4c26b0fef85de44",
       "bb802224487765a9",
       "0ff9b3b0fe494b17",
-      "e3169801859d47e3"
+      "e3169801859d47e3",
+      "410802c3311c3a61"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T20:27:00Z",
-    "state": "cooling",
-    "title": "Huang 2.0, AI Stocks Yo-Yo, Oh My",
+    "last_item_at": "2026-12-04T11:00:00Z",
+    "state": "active",
+    "title": "Nvidia · Scandal",
     "topic_id": "us-politics"
   },
   {
@@ -11358,6 +11387,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-04T11:48:30.363237Z",
+    "id": "t9e5e194f59c7",
+    "item_ids": [
+      "0164ebcf47f5d13c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T11:23:58Z",
+    "state": "pending",
+    "title": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T03:48:37.705842Z",
     "id": "t9ea631bf85c2",
     "item_ids": [
@@ -11848,12 +11889,14 @@
       "d7fba0bce7afaef2",
       "ea392efb74998d58",
       "423ddce95919833b",
-      "2c47436b836eac9e"
+      "2c47436b836eac9e",
+      "50610ef0b8feec9a",
+      "87be3c35af338e4c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T01:46:45Z",
+    "last_item_at": "2026-12-04T11:40:42Z",
     "state": "active",
-    "title": "Trump · Jensen · Huang · Nvidia",
+    "title": "Trump · Nvidia · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -12981,12 +13024,13 @@
       "181aaaa7ee6ee32c",
       "6cee337fb1eaca6c",
       "bf28c1b0b3ea733b",
-      "fc7d73bc4f300ed5"
+      "fc7d73bc4f300ed5",
+      "9026e09afbbefae9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T06:30:00Z",
+    "last_item_at": "2026-12-04T10:46:37Z",
     "state": "active",
-    "title": "Jensen · Huang · Nvidia · China",
+    "title": "Jensen · Nvidia · Huang · China",
     "topic_id": "world-news"
   },
   {
@@ -13095,6 +13139,18 @@
     "last_item_at": "2026-11-27T11:14:36Z",
     "state": "pending",
     "title": "EXCLUSIVE: Volkswagen drags rivals Mercedes, BMW into $1.2 billion India tax fight",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T11:48:30.363237Z",
+    "id": "tb475bd63f01b",
+    "item_ids": [
+      "7e5c63a87ae8f5d0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T05:01:07Z",
+    "state": "pending",
+    "title": "The year in review: Influential people who have died in 2026",
     "topic_id": "us-politics"
   },
   {
@@ -14392,6 +14448,18 @@
     "state": "pending",
     "title": "Kushner Sues Author and Publisher of New Book, Calling It a ‘Work of Fiction’",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-04T11:48:30.363237Z",
+    "id": "tc86525d1efd3",
+    "item_ids": [
+      "4ae1d83bab5c8e46"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T11:00:00Z",
+    "state": "pending",
+    "title": "Erasing John Wayne",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-25T04:48:48.459198Z",
@@ -15958,10 +16026,11 @@
       "06837fb8caf97ed1",
       "299eae03e6d2790b",
       "45000cf07506ace6",
-      "553213157b76941a"
+      "553213157b76941a",
+      "7f1dcc6283d5d7ea"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T17:26:00Z",
+    "last_item_at": "2026-12-04T11:00:00Z",
     "state": "active",
     "title": "AI · Work",
     "topic_id": "us-politics"
@@ -17153,6 +17222,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-04T11:48:30.363237Z",
+    "id": "tf1f8eff62b23",
+    "item_ids": [
+      "b700b78a240ebd26"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T11:08:21Z",
+    "state": "pending",
+    "title": "OECD lifts global growth forecasts as economy weathers energy shock",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T20:20:33.012568Z",
     "id": "tf206c9a6d34f",
     "item_ids": [
@@ -17287,6 +17368,18 @@
     "state": "pending",
     "title": "US daily air passengers top 3 million for first time since November 2025",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T11:48:30.363237Z",
+    "id": "tf2f33c135e27",
+    "item_ids": [
+      "6e3f0c042807ec76"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T11:00:00Z",
+    "state": "pending",
+    "title": "The Week: Permission Granted",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -17985,6 +18078,18 @@
     "state": "pending",
     "title": "Crime Rates in American Cities Have Never Been Lower. Why?",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-04T11:48:30.363237Z",
+    "id": "tfafa0660b66d",
+    "item_ids": [
+      "60f49b8c7d403f71"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T11:00:00Z",
+    "state": "pending",
+    "title": "Trump’s New Antagonist",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T19:48:48.163077Z",
