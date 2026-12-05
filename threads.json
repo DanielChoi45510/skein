@@ -1504,7 +1504,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T20:40:04Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Don’t · FAA · Air · Control",
     "topic_id": "us-politics"
   },
@@ -3707,12 +3707,13 @@
     "created_at": "2026-12-04T22:48:29.878620Z",
     "id": "t2719dbac9e8a",
     "item_ids": [
-      "d612321e8f161cb7"
+      "d612321e8f161cb7",
+      "1aaeb43075ef1c87"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T21:59:07Z",
-    "state": "pending",
-    "title": "San Antonio police say ‘preliminary information’ indicates ICE officer shot someone",
+    "last_item_at": "2026-12-05T19:42:08Z",
+    "state": "active",
+    "title": "Shot · ICE · San · Antonio",
     "topic_id": "world-news"
   },
   {
@@ -4278,6 +4279,18 @@
     "state": "cooling",
     "title": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-05T20:48:43.889038Z",
+    "id": "t2e3340f1b5b9",
+    "item_ids": [
+      "7e2fa72237699fb4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T20:16:36Z",
+    "state": "pending",
+    "title": "Greece tax site temporarily taken offline over cyber-attack",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-25T18:48:30.856667Z",
@@ -17713,7 +17726,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T20:42:32Z",
-    "state": "active",
+    "state": "cooling",
     "title": "U.S · Hormuz",
     "topic_id": "us-politics"
   },
