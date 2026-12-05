@@ -2908,7 +2908,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T15:41:51Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Nvidia · SpaceX · Launch",
     "topic_id": "ai-news"
   },
@@ -4736,6 +4736,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-05T15:48:25.619908Z",
+    "id": "t333c114fb65c",
+    "item_ids": [
+      "3f8e238dfc7a773b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T15:44:04Z",
+    "state": "pending",
+    "title": "The Great Estrogen Squeeze",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T05:48:38.526791Z",
     "id": "t33892597adea",
     "item_ids": [
@@ -4807,7 +4819,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T14:55:56Z",
-    "state": "active",
+    "state": "cooling",
     "title": "California Is in a Perpetual State of Disaster",
     "topic_id": "us-politics"
   },
@@ -5874,12 +5886,13 @@
     "id": "t44cff9fe1be4",
     "item_ids": [
       "925502aab20d7ebe",
-      "250a59170c3a0121"
+      "250a59170c3a0121",
+      "c8786e6f814323fb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T14:58:00Z",
+    "last_item_at": "2026-12-05T15:13:10Z",
     "state": "active",
-    "title": "Hezbollah Protests Spark Violence in Standoff With Lebanese Government",
+    "title": "Hezbollah · Lebanese · Government",
     "topic_id": "world-news"
   },
   {
@@ -8461,7 +8474,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T15:19:19Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Congress · America",
     "topic_id": "us-politics"
   },
@@ -10587,12 +10600,13 @@
     "item_ids": [
       "8b8ffa82a2b7fb2e",
       "3fb85815085701a2",
-      "e0c27f51ff188889"
+      "e0c27f51ff188889",
+      "9ef4181dd8f2ee63"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T15:43:31Z",
+    "last_item_at": "2026-12-05T15:28:31Z",
     "state": "active",
-    "title": "A Nebula Close-Up",
+    "title": "An Active Spiral Galaxy",
     "topic_id": "world-news"
   },
   {
@@ -12966,7 +12980,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-25T15:40:38Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Do This to Protect Your Data",
     "topic_id": "us-politics"
   },
@@ -15915,6 +15929,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-05T15:48:25.619908Z",
+    "id": "tcf8908f6c7d8",
+    "item_ids": [
+      "9f4c5b3a363371b3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T15:00:00Z",
+    "state": "pending",
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-02T20:48:44.555355Z",
     "id": "tcf9a045627ca",
     "item_ids": [
@@ -18533,7 +18559,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T15:05:11Z",
-    "state": "active",
+    "state": "cooling",
     "title": "UK-EU · Deal · Mean",
     "topic_id": "world-news"
   },
