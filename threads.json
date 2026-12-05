@@ -4421,6 +4421,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-05T00:48:37.804942Z",
+    "id": "t30c20cf76c5e",
+    "item_ids": [
+      "012bb9692e192c5c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T22:33:40Z",
+    "state": "pending",
+    "title": "Former Homeland Security Secretary Kristi Noem’s divorce from husband of 34 years is finalized",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T10:43:53.978530Z",
     "id": "t30d13ac216df",
     "item_ids": [
@@ -5788,6 +5800,18 @@
     "last_item_at": "2026-11-27T08:13:00Z",
     "state": "cooling",
     "title": "BOE · Inflation · Bailey · Sees",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-05T00:48:37.804942Z",
+    "id": "t455c5c8ccb76",
+    "item_ids": [
+      "530f5ab0f3619172"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T00:28:50Z",
+    "state": "pending",
+    "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
     "topic_id": "world-news"
   },
   {
@@ -8253,7 +8277,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-21T00:39:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Denmark Accuses Russia of Trying to Kill Ukrainian Rapper",
     "topic_id": "world-news"
   },
@@ -10173,7 +10197,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-20T23:58:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "U.S · Measles",
     "topic_id": "world-news"
   },
@@ -15344,7 +15368,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T00:02:51Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Amazon · Ergo",
     "topic_id": "ai-news"
   },
