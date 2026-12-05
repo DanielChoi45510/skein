@@ -5954,12 +5954,13 @@
     "item_ids": [
       "530f5ab0f3619172",
       "4edbb6b731e23c00",
-      "7fc0807620121cf6"
+      "7fc0807620121cf6",
+      "9bb6beb555fd220f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T12:56:24Z",
+    "last_item_at": "2026-12-05T22:59:01Z",
     "state": "active",
-    "title": "Hostages · Mine · Pakistan · Attack",
+    "title": "Attack · Hostages · Pakistan · Mine",
     "topic_id": "world-news"
   },
   {
@@ -10979,7 +10980,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T23:10:35Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Vance · Health · Care",
     "topic_id": "us-politics"
   },
@@ -14225,7 +14226,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T23:03:26Z",
-    "state": "active",
+    "state": "cooling",
     "title": "There’s No Such Thing as the Billionaire Class",
     "topic_id": "us-politics"
   },
