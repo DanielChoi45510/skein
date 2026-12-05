@@ -308,10 +308,11 @@
       "2a938257db3f8162",
       "9de41487fc6752d8",
       "ab8bf5488d81c007",
-      "d19aac8d13bca554"
+      "d19aac8d13bca554",
+      "8817655454678a66"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-05T02:00:00Z",
+    "last_item_at": "2026-12-05T11:56:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -3055,6 +3056,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-05T12:48:33.104052Z",
+    "id": "t202b205e14e5",
+    "item_ids": [
+      "9cc33480a2055396"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T18:01:43Z",
+    "state": "pending",
+    "title": "Poland News | Today's Latest Stories",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t204e30f0429f",
     "item_ids": [
@@ -3360,6 +3373,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-05T12:48:33.104052Z",
+    "id": "t22ebf6002899",
+    "item_ids": [
+      "56462bc70cf95d37"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T12:00:16Z",
+    "state": "pending",
+    "title": "Grand Theft Chips",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T08:48:37.308051Z",
     "id": "t2332aa0b1ae4",
     "item_ids": [
@@ -3601,6 +3626,18 @@
     "state": "pending",
     "title": "French ISIS Propagandist Sentenced to 16 Years in Prison",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-05T12:48:33.104052Z",
+    "id": "t26979e463f97",
+    "item_ids": [
+      "a0153d4d07885348"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T12:00:17Z",
+    "state": "pending",
+    "title": "The Great Anthropic Freakout Fakeout",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-03T07:48:40.318382Z",
@@ -4535,6 +4572,18 @@
     "state": "pending",
     "title": "Nvidia has told US government it will cooperate with investigations, Rubio says",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-05T12:48:33.104052Z",
+    "id": "t31646fd77019",
+    "item_ids": [
+      "4e5fac87605df775"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T12:17:12Z",
+    "state": "pending",
+    "title": "Cells and the Single Woman",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-28T15:48:36.867713Z",
@@ -5781,6 +5830,18 @@
     "state": "pending",
     "title": "Land mine casualties soar in Syria, two years after war",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-05T12:48:33.104052Z",
+    "id": "t4475d3465f5a",
+    "item_ids": [
+      "45d571b84e0bdb31"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T12:39:50Z",
+    "state": "pending",
+    "title": "Historian Alexander Aviña examines Trump administration policies in Latin America",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -8683,6 +8744,18 @@
     "last_item_at": "2026-11-24T15:55:00Z",
     "state": "pending",
     "title": "Social Security Can Be Saved",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-05T12:48:33.104052Z",
+    "id": "t6d2614676595",
+    "item_ids": [
+      "1597bdde69722665"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T12:00:09Z",
+    "state": "pending",
+    "title": "Local Journalism Is in an Alarming Decline. But This Nonprofit Helps Newsrooms Thrive.",
     "topic_id": "world-news"
   },
   {
@@ -12528,10 +12601,13 @@
       "d946d8e100caf5a8",
       "866c162d7dca8c7d",
       "5103007a18d53ab3",
-      "a7e63f5e8f9885cc"
+      "a7e63f5e8f9885cc",
+      "20c5d900c7dad3ad",
+      "726e64747c35248c",
+      "790ab29db726da63"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T04:10:43Z",
+    "last_item_at": "2026-12-05T12:39:45Z",
     "state": "active",
     "title": "Nvidia · Jensen · CEO · Huang",
     "topic_id": "us-politics"
@@ -14783,6 +14859,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-05T12:48:33.104052Z",
+    "id": "tc0c4d8970096",
+    "item_ids": [
+      "7c115b031aba46ad"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T12:00:00Z",
+    "state": "pending",
+    "title": "The CIA of the Imagination and of Wild Horse Nine",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T18:48:42.594948Z",
     "id": "tc0e98cfcefa5",
     "item_ids": [
@@ -15040,6 +15128,18 @@
     "state": "pending",
     "title": "EXCLUSIVE: Canada and Qatar to sign investment pact on Tuesday, source says",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-05T12:48:33.104052Z",
+    "id": "tc42b795be8f1",
+    "item_ids": [
+      "8e3cbd940179008f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T12:00:24Z",
+    "state": "pending",
+    "title": "The C.I.A. Didn’t Kill J.F.K. What It Actually Did Is Bad Enough.",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-24T12:48:39.386490Z",
@@ -15786,6 +15886,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-05T12:48:33.104052Z",
+    "id": "tcf9bb7462f7e",
+    "item_ids": [
+      "f1767110a45d61ce"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T12:00:04Z",
+    "state": "pending",
+    "title": "The Reality of Being Disabled",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T15:48:29.653356Z",
     "id": "tcfb6ff262523",
     "item_ids": [
@@ -15882,6 +15994,18 @@
     "state": "pending",
     "title": "Trump clears Syria to receive US military assistance in latest step towards normalising ties",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-05T12:48:33.104052Z",
+    "id": "td0f980c7701d",
+    "item_ids": [
+      "b6aed71105f8cbd0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T10:41:53Z",
+    "state": "pending",
+    "title": "Attention Costs $100k",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -16901,7 +17025,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T12:27:57Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Google · Search · History · AI",
     "topic_id": "ai-news"
   },
@@ -17074,6 +17198,18 @@
     "state": "pending",
     "title": "Schumer accuses Nvidia CEO of violating US export control law",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-05T12:48:33.104052Z",
+    "id": "te0b098387b8c",
+    "item_ids": [
+      "4b5b42f805653a63"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T12:11:47Z",
+    "state": "pending",
+    "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-04T07:48:38.284168Z",
@@ -19416,6 +19552,18 @@
     "state": "pending",
     "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-05T12:48:33.104052Z",
+    "id": "tff0009d72ceb",
+    "item_ids": [
+      "5b24c56732c71623"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T11:46:18Z",
+    "state": "pending",
+    "title": "Annual Review",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T16:48:37.469686Z",
