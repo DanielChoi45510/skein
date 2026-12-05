@@ -2122,7 +2122,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T10:04:13Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Know · Rodrigo · Duterte · Trial",
     "topic_id": "world-news"
   },
@@ -8818,7 +8818,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T10:12:34Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Injured · Fire · African · Facility",
     "topic_id": "world-news"
   },
@@ -10395,12 +10395,13 @@
     "created_at": "2026-12-04T08:48:31.977448Z",
     "id": "t892122403435",
     "item_ids": [
-      "65e55742fa1db049"
+      "65e55742fa1db049",
+      "4c4194123cf9f8b6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T08:34:20Z",
-    "state": "pending",
-    "title": "From Adidas to the UN: Why a tile is fuelling a row between Morocco and Algeria",
+    "last_item_at": "2026-12-05T10:01:10Z",
+    "state": "active",
+    "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
     "topic_id": "world-news"
   },
   {
@@ -10571,12 +10572,13 @@
     "id": "t8bf4a25caa72",
     "item_ids": [
       "bd36cc9825ca3fb9",
-      "fb0afbf68a585c1e"
+      "fb0afbf68a585c1e",
+      "70ffd594a256f4c9"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T10:04:20Z",
-    "state": "cooling",
-    "title": "Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.",
+    "last_item_at": "2026-12-05T10:01:59Z",
+    "state": "active",
+    "title": "G.O.P · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -11366,6 +11368,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-05T10:48:34.133158Z",
+    "id": "t98087566a363",
+    "item_ids": [
+      "d6adc0bafebd9732"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T10:00:55Z",
+    "state": "pending",
+    "title": "The Americans Who Are Giving Up on Polarized Politics",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-24T15:48:51.224435Z",
     "id": "t98731abec917",
     "item_ids": [
@@ -11572,6 +11586,18 @@
     "state": "pending",
     "title": "Iran says it will use all its tools to confront US naval blockade",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-05T10:48:34.133158Z",
+    "id": "t9aa5e43c2bdf",
+    "item_ids": [
+      "c0e1f5ae51449dc0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T10:00:30Z",
+    "state": "pending",
+    "title": "Trump Golf Course Case Takes Toxic Turn in Judge Reyes’s Inbox",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-24T16:48:53.011391Z",
@@ -12739,6 +12765,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-05T10:48:34.133158Z",
+    "id": "ta8a7d61f72cd",
+    "item_ids": [
+      "1f57eeec6b6ee084"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T18:12:51Z",
+    "state": "pending",
+    "title": "Our next chapter: Thunderbird Technologies Corporation",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-30T12:48:40.041797Z",
     "id": "ta8b637ffcd97",
     "item_ids": [
@@ -13450,10 +13488,11 @@
       "d84a407eb6992f0f",
       "d428c30b5251c4aa",
       "9e62180ad1faab16",
-      "8034c8061a82790b"
+      "8034c8061a82790b",
+      "af46a2bd0a2fe82e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T15:21:13Z",
+    "last_item_at": "2026-12-05T10:02:30Z",
     "state": "active",
     "title": "Chinese · Chips · AI · Nvidia",
     "topic_id": "us-politics"
@@ -14228,6 +14267,18 @@
     "state": "pending",
     "title": "Sen. Tim Kaine, D-Va., shares why he opposes Trump's proposed tariffs",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-05T10:48:34.133158Z",
+    "id": "tbaabbe8f69d2",
+    "item_ids": [
+      "883546460c8f2554"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-05T10:00:40Z",
+    "state": "pending",
+    "title": "Why Is Telehealth Still in Limbo?",
+    "topic_id": "health-wellbeing"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -16912,12 +16963,13 @@
     "created_at": "2026-12-03T22:48:39.012636Z",
     "id": "tdfe41cc5c5f8",
     "item_ids": [
-      "c8aff69a3677d779"
+      "c8aff69a3677d779",
+      "67c33b032e70b286"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T22:28:00Z",
-    "state": "pending",
-    "title": "The End of Big Green",
+    "last_item_at": "2026-12-05T10:02:34Z",
+    "state": "active",
+    "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
     "topic_id": "us-politics"
   },
   {
@@ -17513,7 +17565,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T10:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Cuts · Food · Stamps · Children",
     "topic_id": "us-politics"
   },
@@ -18781,6 +18833,18 @@
     "last_item_at": "2026-12-03T12:07:37Z",
     "state": "active",
     "title": "Bill · Speed · Permitting · Energy",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-05T10:48:34.133158Z",
+    "id": "tf84d639690e9",
+    "item_ids": [
+      "4da911507d5482eb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T10:02:23Z",
+    "state": "pending",
+    "title": "Ava DuVernay on Tackling 160 Years of History in ’14th’",
     "topic_id": "us-politics"
   },
   {
