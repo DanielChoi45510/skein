@@ -7501,7 +7501,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T01:05:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "OpenAI · Partnership · Bring · ChatGPT",
     "topic_id": "ai-news"
   },
@@ -12298,12 +12298,13 @@
     "item_ids": [
       "c2a5088c704a775e",
       "40a0d4e3b8cff0ee",
-      "e70a43e8f3dfa740"
+      "e70a43e8f3dfa740",
+      "b46e83534dbb84bc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T06:35:03Z",
+    "last_item_at": "2026-12-05T01:03:20Z",
     "state": "active",
-    "title": "Federal · Judge · Blocks · Trump",
+    "title": "Judge · Trump · Blocks · Administration",
     "topic_id": "us-politics"
   },
   {
@@ -13615,12 +13616,13 @@
       "31584dcc015cb7d9",
       "b048303ee97c6005",
       "570dcf3408d3f9cc",
-      "e8e8959d690ca3f7"
+      "e8e8959d690ca3f7",
+      "0946bdaa3f29f181"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T20:03:12Z",
+    "last_item_at": "2026-12-05T01:00:00Z",
     "state": "active",
-    "title": "Jensen · Huang · Nvidia · China",
+    "title": "Nvidia · Jensen · Huang · China",
     "topic_id": "world-news"
   },
   {
@@ -17581,10 +17583,11 @@
       "4458ee0e5a3f4710",
       "ccc1d872ce8e8736",
       "e5ec1ceb3a797cfc",
-      "adfd18f46a8415a6"
+      "adfd18f46a8415a6",
+      "b41ff5ad80bef6d6"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-04T16:42:01Z",
+    "last_item_at": "2026-12-05T01:26:27Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
