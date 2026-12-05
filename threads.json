@@ -7341,6 +7341,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-05T16:48:39.210820Z",
+    "id": "t58d921613e46",
+    "item_ids": [
+      "82e48de6d5fb94d1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T01:02:50Z",
+    "state": "pending",
+    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t5917d00f2a1a",
     "item_ids": [
@@ -12657,12 +12669,13 @@
       "a7e63f5e8f9885cc",
       "20c5d900c7dad3ad",
       "726e64747c35248c",
-      "790ab29db726da63"
+      "790ab29db726da63",
+      "a3bed9b2b0b4531a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T12:39:45Z",
+    "last_item_at": "2026-12-05T16:00:00Z",
     "state": "active",
-    "title": "Nvidia · Jensen · CEO · Huang",
+    "title": "Nvidia · CEO · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -14327,6 +14340,18 @@
     "last_item_at": "2026-11-24T05:01:05Z",
     "state": "pending",
     "title": "Radio Offers Russian Troops Classic Rock, Nostalgia — and Pleas to Surrender",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-05T16:48:39.210820Z",
+    "id": "tb8786bc134d1",
+    "item_ids": [
+      "d8bf13ad7bb21cea"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T22:50:00Z",
+    "state": "pending",
+    "title": "WSJ Opinion: The Urgent Need to Reauthorize FISA Section 702",
     "topic_id": "world-news"
   },
   {
@@ -16271,7 +16296,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T15:54:46Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Morocco · Senegal · Afcon · Final",
     "topic_id": "world-news"
   },
@@ -17303,6 +17328,18 @@
     "topic_id": "jobs-market"
   },
   {
+    "created_at": "2026-12-05T16:48:39.210820Z",
+    "id": "te1ebdf049d4a",
+    "item_ids": [
+      "6871de88f07dc776"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T16:02:26Z",
+    "state": "pending",
+    "title": "Jim Crow’s Favorite Rule",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T14:48:36.175381Z",
     "id": "te1edd3687f2e",
     "item_ids": [
@@ -17861,6 +17898,18 @@
     "state": "pending",
     "title": "Tech leaders are celebrating Jensen Huang’s return",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-05T16:48:39.210820Z",
+    "id": "tec160129b391",
+    "item_ids": [
+      "c058239df7745f72"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T16:22:00Z",
+    "state": "pending",
+    "title": "Iran Will Crack Down Hard if Protesters Rise Up Again, Foreign Minister Says",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T12:34:08.686149Z",
