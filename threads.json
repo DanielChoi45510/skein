@@ -109,10 +109,11 @@
       "dc38f51097d7304e",
       "f305d452e146c763",
       "0b46c8d04935649b",
-      "98da64080d68ab46"
+      "98da64080d68ab46",
+      "c0e22cbaf8182e04"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T22:26:00Z",
+    "last_item_at": "2026-12-05T02:00:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -304,10 +305,12 @@
       "a637a3faedef46f5",
       "b878f767878a7b5e",
       "2a938257db3f8162",
-      "9de41487fc6752d8"
+      "9de41487fc6752d8",
+      "ab8bf5488d81c007",
+      "d19aac8d13bca554"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T17:23:00Z",
+    "last_item_at": "2026-12-05T02:00:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -3902,7 +3905,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T02:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Iran · Oil · Hormuz",
     "topic_id": "world-news"
   },
@@ -13617,12 +13620,13 @@
       "b048303ee97c6005",
       "570dcf3408d3f9cc",
       "e8e8959d690ca3f7",
-      "0946bdaa3f29f181"
+      "0946bdaa3f29f181",
+      "3f6c243cabeda049"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T01:00:00Z",
+    "last_item_at": "2026-12-05T02:27:00Z",
     "state": "active",
-    "title": "Nvidia · Jensen · Huang · China",
+    "title": "Nvidia · Jensen · China · Huang",
     "topic_id": "world-news"
   },
   {
@@ -17771,6 +17775,19 @@
     "state": "pending",
     "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-05T02:48:35.568498Z",
+    "id": "ted72245c552f",
+    "item_ids": [
+      "6465782b482a30ab",
+      "872f7c24f53f31e2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T01:46:30Z",
+    "state": "active",
+    "title": "Trump · California · John · Wayne",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T03:51:06.410293Z",
