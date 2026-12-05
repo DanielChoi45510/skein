@@ -309,10 +309,12 @@
       "9de41487fc6752d8",
       "ab8bf5488d81c007",
       "d19aac8d13bca554",
-      "8817655454678a66"
+      "8817655454678a66",
+      "af7e2164dcaa10b0",
+      "e7608b21306f1ba9"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-05T11:56:00Z",
+    "last_item_at": "2026-12-05T13:05:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -939,7 +941,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-25T13:30:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "‘A Human Being Is Far More Valuable Than His Opinions’",
     "topic_id": "us-politics"
   },
@@ -5888,12 +5890,13 @@
     "id": "t455c5c8ccb76",
     "item_ids": [
       "530f5ab0f3619172",
-      "4edbb6b731e23c00"
+      "4edbb6b731e23c00",
+      "7fc0807620121cf6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T09:40:00Z",
+    "last_item_at": "2026-12-05T12:56:24Z",
     "state": "active",
-    "title": "Hostages · Attack · Pakistan",
+    "title": "Hostages · Mine · Pakistan · Attack",
     "topic_id": "world-news"
   },
   {
@@ -9994,6 +9997,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-05T13:48:43.030895Z",
+    "id": "t81313e247f42",
+    "item_ids": [
+      "b224b5e8abe96e39"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T13:00:00Z",
+    "state": "pending",
+    "title": "These Books Are Worth Making Time For",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T10:48:41.839815Z",
     "id": "t81b489a4207b",
     "item_ids": [
@@ -11809,7 +11824,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T12:50:10Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Gulf · Markets · Conflict",
     "topic_id": "world-news"
   },
@@ -12268,6 +12283,18 @@
     "last_item_at": "2026-11-22T12:00:00Z",
     "state": "pending",
     "title": "A Movie About What Happens When the Party’s Over",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-05T13:48:43.030895Z",
+    "id": "ta1bbc73335be",
+    "item_ids": [
+      "2a1397819968068e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T13:01:38Z",
+    "state": "pending",
+    "title": "New guidelines will result in more Americans being diagnosed with iron deficiency",
     "topic_id": "us-politics"
   },
   {
@@ -13411,12 +13438,13 @@
     "created_at": "2026-12-02T21:48:22.806199Z",
     "id": "taf0c54583c65",
     "item_ids": [
-      "a650b3134e10f0cb"
+      "a650b3134e10f0cb",
+      "c92fe48416eb7f5d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T21:27:18Z",
-    "state": "pending",
-    "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
+    "last_item_at": "2026-12-05T13:11:05Z",
+    "state": "active",
+    "title": "Democrats · War · Iran · Shutdown",
     "topic_id": "us-politics"
   },
   {
@@ -13739,12 +13767,13 @@
     "created_at": "2026-12-04T12:48:27.881669Z",
     "id": "tb24b805f6b9a",
     "item_ids": [
-      "8f176a0d1bbc9bf0"
+      "8f176a0d1bbc9bf0",
+      "3611af7368ca9ff3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T11:26:52Z",
-    "state": "pending",
-    "title": "Kremlin says it is hard to imagine negotiating with Europeans as 'transcript' dispute escalates with UK and France",
+    "last_item_at": "2026-12-05T13:05:43Z",
+    "state": "active",
+    "title": "Kremlin · Europeans",
     "topic_id": "world-news"
   },
   {
@@ -17667,7 +17696,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T06:05:38Z",
-    "state": "pending",
+    "state": "active",
     "title": "Highway tunnel fire in China kills 26, state media reports",
     "topic_id": "world-news"
   },
@@ -18972,6 +19001,18 @@
     "last_item_at": "2026-12-04T10:04:03Z",
     "state": "active",
     "title": "Israel · Netanyahu",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-05T13:48:43.030895Z",
+    "id": "tf7db495e7e21",
+    "item_ids": [
+      "31a243461b5e54bf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T13:27:35Z",
+    "state": "pending",
+    "title": "VIDEO: Why the NSA and Big Tech are pushing for new encryption, and fast",
     "topic_id": "us-politics"
   },
   {
