@@ -1182,6 +1182,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-05T14:48:38.161491Z",
+    "id": "t074be45ef118",
+    "item_ids": [
+      "abbd44d9575dfe5c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T14:00:00Z",
+    "state": "pending",
+    "title": "The Wizard Behind Modern Fantasy Fiction",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-24T02:48:43.862619Z",
     "id": "t075129a40438",
     "item_ids": [
@@ -17607,12 +17619,13 @@
       "c3dfc40043e14821",
       "79e3d7956fc16c0e",
       "e231e30d7fdd29d1",
-      "27e06dd7aadec00b"
+      "27e06dd7aadec00b",
+      "cc9f8bfcbfe3eba0"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T21:25:49Z",
-    "state": "cooling",
-    "title": "Houthis · Saudi · Arabia · Houthi",
+    "last_item_at": "2026-12-05T12:04:55Z",
+    "state": "active",
+    "title": "Saudi · Arabia · Houthis · Houthi",
     "topic_id": "world-news"
   },
   {
@@ -18331,7 +18344,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T14:18:13Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Here’s the latest.",
     "topic_id": "us-politics"
   },
