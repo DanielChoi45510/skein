@@ -2604,7 +2604,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T06:06:28Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Bukele Has Outgrown El Salvador",
     "topic_id": "world-news"
   },
@@ -6964,7 +6964,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T06:19:42Z",
-    "state": "active",
+    "state": "cooling",
     "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
     "topic_id": "world-news"
   },
@@ -7422,7 +7422,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T06:01:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Xi · Jinping",
     "topic_id": "world-news"
   },
@@ -12082,6 +12082,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-05T06:48:44.702540Z",
+    "id": "ta0c1548ce297",
+    "item_ids": [
+      "6692fbf8655179fd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T06:46:26Z",
+    "state": "pending",
+    "title": "Regulate AI worldwide or risk extinction, Anthropic investor warns",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-28T17:48:45.948540Z",
     "id": "ta10cb06a70b9",
     "item_ids": [
@@ -15328,12 +15340,13 @@
     "created_at": "2026-12-05T04:48:39.381195Z",
     "id": "tca7589bb8c2d",
     "item_ids": [
-      "706e04a95c609c60"
+      "706e04a95c609c60",
+      "04a95932ffa1e44c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T04:37:46Z",
-    "state": "pending",
-    "title": "Trump appoints Michael Waltz as White House press secretary",
+    "last_item_at": "2026-12-05T05:25:10Z",
+    "state": "active",
+    "title": "Waltz · White · House · Press",
     "topic_id": "world-news"
   },
   {
@@ -17412,6 +17425,18 @@
     "last_item_at": "2026-12-03T20:40:35Z",
     "state": "pending",
     "title": "Prepping Goes Mainstream",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-05T06:48:44.702540Z",
+    "id": "te9209f009577",
+    "item_ids": [
+      "2c91243bbb9a868d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T06:05:38Z",
+    "state": "pending",
+    "title": "Highway tunnel fire in China kills 26, state media reports",
     "topic_id": "world-news"
   },
   {
