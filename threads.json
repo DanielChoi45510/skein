@@ -8560,12 +8560,13 @@
     "created_at": "2026-12-02T21:48:22.806199Z",
     "id": "t6bafcb9d93ad",
     "item_ids": [
-      "893fc6e5d8bfd640"
+      "893fc6e5d8bfd640",
+      "88a59eb2c84c76aa"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T21:31:22Z",
-    "state": "pending",
-    "title": "The U.A.E. Quits Group Aiming to End Sudan’s War",
+    "last_item_at": "2026-12-05T05:01:18Z",
+    "state": "active",
+    "title": "Sudan · War",
     "topic_id": "world-news"
   },
   {
@@ -8684,12 +8685,13 @@
     "id": "t6eb3aa6181cf",
     "item_ids": [
       "e5e0f8e941765e24",
-      "3ced48759cada343"
+      "3ced48759cada343",
+      "0e6e614183d594c7"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T00:35:00Z",
-    "state": "cooling",
-    "title": "Trump · Putin",
+    "last_item_at": "2026-12-04T21:56:30Z",
+    "state": "active",
+    "title": "Trump · Putin · G20",
     "topic_id": "world-news"
   },
   {
@@ -9175,6 +9177,18 @@
     "last_item_at": "2026-11-18T03:00:00Z",
     "state": "pending",
     "title": "He Runs One of the World’s Deadliest Military Forces. We Went Inside His Bunker.",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-05T05:48:44.327416Z",
+    "id": "t762789e1e536",
+    "item_ids": [
+      "f50135f98ea34bf7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T02:19:43Z",
+    "state": "pending",
+    "title": "Trump touts US industrial revival at defense forum",
     "topic_id": "world-news"
   },
   {
@@ -13661,12 +13675,13 @@
       "570dcf3408d3f9cc",
       "e8e8959d690ca3f7",
       "0946bdaa3f29f181",
-      "3f6c243cabeda049"
+      "3f6c243cabeda049",
+      "ee0753834fe08ff8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T02:27:00Z",
+    "last_item_at": "2026-12-05T05:24:34Z",
     "state": "active",
-    "title": "Nvidia · Jensen · China · Huang",
+    "title": "Nvidia · China · Huang · Jensen",
     "topic_id": "world-news"
   },
   {
@@ -15727,11 +15742,12 @@
     "id": "td058a3929035",
     "item_ids": [
       "1c2727d0dc3d650a",
-      "ee4eda51b0ed8379"
+      "ee4eda51b0ed8379",
+      "01f5c4c21b2a1833"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-23T10:01:58Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-05T05:01:08Z",
+    "state": "active",
     "title": "China · A.I",
     "topic_id": "world-news"
   },
