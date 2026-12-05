@@ -2014,12 +2014,13 @@
     "id": "t12cb787e84a3",
     "item_ids": [
       "faf2bac6aa5b36a3",
-      "f09c7d99e35640ac"
+      "f09c7d99e35640ac",
+      "6da8c769188274e4"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-25T00:56:51Z",
-    "state": "cooling",
-    "title": "000 · Ukraine",
+    "last_item_at": "2026-12-05T10:59:47Z",
+    "state": "active",
+    "title": "000 · Russian · Ukraine",
     "topic_id": "world-news"
   },
   {
@@ -3927,12 +3928,13 @@
     "id": "t2b40f5b56aee",
     "item_ids": [
       "47b04fe7ed7f8e2f",
-      "f34bbed5848a6c94"
+      "f34bbed5848a6c94",
+      "89b526438d52ab50"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T11:00:07Z",
+    "last_item_at": "2026-12-05T11:30:00Z",
     "state": "active",
-    "title": "There's no baseball, but MLB owners and players are pitching hard to sway fans during labor fight",
+    "title": "Why MLB’s 2027 Season Is In Trouble",
     "topic_id": "world-news"
   },
   {
@@ -5514,7 +5516,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T11:44:12Z",
-    "state": "active",
+    "state": "cooling",
     "title": "UN · Israel · Hezbollah",
     "topic_id": "world-news"
   },
@@ -7153,6 +7155,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-05T11:48:41.009886Z",
+    "id": "t571e781a9d77",
+    "item_ids": [
+      "21f7a5dfa28d044e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T11:00:00Z",
+    "state": "pending",
+    "title": "A Smithsonian Hash, Aqua Splash, Sofa Balderdash",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T10:48:44.901744Z",
     "id": "t572c103af69b",
     "item_ids": [
@@ -7365,6 +7379,18 @@
     "last_item_at": "2026-11-18T07:34:53Z",
     "state": "pending",
     "title": "Venezuelan ex-world boxing champion Linares in ICE detention",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-05T11:48:41.009886Z",
+    "id": "t5b2d3dbb2e25",
+    "item_ids": [
+      "a18303a4fe7a06cf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T14:44:53Z",
+    "state": "pending",
+    "title": "Israeli author's book event cancelled in Rome, sparking censorship dispute",
     "topic_id": "world-news"
   },
   {
@@ -7754,7 +7780,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-21T11:00:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "JD Vance Should Not Be Finger-Pointing in the Midst of War",
     "topic_id": "world-news"
   },
@@ -8123,10 +8149,11 @@
       "bb802224487765a9",
       "0ff9b3b0fe494b17",
       "e3169801859d47e3",
-      "410802c3311c3a61"
+      "410802c3311c3a61",
+      "8c5a9292a99057ef"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T11:00:00Z",
+    "last_item_at": "2026-12-05T11:00:00Z",
     "state": "active",
     "title": "Nvidia · Scandal",
     "topic_id": "us-politics"
@@ -10176,12 +10203,13 @@
     "created_at": "2026-12-04T16:48:37.185810Z",
     "id": "t866c9a26bde1",
     "item_ids": [
-      "698443d3dbac497c"
+      "698443d3dbac497c",
+      "f9d9761ccac32590"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T13:26:00Z",
-    "state": "pending",
-    "title": "Wall Street to launch all-night share trading",
+    "last_item_at": "2026-12-05T11:00:00Z",
+    "state": "active",
+    "title": "News Quiz for Dec. 5, 2026",
     "topic_id": "world-news"
   },
   {
@@ -15407,12 +15435,13 @@
     "id": "tca7589bb8c2d",
     "item_ids": [
       "706e04a95c609c60",
-      "04a95932ffa1e44c"
+      "04a95932ffa1e44c",
+      "11b334b005044f5f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T05:25:10Z",
+    "last_item_at": "2026-12-05T10:04:08Z",
     "state": "active",
-    "title": "Waltz · White · House · Press",
+    "title": "White · House · Press · Waltz",
     "topic_id": "world-news"
   },
   {
