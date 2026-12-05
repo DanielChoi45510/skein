@@ -2647,6 +2647,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-05T04:48:39.381195Z",
+    "id": "t1b30790a1d46",
+    "item_ids": [
+      "6d79fbcff404b0de"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T00:11:33Z",
+    "state": "pending",
+    "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-01T21:48:30.512113Z",
     "id": "t1b4b03befa18",
     "item_ids": [
@@ -6587,6 +6599,18 @@
     "state": "pending",
     "title": "Young Africans increasingly keen to study and work in China, report shows",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-05T04:48:39.381195Z",
+    "id": "t506567185a1c",
+    "item_ids": [
+      "bafc4c0541041735"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-04T12:43:44Z",
+    "state": "pending",
+    "title": "Drastically modified fiscal reform progresses in Colombian congress",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T09:48:40.518489Z",
@@ -12420,12 +12444,13 @@
       "5076895df78a79ed",
       "c83b50e718040bdd",
       "d946d8e100caf5a8",
-      "866c162d7dca8c7d"
+      "866c162d7dca8c7d",
+      "5103007a18d53ab3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T02:16:24Z",
+    "last_item_at": "2026-12-05T03:49:54Z",
     "state": "active",
-    "title": "Trump · Nvidia · Jensen · Huang",
+    "title": "Nvidia · Trump · Huang · Jensen",
     "topic_id": "us-politics"
   },
   {
@@ -15285,6 +15310,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-05T04:48:39.381195Z",
+    "id": "tca7589bb8c2d",
+    "item_ids": [
+      "706e04a95c609c60"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T04:37:46Z",
+    "state": "pending",
+    "title": "Trump appoints Michael Waltz as White House press secretary",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T18:48:28.277541Z",
     "id": "tca8a93d7d9d2",
     "item_ids": [
@@ -16090,12 +16127,13 @@
     "id": "td61646383e6a",
     "item_ids": [
       "c61d952c9b056598",
-      "f242c97fac6ada2e"
+      "f242c97fac6ada2e",
+      "2a7a67e44cb1819b"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-23T18:49:56Z",
-    "state": "cooling",
-    "title": "South · Africa",
+    "last_item_at": "2026-12-05T01:42:21Z",
+    "state": "active",
+    "title": "South · Africa · ANC",
     "topic_id": "world-news"
   },
   {
