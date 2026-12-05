@@ -4587,12 +4587,13 @@
     "created_at": "2026-12-03T06:48:28.734938Z",
     "id": "t32aa509e3e23",
     "item_ids": [
-      "7835b8a4e83126fa"
+      "7835b8a4e83126fa",
+      "7dcabaf282f53945"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T06:00:00Z",
-    "state": "pending",
-    "title": "Actually, We Can Just Leave the Iran War",
+    "last_item_at": "2026-12-05T03:11:56Z",
+    "state": "active",
+    "title": "Iran · War",
     "topic_id": "us-politics"
   },
   {
@@ -4647,12 +4648,13 @@
       "b29cd02dde08de01",
       "09371aa900006e47",
       "838c23a05f14a2db",
-      "ba6e84b552ffe317"
+      "ba6e84b552ffe317",
+      "9f253171f61bb28c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T07:24:44Z",
+    "last_item_at": "2026-12-05T02:53:58Z",
     "state": "active",
-    "title": "OpenAI · Frontier · AI",
+    "title": "Frontier · Anthropic · AI · OpenAI",
     "topic_id": "ai-news"
   },
   {
@@ -8552,7 +8554,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T03:14:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Gold · Jobs · Data · Focus",
     "topic_id": "world-news"
   },
@@ -12417,12 +12419,13 @@
       "d6ac039676f1ebec",
       "5076895df78a79ed",
       "c83b50e718040bdd",
-      "d946d8e100caf5a8"
+      "d946d8e100caf5a8",
+      "866c162d7dca8c7d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T23:12:59Z",
+    "last_item_at": "2026-12-05T02:16:24Z",
     "state": "active",
-    "title": "Huang · Trump · Jensen · Nvidia",
+    "title": "Trump · Nvidia · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -12436,6 +12439,18 @@
     "last_item_at": "2026-11-27T21:26:28Z",
     "state": "cooling",
     "title": "Military · Disabled · Ship · Breach",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-05T03:48:36.781591Z",
+    "id": "ta572e72fb60e",
+    "item_ids": [
+      "c8ee0c2fa13092c4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T03:00:00Z",
+    "state": "pending",
+    "title": "The North Korean Youth Retreat Accused of Indoctrinating Ukrainian Children",
     "topic_id": "world-news"
   },
   {
