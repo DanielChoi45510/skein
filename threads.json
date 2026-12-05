@@ -213,10 +213,11 @@
       "eaf74305718ff9f4",
       "f89ce6c3a0933135",
       "7aaeb23e226fd9f4",
-      "2f10d30c4aea03e8"
+      "2f10d30c4aea03e8",
+      "9903a704f12b095a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T17:01:00Z",
+    "last_item_at": "2026-12-05T08:22:37Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -6544,7 +6545,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T08:41:23Z",
-    "state": "active",
+    "state": "cooling",
     "title": "CellGemma · Help · Accelerate · Cancer",
     "topic_id": "ai-news"
   },
@@ -13721,6 +13722,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-05T08:48:38.207813Z",
+    "id": "tb35469b09dbd",
+    "item_ids": [
+      "3a8dd36bf83ce479"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T08:00:00Z",
+    "state": "pending",
+    "title": "Vance, the Hillbilly Obama | Ruminant",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tb3c30073b1c5",
     "item_ids": [
@@ -13875,7 +13888,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T08:06:03Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Poland · NATO · Russian · Europe",
     "topic_id": "world-news"
   },
