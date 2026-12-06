@@ -5570,7 +5570,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T03:44:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Bangladesh · Hasina · Planned · Return",
     "topic_id": "world-news"
   },
@@ -10030,10 +10030,11 @@
       "0ad42cc470ec465f",
       "bdfc5dd2d7027945",
       "d25eba122fb6fa10",
-      "d621b5915fa42035"
+      "d621b5915fa42035",
+      "c1bff04dc13b0bba"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T22:10:00Z",
+    "last_item_at": "2026-12-06T02:36:37Z",
     "state": "active",
     "title": "Putin · Summit · Xi · Trump",
     "topic_id": "world-news"
@@ -11704,12 +11705,13 @@
       "feff99a9084a935f",
       "93dac6d0b45d90a2",
       "e61dad652089a29b",
-      "6faf391a3bdea36d"
+      "6faf391a3bdea36d",
+      "b1172acbc961c3b7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T15:36:56Z",
+    "last_item_at": "2026-12-06T03:00:00Z",
     "state": "active",
-    "title": "Russian · Strikes · Ukraine · Kyiv",
+    "title": "Russian · Ukraine · Strikes · Kyiv",
     "topic_id": "world-news"
   },
   {
