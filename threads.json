@@ -2836,6 +2836,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-06T11:48:52.466672Z",
+    "id": "t1beab2ee3fa4",
+    "item_ids": [
+      "2ea297975a4612fb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T11:00:00Z",
+    "state": "pending",
+    "title": "Eden’s Pointer",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T14:48:31.834302Z",
     "id": "t1c398530e982",
     "item_ids": [
@@ -3209,7 +3221,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T11:36:04Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Kyiv · Drone · Incident",
     "topic_id": "world-news"
   },
@@ -3560,7 +3572,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T11:00:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Gratitude Is the Taproot of American Identity",
     "topic_id": "us-politics"
   },
@@ -3980,6 +3992,18 @@
     "state": "pending",
     "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-06T11:48:52.466672Z",
+    "id": "t2a3a3b6c13a8",
+    "item_ids": [
+      "f43ebf0cd87efaed"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T11:00:00Z",
+    "state": "pending",
+    "title": "What’s Driving the World Liberty Decline",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-26T10:48:29.270946Z",
@@ -5899,6 +5923,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-06T11:48:52.466672Z",
+    "id": "t42a1d38f1434",
+    "item_ids": [
+      "8716eaf93dc3ca3a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T05:37:18Z",
+    "state": "pending",
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T03:51:06.410293Z",
     "id": "t42dfe9a39b0b",
     "item_ids": [
@@ -5962,6 +5998,18 @@
     "state": "pending",
     "title": "Land mine casualties soar in Syria, two years after war",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-06T11:48:52.466672Z",
+    "id": "t43fee73231de",
+    "item_ids": [
+      "4e59c162abdbb26b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T11:00:00Z",
+    "state": "pending",
+    "title": "Turkey’s Fantasy Sea Map Is America’s Problem",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-05T12:48:33.104052Z",
@@ -6238,12 +6286,13 @@
       "3e398dc2bccc8ed7",
       "821eca60bf6d0ece",
       "8afc67698d9b5f71",
-      "4bddf9210dca2d3b"
+      "4bddf9210dca2d3b",
+      "7a3f00e635f93bcf"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-28T12:00:15Z",
-    "state": "cooling",
-    "title": "Silicon · Valley",
+    "last_item_at": "2026-12-06T11:00:10Z",
+    "state": "active",
+    "title": "A.I · Companies · Valley · Doing",
     "topic_id": "us-politics"
   },
   {
@@ -9521,6 +9570,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-06T11:48:52.466672Z",
+    "id": "t78062778a88b",
+    "item_ids": [
+      "47a4e4d8f7bf6d76"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T11:00:18Z",
+    "state": "pending",
+    "title": "What Liberals Need Is a Little Sobering Up",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-02T10:48:38.078152Z",
     "id": "t781c316d78a3",
     "item_ids": [
@@ -10735,12 +10796,13 @@
       "b7a8a9efd33280a6",
       "1814308640da75e2",
       "b5eaa9af6dd80650",
-      "093719590ef1e1f9"
+      "093719590ef1e1f9",
+      "71f0aa37aa0f533f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T18:43:00Z",
+    "last_item_at": "2026-12-06T11:02:48Z",
     "state": "active",
-    "title": "Eisenkot · Government · Israel · Netanyahu",
+    "title": "Israel · Eisenkot · Government · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -14539,7 +14601,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T11:11:53Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Least · Fire",
     "topic_id": "us-politics"
   },
@@ -15728,12 +15790,13 @@
     "created_at": "2026-12-04T11:48:30.363237Z",
     "id": "tc86525d1efd3",
     "item_ids": [
-      "4ae1d83bab5c8e46"
+      "4ae1d83bab5c8e46",
+      "0a79dbe5ca5c17fe"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T11:00:00Z",
-    "state": "pending",
-    "title": "Erasing John Wayne",
+    "last_item_at": "2026-12-06T11:00:00Z",
+    "state": "active",
+    "title": "When Multiculturalism Becomes Religion",
     "topic_id": "world-news"
   },
   {
@@ -17406,6 +17469,19 @@
     "state": "pending",
     "title": "Here’s How Democrats Should Investigate Trump’s Corruption",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-06T11:48:52.466672Z",
+    "id": "tde84fcb49944",
+    "item_ids": [
+      "9045d5a2739f398a",
+      "281937dbe09094d3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T11:00:04Z",
+    "state": "active",
+    "title": "Revolution · Death",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T16:48:37.469686Z",
