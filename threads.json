@@ -111,7 +111,8 @@
       "0b46c8d04935649b",
       "98da64080d68ab46",
       "c0e22cbaf8182e04",
-      "c55f4f73e75c7003"
+      "c55f4f73e75c7003",
+      "474971add15158f9"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-05T14:50:48Z",
@@ -2075,6 +2076,18 @@
     "last_item_at": "2026-11-26T10:04:03Z",
     "state": "cooling",
     "title": "How a Thanksgiving Tradition Connects to Presidential Powers",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-06T01:48:46.950200Z",
+    "id": "t12f18d74ef8f",
+    "item_ids": [
+      "20bbe96a909ff462"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T00:56:38Z",
+    "state": "pending",
+    "title": "Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election",
     "topic_id": "us-politics"
   },
   {
@@ -6188,6 +6201,18 @@
     "last_item_at": "2026-11-28T12:00:15Z",
     "state": "cooling",
     "title": "Silicon · Valley",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-06T01:48:46.950200Z",
+    "id": "t483c98903867",
+    "item_ids": [
+      "3ea1c367b5c841a2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T00:43:39Z",
+    "state": "pending",
+    "title": "China Tested a Space-Based Weapon, U.S. Official Says",
     "topic_id": "us-politics"
   },
   {
@@ -14657,7 +14682,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T01:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Mexico · Top · Captured · Drug",
     "topic_id": "world-news"
   },
