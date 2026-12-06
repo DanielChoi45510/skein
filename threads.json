@@ -312,10 +312,11 @@
       "d19aac8d13bca554",
       "8817655454678a66",
       "af7e2164dcaa10b0",
-      "e7608b21306f1ba9"
+      "e7608b21306f1ba9",
+      "23cfea2f36ebe2de"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-05T13:05:00Z",
+    "last_item_at": "2026-12-05T23:51:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -772,6 +773,18 @@
     "state": "pending",
     "title": "Give Thanks to Inverse Billionaires",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-06T00:48:39.344824Z",
+    "id": "t01fd526f4fff",
+    "item_ids": [
+      "be83cb64388e10f4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T21:38:43Z",
+    "state": "pending",
+    "title": "Hail and tornadoes could hit Texas, and heavy snow expected in Colorado as storms march east",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-25T21:48:23.001305Z",
@@ -1400,7 +1413,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T23:57:58Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds",
     "topic_id": "world-news"
   },
@@ -4808,7 +4821,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T23:59:03Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Datasette Charts: Datasette Advent Day 2",
     "topic_id": "ai-news"
   },
@@ -5879,7 +5892,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T23:31:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "WSJ · Trump · Democrats",
     "topic_id": "world-news"
   },
@@ -7021,7 +7034,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T00:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Gemini · Google · 4 · Neon",
     "topic_id": "ai-news"
   },
@@ -9315,12 +9328,13 @@
     "id": "t757c243126b8",
     "item_ids": [
       "e16b50e94e80a6a4",
-      "077d669e182317c2"
+      "077d669e182317c2",
+      "45722d97a4a2662f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T23:39:30Z",
+    "last_item_at": "2026-12-05T23:47:23Z",
     "state": "active",
-    "title": "Pardons · Clean · Air · Act",
+    "title": "Pardons · Clean · Air · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -18325,10 +18339,11 @@
     "id": "ted72245c552f",
     "item_ids": [
       "6465782b482a30ab",
-      "872f7c24f53f31e2"
+      "872f7c24f53f31e2",
+      "c5d06b25d29695bd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T01:46:30Z",
+    "last_item_at": "2026-12-06T00:28:49Z",
     "state": "active",
     "title": "Trump · California · John · Wayne",
     "topic_id": "us-politics"
