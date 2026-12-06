@@ -1096,7 +1096,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T22:01:10Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Carney · Climate",
     "topic_id": "world-news"
   },
@@ -9083,7 +9083,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T22:25:06Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Ban · Chinese",
     "topic_id": "us-politics"
   },
@@ -10754,12 +10754,13 @@
     "id": "t866c9a26bde1",
     "item_ids": [
       "698443d3dbac497c",
-      "f9d9761ccac32590"
+      "f9d9761ccac32590",
+      "02b381b7ad7ea820"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T11:00:00Z",
+    "last_item_at": "2026-12-06T21:34:43Z",
     "state": "active",
-    "title": "News Quiz for Dec. 5, 2026",
+    "title": "Launch · Trading",
     "topic_id": "world-news"
   },
   {
@@ -19448,7 +19449,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T22:37:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Jensen · Huang",
     "topic_id": "us-politics"
   },
@@ -19580,10 +19581,11 @@
       "f9a260856a398d7c",
       "b7a15969f80ffdfb",
       "ce8d58a2a326215c",
-      "0f769b59c64ab606"
+      "0f769b59c64ab606",
+      "ec43cc38cf90d844"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T19:31:56Z",
+    "last_item_at": "2026-12-06T22:42:13Z",
     "state": "active",
     "title": "Senate · Chuck · Schumer · Leader",
     "topic_id": "us-politics"
