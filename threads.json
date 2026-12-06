@@ -6811,12 +6811,13 @@
     "created_at": "2026-12-04T18:48:38.820920Z",
     "id": "t50a4449fd210",
     "item_ids": [
-      "c87298a6599e2105"
+      "c87298a6599e2105",
+      "c31a33da0775f7e4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T18:03:24Z",
-    "state": "pending",
-    "title": "What to know about Fort Hood shooter Nidal Hasan's execution in US",
+    "last_item_at": "2026-12-06T04:41:44Z",
+    "state": "active",
+    "title": "Execution · Nidal · Hasan",
     "topic_id": "world-news"
   },
   {
@@ -14236,6 +14237,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-06T04:48:41.396441Z",
+    "id": "tb5a432b8ae70",
+    "item_ids": [
+      "124c5af28eaf0c6a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T23:02:49Z",
+    "state": "pending",
+    "title": "The Pakistani dramas winning fans in India – despite the divide",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tb5b24a8774da",
     "item_ids": [
@@ -15746,12 +15759,13 @@
     "item_ids": [
       "706e04a95c609c60",
       "04a95932ffa1e44c",
-      "11b334b005044f5f"
+      "11b334b005044f5f",
+      "789b8c142a5367b7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T10:04:08Z",
+    "last_item_at": "2026-12-06T03:38:50Z",
     "state": "active",
-    "title": "White · House · Press · Waltz",
+    "title": "Mike · Waltz · Press · Secretary",
     "topic_id": "world-news"
   },
   {
