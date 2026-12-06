@@ -5994,12 +5994,13 @@
       "530f5ab0f3619172",
       "4edbb6b731e23c00",
       "7fc0807620121cf6",
-      "9bb6beb555fd220f"
+      "9bb6beb555fd220f",
+      "9f9b2b8a03da0913"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T22:59:01Z",
+    "last_item_at": "2026-12-06T07:42:19Z",
     "state": "active",
-    "title": "Attack · Hostages · Pakistan · Mine",
+    "title": "Attack · Mine · Pakistan · Hostages",
     "topic_id": "world-news"
   },
   {
@@ -12813,10 +12814,11 @@
       "20c5d900c7dad3ad",
       "726e64747c35248c",
       "790ab29db726da63",
-      "a3bed9b2b0b4531a"
+      "a3bed9b2b0b4531a",
+      "46fb130f64add741"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T16:00:00Z",
+    "last_item_at": "2026-12-06T08:05:30Z",
     "state": "active",
     "title": "Nvidia · CEO · Jensen · Huang",
     "topic_id": "us-politics"
