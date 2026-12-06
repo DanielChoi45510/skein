@@ -2829,10 +2829,11 @@
       "2c5cbe7cf47acee3",
       "a3cac6b399d065c2",
       "24894198a32aea73",
-      "ab2ab4a9cb3a69c8"
+      "ab2ab4a9cb3a69c8",
+      "2f51dab8c96bffc6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T16:18:00Z",
+    "last_item_at": "2026-12-06T19:59:00Z",
     "state": "active",
     "title": "Warren · Buffett · Right · Legacy",
     "topic_id": "us-politics"
@@ -6458,6 +6459,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-06T20:48:35.254034Z",
+    "id": "t48c8afc655ab",
+    "item_ids": [
+      "14cfca0aec502e76"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T20:31:20Z",
+    "state": "pending",
+    "title": "Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T11:48:25.998267Z",
     "id": "t48fdbfd9f882",
     "item_ids": [
@@ -9913,6 +9926,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-06T20:48:35.254034Z",
+    "id": "t79ac3c48cdc1",
+    "item_ids": [
+      "7913fdf8611f3e9d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T18:59:03Z",
+    "state": "pending",
+    "title": "President Adama Barrow secures controversial third term in Gambia’s election",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t79d6beaed71d",
     "item_ids": [
@@ -10335,12 +10360,13 @@
       "bdfc5dd2d7027945",
       "d25eba122fb6fa10",
       "d621b5915fa42035",
-      "c1bff04dc13b0bba"
+      "c1bff04dc13b0bba",
+      "857129ddf3b3d63a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T02:36:37Z",
+    "last_item_at": "2026-12-06T20:13:00Z",
     "state": "active",
-    "title": "Putin · Summit · Xi · Trump",
+    "title": "Summit · Putin · Xi · Trump",
     "topic_id": "world-news"
   },
   {
@@ -11922,6 +11948,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-06T20:48:35.254034Z",
+    "id": "t976125b85180",
+    "item_ids": [
+      "cec7e8ef47ef7183"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-03T20:08:00Z",
+    "state": "pending",
+    "title": "How Serious Is the Threat of Nuclear War?",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-26T11:48:42.917402Z",
     "id": "t97b9adf1aa78",
     "item_ids": [
@@ -12051,10 +12089,11 @@
       "93dac6d0b45d90a2",
       "e61dad652089a29b",
       "6faf391a3bdea36d",
-      "b1172acbc961c3b7"
+      "b1172acbc961c3b7",
+      "c182140a394be117"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T03:00:00Z",
+    "last_item_at": "2026-12-06T20:41:31Z",
     "state": "active",
     "title": "Russian · Ukraine · Strikes · Kyiv",
     "topic_id": "world-news"
@@ -13160,10 +13199,11 @@
       "a3bed9b2b0b4531a",
       "46fb130f64add741",
       "b30f76c922b36bc8",
-      "b0f52f9cb7447aa5"
+      "b0f52f9cb7447aa5",
+      "deea4e34d514df5c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T18:07:04Z",
+    "last_item_at": "2026-12-06T20:04:24Z",
     "state": "active",
     "title": "Jensen · Huang · Nvidia · CEO",
     "topic_id": "us-politics"
@@ -14613,11 +14653,12 @@
     "item_ids": [
       "db0e6a8b169a8ed7",
       "6fea7a123d901d39",
-      "cc0f587805cbd796"
+      "cc0f587805cbd796",
+      "1d3a4b1f3632925f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T08:06:03Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-06T19:58:00Z",
+    "state": "active",
     "title": "Poland · NATO · Russian · Europe",
     "topic_id": "world-news"
   },
@@ -15213,6 +15254,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-06T20:48:35.254034Z",
+    "id": "tbcd5d752400d",
+    "item_ids": [
+      "8d2f0cb5410df3a6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T19:57:00Z",
+    "state": "pending",
+    "title": "Congress Can Deliver Affordable Electricity",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T00:48:35.466642Z",
     "id": "tbcfb703b81c4",
     "item_ids": [
@@ -15539,6 +15592,18 @@
     "state": "pending",
     "title": "Democrats’ Unaffordable Medicaid Agenda",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-06T20:48:35.254034Z",
+    "id": "tc1026f23dab1",
+    "item_ids": [
+      "18b26a403f73bd36"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T15:18:41Z",
+    "state": "pending",
+    "title": "Ukraine army chief says battlefield losses fell 25% after reinforcement changes",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T03:51:06.410293Z",
@@ -16207,10 +16272,11 @@
       "04a95932ffa1e44c",
       "11b334b005044f5f",
       "789b8c142a5367b7",
-      "73b64a6a67499573"
+      "73b64a6a67499573",
+      "a5db931565eb27b6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T15:03:00Z",
+    "last_item_at": "2026-12-06T19:57:00Z",
     "state": "active",
     "title": "Press · Mike · Secretary · Waltz",
     "topic_id": "world-news"
@@ -18337,12 +18403,13 @@
       "e231e30d7fdd29d1",
       "27e06dd7aadec00b",
       "cc9f8bfcbfe3eba0",
-      "2588ef5a87ae1164"
+      "2588ef5a87ae1164",
+      "39c14bf1ed08bb14"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T15:58:03Z",
+    "last_item_at": "2026-12-06T20:37:49Z",
     "state": "active",
-    "title": "Saudi · Arabia · Attack · Houthis",
+    "title": "Houthis · Arabia · Saudi · Attack",
     "topic_id": "world-news"
   },
   {
@@ -19176,7 +19243,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-22T19:52:50Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Explosion on Russian ship at Libya port caused by suspected drone attack, officials say",
     "topic_id": "world-news"
   },
@@ -19627,6 +19694,18 @@
     "state": "pending",
     "title": "‘The Tuners’: The Hidden Contest at the International Chopin Piano Competition",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-06T20:48:35.254034Z",
+    "id": "tf603f3aca634",
+    "item_ids": [
+      "3679937bd80eb13c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T20:29:04Z",
+    "state": "pending",
+    "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T15:48:33.493735Z",
