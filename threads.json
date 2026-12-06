@@ -1282,6 +1282,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-06T09:48:25.718201Z",
+    "id": "t0869e6f645c3",
+    "item_ids": [
+      "f53820983833a826"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T09:12:23Z",
+    "state": "pending",
+    "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T17:48:44.079029Z",
     "id": "t0877750ff6b8",
     "item_ids": [
@@ -2112,7 +2124,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T09:16:36Z",
-    "state": "active",
+    "state": "cooling",
     "title": "England 'asked cameras to look for 2017-18 Ashes ball-tampering'",
     "topic_id": "world-news"
   },
@@ -9261,7 +9273,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T09:42:47Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Bill · House · Passes · Epstein",
     "topic_id": "us-politics"
   },
@@ -11028,6 +11040,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-06T09:48:25.718201Z",
+    "id": "t8feaead1fa1c",
+    "item_ids": [
+      "c72a7de50df75c75"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T20:59:58Z",
+    "state": "pending",
+    "title": "Cryptography rumors are getting more specific",
+    "topic_id": "jobs-market"
+  },
+  {
     "created_at": "2026-12-01T23:48:28.984623Z",
     "id": "t900cff15d838",
     "item_ids": [
@@ -11175,7 +11199,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-22T09:20:45Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Korea · Education · Minister · Resigns",
     "topic_id": "world-news"
   },
@@ -14962,6 +14986,18 @@
     "state": "pending",
     "title": "Number of EU laws has more than doubled since 2010, study shows",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-06T09:48:25.718201Z",
+    "id": "tbe276157aad3",
+    "item_ids": [
+      "807d25a240eeb597"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T08:58:29Z",
+    "state": "pending",
+    "title": "'Cutting contact with my family was devastating, but I found peace'",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
