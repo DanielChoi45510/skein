@@ -5,46 +5,50 @@
   },
   "https://antigravity.google/blog/rss.xml": {
     "etag": null,
-    "last_modified": "Sun, 06 Dec 2026 07:40:44 GMT"
+    "last_modified": "Sun, 06 Dec 2026 17:23:27 GMT"
   },
   "https://arstechnica.com/ai/feed/": {
-    "etag": "\"ba4bdd7c082cb14ba667fe9500b6fbd7\"",
-    "last_modified": "Sun, 06 Dec 2026 12:15:42 GMT"
+    "etag": "\"8226abe52b6ea9c40472ef62cd4dc91e\"",
+    "last_modified": "Sun, 06 Dec 2026 17:29:12 GMT"
   },
   "https://deepmind.google/blog/rss.xml": {
-    "etag": "\"r96hlA\"",
+    "etag": "\"GWw1uQ\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"a200-M5AqUwu3YmwK+eeAQ0KVX7vdmEs\"",
+    "etag": "W/\"a200-j2sheCUuWBUPk7Fb5DG5lH98m6k\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f5c2-oML54eyPfR3S9kkQtzsc1H4SYCI\"",
+    "etag": "W/\"f690-loCeRwInIOxiSLNOqGe7Egm55kg\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"c6cf-9mkr3NnwxZEX23OeqXoW4Eq5Z4k\"",
+    "etag": "W/\"c6cf-TTvQtHeu2mE0o0DrxvaO6U/5/Bs\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
-    "etag": "W/\"e793a51fceb4cbbbd22070ba0bdf9a8f\"",
-    "last_modified": "Sun, 06 Dec 2026 16:36:05 GMT"
+    "etag": "W/\"fa04e6b2633f38c938e49676343fbbe6\"",
+    "last_modified": "Sun, 06 Dec 2026 17:48:11 GMT"
   },
   "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss": {
-    "etag": "W/\"b30b-ya8BvGkmay5PtGyO1s24nFZl3qg\"",
+    "etag": "W/\"b5b5-HyHsOnP4YPEntTae4JPEQGp8Gm0\"",
     "last_modified": null
   },
   "https://flipboard.com/@associatedpress/u.s.-news-lhl4uphvz.rss": {
-    "etag": "W/\"b57b-1HOm7Nbeg3hCT9GmepPJf0DbEWM\"",
+    "etag": "W/\"b582-809rPgXLkcxKUArat1DEDxJx5PA\"",
     "last_modified": null
   },
   "https://hnrss.org/frontpage?points=200": {
     "etag": null,
-    "last_modified": "Sun, 06 Dec 2026 13:36:11 GMT"
+    "last_modified": "Sun, 06 Dec 2026 16:04:41 GMT"
+  },
+  "https://latent.space/feeds/news.xml": {
+    "etag": null,
+    "last_modified": "Sun, 06 Dec 2026 17:43:44 GMT"
   },
   "https://newsletter.pragmaticengineer.com/feed": {
-    "etag": "W/\"b1182-Nd1aJwujlwWbnQxS7mXPhWYHtGo\"",
+    "etag": "W/\"b1182-D5wsJ8UTDxnitkmC0nYY2cH0woE\"",
     "last_modified": null
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml": {
@@ -80,15 +84,15 @@
     "last_modified": "Tue, 24 Nov 2026 19:00:17 GMT"
   },
   "https://www.nationalreview.com/feed/": {
-    "etag": "W/\"0b6c95b8ec2ca37d9c1f5242a69c99429d9b376a7e601afeac5617981bbd5bd3\"",
+    "etag": "W/\"ac365459f02ae6c879b0d094c0707e70210612b78e1e04ea882897f30b2ddb86\"",
     "last_modified": null
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Sun, 06 Dec 2026 16:48:45 GMT"
+    "last_modified": "Sun, 06 Dec 2026 17:48:46 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
-    "etag": "W/\"e16f5-fl1eaMtn4kxDF/RH6BjI6aw6Jcc\"",
+    "etag": "W/\"e16f5-eTo9MGZAA37Ii/5X5qdPzxSruwQ\"",
     "last_modified": null
   },
   "https://www.rtings.com/latest-rss.xml": {
@@ -101,18 +105,18 @@
   },
   "https://www.theatlantic.com/feed/all/": {
     "etag": null,
-    "last_modified": "Sun, 06 Dec 2026 15:35:42 GMT"
+    "last_modified": "Sun, 06 Dec 2026 17:01:56 GMT"
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-    "etag": "W/\"7fe2b8a7f2c2ea60fdcaf8c8cef46feb\"",
+    "etag": "W/\"a02b7ea9d383044c89e31850549eaea8\"",
     "last_modified": null
   },
   "https://www.theverge.com/rss/installer-newsletter/index.xml": {
-    "etag": "W/\"7fe2b8a7f2c2ea60fdcaf8c8cef46feb\"",
+    "etag": "W/\"a02b7ea9d383044c89e31850549eaea8\"",
     "last_modified": null
   },
   "https://www.theverge.com/rss/reviews/index.xml": {
-    "etag": "W/\"f06ec4aed5a54e2d1421a9119599afa4\"",
+    "etag": "W/\"a02b7ea9d383044c89e31850549eaea8\"",
     "last_modified": null
   }
 }

@@ -4819,7 +4819,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T17:37:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Troops · Gaza · Mideast",
     "topic_id": "world-news"
   },
@@ -5511,6 +5511,18 @@
     "state": "pending",
     "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-06T17:48:40.107893Z",
+    "id": "t3bfbab4a1c35",
+    "item_ids": [
+      "62d19d243e57a9a6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T17:18:08Z",
+    "state": "pending",
+    "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -6207,6 +6219,18 @@
     "state": "cooling",
     "title": "Defending Aden, Yemen’s Holdout Against the Houthis",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-06T17:48:40.107893Z",
+    "id": "t462ae5948f59",
+    "item_ids": [
+      "37a15557d782a080"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T16:21:15Z",
+    "state": "pending",
+    "title": "YouTube is demonetizing AI music",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -7599,6 +7623,18 @@
     "last_item_at": "2026-11-21T06:00:00Z",
     "state": "pending",
     "title": "The Point of Humans in a Jobless World",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-06T17:48:40.107893Z",
+    "id": "t59241a12a27c",
+    "item_ids": [
+      "daf3982a671f6ec4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T17:37:08Z",
+    "state": "pending",
+    "title": "Georgia, Utah, Notre Dame and Wake Forest top College Football Playoff bracket; USC, Tide left out",
     "topic_id": "us-politics"
   },
   {
@@ -9853,6 +9889,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-06T17:48:40.107893Z",
+    "id": "t79facd8e30a5",
+    "item_ids": [
+      "0b82ae0904f8fee9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T15:00:00Z",
+    "state": "pending",
+    "title": "WSJ Opinion: America’s Great Wealth Migration",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T18:48:30.856667Z",
     "id": "t7a1eb96c9991",
     "item_ids": [
@@ -9957,12 +10005,13 @@
       "73dbc2ab27ddfc38",
       "c209fa27a992fa31",
       "14f6a9d9b6416f6d",
-      "ca42fd00d2778d6e"
+      "ca42fd00d2778d6e",
+      "d12a08d3fc781383"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T21:29:00Z",
+    "last_item_at": "2026-12-06T17:15:00Z",
     "state": "active",
-    "title": "Supreme · AR-15 · Court · Gun",
+    "title": "AR-15 · Supreme · Court · Gun",
     "topic_id": "us-politics"
   },
   {
@@ -10024,6 +10073,18 @@
     "last_item_at": "2026-11-29T10:00:00Z",
     "state": "pending",
     "title": "5 ways states could expand voting access after Democrats' election gains",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-06T17:48:40.107893Z",
+    "id": "t7cd5e2b8e8c0",
+    "item_ids": [
+      "a514ab74205ff005"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T05:09:45Z",
+    "state": "pending",
+    "title": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
     "topic_id": "us-politics"
   },
   {
@@ -10887,10 +10948,11 @@
       "1814308640da75e2",
       "b5eaa9af6dd80650",
       "093719590ef1e1f9",
-      "71f0aa37aa0f533f"
+      "71f0aa37aa0f533f",
+      "6fb418e2680c5023"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T11:02:48Z",
+    "last_item_at": "2026-12-06T16:17:46Z",
     "state": "active",
     "title": "Israel · Eisenkot · Government · Netanyahu",
     "topic_id": "world-news"
@@ -13035,12 +13097,13 @@
       "726e64747c35248c",
       "790ab29db726da63",
       "a3bed9b2b0b4531a",
-      "46fb130f64add741"
+      "46fb130f64add741",
+      "b30f76c922b36bc8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T08:05:30Z",
+    "last_item_at": "2026-12-06T17:00:00Z",
     "state": "active",
-    "title": "Nvidia · CEO · Jensen · Huang",
+    "title": "Nvidia · Jensen · CEO · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -15293,6 +15356,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-06T17:48:40.107893Z",
+    "id": "tbf7bccb608db",
+    "item_ids": [
+      "6f15c60818bed70f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T17:17:18Z",
+    "state": "pending",
+    "title": "Chuck Schumer Sees the Writing on the Wall",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-04T01:48:35.804228Z",
     "id": "tbf9c62747a82",
     "item_ids": [
@@ -15486,7 +15561,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-22T16:59:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "U.N · Climate · Talks · Fossil",
     "topic_id": "world-news"
   },
@@ -16010,7 +16085,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T16:55:46Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Trump · GDP · Demands",
     "topic_id": "us-politics"
   },
@@ -16863,7 +16938,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T17:38:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Rubio · NATO · War · Ukraine",
     "topic_id": "world-news"
   },
@@ -16951,7 +17026,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T16:58:57Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Why the digital locks protecting modern life may not hold forever",
     "topic_id": "us-politics"
   },
@@ -17520,6 +17595,18 @@
     "last_item_at": "2026-12-03T10:14:34Z",
     "state": "pending",
     "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-06T17:48:40.107893Z",
+    "id": "tddbd6e754d2e",
+    "item_ids": [
+      "71a2046beb03e3c3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T17:18:09Z",
+    "state": "pending",
+    "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
     "topic_id": "world-news"
   },
   {
@@ -18139,12 +18226,13 @@
       "79e3d7956fc16c0e",
       "e231e30d7fdd29d1",
       "27e06dd7aadec00b",
-      "cc9f8bfcbfe3eba0"
+      "cc9f8bfcbfe3eba0",
+      "2588ef5a87ae1164"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T12:04:55Z",
+    "last_item_at": "2026-12-06T15:58:03Z",
     "state": "active",
-    "title": "Saudi · Arabia · Houthis · Houthi",
+    "title": "Saudi · Arabia · Attack · Houthis",
     "topic_id": "world-news"
   },
   {
