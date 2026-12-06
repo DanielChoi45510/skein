@@ -113,10 +113,13 @@
       "c0e22cbaf8182e04",
       "c55f4f73e75c7003",
       "474971add15158f9",
-      "549ca54aada6dfbb"
+      "549ca54aada6dfbb",
+      "443b08f06ba58a57",
+      "cc936dcf6b075a35",
+      "f215a929e3af69c8"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-05T14:50:48Z",
+    "last_item_at": "2026-12-06T10:30:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -315,10 +318,11 @@
       "8817655454678a66",
       "af7e2164dcaa10b0",
       "e7608b21306f1ba9",
-      "23cfea2f36ebe2de"
+      "23cfea2f36ebe2de",
+      "8c6d96ca1236acec"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-05T23:51:00Z",
+    "last_item_at": "2026-12-06T10:00:55Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -621,10 +625,11 @@
       "54a106d1d2ffeb6f",
       "1f0b73830774f548",
       "82db1e6fd37b17b7",
-      "bb02b99ca261f06b"
+      "bb02b99ca261f06b",
+      "0721522a9542f6e1"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T10:00:28Z",
+    "last_item_at": "2026-12-06T10:00:10Z",
     "state": "active",
     "title": "Consumer Staples",
     "topic_id": "markets"
@@ -2087,7 +2092,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T10:04:03Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "How a Thanksgiving Tradition Connects to Presidential Powers",
     "topic_id": "us-politics"
   },
@@ -3936,7 +3941,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T10:28:30Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Anthropic · Encryption",
     "topic_id": "ai-news"
   },
@@ -5497,6 +5502,18 @@
     "state": "pending",
     "title": "Iran warns on Gulf military presence as South Korea readies expanded naval role",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-06T10:48:33.423241Z",
+    "id": "t3cb37d41d751",
+    "item_ids": [
+      "7e9681611ae93467"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T10:00:19Z",
+    "state": "pending",
+    "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -7504,7 +7521,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T10:41:17Z",
-    "state": "active",
+    "state": "cooling",
     "title": "India · Bigger · Expand · Parliament",
     "topic_id": "world-news"
   },
@@ -10671,12 +10688,13 @@
       "3711e0520cffc7e1",
       "aaacf0ac7c584a2f",
       "99a812f1663ef231",
-      "e3c6fbb11fb88558"
+      "e3c6fbb11fb88558",
+      "41e2050950fb2985"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T18:50:45Z",
+    "last_item_at": "2026-12-06T10:02:14Z",
     "state": "active",
-    "title": "El · Ni · Global",
+    "title": "El · Ni · Global · Warming",
     "topic_id": "world-news"
   },
   {
@@ -14084,12 +14102,13 @@
       "e8e8959d690ca3f7",
       "0946bdaa3f29f181",
       "3f6c243cabeda049",
-      "ee0753834fe08ff8"
+      "ee0753834fe08ff8",
+      "c4aafb198b7ac8cd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T05:24:34Z",
+    "last_item_at": "2026-12-06T01:04:36Z",
     "state": "active",
-    "title": "Nvidia · China · Huang · Jensen",
+    "title": "Nvidia · Jensen · Huang · China",
     "topic_id": "world-news"
   },
   {
@@ -14115,6 +14134,18 @@
     "state": "pending",
     "title": "US Supreme Court weighs state bans on assault-style rifles",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-06T10:48:33.423241Z",
+    "id": "tb30d2399135c",
+    "item_ids": [
+      "dcdb472b1120b108"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T23:13:03Z",
+    "state": "pending",
+    "title": "I gave Claude a $100 drone and some instructions",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-05T08:48:38.207813Z",
@@ -19031,10 +19062,11 @@
       "62291fba5eba982e",
       "4a1eda37ac7e1598",
       "b680093eb862bfa4",
-      "27ed744fc75aedfc"
+      "27ed744fc75aedfc",
+      "bafcb1e06e2b4583"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T19:30:52Z",
+    "last_item_at": "2026-12-06T10:10:01Z",
     "state": "active",
     "title": "Schumer · Senate · Majority · Leader",
     "topic_id": "us-politics"
