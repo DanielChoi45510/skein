@@ -1442,11 +1442,12 @@
     "item_ids": [
       "12930deb1c86d082",
       "07fe62eb4197e45c",
-      "052b2598a31c5b4d"
+      "052b2598a31c5b4d",
+      "b79a2ea55204a82f"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-22T11:00:00Z",
-    "state": "dormant",
+    "last_item_at": "2026-12-06T12:00:00Z",
+    "state": "active",
     "title": "Grand · Theft · Auto · VI",
     "topic_id": "us-politics"
   },
@@ -6555,6 +6556,18 @@
     "state": "pending",
     "title": "Hurried Announcement: Alessandro Masullo GRH",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-06T12:48:30.864683Z",
+    "id": "t4c76c976eb03",
+    "item_ids": [
+      "fc0ee7ce8cecc51b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T12:00:00Z",
+    "state": "pending",
+    "title": "James Talarico and the Politics of Restraint",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-27T17:48:40.558263Z",
@@ -19139,12 +19152,14 @@
       "4a1eda37ac7e1598",
       "b680093eb862bfa4",
       "27ed744fc75aedfc",
-      "bafcb1e06e2b4583"
+      "bafcb1e06e2b4583",
+      "f9a260856a398d7c",
+      "b7a15969f80ffdfb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T10:10:01Z",
+    "last_item_at": "2026-12-06T12:25:35Z",
     "state": "active",
-    "title": "Schumer · Senate · Majority · Leader",
+    "title": "Senate · Leader · Chuck · Schumer",
     "topic_id": "us-politics"
   },
   {
@@ -19455,7 +19470,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T12:07:37Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Bill · Speed · Permitting · Energy",
     "topic_id": "us-politics"
   },
