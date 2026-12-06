@@ -787,12 +787,13 @@
     "created_at": "2026-12-06T00:48:39.344824Z",
     "id": "t01fd526f4fff",
     "item_ids": [
-      "be83cb64388e10f4"
+      "be83cb64388e10f4",
+      "d4b602227a03010d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T21:38:43Z",
-    "state": "pending",
-    "title": "Hail and tornadoes could hit Texas, and heavy snow expected in Colorado as storms march east",
+    "last_item_at": "2026-12-06T21:27:27Z",
+    "state": "active",
+    "title": "Tornadoes · Hit",
     "topic_id": "world-news"
   },
   {
@@ -2397,12 +2398,13 @@
     "id": "t1645b216e3e5",
     "item_ids": [
       "8fdf28f61edc302e",
-      "be1b86c481c302c6"
+      "be1b86c481c302c6",
+      "3159b97282b2cc36"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T23:59:21Z",
+    "last_item_at": "2026-12-06T21:40:29Z",
     "state": "active",
-    "title": "Datasette · Advent",
+    "title": "Datasette · Data · Advent",
     "topic_id": "ai-news"
   },
   {
@@ -8503,12 +8505,13 @@
     "created_at": "2026-12-06T18:48:24.012020Z",
     "id": "t6456861fcb46",
     "item_ids": [
-      "aaf9ec244d7b37af"
+      "aaf9ec244d7b37af",
+      "7781ef8470680842"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T18:11:00Z",
-    "state": "pending",
-    "title": "Transgender Runaway Policy Reaches the Supreme Court",
+    "last_item_at": "2026-12-06T21:15:00Z",
+    "state": "active",
+    "title": "Transgender Runaways and Parental Rights",
     "topic_id": "us-politics"
   },
   {
@@ -11036,12 +11039,13 @@
       "093719590ef1e1f9",
       "71f0aa37aa0f533f",
       "6fb418e2680c5023",
-      "6fe3454205da83ce"
+      "6fe3454205da83ce",
+      "ea9c573f14e99ccf"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T19:23:02Z",
+    "last_item_at": "2026-12-06T21:40:49Z",
     "state": "active",
-    "title": "Israel · Eisenkot · Government · Netanyahu",
+    "title": "Eisenkot · Government · Israel · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -11058,6 +11062,18 @@
     "last_item_at": "2026-12-06T15:14:09Z",
     "state": "active",
     "title": "A ‘Superbubble’ at the Heart of a Nebula",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-06T21:48:31.367116Z",
+    "id": "t8a74d178743e",
+    "item_ids": [
+      "01858c938aae1417"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T21:16:00Z",
+    "state": "pending",
+    "title": "The Trump Crypto Crash",
     "topic_id": "world-news"
   },
   {
@@ -13562,7 +13578,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T21:38:30Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Amazon · Bans · AI · Toys",
     "topic_id": "ai-news"
   },
@@ -18060,6 +18076,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-06T21:48:31.367116Z",
+    "id": "te2c84dcd9b49",
+    "item_ids": [
+      "d7a646843dd450e0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T21:22:00Z",
+    "state": "pending",
+    "title": "Opinion | A Race to the Bottom at the U.N.",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T16:48:53.011391Z",
     "id": "te2d5547b9f6f",
     "item_ids": [
@@ -18368,12 +18396,13 @@
     "created_at": "2026-12-04T23:48:42.286426Z",
     "id": "te7b20e359d22",
     "item_ids": [
-      "7e5da0b07a5c91c5"
+      "7e5da0b07a5c91c5",
+      "e252627fb5f8d3d8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T22:56:00Z",
-    "state": "pending",
-    "title": "F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+    "last_item_at": "2026-12-06T21:02:12Z",
+    "state": "active",
+    "title": "F-16 crashed in the Mideast after ‘incorrect targeting’ by another US aircraft, military says",
     "topic_id": "world-news"
   },
   {
