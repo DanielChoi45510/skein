@@ -896,6 +896,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-06T19:48:41.235174Z",
+    "id": "t03cdb245410e",
+    "item_ids": [
+      "eff7488c76a8343e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T18:53:58Z",
+    "state": "pending",
+    "title": "Thousands flood Mexico streets in protest over election rules",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-28T00:48:35.466642Z",
     "id": "t03d100218aa9",
     "item_ids": [
@@ -1527,6 +1539,18 @@
     "state": "pending",
     "title": "Rep. Raja Krishnamoorthi, D-Ill., on Trump's involvement in the stock market",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-06T19:48:41.235174Z",
+    "id": "t0aa87fa61956",
+    "item_ids": [
+      "2d5f451276cd678e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T19:11:59Z",
+    "state": "pending",
+    "title": "Apple could build an App Store for AI agents",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-23T18:48:42.826335Z",
@@ -10985,10 +11009,11 @@
       "b5eaa9af6dd80650",
       "093719590ef1e1f9",
       "71f0aa37aa0f533f",
-      "6fb418e2680c5023"
+      "6fb418e2680c5023",
+      "6fe3454205da83ce"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T16:17:46Z",
+    "last_item_at": "2026-12-06T19:23:02Z",
     "state": "active",
     "title": "Israel · Eisenkot · Government · Netanyahu",
     "topic_id": "world-news"
@@ -12673,7 +12698,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T19:10:57Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Navy · Killed · Saudi · Syrian",
     "topic_id": "world-news"
   },
@@ -15773,6 +15798,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-06T19:48:41.235174Z",
+    "id": "tc470e35d1602",
+    "item_ids": [
+      "011d901126132b8d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T19:34:03Z",
+    "state": "pending",
+    "title": "Here’s the latest.",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-04T18:48:38.820920Z",
     "id": "tc4a358f8cb52",
     "item_ids": [
@@ -15927,6 +15964,18 @@
     "state": "pending",
     "title": "Capping Credit-Card Interest Rates Will Hurt the Poor Most",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-06T19:48:41.235174Z",
+    "id": "tc6b545835d9a",
+    "item_ids": [
+      "3afee0413f2665dd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T19:12:09Z",
+    "state": "pending",
+    "title": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-04T18:48:38.820920Z",
@@ -16980,6 +17029,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-06T19:48:41.235174Z",
+    "id": "td56e54ec02df",
+    "item_ids": [
+      "1340e8f9aae7659f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T14:46:23Z",
+    "state": "pending",
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-26T10:48:29.270946Z",
     "id": "td580b84eb765",
     "item_ids": [
@@ -17179,7 +17240,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T18:59:28Z",
-    "state": "active",
+    "state": "cooling",
     "title": "How Terrorists Are Weaponizing A.I.",
     "topic_id": "us-politics"
   },
@@ -19422,12 +19483,13 @@
       "bafcb1e06e2b4583",
       "f9a260856a398d7c",
       "b7a15969f80ffdfb",
-      "ce8d58a2a326215c"
+      "ce8d58a2a326215c",
+      "0f769b59c64ab606"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T13:12:31Z",
+    "last_item_at": "2026-12-06T19:31:56Z",
     "state": "active",
-    "title": "Senate · Leader · Chuck · Schumer",
+    "title": "Senate · Chuck · Schumer · Leader",
     "topic_id": "us-politics"
   },
   {
@@ -19476,6 +19538,18 @@
     "last_item_at": "2026-11-28T16:10:23Z",
     "state": "pending",
     "title": "Violent Protests in Albania: What to Know",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-06T19:48:41.235174Z",
+    "id": "tf551baa483c1",
+    "item_ids": [
+      "e765242e67a624fc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T18:01:33Z",
+    "state": "pending",
+    "title": "‘Hunger Games’ leads slow post-holiday box office weekend",
     "topic_id": "world-news"
   },
   {
