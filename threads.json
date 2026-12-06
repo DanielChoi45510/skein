@@ -3427,6 +3427,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-06T07:48:39.350228Z",
+    "id": "t22cdf3c62084",
+    "item_ids": [
+      "79a20c7901b35254"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T07:37:28Z",
+    "state": "pending",
+    "title": "North Korea says China summit concludes most significant year in bilateral ties",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-05T12:48:33.104052Z",
     "id": "t22ebf6002899",
     "item_ids": [
@@ -6812,12 +6824,13 @@
     "id": "t50a4449fd210",
     "item_ids": [
       "c87298a6599e2105",
-      "c31a33da0775f7e4"
+      "c31a33da0775f7e4",
+      "75b5fcaec7ad6f36"
     ],
     "kind": "story",
     "last_item_at": "2026-12-06T04:41:44Z",
     "state": "active",
-    "title": "Execution · Nidal · Hasan",
+    "title": "Execution · Nidal · Hasan · Fort",
     "topic_id": "world-news"
   },
   {
