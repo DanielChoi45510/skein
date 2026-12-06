@@ -116,10 +116,11 @@
       "549ca54aada6dfbb",
       "443b08f06ba58a57",
       "cc936dcf6b075a35",
-      "f215a929e3af69c8"
+      "f215a929e3af69c8",
+      "4152f097ceb71e94"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-06T10:30:00Z",
+    "last_item_at": "2026-12-06T15:00:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -3526,7 +3527,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T15:03:18Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump Administration Urges California Not to Ban Quartz Countertops",
     "topic_id": "us-politics"
   },
@@ -5765,6 +5766,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-06T15:48:45.571628Z",
+    "id": "t3f29159d14da",
+    "item_ids": [
+      "0125f82617943e2f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T02:14:12Z",
+    "state": "pending",
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t3fa25b1fc063",
     "item_ids": [
@@ -6629,7 +6642,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T15:16:24Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
     "topic_id": "ai-news"
   },
@@ -8783,7 +8796,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T15:44:53Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Trump Administration’s Cuts to SNAP Threaten Free School Meals",
     "topic_id": "us-politics"
   },
@@ -10241,7 +10254,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T14:53:21Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Vatican finds 'exploding' caseload of nuns and friars in religious orders abused by superiors",
     "topic_id": "us-politics"
   },
@@ -10851,12 +10864,13 @@
       "8b8ffa82a2b7fb2e",
       "3fb85815085701a2",
       "e0c27f51ff188889",
-      "9ef4181dd8f2ee63"
+      "9ef4181dd8f2ee63",
+      "9a3c972b02eaa7ea"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T15:28:31Z",
+    "last_item_at": "2026-12-06T15:14:09Z",
     "state": "active",
-    "title": "An Active Spiral Galaxy",
+    "title": "A ‘Superbubble’ at the Heart of a Nebula",
     "topic_id": "world-news"
   },
   {
@@ -14633,6 +14647,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-06T15:48:45.571628Z",
+    "id": "tb80fecf2c5c2",
+    "item_ids": [
+      "2b62da49872c716e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T07:53:47Z",
+    "state": "pending",
+    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-26T12:48:42.229036Z",
     "id": "tb8195f855391",
     "item_ids": [
@@ -15957,12 +15983,13 @@
       "706e04a95c609c60",
       "04a95932ffa1e44c",
       "11b334b005044f5f",
-      "789b8c142a5367b7"
+      "789b8c142a5367b7",
+      "73b64a6a67499573"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T03:38:50Z",
+    "last_item_at": "2026-12-06T15:03:00Z",
     "state": "active",
-    "title": "Mike · Waltz · Press · Secretary",
+    "title": "Press · Mike · Secretary · Waltz",
     "topic_id": "world-news"
   },
   {
@@ -18579,10 +18606,11 @@
       "f6d4d7ebbcc6825e",
       "fd78320281ae7a8a",
       "783339d5e3297bf1",
-      "037dbf65adaf9d67"
+      "037dbf65adaf9d67",
+      "5a2107bb4eae9760"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-04T19:36:24Z",
+    "last_item_at": "2026-12-06T15:21:36Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
