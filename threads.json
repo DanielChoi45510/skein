@@ -320,10 +320,11 @@
       "af7e2164dcaa10b0",
       "e7608b21306f1ba9",
       "23cfea2f36ebe2de",
-      "8c6d96ca1236acec"
+      "8c6d96ca1236acec",
+      "7d4fc0ff1069e231"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-06T10:00:55Z",
+    "last_item_at": "2026-12-06T16:00:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -2029,6 +2030,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-06T16:48:38.675343Z",
+    "id": "t11ad1a71893d",
+    "item_ids": [
+      "a81db7e486e5c640"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T16:41:42Z",
+    "state": "pending",
+    "title": "G.O.P. Lawmakers Turn Up Pressure on Lutnick to Answer on China Chip Exports",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T10:48:47.324522Z",
     "id": "t11e837812c1c",
     "item_ids": [
@@ -2810,7 +2823,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T16:12:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Marco · Rubio · Foreign · Policy",
     "topic_id": "world-news"
   },
@@ -5280,12 +5293,13 @@
     "created_at": "2026-12-05T18:48:28.426462Z",
     "id": "t3851aae9d14e",
     "item_ids": [
-      "9a61ac982e747a67"
+      "9a61ac982e747a67",
+      "8ef1ce2ffeb4613a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T16:59:38Z",
-    "state": "pending",
-    "title": "Trump renames California forest after film star John Wayne",
+    "last_item_at": "2026-12-06T16:27:00Z",
+    "state": "active",
+    "title": "John · Wayne",
     "topic_id": "world-news"
   },
   {
@@ -8059,6 +8073,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-06T16:48:38.675343Z",
+    "id": "t5f81a9a4d1b5",
+    "item_ids": [
+      "6f39f01b06793336"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T13:14:52Z",
+    "state": "pending",
+    "title": "How 10 AP Breakthrough Entertainers' lives and careers have changed",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t5f9219675e77",
     "item_ids": [
@@ -8565,6 +8591,18 @@
     "state": "pending",
     "title": "Warren Buffett, R.I.P.",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-06T16:48:38.675343Z",
+    "id": "t66dc656d8281",
+    "item_ids": [
+      "eabdec4bb4e5c419"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T14:08:35Z",
+    "state": "pending",
+    "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -9131,7 +9169,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T16:26:47Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Senegal · Migrant · Boat · Mauritania",
     "topic_id": "world-news"
   },
@@ -12347,7 +12385,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T15:52:34Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Introducing MiniMax M4",
     "topic_id": "ai-news"
   },
@@ -12362,6 +12400,18 @@
     "last_item_at": "2026-12-02T19:33:26Z",
     "state": "cooling",
     "title": "Lebanon · Former · Attacks",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-06T16:48:38.675343Z",
+    "id": "t9ddfe4b0b6a0",
+    "item_ids": [
+      "f3e8b923636f92bd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T16:27:00Z",
+    "state": "pending",
+    "title": "Jewish Sovereignty Is Important to Hanukkah",
     "topic_id": "world-news"
   },
   {
@@ -12540,6 +12590,18 @@
     "state": "pending",
     "title": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-06T16:48:38.675343Z",
+    "id": "ta052d485d851",
+    "item_ids": [
+      "619778b05e1ce62f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T12:32:50Z",
+    "state": "pending",
+    "title": "Local models are good enough now",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-30T18:48:44.853502Z",
@@ -13372,7 +13434,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T16:03:29Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Nobel · Chair · Peace · Prize",
     "topic_id": "world-news"
   },
@@ -16950,7 +17012,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T16:11:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Progressive Policies Drive Out State Residents",
     "topic_id": "world-news"
   },
@@ -19321,11 +19383,12 @@
       "6996b6ed493ce699",
       "a8113f9a519250f1",
       "06b9cff2266ec6b3",
-      "0c632f7b8217df57"
+      "0c632f7b8217df57",
+      "acbe718903646374"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T18:00:45Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-06T15:36:44Z",
+    "state": "active",
     "title": "Louisville · AP · Top · 25",
     "topic_id": "us-politics"
   },
@@ -19400,6 +19463,18 @@
     "state": "pending",
     "title": "Chile, US sign agreement to improve border security",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-06T16:48:38.675343Z",
+    "id": "tf6957fc60722",
+    "item_ids": [
+      "43db4b39f283025d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T16:26:00Z",
+    "state": "pending",
+    "title": "Sweat Equity and Innovation Create Wealth",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-01T15:48:37.430861Z",
