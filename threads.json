@@ -5695,7 +5695,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T06:27:30Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Israeli · Attacks · West · Bank",
     "topic_id": "world-news"
   },
@@ -11175,6 +11175,18 @@
     "last_item_at": "2026-11-26T21:29:03Z",
     "state": "pending",
     "title": "US, Qatar to help Venezuela clear regional development bank arrears, sources say",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-06T06:48:37.505083Z",
+    "id": "t9216d00c3798",
+    "item_ids": [
+      "b044361f3ac786c5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-06T06:00:05Z",
+    "state": "pending",
+    "title": "Donate This Holiday Season: Victims of Lead Pollution Need Your Help",
     "topic_id": "world-news"
   },
   {
