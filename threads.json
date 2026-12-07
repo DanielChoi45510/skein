@@ -171,10 +171,11 @@
       "5b7cc90e13fa0824",
       "dcc42d0c8e041803",
       "5de2bd8a0c1fb9f2",
-      "5059587ae94ef4ef"
+      "5059587ae94ef4ef",
+      "4f948d35b15e3462"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T14:48:00Z",
+    "last_item_at": "2026-12-07T04:30:45Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -221,10 +222,11 @@
       "f89ce6c3a0933135",
       "7aaeb23e226fd9f4",
       "2f10d30c4aea03e8",
-      "9903a704f12b095a"
+      "9903a704f12b095a",
+      "71231e97cea3a76d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-05T08:22:37Z",
+    "last_item_at": "2026-12-07T03:53:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -6088,7 +6090,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-23T04:35:25Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "How Homeowners Are Powering Vietnam’s E-Bike Surge",
     "topic_id": "world-news"
   },
@@ -13828,7 +13830,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T04:47:10Z",
-    "state": "active",
+    "state": "cooling",
     "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
     "topic_id": "ai-news"
   },
