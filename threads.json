@@ -9224,6 +9224,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T03:28:10.207231Z",
+    "id": "t6e709cd7a292",
+    "item_ids": [
+      "a9bd9b108c67ebcc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T03:17:43Z",
+    "state": "pending",
+    "title": "China showcases stealth fighters, drones at biggest air show as US officers look on",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-28T12:48:40.119316Z",
     "id": "t6e8b69a36396",
     "item_ids": [
@@ -10832,12 +10844,13 @@
     "item_ids": [
       "698443d3dbac497c",
       "f9d9761ccac32590",
-      "02b381b7ad7ea820"
+      "02b381b7ad7ea820",
+      "c35d7c9b1b8e432c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T21:34:43Z",
+    "last_item_at": "2026-12-07T02:50:03Z",
     "state": "active",
-    "title": "Launch · Trading",
+    "title": "Wall · Street · Launch · Trading",
     "topic_id": "world-news"
   },
   {
@@ -17408,7 +17421,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T03:05:15Z",
-    "state": "active",
+    "state": "cooling",
     "title": "US administration officials met with signers of AI accord on Thursday",
     "topic_id": "world-news"
   },
@@ -18200,6 +18213,18 @@
     "last_item_at": "2026-11-30T13:07:58Z",
     "state": "cooling",
     "title": "Explainer · Modi",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-07T03:28:10.207231Z",
+    "id": "te25e7b2a6799",
+    "item_ids": [
+      "489de5d8b4b231cb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T03:01:51Z",
+    "state": "pending",
+    "title": "US lawmakers agree on farm bill text, urge legislation to be advanced by year-end",
     "topic_id": "us-politics"
   },
   {
