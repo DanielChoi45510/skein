@@ -3546,6 +3546,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-07T09:48:38.509227Z",
+    "id": "t22b0963a82ee",
+    "item_ids": [
+      "2d3f2bfb515b9a65"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T08:45:00Z",
+    "state": "pending",
+    "title": "European Gas Prices Fall on Higher U.S. Supplies",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T22:48:44.036065Z",
     "id": "t22cdea9a46c8",
     "item_ids": [
@@ -5273,7 +5285,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-23T09:26:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Kim · Jong · Un",
     "topic_id": "world-news"
   },
@@ -6176,6 +6188,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T09:48:38.509227Z",
+    "id": "t43baefd2cea6",
+    "item_ids": [
+      "c4b0947d27e8bd9f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T09:30:00Z",
+    "state": "pending",
+    "title": "EU Seeks European Growth With Merger Guidelines Revamp",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T15:48:51.224435Z",
     "id": "t43e4eb5b1c59",
     "item_ids": [
@@ -7058,7 +7082,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T09:42:25Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Judge · Washington · Transgender · Ban",
     "topic_id": "us-politics"
   },
@@ -9331,6 +9355,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T09:48:38.509227Z",
+    "id": "t6f7a6094af7c",
+    "item_ids": [
+      "a5a25d1452e20c79"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T09:22:26Z",
+    "state": "pending",
+    "title": "Meta introduces new safeguards to protect UK teens online, regulator says",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t6f8bd182d9c3",
     "item_ids": [
@@ -11370,7 +11406,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T09:31:57Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Nepal · Death · August · Floods",
     "topic_id": "world-news"
   },
@@ -12550,12 +12586,13 @@
       "6789d29ecae39bd9",
       "88a61f489ea007b8",
       "ae9729fbfc426f9c",
-      "7d653ec094fc11d2"
+      "7d653ec094fc11d2",
+      "29d02577d7e535e5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T13:19:44Z",
+    "last_item_at": "2026-12-07T08:34:52Z",
     "state": "active",
-    "title": "Saudi-Houthi · Weigh · Gulf · Markets",
+    "title": "Gulf · Markets · Mixed · Saudi-Houthi",
     "topic_id": "world-news"
   },
   {
@@ -13426,12 +13463,13 @@
       "46fb130f64add741",
       "b30f76c922b36bc8",
       "b0f52f9cb7447aa5",
-      "deea4e34d514df5c"
+      "deea4e34d514df5c",
+      "21a9e02a1f8a64b8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T20:04:24Z",
+    "last_item_at": "2026-12-07T09:43:57Z",
     "state": "active",
-    "title": "Jensen · Huang · Nvidia · CEO",
+    "title": "Nvidia · Jensen · CEO · Huang",
     "topic_id": "us-politics"
   },
   {
