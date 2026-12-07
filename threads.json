@@ -13,10 +13,11 @@
       "4d19a548ed671aaa",
       "f049d077a5e2eb21",
       "2681fac9bc7e7b8e",
-      "da001cd0d77afbfd"
+      "da001cd0d77afbfd",
+      "e1fcab7dbb6af025"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T00:32:08Z",
+    "last_item_at": "2026-12-07T11:29:00Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -173,10 +174,11 @@
       "dcc42d0c8e041803",
       "5de2bd8a0c1fb9f2",
       "5059587ae94ef4ef",
-      "4f948d35b15e3462"
+      "4f948d35b15e3462",
+      "4bbb74b196e5f811"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T04:30:45Z",
+    "last_item_at": "2026-12-07T11:23:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -326,10 +328,12 @@
       "e7608b21306f1ba9",
       "23cfea2f36ebe2de",
       "8c6d96ca1236acec",
-      "7d4fc0ff1069e231"
+      "7d4fc0ff1069e231",
+      "e661fecb8a62dfdf",
+      "04e8e8a202e7600b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-06T16:00:00Z",
+    "last_item_at": "2026-12-07T11:22:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -484,10 +488,11 @@
       "d6e3e853a232a456",
       "d6ad03213b289081",
       "7112c59ebd2d9967",
-      "cabdb782e2a47897"
+      "cabdb782e2a47897",
+      "e141ad3275239f52"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T10:30:00Z",
+    "last_item_at": "2026-12-07T11:24:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -530,10 +535,11 @@
       "d295c9543f15a371",
       "efadfabd6c0f3bae",
       "8c948c69785ca7a6",
-      "da443d45199d94a7"
+      "da443d45199d94a7",
+      "bcaab0ebf1db97c6"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T22:27:00Z",
+    "last_item_at": "2026-12-07T11:25:00Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -2675,6 +2681,18 @@
     "last_item_at": "2026-12-01T23:09:34Z",
     "state": "pending",
     "title": "The New Pronoun",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-07T11:48:46.953162Z",
+    "id": "t18ee29fa8a04",
+    "item_ids": [
+      "1e58a5d72ed18732"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T11:37:39Z",
+    "state": "pending",
+    "title": "The AI Threat to Encryption",
     "topic_id": "us-politics"
   },
   {
@@ -6678,7 +6696,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-23T11:00:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Free · Speech",
     "topic_id": "world-news"
   },
@@ -9474,6 +9492,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T11:48:46.953162Z",
+    "id": "t7056b0c0a740",
+    "item_ids": [
+      "39875b3fb7a9324f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T11:29:12Z",
+    "state": "pending",
+    "title": "Anthropic CEO says US should only pause AI development if China does too",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T19:48:48.163077Z",
     "id": "t7070d1f0f712",
     "item_ids": [
@@ -10626,12 +10656,14 @@
       "c1bff04dc13b0bba",
       "857129ddf3b3d63a",
       "67906d350f7715da",
-      "c97d566be33228d8"
+      "c97d566be33228d8",
+      "c56402ca8570d51f",
+      "5929f2c709094bfb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T05:49:18Z",
+    "last_item_at": "2026-12-07T11:00:00Z",
     "state": "active",
-    "title": "Summit · Putin · Xi · Trump",
+    "title": "Russia · Putin · Xi · Trump",
     "topic_id": "world-news"
   },
   {
@@ -10923,6 +10955,18 @@
     "last_item_at": "2026-11-26T14:00:00Z",
     "state": "pending",
     "title": "A Little The Crucible. A Little The Craft. A Lot of Catholic Guilt.",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-07T11:48:46.953162Z",
+    "id": "t83903f964f9c",
+    "item_ids": [
+      "14e0b9322c3dd2b8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T11:00:00Z",
+    "state": "pending",
+    "title": "Making Room for the Inconvenient Child",
     "topic_id": "us-politics"
   },
   {
@@ -11254,10 +11298,11 @@
       "aaacf0ac7c584a2f",
       "99a812f1663ef231",
       "e3c6fbb11fb88558",
-      "41e2050950fb2985"
+      "41e2050950fb2985",
+      "18667c5a5061b53e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T10:02:14Z",
+    "last_item_at": "2026-12-07T11:00:11Z",
     "state": "active",
     "title": "El · Ni · Global · Warming",
     "topic_id": "world-news"
@@ -11306,10 +11351,11 @@
       "6fe3454205da83ce",
       "ea9c573f14e99ccf",
       "605d3f675cb19638",
-      "7d0917f22c7b4780"
+      "7d0917f22c7b4780",
+      "43a3983b41a1cbde"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T10:11:15Z",
+    "last_item_at": "2026-12-07T11:34:26Z",
     "state": "active",
     "title": "Eisenkot · Israel · Government · Netanyahu",
     "topic_id": "world-news"
@@ -11670,12 +11716,13 @@
     "id": "t900cff15d838",
     "item_ids": [
       "28043a1c72c1b1c1",
-      "a8b770a4c4648968"
+      "a8b770a4c4648968",
+      "11f16d88a811cf42"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T23:10:35Z",
-    "state": "cooling",
-    "title": "Vance · Health · Care",
+    "last_item_at": "2026-12-07T11:00:00Z",
+    "state": "active",
+    "title": "Republicans · Vance · Health · Care",
     "topic_id": "us-politics"
   },
   {
@@ -18453,6 +18500,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T11:48:46.953162Z",
+    "id": "te0c384e94edd",
+    "item_ids": [
+      "527bc253e40a8845"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T10:47:52Z",
+    "state": "pending",
+    "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-04T07:48:38.284168Z",
     "id": "te0e113bd00ea",
     "item_ids": [
@@ -18498,6 +18557,18 @@
     "last_item_at": "2026-11-29T14:00:02Z",
     "state": "pending",
     "title": "A Round of Opinions on the Supreme Court",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-07T11:48:46.953162Z",
+    "id": "te2248ce65142",
+    "item_ids": [
+      "a8de136f694ebe1c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T06:02:48Z",
+    "state": "pending",
+    "title": "2 years after Assad, Syria faces multiple crises and slow progress",
     "topic_id": "us-politics"
   },
   {
@@ -18548,6 +18619,18 @@
     "state": "pending",
     "title": "The Mortality Gap Between Black and White Americans Is Shrinking",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-12-07T11:48:46.953162Z",
+    "id": "te2d72c42e5f6",
+    "item_ids": [
+      "b01e4ccf6913eb71"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T09:55:07Z",
+    "state": "pending",
+    "title": "Bomb threat against Turkish airliner closes airport in Croatian capital",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T20:20:33.012568Z",
@@ -19575,6 +19658,18 @@
     "state": "pending",
     "title": "A mystery cybersecurity paper is sowing panic in the AI world",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-07T11:48:46.953162Z",
+    "id": "tefb5a9f4aaab",
+    "item_ids": [
+      "12b8884eb8c371cb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T11:00:00Z",
+    "state": "pending",
+    "title": "Texas’s Corporate-Law Advantage Is Worth Protecting",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-01T16:48:39.556753Z",
