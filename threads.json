@@ -887,7 +887,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T19:58:14Z",
-    "state": "active",
+    "state": "cooling",
     "title": "The A.I. Debt Pile, Explained",
     "topic_id": "us-politics"
   },
@@ -3399,6 +3399,18 @@
     "topic_id": "health-wellbeing"
   },
   {
+    "created_at": "2026-12-07T20:48:35.178881Z",
+    "id": "t209aeeaf46a9",
+    "item_ids": [
+      "3e2c794db80318d3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T08:43:46Z",
+    "state": "pending",
+    "title": "So all software is free as in money now?",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-03T10:48:42.909586Z",
     "id": "t20b8848f65fc",
     "item_ids": [
@@ -4472,6 +4484,18 @@
     "state": "pending",
     "title": "Isn’t This News?",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-07T20:48:35.178881Z",
+    "id": "t2d6ec005373e",
+    "item_ids": [
+      "96b1c8c42a67e7cc"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-07T20:27:11Z",
+    "state": "pending",
+    "title": "W.H.O. Agency Links Smoking Cannabis to a Cancer, Citing Limited Data",
+    "topic_id": "health-wellbeing"
   },
   {
     "created_at": "2026-11-23T01:41:04.329483Z",
@@ -5629,7 +5653,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-23T20:22:18Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Gen · Z-ers · Rising · Mayor",
     "topic_id": "world-news"
   },
@@ -9541,6 +9565,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T20:48:35.178881Z",
+    "id": "t6ef488783421",
+    "item_ids": [
+      "f5929b3e30137915"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T20:04:37Z",
+    "state": "pending",
+    "title": "In Defense of ‘Bootstraps’",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-07T09:48:38.509227Z",
     "id": "t6f7a6094af7c",
     "item_ids": [
@@ -11307,6 +11343,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-07T20:48:35.178881Z",
+    "id": "t87afd668eaf3",
+    "item_ids": [
+      "8e7b578357c37e9e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T20:21:48Z",
+    "state": "pending",
+    "title": "Chris Murphy In Video Says He’s Recovering From Stroke",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T20:48:33.203473Z",
     "id": "t87d5ef4a7e6c",
     "item_ids": [
@@ -11518,12 +11566,13 @@
       "3a4484723c660962",
       "3345af9b1c5ba1d1",
       "c2d5c5a08435112a",
-      "4e84b3b14fe3f347"
+      "4e84b3b14fe3f347",
+      "b569fbfc4c79b739"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T13:10:26Z",
+    "last_item_at": "2026-12-07T20:45:12Z",
     "state": "active",
-    "title": "Eisenkot · Israel · Government · Netanyahu",
+    "title": "Eisenkot · Government · Israel · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -13108,6 +13157,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T20:48:35.178881Z",
+    "id": "t9d62fb52343e",
+    "item_ids": [
+      "8bbc84f21065b355"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T17:00:54Z",
+    "state": "pending",
+    "title": "They are vibecoding in the field",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-23T23:48:50.044707Z",
     "id": "t9d6ab9b93c72",
     "item_ids": [
@@ -13215,7 +13276,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T20:22:24Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Unclassified · U.S · Agencies",
     "topic_id": "us-politics"
   },
@@ -13507,12 +13568,13 @@
     "created_at": "2026-12-07T16:48:28.992100Z",
     "id": "ta2f0c50fe1dd",
     "item_ids": [
-      "b323256fab245d6b"
+      "b323256fab245d6b",
+      "a4c0e74eb39087a4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T16:23:41Z",
-    "state": "pending",
-    "title": "US lawmakers reach deal on landmark aviation safety legislation",
+    "last_item_at": "2026-12-07T20:36:18Z",
+    "state": "active",
+    "title": "Lawmakers · Aviation",
     "topic_id": "us-politics"
   },
   {
@@ -19209,12 +19271,13 @@
     "item_ids": [
       "7e5da0b07a5c91c5",
       "e252627fb5f8d3d8",
-      "710608dedbd33a0b"
+      "710608dedbd33a0b",
+      "40a053cf09e58ab9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T00:45:21Z",
+    "last_item_at": "2026-12-07T19:21:43Z",
     "state": "active",
-    "title": "F-16 · Military",
+    "title": "F-16 · Iran · Downed · Hormuz",
     "topic_id": "world-news"
   },
   {
@@ -19677,10 +19740,11 @@
       "8884c4a57de1a47d",
       "d1b7191afa6fefe2",
       "299c00a842130c59",
-      "50ed03ce04be2859"
+      "50ed03ce04be2859",
+      "439112fd62152b5f"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-07T18:24:45Z",
+    "last_item_at": "2026-12-07T20:20:47Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
@@ -20581,6 +20645,18 @@
     "last_item_at": "2026-12-06T18:01:33Z",
     "state": "pending",
     "title": "‘Hunger Games’ leads slow post-holiday box office weekend",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-07T20:48:35.178881Z",
+    "id": "tf578b29d2e32",
+    "item_ids": [
+      "a91a7527a3fa672c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T14:59:43Z",
+    "state": "pending",
+    "title": "Explainer: The battle over how to fund Britain's BBC",
     "topic_id": "world-news"
   },
   {
