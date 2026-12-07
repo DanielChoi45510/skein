@@ -497,10 +497,12 @@
       "cabdb782e2a47897",
       "e141ad3275239f52",
       "a03b4dc73c4e355d",
-      "29dfeb8b059efde7"
+      "29dfeb8b059efde7",
+      "872b3c9d03b20b1f",
+      "6bc9227e24e3d41f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T14:02:00Z",
+    "last_item_at": "2026-12-07T21:28:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -6754,12 +6756,13 @@
     "created_at": "2026-12-06T20:48:35.254034Z",
     "id": "t48c8afc655ab",
     "item_ids": [
-      "14cfca0aec502e76"
+      "14cfca0aec502e76",
+      "ea9adf62cd6b9c1a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T20:31:20Z",
-    "state": "pending",
-    "title": "Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?",
+    "last_item_at": "2026-12-07T21:33:09Z",
+    "state": "active",
+    "title": "What DSA-backed lawmakers might learn from the rise of Alexandria Ocasio-Cortez",
     "topic_id": "us-politics"
   },
   {
@@ -8943,10 +8946,11 @@
       "0ff9b3b0fe494b17",
       "e3169801859d47e3",
       "410802c3311c3a61",
-      "8c5a9292a99057ef"
+      "8c5a9292a99057ef",
+      "35ad81329d676649"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T11:00:00Z",
+    "last_item_at": "2026-12-07T20:51:00Z",
     "state": "active",
     "title": "Nvidia · Scandal",
     "topic_id": "us-politics"
@@ -11509,12 +11513,13 @@
       "99a812f1663ef231",
       "e3c6fbb11fb88558",
       "41e2050950fb2985",
-      "18667c5a5061b53e"
+      "18667c5a5061b53e",
+      "515165888157e83d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T11:00:11Z",
+    "last_item_at": "2026-12-07T21:00:00Z",
     "state": "active",
-    "title": "El · Ni · Global · Warming",
+    "title": "Record-Breaking · El · Ni · Global",
     "topic_id": "world-news"
   },
   {
@@ -12382,6 +12387,18 @@
     "state": "cooling",
     "title": "Nvidia · Shipments · Southeast",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-07T21:48:45.061652Z",
+    "id": "t95731a993a9a",
+    "item_ids": [
+      "951a5ba607e7fe4f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T21:11:01Z",
+    "state": "pending",
+    "title": "Torture Ruling in Sept. 11 Case Is Overturned",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-02T21:48:22.806199Z",
@@ -13291,6 +13308,18 @@
     "state": "pending",
     "title": "Russian Experts Are Helping Iran With ICBM Technologies",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-07T21:48:45.061652Z",
+    "id": "t9f3af39a7458",
+    "item_ids": [
+      "58b1481da58e4e84"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T21:42:39Z",
+    "state": "pending",
+    "title": "Trump Threatens to Halt Foreign Aid if the Government Shuts Down",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-25T04:48:48.459198Z",
@@ -14250,12 +14279,13 @@
     "created_at": "2026-12-07T00:48:39.417063Z",
     "id": "taa59f1d9ac3b",
     "item_ids": [
-      "4289ba7194f8ac4f"
+      "4289ba7194f8ac4f",
+      "fe0342b319d05080"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T00:32:20Z",
-    "state": "pending",
-    "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+    "last_item_at": "2026-12-07T21:38:10Z",
+    "state": "active",
+    "title": "Trump · Fund · TikTok · Settlement",
     "topic_id": "us-politics"
   },
   {
@@ -16830,7 +16860,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T21:35:41Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Plane · Drops · Leaflets · Calling",
     "topic_id": "world-news"
   },
