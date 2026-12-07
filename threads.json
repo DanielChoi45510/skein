@@ -473,10 +473,11 @@
       "761617397c069379",
       "05af2368eb7c4655",
       "108c78ef24353a5f",
-      "c9cf9d6a9e73caaf"
+      "c9cf9d6a9e73caaf",
+      "8338e3f516bbcaf0"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T22:18:00Z",
+    "last_item_at": "2026-12-07T00:59:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -582,10 +583,11 @@
       "b9bb4d4a105d8e7e",
       "31c1f7106ea8e404",
       "2cc9ba5621c11d32",
-      "970c95b25af83ba3"
+      "970c95b25af83ba3",
+      "01f10bae4a4386ee"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T14:51:58Z",
+    "last_item_at": "2026-12-07T01:39:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -655,10 +657,11 @@
       "8a849d4f4680bd1c",
       "9086888efe53b50e",
       "ef0fb7bceea28405",
-      "7215e96d87f36613"
+      "7215e96d87f36613",
+      "bf7bd3fbef50f606"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T14:40:12Z",
+    "last_item_at": "2026-12-07T00:55:00Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -2329,7 +2332,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T01:03:32Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Democrats · House · Seats · Largest",
     "topic_id": "us-politics"
   },
@@ -4679,12 +4682,13 @@
     "item_ids": [
       "bd083d05025e6ec5",
       "b17ec80ea053585a",
-      "83830003a82d9733"
+      "83830003a82d9733",
+      "5ffa26ba08d3a412"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T18:33:59Z",
+    "last_item_at": "2026-12-07T01:16:02Z",
     "state": "active",
-    "title": "Shares · Tech · Markets · Slide",
+    "title": "Shares · Tech · Slide · Nvidia",
     "topic_id": "world-news"
   },
   {
@@ -6951,6 +6955,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T01:48:49.561106Z",
+    "id": "t4f567ae08ce3",
+    "item_ids": [
+      "7f9a71e93dc62773"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T01:15:55Z",
+    "state": "pending",
+    "title": "Battery maker LG Energy Solution suspends plants globally over cyberattack",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T16:48:49.717627Z",
     "id": "t4f8e78931e15",
     "item_ids": [
@@ -8314,7 +8330,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T00:55:48Z",
-    "state": "active",
+    "state": "cooling",
     "title": "I quit big tech to build with AI",
     "topic_id": "ai-news"
   },
@@ -14132,6 +14148,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T01:48:49.561106Z",
+    "id": "taf4107cdb9bd",
+    "item_ids": [
+      "8efd56d41e838249"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T01:04:28Z",
+    "state": "pending",
+    "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T04:48:48.459198Z",
     "id": "taf493bf607c5",
     "item_ids": [
@@ -18448,12 +18476,13 @@
     "id": "te7b20e359d22",
     "item_ids": [
       "7e5da0b07a5c91c5",
-      "e252627fb5f8d3d8"
+      "e252627fb5f8d3d8",
+      "710608dedbd33a0b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T21:02:12Z",
+    "last_item_at": "2026-12-07T00:45:21Z",
     "state": "active",
-    "title": "F-16 crashed in the Mideast after ‘incorrect targeting’ by another US aircraft, military says",
+    "title": "F-16 · Military",
     "topic_id": "world-news"
   },
   {
