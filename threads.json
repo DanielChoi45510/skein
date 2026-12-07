@@ -10741,6 +10741,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T15:14:37.024247Z",
+    "id": "t7faeb62dfd21",
+    "item_ids": [
+      "af93c0675e4e398c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T15:12:44Z",
+    "state": "pending",
+    "title": "Congress’s Data Center Incoherence",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T18:48:44.853502Z",
     "id": "t7fcc3ee2ae58",
     "item_ids": [
@@ -14002,7 +14014,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T14:59:42Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
     "topic_id": "world-news"
   },
@@ -15699,6 +15711,18 @@
     "state": "pending",
     "title": "Momentic builds software tests that adapt as products change",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-07T15:14:37.024247Z",
+    "id": "tbb2cd7170873",
+    "item_ids": [
+      "0408167c192e7e8a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T15:01:05Z",
+    "state": "pending",
+    "title": "‘To This Day, I Sleep Very Poorly’: Migrants Deported to Third Countries Report Trauma, Study Finds",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -18214,7 +18238,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T15:01:36Z",
-    "state": "active",
+    "state": "cooling",
     "title": "North · Kim · Visit · China",
     "topic_id": "world-news"
   },
