@@ -178,10 +178,11 @@
       "5059587ae94ef4ef",
       "4f948d35b15e3462",
       "4bbb74b196e5f811",
-      "0019ba432e22e766"
+      "0019ba432e22e766",
+      "cd89e7cbd8b06875"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T12:45:37Z",
+    "last_item_at": "2026-12-07T17:30:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -610,10 +611,11 @@
       "01f10bae4a4386ee",
       "5b48d6ab8a6c52ff",
       "15f57da9c5084f05",
-      "74cd29b1b75958d0"
+      "74cd29b1b75958d0",
+      "faea661602fd9fdf"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T13:03:17Z",
+    "last_item_at": "2026-12-07T17:29:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -3724,6 +3726,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-07T17:48:41.832278Z",
+    "id": "t2422977028b8",
+    "item_ids": [
+      "76b02de64e20455a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T17:29:00Z",
+    "state": "pending",
+    "title": "Governments Say Americans Better Buckle Up",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T03:48:41.943379Z",
     "id": "t2426c7837efa",
     "item_ids": [
@@ -6318,6 +6332,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T17:48:41.832278Z",
+    "id": "t43c3ad47dc5a",
+    "item_ids": [
+      "718eebee78b5edb8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T17:29:23Z",
+    "state": "pending",
+    "title": "A Debate on the Future of the Filibuster",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-24T15:48:51.224435Z",
     "id": "t43e4eb5b1c59",
     "item_ids": [
@@ -6781,7 +6807,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T17:42:40Z",
-    "state": "active",
+    "state": "cooling",
     "title": "FBI interviews former USAID officials about documents newly posted on agency website",
     "topic_id": "us-politics"
   },
@@ -11483,12 +11509,13 @@
       "3fb85815085701a2",
       "e0c27f51ff188889",
       "9ef4181dd8f2ee63",
-      "9a3c972b02eaa7ea"
+      "9a3c972b02eaa7ea",
+      "8d6fbb9cd2fd0f85"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T15:14:09Z",
+    "last_item_at": "2026-12-07T17:15:08Z",
     "state": "active",
-    "title": "A ‘Superbubble’ at the Heart of a Nebula",
+    "title": "A Gathering of Ancient Stars",
     "topic_id": "world-news"
   },
   {
@@ -11687,7 +11714,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T17:36:19Z",
-    "state": "active",
+    "state": "cooling",
     "title": "UN · Migration · Agency · Cameroon",
     "topic_id": "world-news"
   },
@@ -17575,7 +17602,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-16T17:00:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Broadening access to AI for scientists",
     "topic_id": "ai-news"
   },
@@ -17726,7 +17753,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T17:26:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "‘Like the Walking Dead’: Life After Iran’s Bloody Crackdown",
     "topic_id": "world-news"
   },
@@ -18630,12 +18657,13 @@
     "id": "tdfe41cc5c5f8",
     "item_ids": [
       "c8aff69a3677d779",
-      "67c33b032e70b286"
+      "67c33b032e70b286",
+      "f0c4268a20b6536d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T10:02:34Z",
+    "last_item_at": "2026-12-07T17:26:00Z",
     "state": "active",
-    "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
+    "title": "Defeat · Big · Green",
     "topic_id": "us-politics"
   },
   {
@@ -19319,6 +19347,18 @@
     "last_item_at": "2026-11-27T11:00:00Z",
     "state": "pending",
     "title": "An Anticommunist’s Long Road to U.S. Citizenship",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-07T17:48:41.832278Z",
+    "id": "te9bc8f0ca4b4",
+    "item_ids": [
+      "44941bee04faa2c9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T17:38:53Z",
+    "state": "pending",
+    "title": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
     "topic_id": "world-news"
   },
   {
@@ -20409,6 +20449,18 @@
     "state": "dormant",
     "title": "Gift Guide for the AI Apocalypse",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-07T17:48:41.832278Z",
+    "id": "tf4755e87c639",
+    "item_ids": [
+      "29bc00587386c8dd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T17:27:00Z",
+    "state": "pending",
+    "title": "Giving 10% Isn’t a New Idea",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T23:48:50.321788Z",
