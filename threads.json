@@ -117,10 +117,11 @@
       "443b08f06ba58a57",
       "cc936dcf6b075a35",
       "f215a929e3af69c8",
-      "4152f097ceb71e94"
+      "4152f097ceb71e94",
+      "e02f3358d023ea7e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-06T15:00:00Z",
+    "last_item_at": "2026-12-07T06:37:27Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -476,10 +477,11 @@
       "05af2368eb7c4655",
       "108c78ef24353a5f",
       "c9cf9d6a9e73caaf",
-      "8338e3f516bbcaf0"
+      "8338e3f516bbcaf0",
+      "8faac7ac255f1c2b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T00:59:00Z",
+    "last_item_at": "2026-12-07T06:02:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -5210,6 +5212,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-07T06:48:43.456946Z",
+    "id": "t36d121a073e8",
+    "item_ids": [
+      "dbb13ea34bbc958a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T06:02:00Z",
+    "state": "pending",
+    "title": "The Deficit-Exploding Fantasy of Medicare for All",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t36eac9c01107",
     "item_ids": [
@@ -5519,6 +5533,18 @@
     "last_item_at": "2026-11-23T23:35:54Z",
     "state": "dormant",
     "title": "Trump Toasted a Troubled Boxer as a V.I.P. at Crypto Gala",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-07T06:48:43.456946Z",
+    "id": "t3a997916d58d",
+    "item_ids": [
+      "802015ad9f425a33"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T06:27:51Z",
+    "state": "pending",
+    "title": "China's Politburo pledges proactive fiscal policy for 2027",
     "topic_id": "us-politics"
   },
   {
@@ -6350,7 +6376,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T06:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Tariffs · Administration · Trump",
     "topic_id": "us-politics"
   },
@@ -8556,6 +8582,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T06:48:43.456946Z",
+    "id": "t6415c413febc",
+    "item_ids": [
+      "ff3dc73ff7f9f439"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T05:01:07Z",
+    "state": "pending",
+    "title": "New York grocery store gunman faces federal death penalty trial in killing of 10 Black people",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-06T18:48:24.012020Z",
     "id": "t6456861fcb46",
     "item_ids": [
@@ -10019,6 +10057,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-07T06:48:43.456946Z",
+    "id": "t7996e17e9cd5",
+    "item_ids": [
+      "dafeafe2882a09c1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T06:02:00Z",
+    "state": "pending",
+    "title": "Jensen Huang’s Alternate Reality",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-06T20:48:35.254034Z",
     "id": "t79ac3c48cdc1",
     "item_ids": [
@@ -10467,10 +10517,11 @@
       "d621b5915fa42035",
       "c1bff04dc13b0bba",
       "857129ddf3b3d63a",
-      "67906d350f7715da"
+      "67906d350f7715da",
+      "c97d566be33228d8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T23:09:18Z",
+    "last_item_at": "2026-12-07T05:49:18Z",
     "state": "active",
     "title": "Summit · Putin · Xi · Trump",
     "topic_id": "world-news"
@@ -13725,6 +13776,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-07T06:48:43.456946Z",
+    "id": "taa5afbdb74a9",
+    "item_ids": [
+      "c73d049ce132fac1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T06:00:06Z",
+    "state": "pending",
+    "title": "Democrats Took Full Control of 22 States. Rejoice — and Govern Well.",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "taa86c3e8a02a",
     "item_ids": [
@@ -14955,7 +15018,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-16T06:00:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "More ways to move care forward with ChatGPT for Healthcare",
     "topic_id": "ai-news"
   },
@@ -17369,12 +17432,13 @@
     "id": "td67fa4673682",
     "item_ids": [
       "0c2a37a3851ca649",
-      "0207e0a9f12a4b12"
+      "0207e0a9f12a4b12",
+      "ac625a97e8792fe1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T16:58:57Z",
-    "state": "cooling",
-    "title": "Why the digital locks protecting modern life may not hold forever",
+    "last_item_at": "2026-12-07T06:00:00Z",
+    "state": "active",
+    "title": "Is the Encryption Reckoning Coming?",
     "topic_id": "us-politics"
   },
   {
@@ -18117,7 +18181,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T05:55:12Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Edmundo · Gonz · Lez · Venezuela",
     "topic_id": "world-news"
   },
