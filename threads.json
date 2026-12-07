@@ -5520,6 +5520,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-07T02:48:43.254618Z",
+    "id": "t3aa8252c3432",
+    "item_ids": [
+      "ad18710cb1f63218"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T00:28:13Z",
+    "state": "pending",
+    "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T15:48:44.961767Z",
     "id": "t3b06303f9b65",
     "item_ids": [
@@ -9496,6 +9508,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T02:48:43.254618Z",
+    "id": "t731a0e5eae28",
+    "item_ids": [
+      "a81b084e4a6decd9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T02:20:09Z",
+    "state": "pending",
+    "title": "Gold retreats from over two-week high; Fed decision in focus",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t73266d4b1fb1",
     "item_ids": [
@@ -9820,7 +9844,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T02:30:30Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Woman detained along with her father by ICE at Seattle airport details the confrontation",
     "topic_id": "us-politics"
   },
@@ -10338,6 +10362,18 @@
     "state": "pending",
     "title": "David Fincher is being dragged for suspected use of AI in his latest film",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-07T02:48:43.254618Z",
+    "id": "t7edab3488c0e",
+    "item_ids": [
+      "2cb01dd760d482e8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T02:36:56Z",
+    "state": "pending",
+    "title": "South Korea says intelligence-sharing restrictions with US have eased, News1 reports",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-23T01:41:04.329483Z",
@@ -17956,6 +17992,18 @@
     "last_item_at": "2026-12-06T11:00:04Z",
     "state": "active",
     "title": "Revolution · Death",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-07T02:48:43.254618Z",
+    "id": "tdf267bfeeec8",
+    "item_ids": [
+      "24d718fda4e05bcc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T02:00:00Z",
+    "state": "pending",
+    "title": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
     "topic_id": "world-news"
   },
   {
