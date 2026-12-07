@@ -372,10 +372,11 @@
       "1ec4bcbbd12408b2",
       "46b599658040941a",
       "445eb682f39a67ba",
-      "78f04dabee846971"
+      "78f04dabee846971",
+      "8e94c49803757b65"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-04T10:30:00Z",
+    "last_item_at": "2026-12-07T22:05:00Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -824,12 +825,13 @@
     "id": "t01fd526f4fff",
     "item_ids": [
       "be83cb64388e10f4",
-      "d4b602227a03010d"
+      "d4b602227a03010d",
+      "1f4e3c512b9777cd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T21:27:27Z",
+    "last_item_at": "2026-12-07T20:43:51Z",
     "state": "active",
-    "title": "Tornadoes · Hit",
+    "title": "Tornadoes · Hit · Storms",
     "topic_id": "world-news"
   },
   {
@@ -1210,12 +1212,13 @@
       "1634b4ac7ede7188",
       "e5cf5ccfa3d15ef1",
       "dc584abc65a47f9b",
-      "e1339eeac2a7d204"
+      "e1339eeac2a7d204",
+      "27996965d1f778d4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T22:16:55Z",
+    "last_item_at": "2026-12-07T22:29:48Z",
     "state": "active",
-    "title": "Democrats · Don’t · Opportunity · Trump",
+    "title": "Don’t · Democrats · Opportunity · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -1635,11 +1638,12 @@
       "fe1538973bcdf48b",
       "441e045c4f0b8628",
       "dd949c2a18a2a6a4",
-      "5c9fc3d55b3c06a3"
+      "5c9fc3d55b3c06a3",
+      "faf5c6364747e8b4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T20:40:04Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-07T21:42:37Z",
+    "state": "active",
     "title": "Don’t · FAA · Air · Control",
     "topic_id": "us-politics"
   },
@@ -1921,6 +1925,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T22:48:42.056191Z",
+    "id": "t0e50e50075a2",
+    "item_ids": [
+      "a22e80850a340af8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T22:23:00Z",
+    "state": "pending",
+    "title": "You Can’t Cancel John Wayne",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T08:48:38.242191Z",
     "id": "t0e55208e00a4",
     "item_ids": [
@@ -2149,6 +2165,18 @@
     "state": "pending",
     "title": "G.O.P. Lawmakers Turn Up Pressure on Lutnick to Answer on China Chip Exports",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-07T22:48:42.056191Z",
+    "id": "t11c1bede70f2",
+    "item_ids": [
+      "d2e92dbef4f6aa04"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T21:20:36Z",
+    "state": "pending",
+    "title": "Texts show US resident charged in Canada school shooting isn't a danger to the public, lawyers say",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-29T10:48:47.324522Z",
@@ -4296,12 +4324,13 @@
       "e9f4e4caf32f33e0",
       "9fc5a2b14d0ff23d",
       "13164a08d3e71357",
-      "0753f3b8b3f7a9f3"
+      "0753f3b8b3f7a9f3",
+      "3ce517c12398616a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T02:00:00Z",
-    "state": "cooling",
-    "title": "Iran · Oil · Hormuz",
+    "last_item_at": "2026-12-07T19:46:48Z",
+    "state": "active",
+    "title": "Iran · Oil · Strait · Hormuz",
     "topic_id": "world-news"
   },
   {
@@ -4741,7 +4770,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T22:43:13Z",
-    "state": "active",
+    "state": "cooling",
     "title": "John · Bolton · Sentenced · Classified",
     "topic_id": "us-politics"
   },
@@ -5506,7 +5535,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T22:38:36Z",
-    "state": "active",
+    "state": "cooling",
     "title": "New Mexico says 2,600 drums of radioactive waste at US lab pose a significant risk",
     "topic_id": "us-politics"
   },
@@ -6445,6 +6474,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T22:48:42.056191Z",
+    "id": "t45164c062fad",
+    "item_ids": [
+      "9cff0c8c6d9e9d65"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T19:11:17Z",
+    "state": "pending",
+    "title": "Democrats' divisions are already emerging ahead of 2028 even as they celebrate 2026 wins",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t4537874e8277",
     "item_ids": [
@@ -7007,12 +7048,13 @@
     "id": "t4ca5d6bb314a",
     "item_ids": [
       "8c1223663033aeef",
-      "d2e12515753be205"
+      "d2e12515753be205",
+      "48d7dc1bad7ed808"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-23T09:45:06Z",
-    "state": "dormant",
-    "title": "Republicans · Debate",
+    "last_item_at": "2026-12-07T22:00:00Z",
+    "state": "active",
+    "title": "Republicans · Debate · Midterms",
     "topic_id": "us-politics"
   },
   {
@@ -9552,7 +9594,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T21:56:30Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump · Putin · G20",
     "topic_id": "world-news"
   },
@@ -10572,6 +10614,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-07T22:48:42.056191Z",
+    "id": "t7b9b15cb83ec",
+    "item_ids": [
+      "637ea192731d1f40"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T18:30:01Z",
+    "state": "pending",
+    "title": "Supreme Court declines to review case of disgraced Illinois political leader convicted of corruption",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T16:48:43.548621Z",
     "id": "t7bc6aea86cd9",
     "item_ids": [
@@ -10953,6 +11007,18 @@
     "state": "pending",
     "title": "Are We Closer Than We Think to World War III?",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-07T22:48:42.056191Z",
+    "id": "t812ba30d9ce4",
+    "item_ids": [
+      "529f2a96a0898520"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T21:59:00Z",
+    "state": "pending",
+    "title": "Don’t Mistake an Oil Shock for an Overheated Economy",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-05T13:48:43.030895Z",
@@ -13897,12 +13963,13 @@
       "b30f76c922b36bc8",
       "b0f52f9cb7447aa5",
       "deea4e34d514df5c",
-      "21a9e02a1f8a64b8"
+      "21a9e02a1f8a64b8",
+      "6653e58189993067"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T09:43:57Z",
+    "last_item_at": "2026-12-07T22:16:39Z",
     "state": "active",
-    "title": "Nvidia · Jensen · CEO · Huang",
+    "title": "Nvidia · CEO · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -14280,12 +14347,13 @@
     "id": "taa59f1d9ac3b",
     "item_ids": [
       "4289ba7194f8ac4f",
-      "fe0342b319d05080"
+      "fe0342b319d05080",
+      "488b531587aae169"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T21:38:10Z",
+    "last_item_at": "2026-12-07T21:51:16Z",
     "state": "active",
-    "title": "Trump · Fund · TikTok · Settlement",
+    "title": "Fund · TikTok · Settlement · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -14492,7 +14560,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T21:58:19Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "AI-generated political ads didn't sway voters but they're probably not going anywhere",
     "topic_id": "us-politics"
   },
@@ -16008,7 +16076,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T22:11:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Right · Far · Spain · Election",
     "topic_id": "world-news"
   },
@@ -16560,6 +16628,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T22:48:42.056191Z",
+    "id": "tc3337bf43d19",
+    "item_ids": [
+      "fe36cac0222c8073"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T20:16:21Z",
+    "state": "pending",
+    "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T20:20:33.012568Z",
     "id": "tc36a577a8dcc",
     "item_ids": [
@@ -17093,12 +17173,13 @@
       "11b334b005044f5f",
       "789b8c142a5367b7",
       "73b64a6a67499573",
-      "a5db931565eb27b6"
+      "a5db931565eb27b6",
+      "69a1beef9de722b6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T19:57:00Z",
+    "last_item_at": "2026-12-07T17:51:48Z",
     "state": "active",
-    "title": "Press · Mike · Secretary · Waltz",
+    "title": "Mike · Press · Waltz · Secretary",
     "topic_id": "world-news"
   },
   {
@@ -18076,6 +18157,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T22:48:42.056191Z",
+    "id": "td6d68798bcef",
+    "item_ids": [
+      "dbf79343294f2698"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T22:43:00Z",
+    "state": "pending",
+    "title": "Kevin Warsh Gets the Political Squeeze",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T12:48:38.359677Z",
     "id": "td6f11277ef0a",
     "item_ids": [
@@ -18086,6 +18179,18 @@
     "state": "pending",
     "title": "India's parliament approves landmark bills to expand legislatures, redraw electoral map",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-07T22:48:42.056191Z",
+    "id": "td7865d76be18",
+    "item_ids": [
+      "5ac08b5bf0c9eb38"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T22:22:00Z",
+    "state": "pending",
+    "title": "Opinion | Bukele and the Failure of the Old Order",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -18370,6 +18475,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T22:48:42.056191Z",
+    "id": "tda7feb81ccf7",
+    "item_ids": [
+      "ab514fd3291b0439"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T18:53:45Z",
+    "state": "pending",
+    "title": "More than 100 states sign declaration to uphold rules of war amid rising global violations",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T03:51:06.410293Z",
     "id": "tdaca0ffcdfcd",
     "item_ids": [
@@ -18482,7 +18599,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T21:50:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Plot · Electoral · College",
     "topic_id": "us-politics"
   },
@@ -19873,10 +19990,11 @@
       "f3ae35cfc6334454",
       "d862cd28f955781b",
       "6599046f0f6c9cd1",
-      "4313ff331fced0aa"
+      "4313ff331fced0aa",
+      "331a13a1a26fcbdd"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-07T18:20:27Z",
+    "last_item_at": "2026-12-07T22:36:36Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -19916,10 +20034,11 @@
       "783339d5e3297bf1",
       "037dbf65adaf9d67",
       "5a2107bb4eae9760",
-      "3b4a893f945c8a9f"
+      "3b4a893f945c8a9f",
+      "7005d5820a1bf6d5"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-07T17:50:30Z",
+    "last_item_at": "2026-12-07T22:01:50Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
@@ -20137,6 +20256,18 @@
     "state": "pending",
     "title": "We Are Watching Pandemic Backlash on Tape Delay",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-07T22:48:42.056191Z",
+    "id": "tf0ea7df52933",
+    "item_ids": [
+      "0e9fd7bdc04224b9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T21:12:26Z",
+    "state": "pending",
+    "title": "Arkansas will suspend attorneys whose bar exam scores were manipulated in a grade-changing scandal",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -20609,12 +20740,13 @@
       "ec43cc38cf90d844",
       "db344cb0456842e2",
       "2c88fe5b6ae78657",
-      "e61aaf20539177c6"
+      "e61aaf20539177c6",
+      "4320a100695313d7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T18:46:00Z",
+    "last_item_at": "2026-12-07T20:18:00Z",
     "state": "active",
-    "title": "Senate · Leader · Chuck · Schumer",
+    "title": "Chuck · Senate · Schumer · Leader",
     "topic_id": "us-politics"
   },
   {
@@ -20733,12 +20865,14 @@
       "a8113f9a519250f1",
       "06b9cff2266ec6b3",
       "0c632f7b8217df57",
-      "acbe718903646374"
+      "acbe718903646374",
+      "4cf45c651e968b9f",
+      "e0765632df0dca2c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T15:36:44Z",
+    "last_item_at": "2026-12-07T19:27:49Z",
     "state": "active",
-    "title": "Louisville · AP · Top · 25",
+    "title": "Houston · Top · AP · 25",
     "topic_id": "us-politics"
   },
   {
@@ -21281,6 +21415,18 @@
     "state": "pending",
     "title": "A brief history of Nvidia’s recent stock fluctuations",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-07T22:48:42.056191Z",
+    "id": "tfb4899c8857b",
+    "item_ids": [
+      "c985338e111b5fe9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T20:51:33Z",
+    "state": "pending",
+    "title": "Kennedy Center Honors move across town as the venue is closed for repairs",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
