@@ -224,10 +224,12 @@
       "7aaeb23e226fd9f4",
       "2f10d30c4aea03e8",
       "9903a704f12b095a",
-      "71231e97cea3a76d"
+      "71231e97cea3a76d",
+      "54b2ba8249d7c6f1",
+      "a387bc198afdf1a7"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T03:53:00Z",
+    "last_item_at": "2026-12-07T10:03:01Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -479,10 +481,13 @@
       "c9cf9d6a9e73caaf",
       "8338e3f516bbcaf0",
       "8faac7ac255f1c2b",
-      "d6e3e853a232a456"
+      "d6e3e853a232a456",
+      "d6ad03213b289081",
+      "7112c59ebd2d9967",
+      "cabdb782e2a47897"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T07:21:00Z",
+    "last_item_at": "2026-12-07T10:30:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -5251,6 +5256,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-07T10:48:26.621181Z",
+    "id": "t36ea62724c5c",
+    "item_ids": [
+      "4fbe199640031b2d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T10:00:00Z",
+    "state": "pending",
+    "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t36eac9c01107",
     "item_ids": [
@@ -5275,6 +5292,18 @@
     "state": "pending",
     "title": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-07T10:48:26.621181Z",
+    "id": "t370e42b2d02a",
+    "item_ids": [
+      "f002408584853157"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T10:00:31Z",
+    "state": "pending",
+    "title": "What on Earth Is Kevin Warsh Talking About?",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -6358,12 +6387,13 @@
     "id": "t460eec35b57b",
     "item_ids": [
       "d42c22d23182cc47",
-      "4132ce33a54cdc2f"
+      "4132ce33a54cdc2f",
+      "22661aeefa5f5936"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-25T11:20:25Z",
-    "state": "cooling",
-    "title": "Defending Aden, Yemen’s Holdout Against the Houthis",
+    "last_item_at": "2026-12-07T09:55:10Z",
+    "state": "active",
+    "title": "The Deadly Business of Fishing in Yemen",
     "topic_id": "world-news"
   },
   {
@@ -8639,12 +8669,13 @@
     "id": "t6456861fcb46",
     "item_ids": [
       "aaf9ec244d7b37af",
-      "7781ef8470680842"
+      "7781ef8470680842",
+      "ada8d93ad7fe85a3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T21:15:00Z",
+    "last_item_at": "2026-12-07T10:03:01Z",
     "state": "active",
-    "title": "Transgender Runaways and Parental Rights",
+    "title": "Supreme · Court · Parental · Rights",
     "topic_id": "us-politics"
   },
   {
@@ -10122,6 +10153,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-07T10:48:26.621181Z",
+    "id": "t79966014b51a",
+    "item_ids": [
+      "bf089b734aa85f75"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T10:03:08Z",
+    "state": "pending",
+    "title": "Phone Bans Barely Affect Test Scores. They’re Still a Good Idea.",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-07T06:48:43.456946Z",
     "id": "t7996e17e9cd5",
     "item_ids": [
@@ -11262,12 +11305,13 @@
       "6fb418e2680c5023",
       "6fe3454205da83ce",
       "ea9c573f14e99ccf",
-      "605d3f675cb19638"
+      "605d3f675cb19638",
+      "7d0917f22c7b4780"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T22:51:59Z",
+    "last_item_at": "2026-12-07T10:11:15Z",
     "state": "active",
-    "title": "Eisenkot · Government · Israel · Netanyahu",
+    "title": "Eisenkot · Israel · Government · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -11880,6 +11924,18 @@
     "last_item_at": "2026-11-27T10:00:10Z",
     "state": "cooling",
     "title": "Plaque by Plaque, Russia Erases the Memory of the Gulag’s Horrors",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-07T10:48:26.621181Z",
+    "id": "t9348e9a611a5",
+    "item_ids": [
+      "350031c1656134e6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T10:30:00Z",
+    "state": "pending",
+    "title": "Brits Confront a Future Without Their Beloved Guide to Society’s Elite",
     "topic_id": "world-news"
   },
   {
@@ -12703,6 +12759,18 @@
     "last_item_at": "2026-11-22T18:26:06Z",
     "state": "dormant",
     "title": "North · Carolina",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-07T10:48:26.621181Z",
+    "id": "t9cbe8648ff33",
+    "item_ids": [
+      "8617bb4d0966cce1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T10:02:10Z",
+    "state": "pending",
+    "title": "Is Congress Becoming Chic?",
     "topic_id": "us-politics"
   },
   {
@@ -14921,6 +14989,18 @@
     "state": "pending",
     "title": "Lawsuit seeks $31 billion in refunds from US for expired global tariffs",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-07T10:48:26.621181Z",
+    "id": "tb4e4002b0b32",
+    "item_ids": [
+      "d802b165eabc3989"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T10:03:49Z",
+    "state": "pending",
+    "title": "How God Got Involved in Democrats’ Midterm Resurrection",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -19822,6 +19902,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-07T10:48:26.621181Z",
+    "id": "tf3251868bd17",
+    "item_ids": [
+      "1bb426ec0110aa3e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T10:00:17Z",
+    "state": "pending",
+    "title": "Is There Life Beyond Earth?",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-01T16:48:39.556753Z",
     "id": "tf32e3656846f",
     "item_ids": [
@@ -19965,12 +20057,13 @@
       "ce8d58a2a326215c",
       "0f769b59c64ab606",
       "ec43cc38cf90d844",
-      "db344cb0456842e2"
+      "db344cb0456842e2",
+      "2c88fe5b6ae78657"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T22:49:06Z",
+    "last_item_at": "2026-12-07T10:03:57Z",
     "state": "active",
-    "title": "Senate · Schumer · Chuck · Leader",
+    "title": "Chuck · Senate · Schumer · Leader",
     "topic_id": "us-politics"
   },
   {
@@ -20292,7 +20385,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T10:04:03Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Israel · Netanyahu",
     "topic_id": "us-politics"
   },
