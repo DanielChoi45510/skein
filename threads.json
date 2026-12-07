@@ -664,10 +664,11 @@
       "ef0fb7bceea28405",
       "7215e96d87f36613",
       "bf7bd3fbef50f606",
-      "43fb546bef3ef83d"
+      "43fb546bef3ef83d",
+      "aa0af443a2e9c680"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T06:51:41Z",
+    "last_item_at": "2026-12-07T08:21:16Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -7833,12 +7834,13 @@
       "d556007d522503aa",
       "b9a97114a4866086",
       "f66c793c3c739acd",
-      "c0511d8df051ee01"
+      "c0511d8df051ee01",
+      "6a12d5ca29ab5ae6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T10:52:22Z",
+    "last_item_at": "2026-12-07T07:19:30Z",
     "state": "active",
-    "title": "Stocks · AI · Wall · Street",
+    "title": "Stocks · Shares · Wall · Street",
     "topic_id": "us-politics"
   },
   {
@@ -14593,6 +14595,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T08:48:40.446077Z",
+    "id": "tb246dc03bba2",
+    "item_ids": [
+      "54197a22b63a7820"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T08:37:10Z",
+    "state": "pending",
+    "title": "South Africa's ports face fresh disruption after cyber threat",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-28T10:23:02.528772Z",
     "id": "tb24955b0d85c",
     "item_ids": [
@@ -14958,6 +14972,18 @@
     "state": "dormant",
     "title": "I Was Disabled in Middle Age. It Opened Up the World.",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-07T08:48:40.446077Z",
+    "id": "tb63582f5be46",
+    "item_ids": [
+      "8286838b017e4051"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T08:00:00Z",
+    "state": "pending",
+    "title": "Epistemology and ‘Foreign Affairs’ | Interview: David Bahnsen",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-01T21:48:30.512113Z",
@@ -16833,6 +16859,18 @@
     "last_item_at": "2026-11-29T02:00:28Z",
     "state": "pending",
     "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-07T08:48:40.446077Z",
+    "id": "tce66d8f2b78d",
+    "item_ids": [
+      "08e7c280f35ff16e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T08:09:43Z",
+    "state": "pending",
+    "title": "France expects Russia to intensify attacks on Ukraine's civilians, hybrid warfare",
     "topic_id": "world-news"
   },
   {
