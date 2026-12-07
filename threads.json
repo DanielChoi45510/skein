@@ -121,10 +121,11 @@
       "f215a929e3af69c8",
       "4152f097ceb71e94",
       "e02f3358d023ea7e",
-      "deeddb288a358f12"
+      "deeddb288a358f12",
+      "feea4375a5fcff81"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T12:32:00Z",
+    "last_item_at": "2026-12-07T17:02:59Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -6605,6 +6606,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-07T23:48:41.538102Z",
+    "id": "t462b28193e4d",
+    "item_ids": [
+      "60bfee68ca7b08c0"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-07T23:30:05Z",
+    "state": "pending",
+    "title": "Low Back Pain Hits Women Harder Than Men. But Why?",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t464c6a8a0f0a",
     "item_ids": [
@@ -7648,7 +7661,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-23T22:59:07Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "ICE · Arrest · Seattle · Airport",
     "topic_id": "world-news"
   },
@@ -9585,6 +9598,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-07T23:48:41.538102Z",
+    "id": "t6e9b773f3644",
+    "item_ids": [
+      "86bc2af5feb4832a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T23:07:28Z",
+    "state": "pending",
+    "title": "Gov. Andy Beshear of Kentucky Sounds Off on 2028 Presidential Race",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-26T17:48:40.240159Z",
     "id": "t6eb3aa6181cf",
     "item_ids": [
@@ -10933,6 +10958,18 @@
     "state": "pending",
     "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-07T23:48:41.538102Z",
+    "id": "t7fe0dac85c0a",
+    "item_ids": [
+      "b1f60f68f2115471"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T20:21:11Z",
+    "state": "pending",
+    "title": "Nvidia investor sues board for damage caused by rehiring Huang",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T12:34:08.686149Z",
@@ -13998,6 +14035,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T23:48:41.538102Z",
+    "id": "ta5a78d60c786",
+    "item_ids": [
+      "ce30f798aceb1965"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T22:50:00Z",
+    "state": "pending",
+    "title": "Better Antibiotics Would Mean Big Profit for Big Pharma",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T11:48:25.998267Z",
     "id": "ta5e30c41924b",
     "item_ids": [
@@ -14348,10 +14397,11 @@
     "item_ids": [
       "4289ba7194f8ac4f",
       "fe0342b319d05080",
-      "488b531587aae169"
+      "488b531587aae169",
+      "e673a1ae9dddea0d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T21:51:16Z",
+    "last_item_at": "2026-12-07T23:26:00Z",
     "state": "active",
     "title": "Fund · TikTok · Settlement · Trump",
     "topic_id": "us-politics"
@@ -15005,10 +15055,11 @@
       "9e62180ad1faab16",
       "8034c8061a82790b",
       "af46a2bd0a2fe82e",
-      "cf756bab66e72885"
+      "cf756bab66e72885",
+      "336bdee3a965b88a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T02:41:51Z",
+    "last_item_at": "2026-12-07T23:26:57Z",
     "state": "active",
     "title": "Chips · AI · Chinese · Nvidia",
     "topic_id": "us-politics"
@@ -16684,7 +16735,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-23T23:27:24Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Neuroscientist · ICE",
     "topic_id": "world-news"
   },
@@ -18354,6 +18405,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-07T23:48:41.538102Z",
+    "id": "td907276afc38",
+    "item_ids": [
+      "489fb0bff342819f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T14:41:44Z",
+    "state": "pending",
+    "title": "Interdependence brings strength, not risks, China's foreign minister tells German counterpart",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T14:48:56.624988Z",
     "id": "td94169f964a9",
     "item_ids": [
@@ -19084,6 +19147,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-07T23:48:41.538102Z",
+    "id": "te26333e3514e",
+    "item_ids": [
+      "01cc0bebaf92ab2e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T17:37:36Z",
+    "state": "pending",
+    "title": "Ask HN: Is Learning a Waste of Time?",
+    "topic_id": "jobs-market"
+  },
+  {
     "created_at": "2026-12-06T21:48:31.367116Z",
     "id": "te2c84dcd9b49",
     "item_ids": [
@@ -19646,6 +19721,18 @@
     "state": "pending",
     "title": "Greece and Bahrain announce UN \"group of friends\" for freedom of navigation",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-07T23:48:41.538102Z",
+    "id": "tea8b6d1fd9d2",
+    "item_ids": [
+      "4b8f78ffde3403ce"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T16:44:34Z",
+    "state": "pending",
+    "title": "Small acts of kindness matter more than you think (2023)",
+    "topic_id": "jobs-market"
   },
   {
     "created_at": "2026-12-04T02:48:51.138648Z",
@@ -20741,10 +20828,11 @@
       "db344cb0456842e2",
       "2c88fe5b6ae78657",
       "e61aaf20539177c6",
-      "4320a100695313d7"
+      "4320a100695313d7",
+      "5fc1e8d9539fbb8d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T20:18:00Z",
+    "last_item_at": "2026-12-07T23:12:00Z",
     "state": "active",
     "title": "Chuck · Senate · Schumer · Leader",
     "topic_id": "us-politics"
