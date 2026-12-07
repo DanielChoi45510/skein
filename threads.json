@@ -14,10 +14,11 @@
       "f049d077a5e2eb21",
       "2681fac9bc7e7b8e",
       "da001cd0d77afbfd",
-      "e1fcab7dbb6af025"
+      "e1fcab7dbb6af025",
+      "ea8b69294d3a96d2"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T11:29:00Z",
+    "last_item_at": "2026-12-07T13:30:00Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -492,10 +493,11 @@
       "d6ad03213b289081",
       "7112c59ebd2d9967",
       "cabdb782e2a47897",
-      "e141ad3275239f52"
+      "e141ad3275239f52",
+      "a03b4dc73c4e355d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T11:24:00Z",
+    "last_item_at": "2026-12-07T12:57:15Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -605,10 +607,11 @@
       "970c95b25af83ba3",
       "01f10bae4a4386ee",
       "5b48d6ab8a6c52ff",
-      "15f57da9c5084f05"
+      "15f57da9c5084f05",
+      "74cd29b1b75958d0"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T12:04:09Z",
+    "last_item_at": "2026-12-07T13:03:17Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -1505,6 +1508,18 @@
     "state": "active",
     "title": "Grand · Theft · Auto · VI",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-07T13:48:44.185796Z",
+    "id": "t0a053a5dbd98",
+    "item_ids": [
+      "f5065830b05ae871"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T13:08:00Z",
+    "state": "pending",
+    "title": "BOE, U.K. Watchdog Set out Plans for Regulating Blockchain-Based Assets",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-23T05:03:30.236987Z",
@@ -8691,12 +8706,13 @@
     "created_at": "2026-12-07T06:48:43.456946Z",
     "id": "t6415c413febc",
     "item_ids": [
-      "ff3dc73ff7f9f439"
+      "ff3dc73ff7f9f439",
+      "dbebf8bcebe81698"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T05:01:07Z",
-    "state": "pending",
-    "title": "New York grocery store gunman faces federal death penalty trial in killing of 10 Black people",
+    "last_item_at": "2026-12-07T11:07:18Z",
+    "state": "active",
+    "title": "A fatal New York subway beating sparks a protest from China",
     "topic_id": "us-politics"
   },
   {
@@ -11383,12 +11399,14 @@
       "7d0917f22c7b4780",
       "43a3983b41a1cbde",
       "3a4484723c660962",
-      "3345af9b1c5ba1d1"
+      "3345af9b1c5ba1d1",
+      "c2d5c5a08435112a",
+      "4e84b3b14fe3f347"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T12:21:06Z",
+    "last_item_at": "2026-12-07T13:10:26Z",
     "state": "active",
-    "title": "Israel · Eisenkot · Government · Netanyahu",
+    "title": "Eisenkot · Israel · Government · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -11544,6 +11562,18 @@
     "state": "active",
     "title": "G.O.P · Trump",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-07T13:48:44.185796Z",
+    "id": "t8c65a8ff2d4e",
+    "item_ids": [
+      "4a2bf48d6b165a65"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T13:29:28Z",
+    "state": "pending",
+    "title": "India PM Modi to visit Czech Republic, Canada, US, Belgium from December 10-17",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-02T17:48:44.079029Z",
@@ -19192,6 +19222,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T13:48:44.185796Z",
+    "id": "tea3a80168d70",
+    "item_ids": [
+      "882d11609f5aea1f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T13:39:56Z",
+    "state": "pending",
+    "title": "Greece and Bahrain announce UN \"group of friends\" for freedom of navigation",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-04T02:48:51.138648Z",
     "id": "teac5b77da5f0",
     "item_ids": [
@@ -19511,10 +19553,11 @@
       "dd3a89bd422719d5",
       "4a56183052703199",
       "39f011c6377da9c1",
-      "5fa99c56c9d9868f"
+      "5fa99c56c9d9868f",
+      "675f0a4e486e15d8"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-05T18:53:27Z",
+    "last_item_at": "2026-12-07T13:28:40Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
