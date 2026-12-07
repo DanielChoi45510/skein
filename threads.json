@@ -119,10 +119,11 @@
       "cc936dcf6b075a35",
       "f215a929e3af69c8",
       "4152f097ceb71e94",
-      "e02f3358d023ea7e"
+      "e02f3358d023ea7e",
+      "deeddb288a358f12"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T06:37:27Z",
+    "last_item_at": "2026-12-07T12:32:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -175,10 +176,11 @@
       "5de2bd8a0c1fb9f2",
       "5059587ae94ef4ef",
       "4f948d35b15e3462",
-      "4bbb74b196e5f811"
+      "4bbb74b196e5f811",
+      "0019ba432e22e766"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T11:23:00Z",
+    "last_item_at": "2026-12-07T12:45:37Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -330,10 +332,11 @@
       "8c6d96ca1236acec",
       "7d4fc0ff1069e231",
       "e661fecb8a62dfdf",
-      "04e8e8a202e7600b"
+      "04e8e8a202e7600b",
+      "8bf6e0215281af53"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T11:22:00Z",
+    "last_item_at": "2026-12-07T12:41:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -600,10 +603,12 @@
       "31c1f7106ea8e404",
       "2cc9ba5621c11d32",
       "970c95b25af83ba3",
-      "01f10bae4a4386ee"
+      "01f10bae4a4386ee",
+      "5b48d6ab8a6c52ff",
+      "15f57da9c5084f05"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T01:39:00Z",
+    "last_item_at": "2026-12-07T12:04:09Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -5629,7 +5634,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T00:28:13Z",
-    "state": "pending",
+    "state": "active",
     "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
     "topic_id": "world-news"
   },
@@ -5823,6 +5828,18 @@
     "last_item_at": "2026-11-28T23:14:55Z",
     "state": "pending",
     "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-07T12:48:42.267133Z",
+    "id": "t3dcdaad3b595",
+    "item_ids": [
+      "55da3a5fa2a02cba"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T12:30:00Z",
+    "state": "pending",
+    "title": "Palermo, Through the Eyes of “The Leopard”",
     "topic_id": "world-news"
   },
   {
@@ -9464,6 +9481,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-07T12:48:42.267133Z",
+    "id": "t70015b412782",
+    "item_ids": [
+      "549d7108abb4b739"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T12:00:00Z",
+    "state": "pending",
+    "title": "The Affordable-Housing Policy That Makes Housing Less Affordable",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-01T16:48:39.556753Z",
     "id": "t701f52953fa2",
     "item_ids": [
@@ -10598,7 +10627,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-23T12:36:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "The Morning Risk Report: Fugitives Seek New Hideouts as UAE Begins Extraditing",
     "topic_id": "world-news"
   },
@@ -11261,7 +11290,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T12:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Reframing reality",
     "topic_id": "ai-news"
   },
@@ -11352,12 +11381,14 @@
       "ea9c573f14e99ccf",
       "605d3f675cb19638",
       "7d0917f22c7b4780",
-      "43a3983b41a1cbde"
+      "43a3983b41a1cbde",
+      "3a4484723c660962",
+      "3345af9b1c5ba1d1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T11:34:26Z",
+    "last_item_at": "2026-12-07T12:21:06Z",
     "state": "active",
-    "title": "Eisenkot · Israel · Government · Netanyahu",
+    "title": "Israel · Eisenkot · Government · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -12165,6 +12196,18 @@
     "last_item_at": "2026-12-03T17:32:51Z",
     "state": "pending",
     "title": "Prelude 9B open European model",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-07T12:48:42.267133Z",
+    "id": "t95afe2c685ab",
+    "item_ids": [
+      "1157ce15155ee67a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T12:30:00Z",
+    "state": "pending",
+    "title": "Welcome to the age of AI paranoia",
     "topic_id": "ai-news"
   },
   {
@@ -13310,6 +13353,18 @@
     "last_item_at": "2026-11-30T15:00:00Z",
     "state": "pending",
     "title": "The Hottest Thing a Single Person Can Do",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-07T12:48:42.267133Z",
+    "id": "ta351c015f8d8",
+    "item_ids": [
+      "ac98f381b71da3a5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T11:52:50Z",
+    "state": "pending",
+    "title": "Nigeria declared free of Ebola after 42-day monitoring period",
     "topic_id": "world-news"
   },
   {
@@ -17753,7 +17808,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-23T12:00:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "How the Blue Wave Missed Florida",
     "topic_id": "world-news"
   },
@@ -17846,12 +17901,13 @@
       "bb9d84c3ad2bac9d",
       "884d8191bee678b7",
       "4d3e9dd329671495",
-      "b00089b97eaf7a16"
+      "b00089b97eaf7a16",
+      "986670053c8a1428"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T11:55:00Z",
-    "state": "cooling",
-    "title": "China · Trump · Tariffs · Trade",
+    "last_item_at": "2026-12-07T12:39:15Z",
+    "state": "active",
+    "title": "China · Trade · Tariffs · Trump",
     "topic_id": "world-news"
   },
   {
@@ -18396,7 +18452,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T12:00:01Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Why Factory Farming Still Exists",
     "topic_id": "us-politics"
   },
@@ -19588,6 +19644,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-07T12:48:42.267133Z",
+    "id": "teecc24fcf67e",
+    "item_ids": [
+      "01d3798670ec3501"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T12:14:32Z",
+    "state": "pending",
+    "title": "The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-04T19:48:43.164152Z",
     "id": "tef16ff65c01a",
     "item_ids": [
@@ -20127,7 +20195,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T12:00:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Gift Guide for the AI Apocalypse",
     "topic_id": "us-politics"
   },
