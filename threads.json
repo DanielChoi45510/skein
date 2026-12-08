@@ -242,10 +242,12 @@
       "a387bc198afdf1a7",
       "3668155686fd20fd",
       "bde6adffd23f0d6d",
-      "22a7b0e4863c7173"
+      "22a7b0e4863c7173",
+      "28e600f1a6747e40",
+      "2e18c8b06a353829"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T11:26:00Z",
+    "last_item_at": "2026-12-08T21:46:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -4703,6 +4705,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-08T21:48:46.322059Z",
+    "id": "t2cd58e94ab35",
+    "item_ids": [
+      "2c90f268fbe9f59a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T21:37:18Z",
+    "state": "pending",
+    "title": "Stop the Violent Few",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-01T16:48:39.556753Z",
     "id": "t2d0d17d05f29",
     "item_ids": [
@@ -4773,6 +4787,18 @@
     "state": "pending",
     "title": "W.H.O. Agency Links Smoking Cannabis to a Cancer, Citing Limited Data",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-12-08T21:48:46.322059Z",
+    "id": "t2d82995a0d5b",
+    "item_ids": [
+      "25c9a476313d2cb4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T20:50:00Z",
+    "state": "pending",
+    "title": "Why Do CEOs Keep Lining Up for Congress’s Dunk Tank?",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T01:41:04.329483Z",
@@ -6512,12 +6538,13 @@
       "6a0f36b62cdc09e1",
       "2a85fee8ebc07b06",
       "c77fbaa2a45479b7",
-      "5caaa0a5b5449029"
+      "5caaa0a5b5449029",
+      "8170d8559061f7c0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T06:27:30Z",
-    "state": "cooling",
-    "title": "Israeli · Attacks · West · Bank",
+    "last_item_at": "2026-12-08T17:06:02Z",
+    "state": "active",
+    "title": "Israeli · West · Bank · Attacks",
     "topic_id": "world-news"
   },
   {
@@ -7867,12 +7894,13 @@
     "item_ids": [
       "c87298a6599e2105",
       "c31a33da0775f7e4",
-      "75b5fcaec7ad6f36"
+      "75b5fcaec7ad6f36",
+      "a35ced546a5ddb0d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T04:41:44Z",
+    "last_item_at": "2026-12-08T18:33:40Z",
     "state": "active",
-    "title": "Execution · Nidal · Hasan · Fort",
+    "title": "Fort · Hood · Nidal · Execution",
     "topic_id": "world-news"
   },
   {
@@ -12566,6 +12594,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T21:48:46.322059Z",
+    "id": "t8b26f9101082",
+    "item_ids": [
+      "3bc6240f0086a1b8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T17:05:18Z",
+    "state": "pending",
+    "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t8b388d20801a",
     "item_ids": [
@@ -13996,6 +14036,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-08T21:48:46.322059Z",
+    "id": "t9c7112f89cd4",
+    "item_ids": [
+      "3c8bafa4e5d7af82"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T17:50:06Z",
+    "state": "pending",
+    "title": "UK to ban social media for under 16s from May",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t9c7ec2fed169",
     "item_ids": [
@@ -14857,12 +14909,13 @@
       "3dd5af733865a8b9",
       "00db8273bad26871",
       "a6f3fedb9631e0ab",
-      "df72021c513a4bbf"
+      "df72021c513a4bbf",
+      "02ac3ac8f37b9027"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T16:40:47Z",
+    "last_item_at": "2026-12-08T20:23:33Z",
     "state": "active",
-    "title": "Nvidia · CEO · Jensen · Huang",
+    "title": "CEO · Jensen · Huang · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -20104,12 +20157,13 @@
       "7f1dcc6283d5d7ea",
       "35ed7f9eae03e038",
       "41af74bc6171e583",
-      "f7f5ea8451527677"
+      "f7f5ea8451527677",
+      "fb6c0bd8d1b93fd4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T21:25:25Z",
+    "last_item_at": "2026-12-08T20:38:21Z",
     "state": "active",
-    "title": "AI · Use · Work · Data",
+    "title": "Anthropic · Use · Work · AI",
     "topic_id": "us-politics"
   },
   {
@@ -20651,6 +20705,18 @@
     "state": "pending",
     "title": "Explainer: Libya's messy frozen conflict",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T21:48:46.322059Z",
+    "id": "te68ab2c11c80",
+    "item_ids": [
+      "ed1489c8631c87b3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T18:00:00Z",
+    "state": "pending",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-24T06:57:39.203346Z",
@@ -21325,10 +21391,13 @@
       "e5f7e4a05606dc25",
       "72e8e475aa9e43c2",
       "91f184b24d8c7876",
-      "d71d924b7f2107e0"
+      "d71d924b7f2107e0",
+      "b58801490867d824",
+      "d5add56400aaa91e",
+      "a45b6fe267102956"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-08T20:24:42Z",
+    "last_item_at": "2026-12-08T21:42:07Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -21586,12 +21655,14 @@
     "created_at": "2026-12-08T11:48:43.348404Z",
     "id": "tf0e02fb86587",
     "item_ids": [
-      "00231392e24bd52a"
+      "00231392e24bd52a",
+      "4aa31e60e7233489",
+      "1b2bc75c868eacde"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T11:12:05Z",
-    "state": "pending",
-    "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+    "last_item_at": "2026-12-08T21:32:53Z",
+    "state": "active",
+    "title": "Deadly · Attack · Chinese · Chef",
     "topic_id": "world-news"
   },
   {
@@ -21764,12 +21835,13 @@
       "ecee445433b1b94d",
       "101e111e50d30695",
       "0efd2245fe026c4c",
-      "ea747cb6a33e56c3"
+      "ea747cb6a33e56c3",
+      "7e2e830257797b85"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T18:26:27Z",
+    "last_item_at": "2026-12-08T21:32:50Z",
     "state": "active",
-    "title": "Trump · Nvidia · Republicans · Foreign",
+    "title": "Trump · Republicans · Foreign · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -22122,12 +22194,15 @@
       "ff3e32c9a56d7a06",
       "975530baec0d9a34",
       "f9faa87f6d0f1e24",
-      "5a400edc7d000f3f"
+      "5a400edc7d000f3f",
+      "9c151e09a1eb2b63",
+      "9ac82407a6d032db",
+      "9b6469f2d43ee31d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T18:33:22Z",
+    "last_item_at": "2026-12-08T20:58:32Z",
     "state": "active",
-    "title": "Chuck · Leader · Senate · Schumer",
+    "title": "Chuck · Ocasio-Cortez · Senate · Schumer",
     "topic_id": "us-politics"
   },
   {
@@ -22837,12 +22912,13 @@
     "created_at": "2026-12-07T22:48:42.056191Z",
     "id": "tfb4899c8857b",
     "item_ids": [
-      "c985338e111b5fe9"
+      "c985338e111b5fe9",
+      "1d32f59c2137ff54"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T20:51:33Z",
-    "state": "pending",
-    "title": "Kennedy Center Honors move across town as the venue is closed for repairs",
+    "last_item_at": "2026-12-08T19:10:03Z",
+    "state": "active",
+    "title": "Trump administration says DC golf course will close for 4 years as part of redevelopment",
     "topic_id": "world-news"
   },
   {
