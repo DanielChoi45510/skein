@@ -1106,6 +1106,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-08T17:48:45.011393Z",
+    "id": "t04cdf45cd94c",
+    "item_ids": [
+      "11e3c68c741b677c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T17:16:39Z",
+    "state": "pending",
+    "title": "‘Society’ Is Not to Blame for Jacky Liang’s Death",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t0523ddca4df1",
     "item_ids": [
@@ -6582,6 +6594,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T17:48:45.011393Z",
+    "id": "t40fc3f9eb821",
+    "item_ids": [
+      "7f6d4aff82e8950c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T16:58:40Z",
+    "state": "pending",
+    "title": "Votes For and Against the Electoral College",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t41302bcb8d76",
     "item_ids": [
@@ -7170,12 +7194,13 @@
     "item_ids": [
       "14cfca0aec502e76",
       "ea9adf62cd6b9c1a",
-      "af4d4c302839a757"
+      "af4d4c302839a757",
+      "800a7ef25ff03bfa"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T21:33:09Z",
+    "last_item_at": "2026-12-08T17:46:47Z",
     "state": "active",
-    "title": "Rise · Ocasio-Cortez",
+    "title": "AOC · Run · Senate · Ocasio-Cortez",
     "topic_id": "us-politics"
   },
   {
@@ -7427,6 +7452,18 @@
     "last_item_at": "2026-12-07T22:00:00Z",
     "state": "active",
     "title": "Republicans · Debate · Midterms",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-08T17:48:45.011393Z",
+    "id": "t4cf89ab6476d",
+    "item_ids": [
+      "e237b2a29f57025d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T17:01:00Z",
+    "state": "pending",
+    "title": "A Republican Party for Working Americans",
     "topic_id": "us-politics"
   },
   {
@@ -7918,6 +7955,18 @@
     "state": "pending",
     "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-08T17:48:45.011393Z",
+    "id": "t521cf4b9504f",
+    "item_ids": [
+      "a283a8730840e333"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T17:47:05Z",
+    "state": "pending",
+    "title": "World on borrowed time with AI safety, Microsoft warns",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-01T16:48:39.556753Z",
@@ -10651,6 +10700,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T17:48:45.011393Z",
+    "id": "t7621bf8a02bb",
+    "item_ids": [
+      "c4e14f6de333531c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T17:18:43Z",
+    "state": "pending",
+    "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-05T05:48:44.327416Z",
     "id": "t762789e1e536",
     "item_ids": [
@@ -11446,12 +11507,14 @@
       "c97d566be33228d8",
       "c56402ca8570d51f",
       "5929f2c709094bfb",
-      "0c299c460a57888a"
+      "0c299c460a57888a",
+      "eda6f02f3e5e03bf",
+      "bb1bffedab559a99"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T14:46:39Z",
+    "last_item_at": "2026-12-08T17:23:03Z",
     "state": "active",
-    "title": "Putin · Xi · Russia · Trump",
+    "title": "Russia · Putin · Xi · Trump",
     "topic_id": "world-news"
   },
   {
@@ -13483,6 +13546,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T17:48:45.011393Z",
+    "id": "t9916dabc59f6",
+    "item_ids": [
+      "25d42b6c5cd280e9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T14:27:09Z",
+    "state": "pending",
+    "title": "EU earmarks 19 strategic critical mineral projects outside the bloc",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T20:20:33.012568Z",
     "id": "t9962143f4518",
     "item_ids": [
@@ -15244,12 +15319,13 @@
       "d4feac4c9ca741da",
       "cd37f7f53ad340b5",
       "200b8211cfc3919b",
-      "edbda92efd74884e"
+      "edbda92efd74884e",
+      "68a9943f30c12731"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T15:01:04Z",
+    "last_item_at": "2026-12-08T15:34:12Z",
     "state": "active",
-    "title": "Supreme · Case · Voter · Registration",
+    "title": "Supreme · Court · Voter · Registration",
     "topic_id": "us-politics"
   },
   {
@@ -16013,10 +16089,12 @@
       "ee0753834fe08ff8",
       "c4aafb198b7ac8cd",
       "ff829416be843c37",
-      "2325089c6d01bb01"
+      "2325089c6d01bb01",
+      "6aa2492e6f97f47b",
+      "d8b8ade0c9a31764"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T03:24:00Z",
+    "last_item_at": "2026-12-08T17:25:56Z",
     "state": "active",
     "title": "Jensen · Huang · Nvidia · China",
     "topic_id": "world-news"
@@ -18935,6 +19013,33 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T17:48:45.011393Z",
+    "id": "td5a31dbde176",
+    "item_ids": [
+      "988da494184f038d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T16:59:28Z",
+    "state": "pending",
+    "title": "What’s a “software factory” anyway?",
+    "topic_id": "jobs-market"
+  },
+  {
+    "created_at": "2026-12-08T17:48:45.011393Z",
+    "id": "td5ca60bfa3b0",
+    "item_ids": [
+      "bc6025967d0f52e6",
+      "774e6012d0d1f0e6",
+      "a14bb7ee5f1982f8",
+      "20befa488175bfb8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T17:14:00Z",
+    "state": "active",
+    "title": "Google · Nano · Banana · 3",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-01T15:48:37.430861Z",
     "id": "td60debb1881c",
     "item_ids": [
@@ -19171,7 +19276,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-24T17:04:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Zimbabwean convicted in South Africa of trying to fight in Ukraine",
     "topic_id": "world-news"
   },
@@ -20142,6 +20247,18 @@
     "last_item_at": "2026-11-30T14:59:36Z",
     "state": "cooling",
     "title": "Unions Put Health Care Atop Wish List for Democrats in Congress",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-08T17:48:45.011393Z",
+    "id": "te41138ff0be5",
+    "item_ids": [
+      "b2e909f6cb1ecff5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T16:58:00Z",
+    "state": "pending",
+    "title": "The Best and Worst of American Business",
     "topic_id": "us-politics"
   },
   {
@@ -21492,6 +21609,18 @@
     "state": "cooling",
     "title": "UK-EU · Deal · Mean",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T17:48:45.011393Z",
+    "id": "tf2a337446c9b",
+    "item_ids": [
+      "a08de7e27bbe404f"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-08T15:59:05Z",
+    "state": "pending",
+    "title": "7 Family Dynamics That Can Ruin a Holiday (and How to Avoid Them)",
+    "topic_id": "health-wellbeing"
   },
   {
     "created_at": "2026-11-22T03:51:06.410293Z",
