@@ -123,10 +123,11 @@
       "e02f3358d023ea7e",
       "deeddb288a358f12",
       "feea4375a5fcff81",
-      "ff7e182f22d7548c"
+      "ff7e182f22d7548c",
+      "e6c1ec0fa020e807"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T00:00:00Z",
+    "last_item_at": "2026-12-08T10:38:48Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -182,10 +183,11 @@
       "4bbb74b196e5f811",
       "0019ba432e22e766",
       "cd89e7cbd8b06875",
-      "2174488ae86ea41e"
+      "2174488ae86ea41e",
+      "5edbc1fda1a4e024"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T02:17:00Z",
+    "last_item_at": "2026-12-08T05:48:14Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -237,10 +239,11 @@
       "54b2ba8249d7c6f1",
       "a387bc198afdf1a7",
       "3668155686fd20fd",
-      "bde6adffd23f0d6d"
+      "bde6adffd23f0d6d",
+      "22a7b0e4863c7173"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T07:09:00Z",
+    "last_item_at": "2026-12-08T11:26:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -558,10 +561,11 @@
       "efadfabd6c0f3bae",
       "8c948c69785ca7a6",
       "da443d45199d94a7",
-      "bcaab0ebf1db97c6"
+      "bcaab0ebf1db97c6",
+      "0f8a4a8e12467219"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T11:25:00Z",
+    "last_item_at": "2026-12-08T10:52:00Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -627,10 +631,12 @@
       "15f57da9c5084f05",
       "74cd29b1b75958d0",
       "faea661602fd9fdf",
-      "bd190ce6c8745e95"
+      "bd190ce6c8745e95",
+      "3843bc96b976af29",
+      "34bcdaeb0574ec5a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T07:28:37Z",
+    "last_item_at": "2026-12-08T11:27:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -706,10 +712,11 @@
       "7215e96d87f36613",
       "bf7bd3fbef50f606",
       "43fb546bef3ef83d",
-      "aa0af443a2e9c680"
+      "aa0af443a2e9c680",
+      "bbc9189c30cc9a93"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T08:21:16Z",
+    "last_item_at": "2026-12-08T10:59:44Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -725,6 +732,18 @@
     "state": "active",
     "title": "Utilities",
     "topic_id": "markets"
+  },
+  {
+    "created_at": "2026-12-08T11:48:43.348404Z",
+    "id": "t001efcd8e358",
+    "item_ids": [
+      "e84d7ab23838314e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T11:35:34Z",
+    "state": "pending",
+    "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-26T08:48:38.242191Z",
@@ -2307,7 +2326,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T10:59:47Z",
-    "state": "active",
+    "state": "cooling",
     "title": "000 · Russian · Ukraine",
     "topic_id": "world-news"
   },
@@ -2823,6 +2842,18 @@
     "state": "pending",
     "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-08T11:48:43.348404Z",
+    "id": "t18c20ed28fac",
+    "item_ids": [
+      "0b41670ac5d32b18"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-08T11:48:43.348404Z",
+    "state": "pending",
+    "title": "Do concentrated antibodies (immunoglobulin) extend life and help prevent infections in people with blood cancers?",
+    "topic_id": "health-wellbeing"
   },
   {
     "created_at": "2026-12-01T23:48:28.984623Z",
@@ -4490,7 +4521,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T11:30:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Why MLB’s 2027 Season Is In Trouble",
     "topic_id": "world-news"
   },
@@ -7356,6 +7387,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-08T11:48:43.348404Z",
+    "id": "t4d4d4e175a0b",
+    "item_ids": [
+      "1e765913878e5eb9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T11:00:00Z",
+    "state": "pending",
+    "title": "The Trouble with a Politics Without Good People",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t4d7547d47233",
     "item_ids": [
@@ -9996,6 +10039,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T11:48:43.348404Z",
+    "id": "t7028be633418",
+    "item_ids": [
+      "37f37f68ad14022b"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-08T11:48:43.348404Z",
+    "state": "pending",
+    "title": "When is the best time to stop giving caffeine to babies born too early (preterm)?",
+    "topic_id": "health-sleep"
+  },
+  {
     "created_at": "2026-11-23T07:48:38.314750Z",
     "id": "t703bf2bc9dca",
     "item_ids": [
@@ -10175,6 +10230,18 @@
     "last_item_at": "2026-11-23T21:57:00Z",
     "state": "pending",
     "title": "The GOP’s Post-Trump Future",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T11:48:43.348404Z",
+    "id": "t72db5daa1440",
+    "item_ids": [
+      "a1fb9173633e949f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T11:01:00Z",
+    "state": "pending",
+    "title": "Why Musk’s Tesla-SpaceX Tie-Up Unraveled—and Why It Could Still Happen",
     "topic_id": "world-news"
   },
   {
@@ -10936,6 +11003,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T11:48:43.348404Z",
+    "id": "t7bf921b6b8be",
+    "item_ids": [
+      "cb7f1dfdcd19f264"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T10:03:03Z",
+    "state": "pending",
+    "title": "Rupee closes at one-week high on foreign inflows, exporter hedging",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T09:48:37.764472Z",
     "id": "t7c50e8f1349d",
     "item_ids": [
@@ -11279,7 +11358,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-24T11:45:52Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Colombian · City",
     "topic_id": "world-news"
   },
@@ -11666,10 +11745,11 @@
       "698443d3dbac497c",
       "f9d9761ccac32590",
       "02b381b7ad7ea820",
-      "c35d7c9b1b8e432c"
+      "c35d7c9b1b8e432c",
+      "f96c61dfd8fb43c2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T02:50:03Z",
+    "last_item_at": "2026-12-08T11:42:50Z",
     "state": "active",
     "title": "Wall · Street · Launch · Trading",
     "topic_id": "world-news"
@@ -14787,12 +14867,13 @@
       "488b531587aae169",
       "e673a1ae9dddea0d",
       "4e156ad68a3f1cd5",
-      "7bed8eb284b74030"
+      "7bed8eb284b74030",
+      "55c0eb1c8d9a420e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T01:23:59Z",
+    "last_item_at": "2026-12-08T11:45:35Z",
     "state": "active",
-    "title": "Trump · Projects · TikTok · Settlement",
+    "title": "Money · Trump · Projects · D.C",
     "topic_id": "us-politics"
   },
   {
@@ -20841,6 +20922,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-08T11:48:43.348404Z",
+    "id": "tf0e02fb86587",
+    "item_ids": [
+      "00231392e24bd52a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T11:12:05Z",
+    "state": "pending",
+    "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T21:48:23.001305Z",
     "id": "tf0e439293302",
     "item_ids": [
@@ -22280,12 +22373,13 @@
     "created_at": "2026-12-08T07:48:41.033947Z",
     "id": "tfdcec669dae7",
     "item_ids": [
-      "67898bb2132651d6"
+      "67898bb2132651d6",
+      "a0d9b258e9f30361"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T00:18:36Z",
-    "state": "pending",
-    "title": "Germany facing watershed as far-right AfD nears real power for first time",
+    "last_item_at": "2026-12-08T10:59:38Z",
+    "state": "active",
+    "title": "The far right could soon take power in Saxony-Anhalt. This is its plan.",
     "topic_id": "world-news"
   },
   {
