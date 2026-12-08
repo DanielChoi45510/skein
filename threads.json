@@ -509,10 +509,12 @@
       "6bc9227e24e3d41f",
       "d8295de98ee3341a",
       "6afe4b6d3f2d4e1f",
-      "f278e6e24848e23f"
+      "f278e6e24848e23f",
+      "b9835e5b1618d92f",
+      "b9eefefb144ddc78"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T06:32:19Z",
+    "last_item_at": "2026-12-08T09:51:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -655,10 +657,11 @@
       "940fa4c62b8aced4",
       "c1004dd3f3a2d3ee",
       "a1e0faef8d8cd2fb",
-      "05fdcc15699d5e08"
+      "05fdcc15699d5e08",
+      "20cd589f04e0e474"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T06:11:14Z",
+    "last_item_at": "2026-12-08T10:30:00Z",
     "state": "active",
     "title": "Real Estate",
     "topic_id": "markets"
@@ -782,6 +785,18 @@
     "state": "pending",
     "title": "Congress Tells the IRS to Punish Losing Gamblers",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-08T10:48:26.323866Z",
+    "id": "t012952223259",
+    "item_ids": [
+      "9723264790bbdefe"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T10:02:32Z",
+    "state": "pending",
+    "title": "In Indonesia, Criticizing the Government Is Getting Dangerous",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T15:48:47.267746Z",
@@ -3143,7 +3158,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-24T10:15:43Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Norway · Ukraine",
     "topic_id": "world-news"
   },
@@ -4191,6 +4206,18 @@
     "state": "pending",
     "title": "Nespresso's project to reduce grams of coffee per capsule",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-08T10:48:26.323866Z",
+    "id": "t282a61fc0ac6",
+    "item_ids": [
+      "feb45808dd2d58f7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T10:03:51Z",
+    "state": "pending",
+    "title": "Merging Tesla With SpaceX Never Made Sense",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-04T13:48:44.505271Z",
@@ -5277,6 +5304,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T10:48:26.323866Z",
+    "id": "t34078a7f8af9",
+    "item_ids": [
+      "fd69beb9702188d1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T10:02:53Z",
+    "state": "pending",
+    "title": "The Great Capitulation Is Over. The Great Forgetting Has Begun.",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T00:48:44.170362Z",
     "id": "t3416b9c2b634",
     "item_ids": [
@@ -6221,6 +6260,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T10:48:26.323866Z",
+    "id": "t3ece7bb5f716",
+    "item_ids": [
+      "634f70aa1963d201"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-08T10:00:31Z",
+    "state": "pending",
+    "title": "Cough Into This iPad and A.I. Will Tell You if You Have TB",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-12-08T00:48:35.437772Z",
     "id": "t3ee031127eee",
     "item_ids": [
@@ -6932,12 +6983,13 @@
       "821eca60bf6d0ece",
       "8afc67698d9b5f71",
       "4bddf9210dca2d3b",
-      "7a3f00e635f93bcf"
+      "7a3f00e635f93bcf",
+      "ade41199e4bd714d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T11:00:10Z",
+    "last_item_at": "2026-12-08T10:02:16Z",
     "state": "active",
-    "title": "A.I · Companies · Valley · Doing",
+    "title": "A.I · Big · Companies · Valley",
     "topic_id": "us-politics"
   },
   {
@@ -6993,12 +7045,13 @@
     "id": "t48c8afc655ab",
     "item_ids": [
       "14cfca0aec502e76",
-      "ea9adf62cd6b9c1a"
+      "ea9adf62cd6b9c1a",
+      "af4d4c302839a757"
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T21:33:09Z",
     "state": "active",
-    "title": "What DSA-backed lawmakers might learn from the rise of Alexandria Ocasio-Cortez",
+    "title": "Rise · Ocasio-Cortez",
     "topic_id": "us-politics"
   },
   {
@@ -10247,7 +10300,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-24T10:00:29Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Wolf · Suburbs",
     "topic_id": "world-news"
   },
@@ -11861,7 +11914,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T10:01:10Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
     "topic_id": "world-news"
   },
@@ -11933,12 +11986,14 @@
       "3345af9b1c5ba1d1",
       "c2d5c5a08435112a",
       "4e84b3b14fe3f347",
-      "b569fbfc4c79b739"
+      "b569fbfc4c79b739",
+      "5c752ff32ffa497a",
+      "72341af8198d5d24"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T20:45:12Z",
+    "last_item_at": "2026-12-08T10:44:17Z",
     "state": "active",
-    "title": "Eisenkot · Government · Israel · Netanyahu",
+    "title": "Eisenkot · Israel · Government · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -12104,7 +12159,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T10:01:59Z",
-    "state": "active",
+    "state": "cooling",
     "title": "G.O.P · Trump",
     "topic_id": "us-politics"
   },
@@ -14176,6 +14231,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-08T10:48:26.323866Z",
+    "id": "ta4be4b4d9dd9",
+    "item_ids": [
+      "746e36a1457dfadf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T08:17:34Z",
+    "state": "pending",
+    "title": "Ten years ago I asked HN for help",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "ta4cc630424f9",
     "item_ids": [
@@ -14611,6 +14678,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T10:48:26.323866Z",
+    "id": "ta92ce1da0663",
+    "item_ids": [
+      "d49209c17aa15c1b"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-08T10:00:43Z",
+    "state": "pending",
+    "title": "Can Hormone Therapy Help With All Kinds of Health Conditions?",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-11-27T10:48:43.377378Z",
     "id": "ta959a0567798",
     "item_ids": [
@@ -14879,10 +14958,12 @@
     "id": "tac13578e53d0",
     "item_ids": [
       "16a49f2fa9eed202",
-      "d86103c5a6bd20fd"
+      "d86103c5a6bd20fd",
+      "7091f351b6361ec5",
+      "d4feac4c9ca741da"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T09:44:30Z",
+    "last_item_at": "2026-12-08T10:03:35Z",
     "state": "active",
     "title": "SCOTUS · Case · Voter · Registration",
     "topic_id": "us-politics"
@@ -20000,6 +20081,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-08T10:48:26.323866Z",
+    "id": "te903d3936af2",
+    "item_ids": [
+      "aa282249471cb1da"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T10:03:52Z",
+    "state": "pending",
+    "title": "I Ran the Commerce Department. Howard Lutnick Is Giving China an Edge.",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T20:48:33.203473Z",
     "id": "te90aff5d4a00",
     "item_ids": [
@@ -20560,12 +20653,13 @@
     "created_at": "2026-12-07T07:48:25.757717Z",
     "id": "ted60a25e81bf",
     "item_ids": [
-      "c1f71dd9054adb34"
+      "c1f71dd9054adb34",
+      "26227211580773b3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T07:28:00Z",
-    "state": "pending",
-    "title": "Germany Factory Orders Tumbled in October",
+    "last_item_at": "2026-12-08T10:37:00Z",
+    "state": "active",
+    "title": "German Industrial Production Slumps Ahead of ECB Rate Call",
     "topic_id": "world-news"
   },
   {
@@ -21245,12 +21339,13 @@
       "4320a100695313d7",
       "5fc1e8d9539fbb8d",
       "eb2ce191085b5de2",
-      "32a1106c19926bfd"
+      "32a1106c19926bfd",
+      "6cfa3e7e2255eee9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T05:02:14Z",
+    "last_item_at": "2026-12-08T10:02:21Z",
     "state": "active",
-    "title": "Senate · Chuck · Leader · Schumer",
+    "title": "Chuck · Leader · Senate · Schumer",
     "topic_id": "us-politics"
   },
   {
