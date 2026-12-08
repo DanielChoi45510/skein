@@ -236,10 +236,11 @@
       "71231e97cea3a76d",
       "54b2ba8249d7c6f1",
       "a387bc198afdf1a7",
-      "3668155686fd20fd"
+      "3668155686fd20fd",
+      "bde6adffd23f0d6d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T15:00:42Z",
+    "last_item_at": "2026-12-08T07:09:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -392,10 +393,11 @@
       "65f1ce930456a87c",
       "1aab4d6ddc545cba",
       "081dc589a14e8330",
-      "e71264944c69bcd5"
+      "e71264944c69bcd5",
+      "61957d68e9dc6136"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-02T18:09:04Z",
+    "last_item_at": "2026-12-08T07:16:30Z",
     "state": "active",
     "title": "Industrials (incl. aerospace & defense)",
     "topic_id": "markets"
@@ -622,10 +624,11 @@
       "5b48d6ab8a6c52ff",
       "15f57da9c5084f05",
       "74cd29b1b75958d0",
-      "faea661602fd9fdf"
+      "faea661602fd9fdf",
+      "bd190ce6c8745e95"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T17:29:00Z",
+    "last_item_at": "2026-12-08T07:28:37Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -3606,6 +3609,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-08T07:48:41.033947Z",
+    "id": "t21922d1f5172",
+    "item_ids": [
+      "de5ef963c68aa0a5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T06:07:50Z",
+    "state": "pending",
+    "title": "From Swansea to Sweden - the Cinderella story of a Welsh woman who became a Nordic princess",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T12:48:39.386490Z",
     "id": "t21b6773a06e3",
     "item_ids": [
@@ -6275,7 +6290,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T02:28:45Z",
-    "state": "pending",
+    "state": "active",
     "title": "Indigenous deaths in custody jump to record level in Australia",
     "topic_id": "world-news"
   },
@@ -11106,12 +11121,13 @@
       "67906d350f7715da",
       "c97d566be33228d8",
       "c56402ca8570d51f",
-      "5929f2c709094bfb"
+      "5929f2c709094bfb",
+      "0c299c460a57888a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T11:00:00Z",
+    "last_item_at": "2026-12-07T14:46:39Z",
     "state": "active",
-    "title": "Russia · Putin · Xi · Trump",
+    "title": "Putin · Xi · Russia · Trump",
     "topic_id": "world-news"
   },
   {
@@ -11514,6 +11530,18 @@
     "state": "pending",
     "title": "Democrats’ 2028 Presidential Primary Has a Wild-Card State",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-08T07:48:41.033947Z",
+    "id": "t857e3cc45459",
+    "item_ids": [
+      "54ced51ab47b06b2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T04:34:15Z",
+    "state": "pending",
+    "title": "Australia's Megaport halts share trading after security incident at cloud computing platform",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-26T09:48:36.356682Z",
@@ -14771,6 +14799,18 @@
     "topic_id": "health-sleep"
   },
   {
+    "created_at": "2026-12-08T07:48:41.033947Z",
+    "id": "tab944786e9e7",
+    "item_ids": [
+      "01c3a848fddfd1fe"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T01:43:08Z",
+    "state": "pending",
+    "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-02T14:48:31.588161Z",
     "id": "tabc1693f55af",
     "item_ids": [
@@ -15543,12 +15583,13 @@
       "3f6c243cabeda049",
       "ee0753834fe08ff8",
       "c4aafb198b7ac8cd",
-      "ff829416be843c37"
+      "ff829416be843c37",
+      "2325089c6d01bb01"
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T03:24:00Z",
     "state": "active",
-    "title": "Nvidia · Jensen · Huang · China",
+    "title": "Jensen · Huang · Nvidia · China",
     "topic_id": "world-news"
   },
   {
@@ -21728,6 +21769,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-08T07:48:41.033947Z",
+    "id": "tfa602751c4d8",
+    "item_ids": [
+      "d779f687c4f41e6b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T05:57:20Z",
+    "state": "pending",
+    "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-01T10:48:32.145499Z",
     "id": "tfa6298d70761",
     "item_ids": [
@@ -22023,6 +22076,18 @@
     "last_item_at": "2026-11-30T06:29:34Z",
     "state": "pending",
     "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T07:48:41.033947Z",
+    "id": "tfdcec669dae7",
+    "item_ids": [
+      "67898bb2132651d6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T00:18:36Z",
+    "state": "pending",
+    "title": "Germany facing watershed as far-right AfD nears real power for first time",
     "topic_id": "world-news"
   },
   {
