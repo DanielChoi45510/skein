@@ -2493,6 +2493,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T09:48:40.208854Z",
+    "id": "t15c63a42c6e6",
+    "item_ids": [
+      "ef955024ee1c025a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T08:06:16Z",
+    "state": "pending",
+    "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T08:13:19.923330Z",
     "id": "t15d6f62a11dc",
     "item_ids": [
@@ -3825,6 +3837,18 @@
     "state": "pending",
     "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-08T09:48:40.208854Z",
+    "id": "t23ea0fc66f0e",
+    "item_ids": [
+      "f3946528a66cba39"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T09:21:13Z",
+    "state": "pending",
+    "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-03T15:48:44.220321Z",
@@ -10956,6 +10980,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-08T09:48:40.208854Z",
+    "id": "t7dc38f26f92b",
+    "item_ids": [
+      "5b801bcdeb3de99d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T07:17:05Z",
+    "state": "pending",
+    "title": "EXCLUSIVE: Chinese experts installed machinery at Iranian factory run by US-sanctioned aerospace firm, sources say",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-02T10:48:38.078152Z",
     "id": "t7e026ccc13e9",
     "item_ids": [
@@ -14839,6 +14875,19 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-08T09:48:40.208854Z",
+    "id": "tac13578e53d0",
+    "item_ids": [
+      "16a49f2fa9eed202",
+      "d86103c5a6bd20fd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T09:44:30Z",
+    "state": "active",
+    "title": "SCOTUS · Case · Voter · Registration",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tac30d65a5265",
     "item_ids": [
@@ -17898,6 +17947,18 @@
     "last_item_at": "2026-11-25T10:02:38Z",
     "state": "pending",
     "title": "The return of the wolf divides the densely populated Netherlands",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T09:48:40.208854Z",
+    "id": "tcf7e3cd26e7e",
+    "item_ids": [
+      "f833231bd928f8c0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T07:24:24Z",
+    "state": "pending",
+    "title": "Pakistan airstrike on Afghanistan security post kills 3 and wounds 4, Afghan official says",
     "topic_id": "world-news"
   },
   {
@@ -21183,12 +21244,13 @@
       "e61aaf20539177c6",
       "4320a100695313d7",
       "5fc1e8d9539fbb8d",
-      "eb2ce191085b5de2"
+      "eb2ce191085b5de2",
+      "32a1106c19926bfd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T00:51:55Z",
+    "last_item_at": "2026-12-08T05:02:14Z",
     "state": "active",
-    "title": "Senate · Chuck · Schumer · Leader",
+    "title": "Senate · Chuck · Leader · Schumer",
     "topic_id": "us-politics"
   },
   {
