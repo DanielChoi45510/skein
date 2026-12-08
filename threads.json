@@ -1335,6 +1335,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-08T04:24:13.530789Z",
+    "id": "t07c5175b5f5e",
+    "item_ids": [
+      "eda531872d1441f9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T04:13:00Z",
+    "state": "pending",
+    "title": "China’s Export Machine Roared On in November",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T14:48:31.588161Z",
     "id": "t07e02caf31a8",
     "item_ids": [
@@ -10383,6 +10395,18 @@
     "state": "pending",
     "title": "Let Congress Keep Doing Its Job With the FAA",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-08T04:24:13.530789Z",
+    "id": "t785d6de67a02",
+    "item_ids": [
+      "1f81c2b745beff47"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T04:19:33Z",
+    "state": "pending",
+    "title": "North Korea wants citizens to donate by mobile phone to warships",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-27T23:48:47.559623Z",
