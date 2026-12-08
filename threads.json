@@ -124,10 +124,11 @@
       "deeddb288a358f12",
       "feea4375a5fcff81",
       "ff7e182f22d7548c",
-      "e6c1ec0fa020e807"
+      "e6c1ec0fa020e807",
+      "002a067800b156df"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T10:38:48Z",
+    "last_item_at": "2026-12-08T13:39:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -514,10 +515,11 @@
       "6afe4b6d3f2d4e1f",
       "f278e6e24848e23f",
       "b9835e5b1618d92f",
-      "b9eefefb144ddc78"
+      "b9eefefb144ddc78",
+      "5a8d8381daa95bf7"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T09:51:00Z",
+    "last_item_at": "2026-12-08T13:12:14Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -713,10 +715,11 @@
       "bf7bd3fbef50f606",
       "43fb546bef3ef83d",
       "aa0af443a2e9c680",
-      "bbc9189c30cc9a93"
+      "bbc9189c30cc9a93",
+      "c98b6e58c7eca6c7"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T10:59:44Z",
+    "last_item_at": "2026-12-08T13:38:18Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -1604,10 +1607,11 @@
       "12930deb1c86d082",
       "07fe62eb4197e45c",
       "052b2598a31c5b4d",
-      "b79a2ea55204a82f"
+      "b79a2ea55204a82f",
+      "6df4c321a65f4288"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T12:00:00Z",
+    "last_item_at": "2026-12-08T13:00:00Z",
     "state": "active",
     "title": "Grand · Theft · Auto · VI",
     "topic_id": "us-politics"
@@ -2209,6 +2213,18 @@
     "last_item_at": "2026-11-25T21:51:26Z",
     "state": "pending",
     "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-08T13:48:48.701142Z",
+    "id": "t11363e7da18d",
+    "item_ids": [
+      "9d9823e93f22dcd6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T05:00:00Z",
+    "state": "pending",
+    "title": "Millennium expands access to OpenAI models and expertise",
     "topic_id": "ai-news"
   },
   {
@@ -6456,12 +6472,13 @@
     "id": "t4061ef9b07e1",
     "item_ids": [
       "8b9a821f62a504f7",
-      "04182a8a7b2b9aa9"
+      "04182a8a7b2b9aa9",
+      "cb3a2965cc8d81d0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T02:43:26Z",
+    "last_item_at": "2026-12-08T07:49:41Z",
     "state": "active",
-    "title": "Australia police arrest accountant accused of spying for China",
+    "title": "Australia · Accountant · Accused · China",
     "topic_id": "world-news"
   },
   {
@@ -7058,6 +7075,18 @@
     "state": "pending",
     "title": "China Tested a Space-Based Weapon, U.S. Official Says",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-08T13:48:48.701142Z",
+    "id": "t4866bc7e439d",
+    "item_ids": [
+      "f0753e44c943e84c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T13:35:49Z",
+    "state": "pending",
+    "title": "The Verge’s 2026 in review",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -12092,12 +12121,14 @@
       "4e84b3b14fe3f347",
       "b569fbfc4c79b739",
       "5c752ff32ffa497a",
-      "72341af8198d5d24"
+      "72341af8198d5d24",
+      "201d731ac94471f8",
+      "0d15e71ad4caa843"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T10:44:17Z",
+    "last_item_at": "2026-12-08T13:41:17Z",
     "state": "active",
-    "title": "Eisenkot · Israel · Government · Netanyahu",
+    "title": "Israel · Eisenkot · Government · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -15400,7 +15431,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T13:11:05Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Democrats · War · Iran · Shutdown",
     "topic_id": "us-politics"
   },
@@ -15755,7 +15786,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T13:05:43Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Kremlin · Europeans",
     "topic_id": "world-news"
   },
@@ -16700,10 +16731,11 @@
       "85883e13b056a936",
       "8b6ba384b3902835",
       "7e89d2d72c6eb5ba",
-      "4b471c093aaa892b"
+      "4b471c093aaa892b",
+      "92c28ed97e41ddf8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T12:03:00Z",
+    "last_item_at": "2026-12-08T12:55:57Z",
     "state": "active",
     "title": "Far · Right · Spain · Election",
     "topic_id": "world-news"
@@ -20755,10 +20787,11 @@
       "6599046f0f6c9cd1",
       "4313ff331fced0aa",
       "331a13a1a26fcbdd",
-      "e5f7e4a05606dc25"
+      "e5f7e4a05606dc25",
+      "72e8e475aa9e43c2"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-08T02:16:30Z",
+    "last_item_at": "2026-12-08T13:33:35Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
