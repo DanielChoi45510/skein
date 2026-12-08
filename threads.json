@@ -6703,6 +6703,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-08T18:48:45.332553Z",
+    "id": "t42b4f5d3034a",
+    "item_ids": [
+      "bc104da769550b1b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T17:38:43Z",
+    "state": "pending",
+    "title": "EXCLUSIVE: India weighs tax breaks for corporate debt to draw foreign investors, sources say",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T03:51:06.410293Z",
     "id": "t42dfe9a39b0b",
     "item_ids": [
@@ -7195,12 +7207,13 @@
       "14cfca0aec502e76",
       "ea9adf62cd6b9c1a",
       "af4d4c302839a757",
-      "800a7ef25ff03bfa"
+      "800a7ef25ff03bfa",
+      "ddbd2dc7c0ea80a6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T17:46:47Z",
+    "last_item_at": "2026-12-08T18:14:17Z",
     "state": "active",
-    "title": "AOC · Run · Senate · Ocasio-Cortez",
+    "title": "AOC · Senate · Run · Ocasio-Cortez",
     "topic_id": "us-politics"
   },
   {
@@ -8928,6 +8941,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T18:48:45.332553Z",
+    "id": "t5e73c9710322",
+    "item_ids": [
+      "c3fa0b8576ebf1bb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T17:53:05Z",
+    "state": "pending",
+    "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-29T11:48:24.580678Z",
     "id": "t5e8b34b8ad04",
     "item_ids": [
@@ -9015,6 +9040,18 @@
     "state": "dormant",
     "title": "In France’s Angry Autumn, TV News Channels Are Accused of Stirring the Pot",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T18:48:45.332553Z",
+    "id": "t5fae0c58bf4d",
+    "item_ids": [
+      "dd3328d3d7bf3dee"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T14:25:02Z",
+    "state": "pending",
+    "title": "Ask HN: I'm Burned Out",
+    "topic_id": "jobs-market"
   },
   {
     "created_at": "2026-12-04T20:48:49.136702Z",
@@ -11066,6 +11103,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T18:48:45.332553Z",
+    "id": "t7a0412e7017a",
+    "item_ids": [
+      "b53b59c523b29b57"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T18:21:20Z",
+    "state": "pending",
+    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-25T18:48:30.856667Z",
     "id": "t7a1eb96c9991",
     "item_ids": [
@@ -11629,6 +11678,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T18:48:45.332553Z",
+    "id": "t80e94abea0a2",
+    "item_ids": [
+      "6e720a665ec56d08"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T08:00:00Z",
+    "state": "pending",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-07T22:48:42.056191Z",
     "id": "t812ba30d9ce4",
     "item_ids": [
@@ -11907,6 +11968,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T18:48:45.332553Z",
+    "id": "t852c772b90c2",
+    "item_ids": [
+      "a06dafc5ce3ae84f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T15:23:55Z",
+    "state": "pending",
+    "title": "Special Canada elections give Carney a boost as well as a warning",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-04T00:48:57.190767Z",
     "id": "t857e06f31088",
     "item_ids": [
@@ -11993,6 +12066,18 @@
     "last_item_at": "2026-12-02T00:00:00Z",
     "state": "pending",
     "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-08T18:48:45.332553Z",
+    "id": "t86af5482f9ed",
+    "item_ids": [
+      "0984068ac1884449"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T18:00:00Z",
+    "state": "pending",
+    "title": "Canva’s new AI agent can design across its entire platform",
     "topic_id": "ai-news"
   },
   {
@@ -15320,10 +15405,11 @@
       "cd37f7f53ad340b5",
       "200b8211cfc3919b",
       "edbda92efd74884e",
-      "68a9943f30c12731"
+      "68a9943f30c12731",
+      "aaf5efdbea3f7c0f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T15:34:12Z",
+    "last_item_at": "2026-12-08T18:04:11Z",
     "state": "active",
     "title": "Supreme · Court · Voter · Registration",
     "topic_id": "us-politics"
@@ -16727,6 +16813,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-08T18:48:45.332553Z",
+    "id": "tba4283794ca6",
+    "item_ids": [
+      "de3dc5aab53b2b50"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T18:19:00Z",
+    "state": "pending",
+    "title": "We’re at the Kennedy Center Honors. But Where Are We Really?",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-08T08:48:30.564743Z",
     "id": "tba507aead9fe",
     "item_ids": [
@@ -17819,11 +17917,12 @@
     "item_ids": [
       "90e2fbec7c1f3599",
       "f7074e453b38e0ec",
-      "21e1aac48bb86fa5"
+      "21e1aac48bb86fa5",
+      "3f982b035dc37453"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T21:35:41Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-08T18:45:46Z",
+    "state": "active",
     "title": "Plane · Drops · Leaflets · Calling",
     "topic_id": "world-news"
   },
@@ -18209,6 +18308,18 @@
     "last_item_at": "2026-11-27T14:33:04Z",
     "state": "dormant",
     "title": "2028 · Presidential · Race",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-08T18:48:45.332553Z",
+    "id": "tcc8dabfdb651",
+    "item_ids": [
+      "3405cfd6142e5fe0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T18:31:00Z",
+    "state": "pending",
+    "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
     "topic_id": "us-politics"
   },
   {
@@ -19031,7 +19142,9 @@
       "bc6025967d0f52e6",
       "774e6012d0d1f0e6",
       "a14bb7ee5f1982f8",
-      "20befa488175bfb8"
+      "20befa488175bfb8",
+      "2630f56aaa4dc9ed",
+      "2d309876da951494"
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T17:14:00Z",
@@ -20777,6 +20890,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T18:48:45.332553Z",
+    "id": "teaf5e4c865f2",
+    "item_ids": [
+      "065f2e37c8a2f9d9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T18:05:48Z",
+    "state": "pending",
+    "title": "Incoming Democrats Flex Their Muscle in Congress, Demanding Changes",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T10:48:43.377378Z",
     "id": "tebb078905c5f",
     "item_ids": [
@@ -20945,10 +21070,11 @@
       "e5ec1ceb3a797cfc",
       "adfd18f46a8415a6",
       "b41ff5ad80bef6d6",
-      "2fa5afebeed16aa9"
+      "2fa5afebeed16aa9",
+      "f14499f98ea25fb7"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-08T15:19:35Z",
+    "last_item_at": "2026-12-08T18:37:48Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -21108,10 +21234,11 @@
       "0900853d5041d86b",
       "90d1a7fa58d0768c",
       "9530b892c6659971",
-      "0b4acab2c6df5b82"
+      "0b4acab2c6df5b82",
+      "c84e60ded1206b94"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-04T16:33:00Z",
+    "last_item_at": "2026-12-08T18:41:49Z",
     "state": "active",
     "title": "Tablets",
     "topic_id": "tech-trackers"
@@ -21884,10 +22011,11 @@
       "6cfa3e7e2255eee9",
       "ff3e32c9a56d7a06",
       "975530baec0d9a34",
-      "f9faa87f6d0f1e24"
+      "f9faa87f6d0f1e24",
+      "5a400edc7d000f3f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T13:58:43Z",
+    "last_item_at": "2026-12-08T18:33:22Z",
     "state": "active",
     "title": "Chuck · Leader · Senate · Schumer",
     "topic_id": "us-politics"
