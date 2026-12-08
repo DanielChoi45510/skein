@@ -3470,6 +3470,18 @@
     "topic_id": "health-wellbeing"
   },
   {
+    "created_at": "2026-12-08T05:48:40.852541Z",
+    "id": "t208211c67d21",
+    "item_ids": [
+      "9081d672bc43a714"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T05:00:38Z",
+    "state": "pending",
+    "title": "Supreme Court will consider deportations of people to countries other than their own",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-07T20:48:35.178881Z",
     "id": "t209aeeaf46a9",
     "item_ids": [
@@ -5238,6 +5250,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T05:48:40.852541Z",
+    "id": "t346d7a422573",
+    "item_ids": [
+      "eb0fd43009435bf0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T05:01:29Z",
+    "state": "pending",
+    "title": "Water.org to unveil Blue Access coalition with the World Bank to raise $10B for better water access",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T19:48:38.045447Z",
     "id": "t34d2cfad8829",
     "item_ids": [
@@ -6587,12 +6611,13 @@
       "4edbb6b731e23c00",
       "7fc0807620121cf6",
       "9bb6beb555fd220f",
-      "9f9b2b8a03da0913"
+      "9f9b2b8a03da0913",
+      "8248111d9d2894a4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T07:42:19Z",
+    "last_item_at": "2026-12-08T05:01:08Z",
     "state": "active",
-    "title": "Attack · Mine · Pakistan · Hostages",
+    "title": "Pakistan · Attack · Mine · Hostages",
     "topic_id": "world-news"
   },
   {
@@ -8393,6 +8418,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T05:48:40.852541Z",
+    "id": "t5cbe8d4fb102",
+    "item_ids": [
+      "972336b98b976099"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T19:11:24Z",
+    "state": "pending",
+    "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t5cfcf0d0ff32",
     "item_ids": [
@@ -9548,7 +9585,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T05:01:18Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Sudan · War",
     "topic_id": "world-news"
   },
@@ -12013,6 +12050,18 @@
     "last_item_at": "2026-12-04T17:36:19Z",
     "state": "cooling",
     "title": "UN · Migration · Agency · Cameroon",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T05:48:40.852541Z",
+    "id": "t8d5d4bbd1910",
+    "item_ids": [
+      "dc9aec61c7f22d74"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T05:00:00Z",
+    "state": "pending",
+    "title": "How A.I. Is Transforming Schools in China",
     "topic_id": "world-news"
   },
   {
@@ -16278,12 +16327,13 @@
       "37ac5d2bcfe8c21c",
       "409aab3a032626cb",
       "824769f3a4eef9d3",
-      "85883e13b056a936"
+      "85883e13b056a936",
+      "8b6ba384b3902835"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T22:11:00Z",
-    "state": "cooling",
-    "title": "Right · Far · Spain · Election",
+    "last_item_at": "2026-12-08T05:01:07Z",
+    "state": "active",
+    "title": "Far · Right · Spain · Election",
     "topic_id": "world-news"
   },
   {
@@ -17847,7 +17897,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T05:01:08Z",
-    "state": "active",
+    "state": "cooling",
     "title": "China · A.I",
     "topic_id": "world-news"
   },
