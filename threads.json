@@ -185,10 +185,11 @@
       "0019ba432e22e766",
       "cd89e7cbd8b06875",
       "2174488ae86ea41e",
-      "5edbc1fda1a4e024"
+      "5edbc1fda1a4e024",
+      "9e30a11c43e4f223"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T05:48:14Z",
+    "last_item_at": "2026-12-08T15:27:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -6787,7 +6788,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T15:13:10Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Hezbollah · Lebanese · Government",
     "topic_id": "world-news"
   },
@@ -7081,12 +7082,13 @@
     "created_at": "2026-12-06T01:48:46.950200Z",
     "id": "t483c98903867",
     "item_ids": [
-      "3ea1c367b5c841a2"
+      "3ea1c367b5c841a2",
+      "49688d4eae62ce5f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T00:43:39Z",
-    "state": "pending",
-    "title": "China Tested a Space-Based Weapon, U.S. Official Says",
+    "last_item_at": "2026-12-08T14:59:04Z",
+    "state": "active",
+    "title": "New Images of Attack Satellite Highlight China’s Rapid Space Advances",
     "topic_id": "us-politics"
   },
   {
@@ -8624,6 +8626,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T15:48:44.965677Z",
+    "id": "t5c184054ffd1",
+    "item_ids": [
+      "3d3c50d3e4185ba8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T14:05:26Z",
+    "state": "pending",
+    "title": "Germany's Merz: AfD state win a rupture but democracy strong",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T05:03:30.236987Z",
     "id": "t5c2acf3135b7",
     "item_ids": [
@@ -9966,6 +9980,18 @@
     "state": "pending",
     "title": "China-linked network using AI fakes to smear Taiwan election candidates, BBC Verify finds",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T15:48:44.965677Z",
+    "id": "t6e02f3b70353",
+    "item_ids": [
+      "5b236e4edc2373dd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T15:08:13Z",
+    "state": "pending",
+    "title": "Arizona has a long and complicated history with proof of citizenship.",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-07T03:28:10.207231Z",
@@ -11870,6 +11896,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-08T15:48:44.965677Z",
+    "id": "t86b7d6ed17af",
+    "item_ids": [
+      "411990cd56d580a7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T15:16:32Z",
+    "state": "pending",
+    "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t86c11b0104bb",
     "item_ids": [
@@ -12178,12 +12216,13 @@
       "e0c27f51ff188889",
       "9ef4181dd8f2ee63",
       "9a3c972b02eaa7ea",
-      "8d6fbb9cd2fd0f85"
+      "8d6fbb9cd2fd0f85",
+      "0f4dad508d93e8e2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T17:15:08Z",
+    "last_item_at": "2026-12-08T15:43:32Z",
     "state": "active",
-    "title": "A Gathering of Ancient Stars",
+    "title": "A Gravitational Lens",
     "topic_id": "world-news"
   },
   {
@@ -12616,12 +12655,13 @@
       "ca386817a4f5b69d",
       "84a574fc4aa6534c",
       "dd340761d3366efc",
-      "7c01422624a1fc02"
+      "7c01422624a1fc02",
+      "437060b1e3cda258"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T19:07:00Z",
-    "state": "cooling",
-    "title": "U.S · War · Blockade · Iran",
+    "last_item_at": "2026-12-08T15:30:00Z",
+    "state": "active",
+    "title": "Iran · War · Blockade · U.S",
     "topic_id": "world-news"
   },
   {
@@ -14549,12 +14589,13 @@
       "21a9e02a1f8a64b8",
       "6653e58189993067",
       "3dd5af733865a8b9",
-      "00db8273bad26871"
+      "00db8273bad26871",
+      "a6f3fedb9631e0ab"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T08:00:00Z",
+    "last_item_at": "2026-12-08T14:48:19Z",
     "state": "active",
-    "title": "NVIDIA · CEO · Jensen · Huang",
+    "title": "Nvidia · CEO · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -14976,7 +15017,8 @@
       "55c0eb1c8d9a420e",
       "bb5ef2d94863f758",
       "29615f312375ca3a",
-      "55a94e00ab9faafe"
+      "55a94e00ab9faafe",
+      "1df49d1a730b4301"
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T11:57:52Z",
@@ -15151,12 +15193,13 @@
       "7091f351b6361ec5",
       "d4feac4c9ca741da",
       "cd37f7f53ad340b5",
-      "200b8211cfc3919b"
+      "200b8211cfc3919b",
+      "edbda92efd74884e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T14:15:04Z",
+    "last_item_at": "2026-12-08T15:01:04Z",
     "state": "active",
-    "title": "Supreme · Court · Voter · Registration",
+    "title": "Supreme · Case · Voter · Registration",
     "topic_id": "us-politics"
   },
   {
@@ -18554,6 +18597,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-08T15:48:44.965677Z",
+    "id": "td2635e9678c2",
+    "item_ids": [
+      "f433f8248b67260c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T15:13:43Z",
+    "state": "pending",
+    "title": "Poland's Tusk raises Ukraine, trade with China's Xi in Beijing talks",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T11:48:47.899841Z",
     "id": "td2a9b630598e",
     "item_ids": [
@@ -20721,10 +20776,11 @@
       "ccc1d872ce8e8736",
       "e5ec1ceb3a797cfc",
       "adfd18f46a8415a6",
-      "b41ff5ad80bef6d6"
+      "b41ff5ad80bef6d6",
+      "2fa5afebeed16aa9"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-05T01:26:27Z",
+    "last_item_at": "2026-12-08T15:19:35Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -20759,10 +20815,11 @@
       "299c00a842130c59",
       "50ed03ce04be2859",
       "439112fd62152b5f",
-      "e0b2035401ee348b"
+      "e0b2035401ee348b",
+      "b58b7fc18095836e"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-07T23:58:00Z",
+    "last_item_at": "2026-12-08T15:44:25Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
@@ -20864,10 +20921,11 @@
       "4313ff331fced0aa",
       "331a13a1a26fcbdd",
       "e5f7e4a05606dc25",
-      "72e8e475aa9e43c2"
+      "72e8e475aa9e43c2",
+      "91f184b24d8c7876"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-08T13:33:35Z",
+    "last_item_at": "2026-12-08T14:53:18Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
