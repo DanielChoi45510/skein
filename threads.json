@@ -244,10 +244,11 @@
       "bde6adffd23f0d6d",
       "22a7b0e4863c7173",
       "28e600f1a6747e40",
-      "2e18c8b06a353829"
+      "2e18c8b06a353829",
+      "952cbb32d7588aa6"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T21:46:00Z",
+    "last_item_at": "2026-12-08T22:13:36Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -5728,12 +5729,13 @@
     "item_ids": [
       "32dc31d62f70b3f3",
       "19951a57bc588867",
-      "1e78815ddad8a5ee"
+      "1e78815ddad8a5ee",
+      "3b9db18baf08f785"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-29T16:51:00Z",
-    "state": "cooling",
-    "title": "How AI Can Prevent More System Outages",
+    "last_item_at": "2026-12-08T22:33:29Z",
+    "state": "active",
+    "title": "A.I · Outages",
     "topic_id": "us-politics"
   },
   {
@@ -6260,6 +6262,18 @@
     "state": "pending",
     "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-08T22:48:44.105321Z",
+    "id": "t3ce92c6b1781",
+    "item_ids": [
+      "ffd9b6d94e68b660"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T21:56:00Z",
+    "state": "pending",
+    "title": "The Trump Show No More",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -7338,12 +7352,13 @@
     "id": "t4a69aa90bd04",
     "item_ids": [
       "0ff41f247481b267",
-      "d196ce677b103bd3"
+      "d196ce677b103bd3",
+      "9719a7651e62395e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T17:42:40Z",
-    "state": "cooling",
-    "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+    "last_item_at": "2026-12-08T22:25:29Z",
+    "state": "active",
+    "title": "USAID · Agency · Documents",
     "topic_id": "us-politics"
   },
   {
@@ -9445,12 +9460,13 @@
     "id": "t6415c413febc",
     "item_ids": [
       "ff3dc73ff7f9f439",
-      "dbebf8bcebe81698"
+      "dbebf8bcebe81698",
+      "726245130a50a41a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T11:07:18Z",
+    "last_item_at": "2026-12-08T21:36:24Z",
     "state": "active",
-    "title": "A fatal New York subway beating sparks a protest from China",
+    "title": "York · 10 · Black · People",
     "topic_id": "us-politics"
   },
   {
@@ -9730,6 +9746,18 @@
     "state": "pending",
     "title": "China Is Rebuilding Its Spy Service for the A.I. Contest",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T22:48:44.105321Z",
+    "id": "t67b0403d1f45",
+    "item_ids": [
+      "b88491a5ca5a9d39"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T22:21:04Z",
+    "state": "pending",
+    "title": "Melania Trump shares a fashion moment with a toddler during a holiday visit at a children's hospital",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-27T13:48:31.049103Z",
@@ -10913,12 +10941,13 @@
     "item_ids": [
       "a866ed0d38af2fcf",
       "48fbc7a8ab9390cb",
-      "b0619cff6ff80b10"
+      "b0619cff6ff80b10",
+      "54bf84304dec22d9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T19:14:27Z",
+    "last_item_at": "2026-12-08T21:43:14Z",
     "state": "active",
-    "title": "ICE · Scrutiny",
+    "title": "Scrutiny · Trump · Man · ICE",
     "topic_id": "us-politics"
   },
   {
@@ -12950,10 +12979,11 @@
       "84a574fc4aa6534c",
       "dd340761d3366efc",
       "7c01422624a1fc02",
-      "437060b1e3cda258"
+      "437060b1e3cda258",
+      "8bd110fc608d10b4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T15:30:00Z",
+    "last_item_at": "2026-12-08T22:41:00Z",
     "state": "active",
     "title": "Iran · War · Blockade · U.S",
     "topic_id": "world-news"
@@ -14308,12 +14338,13 @@
     "created_at": "2026-12-07T21:48:45.061652Z",
     "id": "t9f3af39a7458",
     "item_ids": [
-      "58b1481da58e4e84"
+      "58b1481da58e4e84",
+      "51d49adcb47c9b0a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T21:42:39Z",
-    "state": "pending",
-    "title": "Trump Threatens to Halt Foreign Aid if the Government Shuts Down",
+    "last_item_at": "2026-12-08T22:26:44Z",
+    "state": "active",
+    "title": "Halt · Aid · Government",
     "topic_id": "us-politics"
   },
   {
@@ -16158,6 +16189,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-08T22:48:44.105321Z",
+    "id": "tb1839c29bca0",
+    "item_ids": [
+      "6e4737229b9f4a24"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T22:47:00Z",
+    "state": "pending",
+    "title": "A Lame-Duck Farm Bill Fiasco",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T10:48:44.901744Z",
     "id": "tb192944279c3",
     "item_ids": [
@@ -16323,10 +16366,11 @@
       "ff829416be843c37",
       "2325089c6d01bb01",
       "6aa2492e6f97f47b",
-      "d8b8ade0c9a31764"
+      "d8b8ade0c9a31764",
+      "9f2b65a75cda9e0c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T17:25:56Z",
+    "last_item_at": "2026-12-08T22:14:00Z",
     "state": "active",
     "title": "Jensen · Huang · Nvidia · China",
     "topic_id": "world-news"
@@ -17913,6 +17957,18 @@
     "state": "pending",
     "title": "Trump administration names RFK Jr. ally to lead FDA on temporary basis",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-08T22:48:44.105321Z",
+    "id": "tc4e3ab6d3cb1",
+    "item_ids": [
+      "3fe6aefd02c572bf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T22:15:00Z",
+    "state": "pending",
+    "title": "Trump’s Policies May Not Boost Vance",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-27T07:48:39.696066Z",
@@ -22500,6 +22556,18 @@
     "last_item_at": "2026-11-24T12:23:00Z",
     "state": "dormant",
     "title": "Russian · South · Korea · Aircraft",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T22:48:44.105321Z",
+    "id": "tf75846b3cafa",
+    "item_ids": [
+      "2913d5ba5d8c7bb7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T22:33:30Z",
+    "state": "pending",
+    "title": "Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack",
     "topic_id": "world-news"
   },
   {
