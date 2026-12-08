@@ -2060,6 +2060,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T01:48:38.995072Z",
+    "id": "t0fcb1eb6ae55",
+    "item_ids": [
+      "46aeacc60dc43e70"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T00:48:10Z",
+    "state": "pending",
+    "title": "New York City teens charged with murder on subway, China protests killing",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T18:48:44.911441Z",
     "id": "t100cf29039dc",
     "item_ids": [
@@ -10952,12 +10964,13 @@
     "created_at": "2026-12-07T15:14:37.024247Z",
     "id": "t7faeb62dfd21",
     "item_ids": [
-      "af93c0675e4e398c"
+      "af93c0675e4e398c",
+      "a443ef8eaf27896f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T15:12:44Z",
-    "state": "pending",
-    "title": "Congress’s Data Center Incoherence",
+    "last_item_at": "2026-12-08T01:06:58Z",
+    "state": "active",
+    "title": "Data · Center",
     "topic_id": "us-politics"
   },
   {
@@ -11387,6 +11400,18 @@
     "state": "active",
     "title": "Wall · Street · Launch · Trading",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T01:48:38.995072Z",
+    "id": "t86729e97b7cc",
+    "item_ids": [
+      "f472eb3b312ee9d9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T01:40:00Z",
+    "state": "pending",
+    "title": "Trump Is Losing His Grip on MAGA Republicans",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-03T01:48:30.637670Z",
@@ -12061,6 +12086,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T01:48:38.995072Z",
+    "id": "t8fcf3923cf99",
+    "item_ids": [
+      "3f0ed8aa7241f181"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T00:52:05Z",
+    "state": "pending",
+    "title": "Spasms of Political Violence Test Venezuelan Claims of New Era",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-06T09:48:25.718201Z",
     "id": "t8feaead1fa1c",
     "item_ids": [
@@ -12319,6 +12356,18 @@
     "last_item_at": "2026-11-24T22:25:00Z",
     "state": "pending",
     "title": "And the Fair Land",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T01:48:38.995072Z",
+    "id": "t930f61ceeeb8",
+    "item_ids": [
+      "764e99bb3fc89466"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T01:00:44Z",
+    "state": "pending",
+    "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
     "topic_id": "world-news"
   },
   {
@@ -13890,7 +13939,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T01:03:20Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Judge · Trump · Blocks · Administration",
     "topic_id": "us-politics"
   },
@@ -14412,12 +14461,13 @@
       "fe0342b319d05080",
       "488b531587aae169",
       "e673a1ae9dddea0d",
-      "4e156ad68a3f1cd5"
+      "4e156ad68a3f1cd5",
+      "7bed8eb284b74030"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T00:13:14Z",
+    "last_item_at": "2026-12-08T01:23:59Z",
     "state": "active",
-    "title": "Trump · Fund · TikTok · Settlement",
+    "title": "Trump · Projects · TikTok · Settlement",
     "topic_id": "us-politics"
   },
   {
@@ -15499,6 +15549,18 @@
     "last_item_at": "2026-12-07T10:03:49Z",
     "state": "pending",
     "title": "How God Got Involved in Democrats’ Midterm Resurrection",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-08T01:48:38.995072Z",
+    "id": "tb4ef4ea01ee0",
+    "item_ids": [
+      "151238c02c155ba4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T00:44:48Z",
+    "state": "pending",
+    "title": "California jury awards man $21.1M in disability discrimination case against In-N-Out",
     "topic_id": "us-politics"
   },
   {
@@ -18143,7 +18205,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T01:42:21Z",
-    "state": "active",
+    "state": "cooling",
     "title": "South · Africa · ANC",
     "topic_id": "world-news"
   },
@@ -19638,6 +19700,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T01:48:38.995072Z",
+    "id": "te935f400aa39",
+    "item_ids": [
+      "579531a96259769e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T23:12:09Z",
+    "state": "pending",
+    "title": "Empty 2029 picture frame lets Trump bring a touch of 'The Apprentice' to the White House",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T20:48:43.777103Z",
     "id": "te94cfd23d622",
     "item_ids": [
@@ -20844,12 +20918,13 @@
       "2c88fe5b6ae78657",
       "e61aaf20539177c6",
       "4320a100695313d7",
-      "5fc1e8d9539fbb8d"
+      "5fc1e8d9539fbb8d",
+      "eb2ce191085b5de2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T23:12:00Z",
+    "last_item_at": "2026-12-08T00:51:55Z",
     "state": "active",
-    "title": "Chuck · Senate · Schumer · Leader",
+    "title": "Senate · Chuck · Schumer · Leader",
     "topic_id": "us-politics"
   },
   {
