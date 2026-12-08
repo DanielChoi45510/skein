@@ -505,10 +505,12 @@
       "29dfeb8b059efde7",
       "872b3c9d03b20b1f",
       "6bc9227e24e3d41f",
-      "d8295de98ee3341a"
+      "d8295de98ee3341a",
+      "6afe4b6d3f2d4e1f",
+      "f278e6e24848e23f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T03:15:00Z",
+    "last_item_at": "2026-12-08T06:32:19Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -649,10 +651,11 @@
       "a78d5ee063e1bee1",
       "940fa4c62b8aced4",
       "c1004dd3f3a2d3ee",
-      "a1e0faef8d8cd2fb"
+      "a1e0faef8d8cd2fb",
+      "05fdcc15699d5e08"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T16:12:31Z",
+    "last_item_at": "2026-12-08T06:11:14Z",
     "state": "active",
     "title": "Real Estate",
     "topic_id": "markets"
@@ -1048,6 +1051,18 @@
     "state": "pending",
     "title": "The Tragedy of Prediction Markets",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T06:48:29.708093Z",
+    "id": "t046f355ed33c",
+    "item_ids": [
+      "4a039166039f46a4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T06:00:00Z",
+    "state": "pending",
+    "title": "J.D. Vance Is Not a Christian Democrat",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -3906,6 +3921,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T06:48:29.708093Z",
+    "id": "t24e7ec90b430",
+    "item_ids": [
+      "315987cc393c2048"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T06:09:50Z",
+    "state": "pending",
+    "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-24T10:48:41.839815Z",
     "id": "t24f9673c92d7",
     "item_ids": [
@@ -5956,6 +5983,19 @@
     "state": "dormant",
     "title": "Anthropic · IPO · Future · AI",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-08T06:48:29.708093Z",
+    "id": "t3c92d715aa44",
+    "item_ids": [
+      "684b6f97841a3de5",
+      "1504829aa6c670f5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T06:00:10Z",
+    "state": "active",
+    "title": "The West Is Rushing to Normalize the New Syria. At What Cost?",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-27T06:48:41.542781Z",
@@ -18087,6 +18127,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-08T06:48:29.708093Z",
+    "id": "td2b617c660a4",
+    "item_ids": [
+      "297ccc5fc238de19"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T03:23:34Z",
+    "state": "pending",
+    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T04:48:48.459198Z",
     "id": "td30511c52478",
     "item_ids": [
@@ -19824,7 +19876,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T06:05:38Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Highway tunnel fire in China kills 26, state media reports",
     "topic_id": "world-news"
   },
@@ -21103,6 +21155,18 @@
     "last_item_at": "2026-11-28T16:10:23Z",
     "state": "pending",
     "title": "Violent Protests in Albania: What to Know",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T06:48:29.708093Z",
+    "id": "tf5498418e544",
+    "item_ids": [
+      "b34006ebb702bb9e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T06:00:00Z",
+    "state": "pending",
+    "title": "When America Learned to Fight AIDS Together",
     "topic_id": "world-news"
   },
   {
