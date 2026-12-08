@@ -122,10 +122,11 @@
       "4152f097ceb71e94",
       "e02f3358d023ea7e",
       "deeddb288a358f12",
-      "feea4375a5fcff81"
+      "feea4375a5fcff81",
+      "ff7e182f22d7548c"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T17:02:59Z",
+    "last_item_at": "2026-12-08T00:00:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -6075,6 +6076,18 @@
     "state": "pending",
     "title": "'I tell my son it's just fireworks': Life inside Yemeni city besieged by Houthis",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T00:48:35.437772Z",
+    "id": "t3ee031127eee",
+    "item_ids": [
+      "f546e1953549de92"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-07T22:50:21Z",
+    "state": "pending",
+    "title": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme'",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -14398,12 +14411,13 @@
       "4289ba7194f8ac4f",
       "fe0342b319d05080",
       "488b531587aae169",
-      "e673a1ae9dddea0d"
+      "e673a1ae9dddea0d",
+      "4e156ad68a3f1cd5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T23:26:00Z",
+    "last_item_at": "2026-12-08T00:13:14Z",
     "state": "active",
-    "title": "Fund · TikTok · Settlement · Trump",
+    "title": "Trump · Fund · TikTok · Settlement",
     "topic_id": "us-politics"
   },
   {
@@ -15097,7 +15111,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-24T00:18:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "US eyes Iran as possible culprit in dozens of new cyberattacks against ships, WSJ reports",
     "topic_id": "world-news"
   },
@@ -19975,10 +19989,11 @@
       "d1b7191afa6fefe2",
       "299c00a842130c59",
       "50ed03ce04be2859",
-      "439112fd62152b5f"
+      "439112fd62152b5f",
+      "e0b2035401ee348b"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-07T20:20:47Z",
+    "last_item_at": "2026-12-07T23:58:00Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
