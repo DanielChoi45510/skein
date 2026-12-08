@@ -2670,6 +2670,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-08T16:41:27.897804Z",
+    "id": "t16d424c8354e",
+    "item_ids": [
+      "e04eeb8b81a5634b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T16:39:05Z",
+    "state": "pending",
+    "title": "Juntos Wrapped: What 2026 Looked Like Across the Country",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T10:48:38.078152Z",
     "id": "t16fcb97393c0",
     "item_ids": [
@@ -4895,6 +4907,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-08T16:41:27.897804Z",
+    "id": "t2e638070df8d",
+    "item_ids": [
+      "1844c1a454e8df1b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T16:30:00Z",
+    "state": "pending",
+    "title": "Electricity Ended Chandlers",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T17:48:40.108094Z",
     "id": "t2e81d785b8ee",
     "item_ids": [
@@ -6107,12 +6131,13 @@
     "id": "t3c082a0682e5",
     "item_ids": [
       "b1ff608324e81790",
-      "01c92e77953a82ba"
+      "01c92e77953a82ba",
+      "368482d41ed5c878"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-20T23:11:05Z",
-    "state": "dormant",
-    "title": "Rescue Mission",
+    "last_item_at": "2026-12-08T16:23:00Z",
+    "state": "active",
+    "title": "What’s at Stake for Ukraine in Trump’s Battle With Democrats",
     "topic_id": "world-news"
   },
   {
@@ -7426,7 +7451,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-24T15:56:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "New York Doesn’t Raise Fools",
     "topic_id": "world-news"
   },
@@ -9465,6 +9490,18 @@
     "state": "pending",
     "title": "As Russia Seizes More Private Assets, Even Loyalists Are No Longer Safe",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T16:41:27.897804Z",
+    "id": "t66ad41d13d8a",
+    "item_ids": [
+      "dc5c4225ecb35a49"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T16:00:00Z",
+    "state": "pending",
+    "title": "Authoritarian Foreign Policy Is Bad for Our Health",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-02T02:48:34.437791Z",
@@ -14590,10 +14627,11 @@
       "6653e58189993067",
       "3dd5af733865a8b9",
       "00db8273bad26871",
-      "a6f3fedb9631e0ab"
+      "a6f3fedb9631e0ab",
+      "df72021c513a4bbf"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T14:48:19Z",
+    "last_item_at": "2026-12-08T16:40:47Z",
     "state": "active",
     "title": "Nvidia · CEO · Jensen · Huang",
     "topic_id": "us-politics"
@@ -14888,6 +14926,18 @@
     "last_item_at": "2026-11-30T12:11:32Z",
     "state": "pending",
     "title": "China to impose export controls on some legged robots, related items",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T16:41:27.897804Z",
+    "id": "ta8cf851458ec",
+    "item_ids": [
+      "47f241a9932f1b65"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T16:30:00Z",
+    "state": "pending",
+    "title": "Opinion | C-Suites Don’t Set the Laws",
     "topic_id": "world-news"
   },
   {
@@ -19757,12 +19807,13 @@
     "item_ids": [
       "c8aff69a3677d779",
       "67c33b032e70b286",
-      "f0c4268a20b6536d"
+      "f0c4268a20b6536d",
+      "8cea30cae95f3912"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T17:26:00Z",
+    "last_item_at": "2026-12-08T16:32:00Z",
     "state": "active",
-    "title": "Defeat · Big · Green",
+    "title": "Big · Green · Defeat",
     "topic_id": "us-politics"
   },
   {
