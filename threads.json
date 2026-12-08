@@ -504,10 +504,11 @@
       "a03b4dc73c4e355d",
       "29dfeb8b059efde7",
       "872b3c9d03b20b1f",
-      "6bc9227e24e3d41f"
+      "6bc9227e24e3d41f",
+      "d8295de98ee3341a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T21:28:00Z",
+    "last_item_at": "2026-12-08T03:15:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -3383,6 +3384,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T03:48:26.754805Z",
+    "id": "t203f68ec4d01",
+    "item_ids": [
+      "59b65f37e8d45972"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T00:20:08Z",
+    "state": "pending",
+    "title": "Foreign investors return to India but its economy faces fresh challenges",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t204e30f0429f",
     "item_ids": [
@@ -4341,12 +4354,13 @@
       "9fc5a2b14d0ff23d",
       "13164a08d3e71357",
       "0753f3b8b3f7a9f3",
-      "3ce517c12398616a"
+      "3ce517c12398616a",
+      "03aab4428f598142"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T19:46:48Z",
+    "last_item_at": "2026-12-08T03:00:00Z",
     "state": "active",
-    "title": "Iran · Oil · Strait · Hormuz",
+    "title": "Iran · Oil · Tankers · Hormuz",
     "topic_id": "world-news"
   },
   {
@@ -5070,7 +5084,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T03:11:56Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Iran · War",
     "topic_id": "us-politics"
   },
@@ -6175,6 +6189,18 @@
     "last_item_at": "2026-11-19T17:19:05Z",
     "state": "pending",
     "title": "The Anti-Semitism Playbook Comes for Indian Americans",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T03:48:26.754805Z",
+    "id": "t3fa311bb86a1",
+    "item_ids": [
+      "067f35c36c2d3e26"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T02:28:45Z",
+    "state": "pending",
+    "title": "Indigenous deaths in custody jump to record level in Australia",
     "topic_id": "world-news"
   },
   {
@@ -15403,10 +15429,11 @@
       "0946bdaa3f29f181",
       "3f6c243cabeda049",
       "ee0753834fe08ff8",
-      "c4aafb198b7ac8cd"
+      "c4aafb198b7ac8cd",
+      "ff829416be843c37"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T01:04:36Z",
+    "last_item_at": "2026-12-08T03:24:00Z",
     "state": "active",
     "title": "Nvidia · Jensen · Huang · China",
     "topic_id": "world-news"
