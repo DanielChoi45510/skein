@@ -4543,10 +4543,11 @@
       "13164a08d3e71357",
       "0753f3b8b3f7a9f3",
       "3ce517c12398616a",
-      "03aab4428f598142"
+      "03aab4428f598142",
+      "9c924ccf68586e92"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T03:00:00Z",
+    "last_item_at": "2026-12-08T14:05:00Z",
     "state": "active",
     "title": "Iran · Oil · Tankers · Hormuz",
     "topic_id": "world-news"
@@ -6026,6 +6027,18 @@
     "last_item_at": "2026-11-26T05:38:18Z",
     "state": "pending",
     "title": "King tides and strong waves destroy part of Pacifica pier as officials warn of coastal flooding",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T14:48:38.857917Z",
+    "id": "t3b43794d78a4",
+    "item_ids": [
+      "9ee98a6cef91a96c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T14:09:03Z",
+    "state": "pending",
+    "title": "China, Russia pledge closer strategic coordination at security talks in Beijing",
     "topic_id": "world-news"
   },
   {
@@ -8056,10 +8069,11 @@
       "baf99b77affac207",
       "b38e7ad00a394275",
       "10b473beff74287b",
-      "08934d71b1fcc950"
+      "08934d71b1fcc950",
+      "0b9a7449e53e4891"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T06:51:00Z",
+    "last_item_at": "2026-12-08T14:12:00Z",
     "state": "active",
     "title": "Oil · Prices · Middle · East",
     "topic_id": "world-news"
@@ -9310,6 +9324,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T14:48:38.857917Z",
+    "id": "t656721024110",
+    "item_ids": [
+      "1a0e126599a863cd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T14:13:22Z",
+    "state": "pending",
+    "title": "US issues fresh Iran sanctions",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-04T00:48:57.190767Z",
     "id": "t659e6d19ba9d",
     "item_ids": [
@@ -9632,6 +9658,18 @@
     "state": "pending",
     "title": "Spain's likely new leader looks to his right as coalition looms",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T14:48:38.857917Z",
+    "id": "t69b6644085f4",
+    "item_ids": [
+      "88b0a2d5a1a88533"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T14:44:31Z",
+    "state": "pending",
+    "title": "Melania Trump Goes for Gold at the Kennedy Center Honors",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-01T10:48:32.145499Z",
@@ -15111,12 +15149,14 @@
       "16a49f2fa9eed202",
       "d86103c5a6bd20fd",
       "7091f351b6361ec5",
-      "d4feac4c9ca741da"
+      "d4feac4c9ca741da",
+      "cd37f7f53ad340b5",
+      "200b8211cfc3919b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T10:03:35Z",
+    "last_item_at": "2026-12-08T14:15:04Z",
     "state": "active",
-    "title": "SCOTUS · Case · Voter · Registration",
+    "title": "Supreme · Court · Voter · Registration",
     "topic_id": "us-politics"
   },
   {
@@ -18428,6 +18468,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-08T14:48:38.857917Z",
+    "id": "td1e482a4c196",
+    "item_ids": [
+      "3a8d483958cfafd1"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-08T14:27:50Z",
+    "state": "pending",
+    "title": "Disease Experts Approve National Criteria for Measles Deaths",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-11-22T20:20:33.012568Z",
     "id": "td1e72eb359fa",
     "item_ids": [
@@ -18626,6 +18678,18 @@
     "state": "active",
     "title": "6 Craft Retreats Offer Knitting, Pottery and More for All Skill Levels",
     "topic_id": "health-training"
+  },
+  {
+    "created_at": "2026-12-08T14:48:38.857917Z",
+    "id": "td444afde5460",
+    "item_ids": [
+      "b52214ccbd596253"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T12:57:15Z",
+    "state": "pending",
+    "title": "HashiCorp Has Been Breached",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-29T11:48:24.580678Z",
@@ -20171,6 +20235,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-08T14:48:38.857917Z",
+    "id": "te758e2cf6e4f",
+    "item_ids": [
+      "07a266b6796c30ff"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T14:02:00Z",
+    "state": "pending",
+    "title": "Border-Security Democrats Are Here, and They Are Vague",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-04T23:48:42.286426Z",
     "id": "te7b20e359d22",
     "item_ids": [
@@ -21381,6 +21457,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T14:48:38.857917Z",
+    "id": "tf32da475b28a",
+    "item_ids": [
+      "d360489106f3c7f3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T14:39:30Z",
+    "state": "pending",
+    "title": "Noncitizen voting has become a fixation for Republicans, despite how rare it is.",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-01T16:48:39.556753Z",
     "id": "tf32e3656846f",
     "item_ids": [
@@ -21555,10 +21643,13 @@
       "5fc1e8d9539fbb8d",
       "eb2ce191085b5de2",
       "32a1106c19926bfd",
-      "6cfa3e7e2255eee9"
+      "6cfa3e7e2255eee9",
+      "ff3e32c9a56d7a06",
+      "975530baec0d9a34",
+      "f9faa87f6d0f1e24"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T10:02:21Z",
+    "last_item_at": "2026-12-08T13:58:43Z",
     "state": "active",
     "title": "Chuck · Leader · Senate · Schumer",
     "topic_id": "us-politics"
