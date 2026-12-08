@@ -2124,6 +2124,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-08T23:48:30.998005Z",
+    "id": "t0f9233043059",
+    "item_ids": [
+      "46a1a1054e10277d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T11:43:29Z",
+    "state": "pending",
+    "title": "Local LLM development is here?",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-26T10:48:29.270946Z",
     "id": "t0f9305076990",
     "item_ids": [
@@ -2278,6 +2290,18 @@
     "last_item_at": "2026-11-23T12:00:00Z",
     "state": "pending",
     "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-08T23:48:30.998005Z",
+    "id": "t119e13d5c2c9",
+    "item_ids": [
+      "81e805207dcd7f28"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T20:58:32Z",
+    "state": "pending",
+    "title": "After the Lead Detonation in Iowa",
     "topic_id": "ai-news"
   },
   {
@@ -4682,6 +4706,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-08T23:48:30.998005Z",
+    "id": "t2c366428ebc2",
+    "item_ids": [
+      "35622e0b48a70173"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T22:30:30Z",
+    "state": "pending",
+    "title": "Pelosi's farewell address caps nearly 40 years in Congress",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-01T03:48:29.284399Z",
     "id": "t2c84cb858283",
     "item_ids": [
@@ -5440,6 +5476,18 @@
     "state": "pending",
     "title": "US futures bounce while Asia markets brace for AI wipeout",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T23:48:30.998005Z",
+    "id": "t338fd8e44521",
+    "item_ids": [
+      "c4edf539eef4135c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T17:00:16Z",
+    "state": "pending",
+    "title": "State of AI, 2026",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-08T10:48:26.323866Z",
@@ -6793,6 +6841,18 @@
     "state": "pending",
     "title": "The (Low) Reconciliation Odds",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T23:48:30.998005Z",
+    "id": "t4350954349f9",
+    "item_ids": [
+      "49683648aaf49794"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T23:06:00Z",
+    "state": "pending",
+    "title": "Is Your A-Minus From AI?",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-03T13:48:35.499939Z",
@@ -8226,6 +8286,18 @@
     "state": "active",
     "title": "Oil · Prices · Middle · East",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-08T23:48:30.998005Z",
+    "id": "t55061514a730",
+    "item_ids": [
+      "8be501fd8bca355b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T19:19:10Z",
+    "state": "pending",
+    "title": "Vega",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-24T22:48:41.692861Z",
@@ -10790,12 +10862,13 @@
     "item_ids": [
       "e16b50e94e80a6a4",
       "077d669e182317c2",
-      "45722d97a4a2662f"
+      "45722d97a4a2662f",
+      "9faea0ce72018add"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T23:47:23Z",
+    "last_item_at": "2026-12-08T22:53:00Z",
     "state": "active",
-    "title": "Pardons · Clean · Air · Trump",
+    "title": "Trump · Clean · Air · Pardons",
     "topic_id": "us-politics"
   },
   {
@@ -22253,12 +22326,15 @@
       "5a400edc7d000f3f",
       "9c151e09a1eb2b63",
       "9ac82407a6d032db",
-      "9b6469f2d43ee31d"
+      "9b6469f2d43ee31d",
+      "fab0929c8bb9d910",
+      "b2e0361dbe367de2",
+      "8c5e78e594ee957a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T20:58:32Z",
+    "last_item_at": "2026-12-08T23:37:52Z",
     "state": "active",
-    "title": "Chuck · Ocasio-Cortez · Senate · Schumer",
+    "title": "Schumer · Chuck · Ocasio-Cortez · Senate",
     "topic_id": "us-politics"
   },
   {
