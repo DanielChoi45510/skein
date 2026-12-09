@@ -373,7 +373,8 @@
       "f9b47b8db3eb96fb",
       "a7dd2213ab75d7ed",
       "9bf15fc39ac3ce31",
-      "9c72ff8fb3c4d245"
+      "9c72ff8fb3c4d245",
+      "9ed18f0d31041373"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-09T11:42:00Z",
@@ -4271,6 +4272,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T14:48:41.799260Z",
+    "id": "t259276f0b545",
+    "item_ids": [
+      "0853a0445e2a1eb5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T13:41:24Z",
+    "state": "pending",
+    "title": "Rare twin tropical cyclones in the Indian Ocean",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T02:48:34.437791Z",
     "id": "t25f53e87bf61",
     "item_ids": [
@@ -4366,6 +4379,18 @@
     "last_item_at": "2026-11-26T23:03:16Z",
     "state": "cooling",
     "title": "Died · Hong · Kong · Fire",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-09T14:48:41.799260Z",
+    "id": "t26afde8b63c8",
+    "item_ids": [
+      "1b780f64ba9a718f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T13:09:27Z",
+    "state": "pending",
+    "title": "When will war be over, some Russians ask before Putin's marathon Q+A",
     "topic_id": "world-news"
   },
   {
@@ -4927,12 +4952,13 @@
     "created_at": "2026-12-07T20:48:35.178881Z",
     "id": "t2d6ec005373e",
     "item_ids": [
-      "96b1c8c42a67e7cc"
+      "96b1c8c42a67e7cc",
+      "8be0a21058d3bbcf"
     ],
     "kind": "question",
-    "last_item_at": "2026-12-07T20:27:11Z",
-    "state": "pending",
-    "title": "W.H.O. Agency Links Smoking Cannabis to a Cancer, Citing Limited Data",
+    "last_item_at": "2026-12-09T14:47:52Z",
+    "state": "active",
+    "title": "Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce",
     "topic_id": "health-wellbeing"
   },
   {
@@ -8501,12 +8527,13 @@
       "b38e7ad00a394275",
       "10b473beff74287b",
       "08934d71b1fcc950",
-      "0b9a7449e53e4891"
+      "0b9a7449e53e4891",
+      "01dc1cd4afa8345c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T14:12:00Z",
+    "last_item_at": "2026-12-09T14:47:00Z",
     "state": "active",
-    "title": "Oil · Prices · Middle · East",
+    "title": "Oil · Prices · Middle · Risks",
     "topic_id": "world-news"
   },
   {
@@ -12906,12 +12933,13 @@
       "201d731ac94471f8",
       "0d15e71ad4caa843",
       "b3ce698485f9796d",
-      "c417349c15d65d6d"
+      "c417349c15d65d6d",
+      "4874f0a6f01f5616"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T10:46:51Z",
+    "last_item_at": "2026-12-09T14:04:52Z",
     "state": "active",
-    "title": "Eisenkot · Israel · Government · Netanyahu",
+    "title": "Israel · Eisenkot · Government · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -16087,12 +16115,13 @@
       "98bad376df94239b",
       "612ad607f657b701",
       "7fe7b61513ea6baa",
-      "a39aded581b85683"
+      "a39aded581b85683",
+      "92959906fc2aa382"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T10:04:07Z",
+    "last_item_at": "2026-12-09T14:17:37Z",
     "state": "active",
-    "title": "Supreme · Court · Voter · Registration",
+    "title": "Trump · Supreme · Court · Voter",
     "topic_id": "us-politics"
   },
   {
@@ -16908,12 +16937,13 @@
       "6aa2492e6f97f47b",
       "d8b8ade0c9a31764",
       "9f2b65a75cda9e0c",
-      "1b4b38dfa254626b"
+      "1b4b38dfa254626b",
+      "b0fa82ed50847bbf"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T11:26:08Z",
+    "last_item_at": "2026-12-09T14:45:00Z",
     "state": "active",
-    "title": "Jensen · Nvidia · Huang · China",
+    "title": "Jensen · Huang · Nvidia · China",
     "topic_id": "world-news"
   },
   {
@@ -18851,7 +18881,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-25T13:54:12Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Salvadoran · Garc · Kilmar · Spain",
     "topic_id": "world-news"
   },
@@ -22056,10 +22086,11 @@
       "b41ff5ad80bef6d6",
       "2fa5afebeed16aa9",
       "f14499f98ea25fb7",
-      "051d04c56f9e829f"
+      "051d04c56f9e829f",
+      "407b654ad66604a7"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-08T19:11:58Z",
+    "last_item_at": "2026-12-09T14:47:09Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -22253,10 +22284,11 @@
       "037dbf65adaf9d67",
       "5a2107bb4eae9760",
       "3b4a893f945c8a9f",
-      "7005d5820a1bf6d5"
+      "7005d5820a1bf6d5",
+      "2c2bb1467be73117"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-07T22:01:50Z",
+    "last_item_at": "2026-12-09T14:00:00Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
@@ -22545,11 +22577,12 @@
     "created_at": "2026-12-02T14:48:31.588161Z",
     "id": "tf11a0fa1f116",
     "item_ids": [
-      "faaae9959125f611"
+      "faaae9959125f611",
+      "98c425969c69018c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T14:18:13Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-09T14:04:39Z",
+    "state": "active",
     "title": "Here’s the latest.",
     "topic_id": "us-politics"
   },
@@ -23550,12 +23583,13 @@
     "id": "tf8d74f8f6385",
     "item_ids": [
       "7fbdbfd5cb782bea",
-      "af7d30f58230f923"
+      "af7d30f58230f923",
+      "4016d3819469a581"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-20T12:30:47Z",
-    "state": "cooling",
-    "title": "Gemini · AI",
+    "last_item_at": "2026-12-09T14:30:00Z",
+    "state": "active",
+    "title": "Google · Gemini · AI",
     "topic_id": "ai-news"
   },
   {
