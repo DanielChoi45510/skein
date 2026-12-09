@@ -265,10 +265,13 @@
       "80f40a674b22982e",
       "dc6122b8945eb8ee",
       "23735b1527c03750",
-      "24abda8c6a845a16"
+      "24abda8c6a845a16",
+      "c7f6838597ffc5c9",
+      "5d54ea07b5357118",
+      "6c8638d168d133e0"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T11:28:00Z",
+    "last_item_at": "2026-12-09T17:01:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -375,10 +378,11 @@
       "a7dd2213ab75d7ed",
       "9bf15fc39ac3ce31",
       "9c72ff8fb3c4d245",
-      "9ed18f0d31041373"
+      "9ed18f0d31041373",
+      "04d8ebc9bb002985"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T11:42:00Z",
+    "last_item_at": "2026-12-09T16:54:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -6071,6 +6075,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T17:48:43.778705Z",
+    "id": "t377753cb6e76",
+    "item_ids": [
+      "8148b63f0dcefa03"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T16:55:02Z",
+    "state": "pending",
+    "title": "From two players and a custom ball, South Sudan's blind footballers target LA 2028",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T05:03:30.236987Z",
     "id": "t379964aaef85",
     "item_ids": [
@@ -7880,12 +7896,13 @@
     "id": "t4d18c78f9e1c",
     "item_ids": [
       "4b7a3d5c885b7ca6",
-      "ba70fe8a3d568fa4"
+      "ba70fe8a3d568fa4",
+      "b9e09f93b3e03c7e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T15:16:24Z",
-    "state": "cooling",
-    "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+    "last_item_at": "2026-12-09T17:34:17Z",
+    "state": "active",
+    "title": "Post-quantum · Cryptography",
     "topic_id": "ai-news"
   },
   {
@@ -13161,6 +13178,18 @@
     "state": "pending",
     "title": "Are long-acting insulins more useful than intermediate-acting insulin for people with type 1 diabetes?",
     "topic_id": "health-sleep"
+  },
+  {
+    "created_at": "2026-12-09T17:48:43.778705Z",
+    "id": "t8bd89c4b0fc6",
+    "item_ids": [
+      "6829833bdf9b3098"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T16:52:57Z",
+    "state": "pending",
+    "title": "The Vanceguard Is Gearing Up. Who’s Backing It?",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-03T06:48:28.734938Z",
@@ -22364,10 +22393,12 @@
       "6124633196e49389",
       "6ac2a4ea4d5ce07e",
       "daf45e50d70c74de",
-      "741346f9d265f52c"
+      "741346f9d265f52c",
+      "8c9da99e78e3a3c3",
+      "d04989cb87e38bd3"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-09T16:30:50Z",
+    "last_item_at": "2026-12-09T16:59:29Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
