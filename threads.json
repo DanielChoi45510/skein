@@ -15,10 +15,11 @@
       "2681fac9bc7e7b8e",
       "da001cd0d77afbfd",
       "e1fcab7dbb6af025",
-      "ea8b69294d3a96d2"
+      "ea8b69294d3a96d2",
+      "372131e6f065ec8d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T13:30:00Z",
+    "last_item_at": "2026-12-09T11:36:00Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -128,7 +129,8 @@
       "002a067800b156df",
       "46ec838deb1c88d6",
       "0fd7ccbc82b5627d",
-      "a4c451489944a0e9"
+      "a4c451489944a0e9",
+      "480b3a734a9c0275"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-09T09:56:00Z",
@@ -259,10 +261,11 @@
       "7b1a92bc363e1994",
       "80f40a674b22982e",
       "dc6122b8945eb8ee",
-      "23735b1527c03750"
+      "23735b1527c03750",
+      "24abda8c6a845a16"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T10:11:52Z",
+    "last_item_at": "2026-12-09T11:28:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -365,10 +368,13 @@
       "8bf6e0215281af53",
       "4809516effb90a60",
       "4e9950b1a5f4b0f4",
-      "f9b47b8db3eb96fb"
+      "f9b47b8db3eb96fb",
+      "a7dd2213ab75d7ed",
+      "9bf15fc39ac3ce31",
+      "9c72ff8fb3c4d245"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T02:00:00Z",
+    "last_item_at": "2026-12-09T11:42:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -689,10 +695,11 @@
       "c1004dd3f3a2d3ee",
       "a1e0faef8d8cd2fb",
       "05fdcc15699d5e08",
-      "20cd589f04e0e474"
+      "20cd589f04e0e474",
+      "5658a2c15042b74c"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T10:30:00Z",
+    "last_item_at": "2026-12-09T11:04:31Z",
     "state": "active",
     "title": "Real Estate",
     "topic_id": "markets"
@@ -985,12 +992,13 @@
     "item_ids": [
       "e26ac677b2fb1830",
       "a78ee26b510c7c40",
-      "6315c2edc4b777e7"
+      "6315c2edc4b777e7",
+      "f6832f4a62e586f7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T13:07:49Z",
+    "last_item_at": "2026-12-09T11:00:00Z",
     "state": "active",
-    "title": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates",
+    "title": "JD · Vance",
     "topic_id": "us-politics"
   },
   {
@@ -2019,6 +2027,18 @@
     "last_item_at": "2026-11-28T05:19:36Z",
     "state": "pending",
     "title": "Trump’s Embrace of Xi and Huang Stuns China Critics in Washington",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T11:48:40.892959Z",
+    "id": "t0de3237d1110",
+    "item_ids": [
+      "748de5f30199f862"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T11:00:00Z",
+    "state": "pending",
+    "title": "The Hoary ‘Humanitude’ of All of a Sudden",
     "topic_id": "us-politics"
   },
   {
@@ -5139,6 +5159,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T11:48:40.892959Z",
+    "id": "t2f32d6dd87be",
+    "item_ids": [
+      "3427441d8a731d56"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T11:00:00Z",
+    "state": "pending",
+    "title": "Progressives Oppose Big Corporations — Except When They Don’t",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-26T07:48:33.797897Z",
     "id": "t2f55cd11516b",
     "item_ids": [
@@ -5766,6 +5798,18 @@
     "last_item_at": "2026-11-25T05:01:14Z",
     "state": "pending",
     "title": "Hungary Threw Open Its Secret Police Files. Let the Finger Pointing Begin.",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-09T11:48:40.892959Z",
+    "id": "t3652b3a50bc0",
+    "item_ids": [
+      "fb751393addd8f45"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T10:23:58Z",
+    "state": "pending",
+    "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
     "topic_id": "world-news"
   },
   {
@@ -6740,7 +6784,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-25T11:45:25Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Happy Thanksgiving!",
     "topic_id": "world-news"
   },
@@ -7056,12 +7100,13 @@
     "item_ids": [
       "925502aab20d7ebe",
       "250a59170c3a0121",
-      "c8786e6f814323fb"
+      "c8786e6f814323fb",
+      "bafa804df987be1a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T15:13:10Z",
-    "state": "cooling",
-    "title": "Hezbollah · Lebanese · Government",
+    "last_item_at": "2026-12-09T11:45:42Z",
+    "state": "active",
+    "title": "Protests · Lebanon · Hezbollah · Government",
     "topic_id": "world-news"
   },
   {
@@ -8843,6 +8888,18 @@
     "last_item_at": "2026-11-24T16:00:05Z",
     "state": "pending",
     "title": "So You Want to Impeach the President",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T11:48:40.892959Z",
+    "id": "t5a3ed1c14039",
+    "item_ids": [
+      "d15bfafa5c77e894"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T11:40:19Z",
+    "state": "pending",
+    "title": "Niyad Bukele’s Haiti Gamble",
     "topic_id": "us-politics"
   },
   {
@@ -12840,7 +12897,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-25T11:00:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Chris · Van · Hollen",
     "topic_id": "world-news"
   },
@@ -14720,6 +14777,18 @@
     "state": "cooling",
     "title": "Anthropic · Initial · IPO · Public",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-09T11:48:40.892959Z",
+    "id": "t9f51b7db96b6",
+    "item_ids": [
+      "3a6ddf89179caf0c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T11:00:00Z",
+    "state": "pending",
+    "title": "The Kremlin Is Eating Its Own to Fund the Failing Ukraine War",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-24T10:48:41.839815Z",
@@ -17519,6 +17588,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-09T11:48:40.892959Z",
+    "id": "tbb267ec2b2b4",
+    "item_ids": [
+      "e916de0ef26b3134"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T11:47:25Z",
+    "state": "pending",
+    "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-07T15:14:37.024247Z",
     "id": "tbb2cd7170873",
     "item_ids": [
@@ -18650,7 +18731,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-06T11:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "When Multiculturalism Becomes Religion",
     "topic_id": "world-news"
   },
@@ -19888,12 +19969,13 @@
     "item_ids": [
       "0c2a37a3851ca649",
       "0207e0a9f12a4b12",
-      "ac625a97e8792fe1"
+      "ac625a97e8792fe1",
+      "a31533bb81a93768"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T06:00:00Z",
+    "last_item_at": "2026-12-09T11:00:10Z",
     "state": "active",
-    "title": "Is the Encryption Reckoning Coming?",
+    "title": "Inside the Freakout Over Encryption",
     "topic_id": "us-politics"
   },
   {
@@ -20659,7 +20741,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-06T11:00:04Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Revolution · Death",
     "topic_id": "world-news"
   },
@@ -21347,10 +21429,11 @@
       "7f15783d6b0ade90",
       "4d8fa26d887ae1c7",
       "276a43137ea7b095",
-      "2c5090405db27c7a"
+      "2c5090405db27c7a",
+      "95b19989a596548b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T05:46:52Z",
+    "last_item_at": "2026-12-09T10:38:36Z",
     "state": "active",
     "title": "Houthis · Houthi · Attack · Saudi",
     "topic_id": "world-news"
