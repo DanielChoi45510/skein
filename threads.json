@@ -127,10 +127,11 @@
       "e6c1ec0fa020e807",
       "002a067800b156df",
       "46ec838deb1c88d6",
-      "0fd7ccbc82b5627d"
+      "0fd7ccbc82b5627d",
+      "a4c451489944a0e9"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T08:39:30Z",
+    "last_item_at": "2026-12-09T09:56:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -190,10 +191,11 @@
       "5edbc1fda1a4e024",
       "9e30a11c43e4f223",
       "8b7de5d164fe0716",
-      "5b20d8c446f10f7e"
+      "5b20d8c446f10f7e",
+      "8c36372c4c9dca42"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T04:51:00Z",
+    "last_item_at": "2026-12-09T10:36:45Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -254,10 +256,13 @@
       "6805513e990d0860",
       "34aa9c38b7ebd265",
       "49ead186f1c3c493",
-      "7b1a92bc363e1994"
+      "7b1a92bc363e1994",
+      "80f40a674b22982e",
+      "dc6122b8945eb8ee",
+      "23735b1527c03750"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T03:09:29Z",
+    "last_item_at": "2026-12-09T10:11:52Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -413,10 +418,11 @@
       "1aab4d6ddc545cba",
       "081dc589a14e8330",
       "e71264944c69bcd5",
-      "61957d68e9dc6136"
+      "61957d68e9dc6136",
+      "bb72a3fdb433895e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T07:16:30Z",
+    "last_item_at": "2026-12-09T10:12:00Z",
     "state": "active",
     "title": "Industrials (incl. aerospace & defense)",
     "topic_id": "markets"
@@ -1667,7 +1673,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-25T10:35:43Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Rupee · Foreign",
     "topic_id": "world-news"
   },
@@ -1717,6 +1723,19 @@
     "last_item_at": "2026-11-24T11:42:20Z",
     "state": "pending",
     "title": "Rep. Raja Krishnamoorthi, D-Ill., on Trump's involvement in the stock market",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T10:48:25.589420Z",
+    "id": "t0aa32ba23f37",
+    "item_ids": [
+      "4dc9fb1b368ed59e",
+      "aec1e1946831fed2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T10:03:56Z",
+    "state": "active",
+    "title": "Barack · Obama",
     "topic_id": "us-politics"
   },
   {
@@ -5419,6 +5438,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T10:48:25.589420Z",
+    "id": "t326715073299",
+    "item_ids": [
+      "0cd3279174af0070"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-09T10:00:48Z",
+    "state": "pending",
+    "title": "Death at the Wellness Clinic",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-12-03T06:48:28.734938Z",
     "id": "t32aa509e3e23",
     "item_ids": [
@@ -7416,12 +7447,13 @@
       "c003dd77bd7e5150",
       "0d4ee2a386ca275a",
       "0ab970f62827df79",
-      "9ce468acf71052d1"
+      "9ce468acf71052d1",
+      "3f67c678fcb7be23"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T05:02:39Z",
+    "last_item_at": "2026-12-09T10:05:11Z",
     "state": "active",
-    "title": "AOC · Senate · Ocasio-Cortez · Run",
+    "title": "AOC · Ocasio-Cortez · Senate · Run",
     "topic_id": "us-politics"
   },
   {
@@ -7435,6 +7467,18 @@
     "state": "pending",
     "title": "Flights grounded in Belgium due to strike against austerity measures",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-09T10:48:25.589420Z",
+    "id": "t494e954e6641",
+    "item_ids": [
+      "a29094c58e397a1a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T10:03:50Z",
+    "state": "pending",
+    "title": "These Documents Are Missing From the Epstein Files",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T01:41:04.329483Z",
@@ -10746,6 +10790,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T10:48:25.589420Z",
+    "id": "t722b5cec664f",
+    "item_ids": [
+      "4d7c21bbc37c9174"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T22:09:55Z",
+    "state": "pending",
+    "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T21:48:22.806199Z",
     "id": "t7236f43f789a",
     "item_ids": [
@@ -11873,12 +11929,13 @@
       "0c299c460a57888a",
       "eda6f02f3e5e03bf",
       "bb1bffedab559a99",
-      "bea8c83cc315a3d0"
+      "bea8c83cc315a3d0",
+      "56ec8e92468d88ea"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T06:00:10Z",
+    "last_item_at": "2026-12-09T09:47:27Z",
     "state": "active",
-    "title": "Russia · Putin · Xi · Trump",
+    "title": "Trump · Russia · Putin · Xi",
     "topic_id": "world-news"
   },
   {
@@ -12723,12 +12780,13 @@
       "5c752ff32ffa497a",
       "72341af8198d5d24",
       "201d731ac94471f8",
-      "0d15e71ad4caa843"
+      "0d15e71ad4caa843",
+      "b3ce698485f9796d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T13:41:17Z",
+    "last_item_at": "2026-12-09T10:34:34Z",
     "state": "active",
-    "title": "Israel · Eisenkot · Government · Netanyahu",
+    "title": "Eisenkot · Government · Israel · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -13952,12 +14010,13 @@
       "b1172acbc961c3b7",
       "c182140a394be117",
       "fbabb4935b1e8851",
-      "674932bceb0dfb5b"
+      "674932bceb0dfb5b",
+      "381c105f53041608"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T06:09:33Z",
+    "last_item_at": "2026-12-09T09:31:05Z",
     "state": "active",
-    "title": "Strikes · Ukraine · Russian · Attack",
+    "title": "Strikes · Russia · Ukraine · Russian",
     "topic_id": "world-news"
   },
   {
@@ -15872,10 +15931,16 @@
       "edbda92efd74884e",
       "68a9943f30c12731",
       "aaf5efdbea3f7c0f",
-      "9f395910f26194e3"
+      "9f395910f26194e3",
+      "c13bc77250b34618",
+      "ff20dc80fb81fec9",
+      "98bad376df94239b",
+      "612ad607f657b701",
+      "7fe7b61513ea6baa",
+      "a39aded581b85683"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T22:56:49Z",
+    "last_item_at": "2026-12-09T10:04:07Z",
     "state": "active",
     "title": "Supreme · Court · Voter · Registration",
     "topic_id": "us-politics"
@@ -16362,6 +16427,18 @@
     "last_item_at": "2026-12-01T11:00:00Z",
     "state": "pending",
     "title": "Why Gridlock Is Deadly",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T10:48:25.589420Z",
+    "id": "tb0096bb9b2c8",
+    "item_ids": [
+      "a6ba235034bb4bb9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T06:52:25Z",
+    "state": "pending",
+    "title": "Indian sector diversity carries value in AI age, Macquarie says; sets Nifty target at 29,000",
     "topic_id": "us-politics"
   },
   {
@@ -17545,12 +17622,14 @@
       "7e89d2d72c6eb5ba",
       "4b471c093aaa892b",
       "92c28ed97e41ddf8",
-      "704e9da3dc420f2d"
+      "704e9da3dc420f2d",
+      "92d5254d321c163f",
+      "7208abf7d922a9e8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T18:06:01Z",
+    "last_item_at": "2026-12-09T10:09:29Z",
     "state": "active",
-    "title": "Far · Right · Spain · Election",
+    "title": "Far-Right · Right · Spain · Election",
     "topic_id": "world-news"
   },
   {
@@ -18574,6 +18653,18 @@
     "state": "active",
     "title": "When Multiculturalism Becomes Religion",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-09T10:48:25.589420Z",
+    "id": "tc87027f6e80a",
+    "item_ids": [
+      "e141daa74e1d9fbf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T10:01:25Z",
+    "state": "pending",
+    "title": "What Can Democrats Do to Make Raising a Family More Affordable?",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-25T04:48:48.459198Z",
@@ -21422,6 +21513,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T10:48:25.589420Z",
+    "id": "te9cd373ea7eb",
+    "item_ids": [
+      "f02fe5b712d21d0b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T10:24:22Z",
+    "state": "pending",
+    "title": "The Six Recent Memes That Help Explain Trump’s Psyche",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-04T22:48:29.878620Z",
     "id": "te9f500002188",
     "item_ids": [
@@ -22696,12 +22799,15 @@
       "9b6469f2d43ee31d",
       "fab0929c8bb9d910",
       "b2e0361dbe367de2",
-      "8c5e78e594ee957a"
+      "8c5e78e594ee957a",
+      "ad33927bfef7dff6",
+      "90caaceca5a28e11",
+      "ead51bfbffb1a2d4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T23:37:52Z",
+    "last_item_at": "2026-12-09T10:15:31Z",
     "state": "active",
-    "title": "Schumer · Chuck · Ocasio-Cortez · Senate",
+    "title": "Ocasio-Cortez · Schumer · Chuck · Senate",
     "topic_id": "us-politics"
   },
   {
