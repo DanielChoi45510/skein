@@ -131,10 +131,11 @@
       "46ec838deb1c88d6",
       "0fd7ccbc82b5627d",
       "a4c451489944a0e9",
-      "480b3a734a9c0275"
+      "480b3a734a9c0275",
+      "7b6df53faea6f1bc"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T09:56:00Z",
+    "last_item_at": "2026-12-09T22:18:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -276,10 +277,12 @@
       "1bc874a6c3139366",
       "613dbb5a10d3578d",
       "35cc269f0b8e1b6c",
-      "68ed6fbbf3a1e393"
+      "68ed6fbbf3a1e393",
+      "17ec5dce62a20479",
+      "aae1416ad99bdf28"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T21:25:00Z",
+    "last_item_at": "2026-12-09T22:45:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -1977,6 +1980,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T22:49:30.719137Z",
+    "id": "t0d04982dad56",
+    "item_ids": [
+      "d1a4fb412fcfeb96"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T20:14:00Z",
+    "state": "pending",
+    "title": "You Get the Congress You Pay For",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T12:48:33.857224Z",
     "id": "t0d09090c57da",
     "item_ids": [
@@ -2694,12 +2709,13 @@
     "created_at": "2026-12-09T20:48:32.867376Z",
     "id": "t15b9138dd526",
     "item_ids": [
-      "83de0d9748a9ad5a"
+      "83de0d9748a9ad5a",
+      "01c7f8cf84466805"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T20:10:58Z",
-    "state": "pending",
-    "title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
+    "last_item_at": "2026-12-09T21:47:46Z",
+    "state": "active",
+    "title": "Supreme · Court · Privacy",
     "topic_id": "us-politics"
   },
   {
@@ -3204,6 +3220,18 @@
     "last_item_at": "2026-12-01T11:03:39Z",
     "state": "pending",
     "title": "Trump envoys to give classified US Senate briefing as new Ukraine talks loom",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-09T22:49:30.719137Z",
+    "id": "t1ad7e84fada9",
+    "item_ids": [
+      "0884c13576adf62d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T22:45:00Z",
+    "state": "pending",
+    "title": "Opinion | It’s True: Canada Needs to Beef Up Its Military",
     "topic_id": "world-news"
   },
   {
@@ -4533,12 +4561,13 @@
     "created_at": "2026-12-09T04:48:45.988112Z",
     "id": "t2790db51c0a6",
     "item_ids": [
-      "d35fbb4cbe589cf4"
+      "d35fbb4cbe589cf4",
+      "55eb128b0328578c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T02:55:02Z",
-    "state": "pending",
-    "title": "US-Israel integration measures dropped from defense bill, sources say",
+    "last_item_at": "2026-12-09T22:24:55Z",
+    "state": "active",
+    "title": "US Congress backs more money for military, drops plan for closer Israel ties",
     "topic_id": "world-news"
   },
   {
@@ -7237,12 +7266,13 @@
     "created_at": "2026-12-07T09:48:38.509227Z",
     "id": "t43baefd2cea6",
     "item_ids": [
-      "c4b0947d27e8bd9f"
+      "c4b0947d27e8bd9f",
+      "0754feeb3507034d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T09:30:00Z",
-    "state": "pending",
-    "title": "EU Seeks European Growth With Merger Guidelines Revamp",
+    "last_item_at": "2026-12-09T22:36:00Z",
+    "state": "active",
+    "title": "Opinion | Spain’s Tax Turnaround Opportunity",
     "topic_id": "world-news"
   },
   {
@@ -7705,10 +7735,11 @@
       "0d4ee2a386ca275a",
       "0ab970f62827df79",
       "9ce468acf71052d1",
-      "3f67c678fcb7be23"
+      "3f67c678fcb7be23",
+      "fa715b405afeaf70"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T10:05:11Z",
+    "last_item_at": "2026-12-09T22:21:00Z",
     "state": "active",
     "title": "AOC · Ocasio-Cortez · Senate · Run",
     "topic_id": "us-politics"
@@ -8147,6 +8178,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T22:49:30.719137Z",
+    "id": "t4e4af946faba",
+    "item_ids": [
+      "3ce1082098ec4134"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T22:10:00Z",
+    "state": "pending",
+    "title": "China’s Censors Tackle Billionaire Romance and Other ‘Vulgar’ Microdrama Tropes",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T12:48:38.475626Z",
     "id": "t4e7f8bce89da",
     "item_ids": [
@@ -8193,6 +8236,18 @@
     "state": "pending",
     "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-09T22:49:30.719137Z",
+    "id": "t4f03aa9fc60a",
+    "item_ids": [
+      "2c69aedb33c52f5f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T06:34:19Z",
+    "state": "pending",
+    "title": "How friends risked a house deposit on radio rights after sandpapergate",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-02T10:48:38.078152Z",
@@ -8911,6 +8966,18 @@
     "state": "pending",
     "title": "Farewell",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-09T22:49:30.719137Z",
+    "id": "t569aa096300e",
+    "item_ids": [
+      "842704b44b0039a3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T22:20:37Z",
+    "state": "pending",
+    "title": "Trump Can’t Bully the Fed",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-27T06:48:41.542781Z",
@@ -9936,6 +10003,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T22:49:30.719137Z",
+    "id": "t62fe9cb3061e",
+    "item_ids": [
+      "f734e742cbff289c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T22:30:11Z",
+    "state": "pending",
+    "title": "Contra Don Colossus",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-27T14:48:31.834302Z",
     "id": "t630fd0a01cd3",
     "item_ids": [
@@ -10929,6 +11008,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T22:49:30.719137Z",
+    "id": "t6f8ec385945d",
+    "item_ids": [
+      "d2b7dbe3522d404c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T22:00:07Z",
+    "state": "pending",
+    "title": "A Gray Christmas in Japan? Inflation Is Hitting Holiday Joy.",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t6fcb97c08330",
     "item_ids": [
@@ -11202,12 +11293,13 @@
     "created_at": "2026-12-09T20:48:32.867376Z",
     "id": "t72b15ff71428",
     "item_ids": [
-      "41b3a88f22173036"
+      "41b3a88f22173036",
+      "ded3a2e84ef301d4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T19:32:35Z",
-    "state": "pending",
-    "title": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout",
+    "last_item_at": "2026-12-09T22:13:54Z",
+    "state": "active",
+    "title": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
     "topic_id": "us-politics"
   },
   {
@@ -12166,6 +12258,18 @@
     "state": "pending",
     "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-09T22:49:30.719137Z",
+    "id": "t7e21a050b6ff",
+    "item_ids": [
+      "2bd0dd0e30b9f55b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T19:55:07Z",
+    "state": "pending",
+    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-23T17:48:41.578622Z",
@@ -13930,6 +14034,18 @@
     "state": "pending",
     "title": "Trump Removes Longtime Sanctions on Azerbaijan",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T22:49:30.719137Z",
+    "id": "t9277af629fa9",
+    "item_ids": [
+      "670ef1c5ca3b7914"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T18:24:12Z",
+    "state": "pending",
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-26T11:48:42.917402Z",
@@ -20325,12 +20441,13 @@
     "id": "td48cd288bc3c",
     "item_ids": [
       "1a8573310b74de56",
-      "936f9b26474ac0c4"
+      "936f9b26474ac0c4",
+      "3d820016d217d775"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T17:26:00Z",
-    "state": "cooling",
-    "title": "‘Like the Walking Dead’: Life After Iran’s Bloody Crackdown",
+    "last_item_at": "2026-12-09T22:05:00Z",
+    "state": "active",
+    "title": "Iran · Dead",
     "topic_id": "world-news"
   },
   {
@@ -22709,10 +22826,11 @@
       "daf45e50d70c74de",
       "741346f9d265f52c",
       "8c9da99e78e3a3c3",
-      "d04989cb87e38bd3"
+      "d04989cb87e38bd3",
+      "a3fca2fce28637ce"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-09T16:59:29Z",
+    "last_item_at": "2026-12-09T21:52:43Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -23010,12 +23128,13 @@
     "created_at": "2026-12-07T22:48:42.056191Z",
     "id": "tf0ea7df52933",
     "item_ids": [
-      "0e9fd7bdc04224b9"
+      "0e9fd7bdc04224b9",
+      "1822493909a15bae"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T21:12:26Z",
-    "state": "pending",
-    "title": "Arkansas will suspend attorneys whose bar exam scores were manipulated in a grade-changing scandal",
+    "last_item_at": "2026-12-09T22:26:13Z",
+    "state": "active",
+    "title": "American Bar Association stripped of ability to accredit law schools",
     "topic_id": "us-politics"
   },
   {
