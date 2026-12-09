@@ -125,10 +125,12 @@
       "feea4375a5fcff81",
       "ff7e182f22d7548c",
       "e6c1ec0fa020e807",
-      "002a067800b156df"
+      "002a067800b156df",
+      "46ec838deb1c88d6",
+      "0fd7ccbc82b5627d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T13:39:00Z",
+    "last_item_at": "2026-12-09T08:39:30Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -9620,12 +9622,13 @@
     "item_ids": [
       "ff3dc73ff7f9f439",
       "dbebf8bcebe81698",
-      "726245130a50a41a"
+      "726245130a50a41a",
+      "2a5d9dc696843489"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T21:36:24Z",
+    "last_item_at": "2026-12-09T05:00:37Z",
     "state": "active",
-    "title": "York · 10 · Black · People",
+    "title": "York · Beating · Death · Black",
     "topic_id": "us-politics"
   },
   {
@@ -13935,12 +13938,13 @@
       "6faf391a3bdea36d",
       "b1172acbc961c3b7",
       "c182140a394be117",
-      "fbabb4935b1e8851"
+      "fbabb4935b1e8851",
+      "674932bceb0dfb5b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T05:54:58Z",
+    "last_item_at": "2026-12-09T06:09:33Z",
     "state": "active",
-    "title": "Strikes · Russian · Attack · Ukraine",
+    "title": "Strikes · Ukraine · Russian · Attack",
     "topic_id": "world-news"
   },
   {
@@ -16926,6 +16930,18 @@
     "last_item_at": "2026-11-24T10:02:22Z",
     "state": "dormant",
     "title": "I Was Disabled in Middle Age. It Opened Up the World.",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T08:48:40.470019Z",
+    "id": "tb6167a220b50",
+    "item_ids": [
+      "1c8dbbafc38a54cf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T08:00:00Z",
+    "state": "pending",
+    "title": "Drones and the Quality of Quantity | Interview: Travis Metz",
     "topic_id": "us-politics"
   },
   {
@@ -21904,6 +21920,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T08:48:40.470019Z",
+    "id": "ted56d7a0224b",
+    "item_ids": [
+      "d3c52dcd7822131d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T19:45:03Z",
+    "state": "pending",
+    "title": "UK's crumbling parliament set for £3 billion repair, with bigger bill to follow",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-07T07:48:25.757717Z",
     "id": "ted60a25e81bf",
     "item_ids": [
@@ -23011,6 +23039,18 @@
     "state": "cooling",
     "title": "Israel · Netanyahu",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T08:48:40.470019Z",
+    "id": "tf7d9e48a824d",
+    "item_ids": [
+      "d6959dd22b89628d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T18:22:10Z",
+    "state": "pending",
+    "title": "Mexico rules out serious cattle disease at US border crossing, exports to resume",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-05T13:48:43.030895Z",
