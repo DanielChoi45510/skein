@@ -194,10 +194,11 @@
       "9e30a11c43e4f223",
       "8b7de5d164fe0716",
       "5b20d8c446f10f7e",
-      "8c36372c4c9dca42"
+      "8c36372c4c9dca42",
+      "c2e057c196928f9b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T10:36:45Z",
+    "last_item_at": "2026-12-09T12:05:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -408,10 +409,11 @@
       "46b599658040941a",
       "445eb682f39a67ba",
       "78f04dabee846971",
-      "8e94c49803757b65"
+      "8e94c49803757b65",
+      "95bd8c898a0b7122"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T22:05:00Z",
+    "last_item_at": "2026-12-09T12:20:00Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -425,10 +427,11 @@
       "081dc589a14e8330",
       "e71264944c69bcd5",
       "61957d68e9dc6136",
-      "bb72a3fdb433895e"
+      "bb72a3fdb433895e",
+      "7fa2fc257ac569e6"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T10:12:00Z",
+    "last_item_at": "2026-12-09T12:30:02Z",
     "state": "active",
     "title": "Industrials (incl. aerospace & defense)",
     "topic_id": "markets"
@@ -2991,6 +2994,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-09T12:48:40.045209Z",
+    "id": "t1887c4a1577f",
+    "item_ids": [
+      "9aaf3571db527268"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T11:28:56Z",
+    "state": "pending",
+    "title": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-08T11:48:43.348404Z",
     "id": "t18c20ed28fac",
     "item_ids": [
@@ -3646,12 +3661,13 @@
     "created_at": "2026-12-08T12:48:28.407576Z",
     "id": "t206065b38419",
     "item_ids": [
-      "18c19570a448aee2"
+      "18c19570a448aee2",
+      "7ec12c4476713659"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T12:30:00Z",
-    "state": "pending",
-    "title": "2026 in Photos: How the First Months Unfolded",
+    "last_item_at": "2026-12-09T12:30:00Z",
+    "state": "active",
+    "title": "2026 · Photos",
     "topic_id": "world-news"
   },
   {
@@ -3781,12 +3797,13 @@
     "created_at": "2026-12-09T07:48:31.993707Z",
     "id": "t20e691a85a57",
     "item_ids": [
-      "84c5bf8f493ec1d0"
+      "84c5bf8f493ec1d0",
+      "839e1a6b3d2017a9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T05:21:32Z",
-    "state": "pending",
-    "title": "Iran declares public shutdown over flu outbreak and gas shortages",
+    "last_item_at": "2026-12-09T12:11:26Z",
+    "state": "active",
+    "title": "Iran · Flu",
     "topic_id": "world-news"
   },
   {
@@ -12082,6 +12099,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T12:48:40.045209Z",
+    "id": "t808b64264fd0",
+    "item_ids": [
+      "0258b8176010c1c1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T12:00:00Z",
+    "state": "pending",
+    "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-25T10:48:44.901744Z",
     "id": "t80aae370bc0b",
     "item_ids": [
@@ -12838,12 +12867,13 @@
       "72341af8198d5d24",
       "201d731ac94471f8",
       "0d15e71ad4caa843",
-      "b3ce698485f9796d"
+      "b3ce698485f9796d",
+      "c417349c15d65d6d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T10:34:34Z",
+    "last_item_at": "2026-12-09T10:46:51Z",
     "state": "active",
-    "title": "Eisenkot · Government · Israel · Netanyahu",
+    "title": "Eisenkot · Israel · Government · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -15357,12 +15387,13 @@
       "00db8273bad26871",
       "a6f3fedb9631e0ab",
       "df72021c513a4bbf",
-      "02ac3ac8f37b9027"
+      "02ac3ac8f37b9027",
+      "e4eb5086e47129e8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T20:23:33Z",
+    "last_item_at": "2026-12-09T12:10:33Z",
     "state": "active",
-    "title": "CEO · Jensen · Huang · Nvidia",
+    "title": "Jensen · Huang · CEO · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -16062,6 +16093,18 @@
     "state": "cooling",
     "title": "Valve · AI · Slop",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-09T12:48:40.045209Z",
+    "id": "tac5d8b4201a8",
+    "item_ids": [
+      "3b6e1ca08666391d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T12:00:00Z",
+    "state": "pending",
+    "title": "Obama on Jensen Huang and the U.S.-China Race",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-27T22:48:27.815057Z",
@@ -16814,12 +16857,13 @@
       "2325089c6d01bb01",
       "6aa2492e6f97f47b",
       "d8b8ade0c9a31764",
-      "9f2b65a75cda9e0c"
+      "9f2b65a75cda9e0c",
+      "1b4b38dfa254626b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T22:14:00Z",
+    "last_item_at": "2026-12-09T11:26:08Z",
     "state": "active",
-    "title": "Jensen · Huang · Nvidia · China",
+    "title": "Jensen · Nvidia · Huang · China",
     "topic_id": "world-news"
   },
   {
@@ -19893,10 +19937,11 @@
       "a14bb7ee5f1982f8",
       "20befa488175bfb8",
       "2630f56aaa4dc9ed",
-      "2d309876da951494"
+      "2d309876da951494",
+      "00ce26ebb2c366b5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T17:14:00Z",
+    "last_item_at": "2026-12-09T12:07:44Z",
     "state": "active",
     "title": "Google · Nano · Banana · 3",
     "topic_id": "ai-news"
@@ -20392,6 +20437,18 @@
     "state": "pending",
     "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T12:48:40.045209Z",
+    "id": "tdb9cd4e7f29a",
+    "item_ids": [
+      "18dd9eb7ba2ccdf0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T11:54:17Z",
+    "state": "pending",
+    "title": "Rubio is set to take questions on his political future and divisive Trump policies",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-25T08:48:31.062520Z",
