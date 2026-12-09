@@ -4332,6 +4332,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T04:48:45.988112Z",
+    "id": "t2790db51c0a6",
+    "item_ids": [
+      "d35fbb4cbe589cf4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T02:55:02Z",
+    "state": "pending",
+    "title": "US-Israel integration measures dropped from defense bill, sources say",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T20:48:27.182294Z",
     "id": "t27f58013906a",
     "item_ids": [
@@ -12259,7 +12271,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T04:13:52Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use",
     "topic_id": "us-politics"
   },
@@ -12964,7 +12976,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-25T04:31:18Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Islands · Security · Treaty · China",
     "topic_id": "world-news"
   },
@@ -13937,6 +13949,18 @@
     "state": "pending",
     "title": "Dario is hyping the dangers so OSS models are illegal and *he* stays in control",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-09T04:48:45.988112Z",
+    "id": "t99c1afc55a5d",
+    "item_ids": [
+      "c257130b2ba2e6bb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T04:01:28Z",
+    "state": "pending",
+    "title": "Plan for Biden Presidential Center Meets Pushback From Wilmington Library",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-01T18:48:55.877952Z",
@@ -18521,6 +18545,18 @@
     "topic_id": "health-wellbeing"
   },
   {
+    "created_at": "2026-12-09T04:48:45.988112Z",
+    "id": "tc9eef4da4cf8",
+    "item_ids": [
+      "31471b643b33d696"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T03:33:02Z",
+    "state": "pending",
+    "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T09:48:40.518489Z",
     "id": "tca654bae4236",
     "item_ids": [
@@ -21052,12 +21088,13 @@
       "2588ef5a87ae1164",
       "39c14bf1ed08bb14",
       "7f15783d6b0ade90",
-      "4d8fa26d887ae1c7"
+      "4d8fa26d887ae1c7",
+      "276a43137ea7b095"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T02:32:45Z",
+    "last_item_at": "2026-12-09T04:26:00Z",
     "state": "active",
-    "title": "Attack · Saudi · Houthis · Arabia",
+    "title": "Houthis · Attack · Saudi · Arabia",
     "topic_id": "world-news"
   },
   {
