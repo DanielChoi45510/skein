@@ -273,10 +273,13 @@
       "8855bc9babf29b29",
       "6e6c0702e593b7a9",
       "c9fe481fb2c54542",
-      "1bc874a6c3139366"
+      "1bc874a6c3139366",
+      "613dbb5a10d3578d",
+      "35cc269f0b8e1b6c",
+      "68ed6fbbf3a1e393"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T20:22:00Z",
+    "last_item_at": "2026-12-09T21:25:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -3047,10 +3050,11 @@
     "id": "t1887c4a1577f",
     "item_ids": [
       "9aaf3571db527268",
-      "23cb725eb1129b91"
+      "23cb725eb1129b91",
+      "25fb5afb845a5194"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T19:08:07Z",
+    "last_item_at": "2026-12-09T19:18:24Z",
     "state": "active",
     "title": "Federal · Reserve · Interest · Rates",
     "topic_id": "us-politics"
@@ -3743,6 +3747,18 @@
     "last_item_at": "2026-12-04T18:19:19Z",
     "state": "cooling",
     "title": "Ultraprocessed · Food",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T21:48:38.396192Z",
+    "id": "t207a8f912d45",
+    "item_ids": [
+      "f52e86e78e5895ed"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T21:15:08Z",
+    "state": "pending",
+    "title": "Lawsuit Challenges Extra Testing Time for Disabled Students in Law School",
     "topic_id": "us-politics"
   },
   {
@@ -8380,6 +8396,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T21:48:38.396192Z",
+    "id": "t512014dfe71c",
+    "item_ids": [
+      "20c6a17d423e5e31"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T18:43:50Z",
+    "state": "pending",
+    "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-25T17:48:40.108094Z",
     "id": "t5132ff4623d9",
     "item_ids": [
@@ -9430,6 +9458,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T21:48:38.396192Z",
+    "id": "t5dd7fb621d54",
+    "item_ids": [
+      "8215d5a2a1941a76"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T21:19:00Z",
+    "state": "pending",
+    "title": "Defeated by Big Sandwich, Elizabeth Warren Takes on Big Chips",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T10:48:47.324522Z",
     "id": "t5de0f62021ff",
     "item_ids": [
@@ -9771,6 +9811,18 @@
     "state": "pending",
     "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-09T21:48:38.396192Z",
+    "id": "t60e82a03db00",
+    "item_ids": [
+      "d07834eb3d561c92"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T09:00:00Z",
+    "state": "pending",
+    "title": "How much water and electricity does AI use?",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-01T21:48:30.512113Z",
@@ -10507,6 +10559,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T21:48:38.396192Z",
+    "id": "t6a6a8a005aac",
+    "item_ids": [
+      "fb4b58c9cacd627e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T21:02:37Z",
+    "state": "pending",
+    "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T01:48:37.108104Z",
     "id": "t6b1f141aeaab",
     "item_ids": [
@@ -10648,12 +10712,13 @@
     "id": "t6bff1910d3b4",
     "item_ids": [
       "6336ab0abb931959",
-      "1d4ee51d8ce2537e"
+      "1d4ee51d8ce2537e",
+      "28f5aaf2ca39de77"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T22:25:06Z",
-    "state": "cooling",
-    "title": "Ban · Chinese",
+    "last_item_at": "2026-12-09T21:22:53Z",
+    "state": "active",
+    "title": "House · Ban · Chinese",
     "topic_id": "us-politics"
   },
   {
@@ -15867,7 +15932,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T21:08:49Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Government · Tech",
     "topic_id": "us-politics"
   },
@@ -17293,6 +17358,18 @@
     "state": "pending",
     "title": "Vance, the Hillbilly Obama | Ruminant",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T21:48:38.396192Z",
+    "id": "tb3565002f82c",
+    "item_ids": [
+      "e03c36d2e8e8b1a6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T21:19:38Z",
+    "state": "pending",
+    "title": "He Changed Batman—and Comic Books—Forever",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -19481,6 +19558,18 @@
     "state": "cooling",
     "title": "Amazon · Ergo",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-09T21:48:38.396192Z",
+    "id": "tcbbe2650ef8b",
+    "item_ids": [
+      "3f09e9de5b81c5c7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T20:13:43Z",
+    "state": "pending",
+    "title": "Ukraine, US and European negotiators discuss further peace talks, security guarantees",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-27T08:25:14.654408Z",
@@ -21831,6 +21920,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T21:48:38.396192Z",
+    "id": "te61d06953cf9",
+    "item_ids": [
+      "9c3429c2b9dd7acb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T18:25:43Z",
+    "state": "pending",
+    "title": "Rubio cites cooperation between Syria and Israel",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T16:48:37.469686Z",
     "id": "te634fe8e0df6",
     "item_ids": [
@@ -21964,10 +22065,11 @@
       "4d8fa26d887ae1c7",
       "276a43137ea7b095",
       "2c5090405db27c7a",
-      "95b19989a596548b"
+      "95b19989a596548b",
+      "1df3feaf8aedb8b3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T10:38:36Z",
+    "last_item_at": "2026-12-09T20:56:19Z",
     "state": "active",
     "title": "Houthis · Houthi · Attack · Saudi",
     "topic_id": "world-news"
@@ -22627,10 +22729,11 @@
       "9530b892c6659971",
       "0b4acab2c6df5b82",
       "c84e60ded1206b94",
-      "220495436d184fe8"
+      "220495436d184fe8",
+      "567831e7d25e1773"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-08T19:58:54Z",
+    "last_item_at": "2026-12-09T21:02:00Z",
     "state": "active",
     "title": "Tablets",
     "topic_id": "tech-trackers"
@@ -22934,12 +23037,13 @@
       "6de15d8bbbb2c91f",
       "291ac92f825a2742",
       "e242a324ac5ae26a",
-      "28f9827c32e7f223"
+      "28f9827c32e7f223",
+      "312550c7231f84b4"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-28T03:00:00Z",
-    "state": "cooling",
-    "title": "Colombia · President",
+    "last_item_at": "2026-12-09T21:38:48Z",
+    "state": "active",
+    "title": "Colombia · President · Attack",
     "topic_id": "world-news"
   },
   {
@@ -24250,12 +24354,13 @@
       "ca98abee05b93965",
       "0834003b9a9c3910",
       "1d455940003fd120",
-      "215836d68b712716"
+      "215836d68b712716",
+      "602e2687e6bc14b6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T18:45:03Z",
-    "state": "cooling",
-    "title": "Trump · Jensen · Nvidia · Huang",
+    "last_item_at": "2026-12-09T21:15:28Z",
+    "state": "active",
+    "title": "Trump · Jensen · Huang · Nvidia",
     "topic_id": "ai-news"
   },
   {
