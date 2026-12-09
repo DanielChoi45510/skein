@@ -1241,6 +1241,18 @@
     "topic_id": "health-sleep"
   },
   {
+    "created_at": "2026-12-09T18:48:43.372515Z",
+    "id": "t063425a53f79",
+    "item_ids": [
+      "513302d87a06299b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T18:36:00Z",
+    "state": "pending",
+    "title": "Senate Majority Leader John Thune on Avoiding a Shutdown and the Senate GOP Record",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T17:48:25.286611Z",
     "id": "t06435fa9cf81",
     "item_ids": [
@@ -5977,12 +5989,13 @@
     "created_at": "2026-12-07T10:48:26.621181Z",
     "id": "t36ea62724c5c",
     "item_ids": [
-      "4fbe199640031b2d"
+      "4fbe199640031b2d",
+      "ffef3967f7d8af20"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T10:00:00Z",
-    "state": "pending",
-    "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+    "last_item_at": "2026-12-09T16:51:28Z",
+    "state": "active",
+    "title": "Lawmaker · AI",
     "topic_id": "us-politics"
   },
   {
@@ -6476,7 +6489,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T19:06:35Z",
-    "state": "pending",
+    "state": "active",
     "title": "Republicans pursue different paths to avoid a government shutdown, complicating prospects",
     "topic_id": "us-politics"
   },
@@ -7883,12 +7896,13 @@
     "created_at": "2026-12-08T17:48:45.011393Z",
     "id": "t4cf89ab6476d",
     "item_ids": [
-      "e237b2a29f57025d"
+      "e237b2a29f57025d",
+      "cc8d7ad7bc576971"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T17:01:00Z",
-    "state": "pending",
-    "title": "A Republican Party for Working Americans",
+    "last_item_at": "2026-12-09T18:27:00Z",
+    "state": "active",
+    "title": "A Better Alternative to Medicare for All",
     "topic_id": "us-politics"
   },
   {
@@ -10512,12 +10526,13 @@
     "id": "t6bafcb9d93ad",
     "item_ids": [
       "893fc6e5d8bfd640",
-      "88a59eb2c84c76aa"
+      "88a59eb2c84c76aa",
+      "aa7228af74d24d21"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T05:01:18Z",
-    "state": "cooling",
-    "title": "Sudan · War",
+    "last_item_at": "2026-12-09T18:07:00Z",
+    "state": "active",
+    "title": "War · Lead · Sudan",
     "topic_id": "world-news"
   },
   {
@@ -10709,12 +10724,13 @@
     "created_at": "2026-12-09T13:48:46.485822Z",
     "id": "t6ed4be82270e",
     "item_ids": [
-      "1b86eac928ba4e43"
+      "1b86eac928ba4e43",
+      "6540018657747361"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T13:35:00Z",
-    "state": "pending",
-    "title": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports",
+    "last_item_at": "2026-12-09T16:31:16Z",
+    "state": "active",
+    "title": "What are EU plans to cut high-risk reliance on countries like China?",
     "topic_id": "world-news"
   },
   {
@@ -11085,6 +11101,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T18:48:43.372515Z",
+    "id": "t734645a34c35",
+    "item_ids": [
+      "ec8b90af63b4e5ad"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T16:08:56Z",
+    "state": "pending",
+    "title": "An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T12:48:40.119316Z",
     "id": "t734fbf15bb3d",
     "item_ids": [
@@ -11168,12 +11196,13 @@
     "id": "t73fcc3423aaf",
     "item_ids": [
       "1eb7a35b81551dcb",
-      "22060533972c5baa"
+      "22060533972c5baa",
+      "85cc09394760c20a"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-24T15:57:00Z",
-    "state": "dormant",
-    "title": "Survivor Benefits Must Be Fixed by Congress",
+    "last_item_at": "2026-12-09T18:27:00Z",
+    "state": "active",
+    "title": "In Funding the Military, Congress Needs to Choose the Future",
     "topic_id": "us-politics"
   },
   {
@@ -13294,6 +13323,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T18:48:43.372515Z",
+    "id": "t8d8e60ba3bfd",
+    "item_ids": [
+      "d20655e32f2d49c9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T18:20:18Z",
+    "state": "pending",
+    "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-24T17:48:45.483947Z",
     "id": "t8d92c45f7e73",
     "item_ids": [
@@ -13521,6 +13562,18 @@
     "state": "pending",
     "title": "Cloudflare will be fully post-quantum in 2027",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-09T18:48:43.372515Z",
+    "id": "t90d279804bb8",
+    "item_ids": [
+      "35ce4eb8b802bc29"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T18:26:04Z",
+    "state": "pending",
+    "title": "Obama’s Case Against the Filibuster",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -22237,10 +22290,11 @@
       "2fa5afebeed16aa9",
       "f14499f98ea25fb7",
       "051d04c56f9e829f",
-      "407b654ad66604a7"
+      "407b654ad66604a7",
+      "9b149f574eb9c2da"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-09T14:47:09Z",
+    "last_item_at": "2026-12-09T18:45:15Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -22851,10 +22905,11 @@
       "101e111e50d30695",
       "0efd2245fe026c4c",
       "ea747cb6a33e56c3",
-      "7e2e830257797b85"
+      "7e2e830257797b85",
+      "d27d68d3be24f989"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T21:32:50Z",
+    "last_item_at": "2026-12-09T18:01:08Z",
     "state": "active",
     "title": "Trump · Republicans · Foreign · Nvidia",
     "topic_id": "us-politics"
