@@ -520,10 +520,11 @@
       "f278e6e24848e23f",
       "b9835e5b1618d92f",
       "b9eefefb144ddc78",
-      "5a8d8381daa95bf7"
+      "5a8d8381daa95bf7",
+      "f829766266726273"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T13:12:14Z",
+    "last_item_at": "2026-12-09T00:00:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -2119,7 +2120,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-25T00:42:52Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Trump Administration Pauses Joint Operations With Ecuador",
     "topic_id": "world-news"
   },
@@ -6487,12 +6488,13 @@
     "created_at": "2026-12-08T10:48:26.323866Z",
     "id": "t3ece7bb5f716",
     "item_ids": [
-      "634f70aa1963d201"
+      "634f70aa1963d201",
+      "409efd00f482f4e7"
     ],
     "kind": "question",
-    "last_item_at": "2026-12-08T10:00:31Z",
-    "state": "pending",
-    "title": "Cough Into This iPad and A.I. Will Tell You if You Have TB",
+    "last_item_at": "2026-12-09T00:48:49.918380Z",
+    "state": "active",
+    "title": "How accurate are simple tests for diagnosing tuberculosis in the lungs?",
     "topic_id": "health-wellbeing"
   },
   {
@@ -8947,7 +8949,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-25T00:38:01Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "US preparing to unveil plan for new tariffs on global trading partners",
     "topic_id": "world-news"
   },
@@ -13915,6 +13917,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T00:48:49.918380Z",
+    "id": "t9a49bc105fa5",
+    "item_ids": [
+      "2043254c33edbd5d"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-09T00:48:49.918380Z",
+    "state": "pending",
+    "title": "How does pharmaceutical company marketing and promotion influence doctors' prescribing behaviour?",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-11-23T09:48:40.518489Z",
     "id": "t9a5b9916738a",
     "item_ids": [
@@ -14161,6 +14175,19 @@
     "state": "pending",
     "title": "Linked billing on the Claude Platform",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-09T00:48:49.918380Z",
+    "id": "t9c91960eebcc",
+    "item_ids": [
+      "38b6c9aa2ef46919",
+      "ed2cd4e3206458c1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T00:09:58Z",
+    "state": "active",
+    "title": "Nuclear · Deal · Saudi · Arabia",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -15644,10 +15671,11 @@
       "200b8211cfc3919b",
       "edbda92efd74884e",
       "68a9943f30c12731",
-      "aaf5efdbea3f7c0f"
+      "aaf5efdbea3f7c0f",
+      "9f395910f26194e3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T18:04:11Z",
+    "last_item_at": "2026-12-08T22:56:49Z",
     "state": "active",
     "title": "Supreme · Court · Voter · Registration",
     "topic_id": "us-politics"
@@ -20927,12 +20955,13 @@
       "27e06dd7aadec00b",
       "cc9f8bfcbfe3eba0",
       "2588ef5a87ae1164",
-      "39c14bf1ed08bb14"
+      "39c14bf1ed08bb14",
+      "7f15783d6b0ade90"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T20:37:49Z",
+    "last_item_at": "2026-12-08T23:31:34Z",
     "state": "active",
-    "title": "Houthis · Arabia · Saudi · Attack",
+    "title": "Arabia · Saudi · Houthis · Attack",
     "topic_id": "world-news"
   },
   {
@@ -21612,7 +21641,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-06T00:28:49Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump · California · John · Wayne",
     "topic_id": "us-politics"
   },
