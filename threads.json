@@ -250,10 +250,11 @@
       "c60aa73561bc82e1",
       "6805513e990d0860",
       "34aa9c38b7ebd265",
-      "49ead186f1c3c493"
+      "49ead186f1c3c493",
+      "7b1a92bc363e1994"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T02:18:00Z",
+    "last_item_at": "2026-12-09T03:09:29Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -576,10 +577,11 @@
       "8c948c69785ca7a6",
       "da443d45199d94a7",
       "bcaab0ebf1db97c6",
-      "0f8a4a8e12467219"
+      "0f8a4a8e12467219",
+      "8b5382694103c16c"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T10:52:00Z",
+    "last_item_at": "2026-12-09T02:34:52Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -17897,6 +17899,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T03:48:40.014424Z",
+    "id": "tc283c4481660",
+    "item_ids": [
+      "345c415d309e92ec"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T03:32:57Z",
+    "state": "pending",
+    "title": "US House set to consider defense bill with new China chip restrictions",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-01T00:48:30.028723Z",
     "id": "tc2995621f072",
     "item_ids": [
@@ -21037,12 +21051,13 @@
       "cc9f8bfcbfe3eba0",
       "2588ef5a87ae1164",
       "39c14bf1ed08bb14",
-      "7f15783d6b0ade90"
+      "7f15783d6b0ade90",
+      "4d8fa26d887ae1c7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T23:31:34Z",
+    "last_item_at": "2026-12-09T02:32:45Z",
     "state": "active",
-    "title": "Arabia · Saudi · Houthis · Attack",
+    "title": "Attack · Saudi · Houthis · Arabia",
     "topic_id": "world-news"
   },
   {
@@ -21324,6 +21339,18 @@
     "state": "pending",
     "title": "It’s Safe to Cry on the Carousel of Happiness",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-12-09T03:48:40.014424Z",
+    "id": "tebc47968255e",
+    "item_ids": [
+      "75deef977d436cd9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T03:00:00Z",
+    "state": "pending",
+    "title": "WSJ Got a Rare Look at Southern Lebanon’s Scorched Earth",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-23T17:48:41.578622Z",
