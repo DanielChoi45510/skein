@@ -2436,6 +2436,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T07:48:31.993707Z",
+    "id": "t130961cdc4f4",
+    "item_ids": [
+      "4c4cd933f952b1f8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T03:31:09Z",
+    "state": "pending",
+    "title": "Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T00:48:37.793432Z",
     "id": "t130cf5ffa88a",
     "item_ids": [
@@ -3722,6 +3734,18 @@
     "last_item_at": "2026-12-01T12:02:35Z",
     "state": "pending",
     "title": "Ferraris and Lamborghinis linked to South African probe into fraud by foreign crime gangs",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-09T07:48:31.993707Z",
+    "id": "t20e691a85a57",
+    "item_ids": [
+      "84c5bf8f493ec1d0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T05:21:32Z",
+    "state": "pending",
+    "title": "Iran declares public shutdown over flu outbreak and gas shortages",
     "topic_id": "world-news"
   },
   {
@@ -5477,6 +5501,18 @@
     "state": "pending",
     "title": "The Great Estrogen Squeeze",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T07:48:31.993707Z",
+    "id": "t33471113ec23",
+    "item_ids": [
+      "e2f84ab294c2eeea"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T04:47:48Z",
+    "state": "pending",
+    "title": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-27T05:48:38.526791Z",
@@ -7376,12 +7412,13 @@
       "ddbd2dc7c0ea80a6",
       "c003dd77bd7e5150",
       "0d4ee2a386ca275a",
-      "0ab970f62827df79"
+      "0ab970f62827df79",
+      "9ce468acf71052d1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T20:23:00Z",
+    "last_item_at": "2026-12-09T05:02:39Z",
     "state": "active",
-    "title": "AOC · Senate · Run · Decision",
+    "title": "AOC · Senate · Ocasio-Cortez · Run",
     "topic_id": "us-politics"
   },
   {
@@ -13897,12 +13934,13 @@
       "e61dad652089a29b",
       "6faf391a3bdea36d",
       "b1172acbc961c3b7",
-      "c182140a394be117"
+      "c182140a394be117",
+      "fbabb4935b1e8851"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T20:41:31Z",
+    "last_item_at": "2026-12-09T05:54:58Z",
     "state": "active",
-    "title": "Russian · Ukraine · Strikes · Kyiv",
+    "title": "Strikes · Russian · Attack · Ukraine",
     "topic_id": "world-news"
   },
   {
@@ -20130,6 +20168,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T07:48:31.993707Z",
+    "id": "tdb5d0a901137",
+    "item_ids": [
+      "ffa1ef654525bf9f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T06:49:16Z",
+    "state": "pending",
+    "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T08:48:31.062520Z",
     "id": "tdbabcdbd8966",
     "item_ids": [
@@ -21164,12 +21214,13 @@
       "39c14bf1ed08bb14",
       "7f15783d6b0ade90",
       "4d8fa26d887ae1c7",
-      "276a43137ea7b095"
+      "276a43137ea7b095",
+      "2c5090405db27c7a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T04:26:00Z",
+    "last_item_at": "2026-12-09T05:46:52Z",
     "state": "active",
-    "title": "Houthis · Attack · Saudi · Arabia",
+    "title": "Houthis · Houthi · Attack · Saudi",
     "topic_id": "world-news"
   },
   {
