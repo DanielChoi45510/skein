@@ -736,10 +736,11 @@
       "1f0b73830774f548",
       "82db1e6fd37b17b7",
       "bb02b99ca261f06b",
-      "0721522a9542f6e1"
+      "0721522a9542f6e1",
+      "598776ee3216153c"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-06T10:00:10Z",
+    "last_item_at": "2026-12-09T23:24:22Z",
     "state": "active",
     "title": "Consumer Staples",
     "topic_id": "markets"
@@ -1238,6 +1239,18 @@
     "state": "cooling",
     "title": "China · Weapon",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-09T23:48:42.913292Z",
+    "id": "t0620d0aba3bc",
+    "item_ids": [
+      "35c664ef05548872"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T23:09:22Z",
+    "state": "pending",
+    "title": "Michigan's mess is expensive, paying tens of millions for coaches and ADs they don't have",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-04T00:48:57.190767Z",
@@ -3331,11 +3344,12 @@
     "item_ids": [
       "533f6df34f5c0c1f",
       "8e7d89d8ee2bceb2",
-      "9a532622b2072887"
+      "9a532622b2072887",
+      "e805c4722a935bf9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T16:12:00Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-09T23:00:00Z",
+    "state": "active",
     "title": "Marco · Rubio · Foreign · Policy",
     "topic_id": "world-news"
   },
@@ -4961,12 +4975,13 @@
     "item_ids": [
       "35622e0b48a70173",
       "78a8ea86b4dcee2f",
-      "bf211f91c32bf302"
+      "bf211f91c32bf302",
+      "e7c744dd7f0af3c9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T20:28:41Z",
+    "last_item_at": "2026-12-09T21:34:37Z",
     "state": "active",
-    "title": "Pelosi · Congress · Farewell",
+    "title": "Nancy · Pelosi · House · Congress",
     "topic_id": "us-politics"
   },
   {
@@ -4980,6 +4995,18 @@
     "state": "pending",
     "title": "GLOBAL ECONOMY Asia's factory activity expands, outlook clouded by AI uncertainty",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-09T23:48:42.913292Z",
+    "id": "t2c911200b918",
+    "item_ids": [
+      "977eea0bd1ad1af6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T18:40:41Z",
+    "state": "pending",
+    "title": "FCC chair says agency will bar some new tech imports on national security grounds",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-30T10:48:37.088411Z",
@@ -5259,6 +5286,18 @@
     "state": "pending",
     "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
     "topic_id": "jobs-market"
+  },
+  {
+    "created_at": "2026-12-09T23:48:42.913292Z",
+    "id": "t2e951a1d14de",
+    "item_ids": [
+      "6faebd36e1a137c9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T22:44:00Z",
+    "state": "pending",
+    "title": "Alarming Liberal Groups, a Left-Leaning Nonprofit Slides Toward Collapse",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -9257,6 +9296,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T23:48:42.913292Z",
+    "id": "t5b104505e900",
+    "item_ids": [
+      "822183e31b890ff0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T23:20:11Z",
+    "state": "pending",
+    "title": "Columns Begin to Go Up at President Trump’s White House Ballroom",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t5b25431d5ae9",
     "item_ids": [
@@ -9359,10 +9410,11 @@
     "item_ids": [
       "3d3c50d3e4185ba8",
       "752679b9c43eaf88",
-      "13b4ca916f828c04"
+      "13b4ca916f828c04",
+      "1b8841366d1a1b98"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T15:45:58Z",
+    "last_item_at": "2026-12-09T18:01:04Z",
     "state": "active",
     "title": "Germany · Merz · AfD · State",
     "topic_id": "world-news"
@@ -9468,12 +9520,13 @@
       "ff7833693fa2a067",
       "a1de396d3910fa2e",
       "1e64b36b869d8d72",
-      "9aaa3714ce73d712"
+      "9aaa3714ce73d712",
+      "55fc62274a1356a0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T18:00:00Z",
+    "last_item_at": "2026-12-09T23:19:04Z",
     "state": "active",
-    "title": "OpenAI · Partner · Partnership · ChatGPT",
+    "title": "OpenAI · ChatGPT · Interventions · Partner",
     "topic_id": "ai-news"
   },
   {
@@ -10105,12 +10158,13 @@
       "ff3dc73ff7f9f439",
       "dbebf8bcebe81698",
       "726245130a50a41a",
-      "2a5d9dc696843489"
+      "2a5d9dc696843489",
+      "3ff5c58647a4bd3d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T05:00:37Z",
+    "last_item_at": "2026-12-09T22:39:42Z",
     "state": "active",
-    "title": "York · Beating · Death · Black",
+    "title": "Chinese · York · Death · Black",
     "topic_id": "us-politics"
   },
   {
@@ -10792,12 +10846,13 @@
     "item_ids": [
       "6336ab0abb931959",
       "1d4ee51d8ce2537e",
-      "28f5aaf2ca39de77"
+      "28f5aaf2ca39de77",
+      "0a1fb5a12a24206a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T21:22:53Z",
+    "last_item_at": "2026-12-09T22:52:18Z",
     "state": "active",
-    "title": "House · Ban · Chinese",
+    "title": "House · Chinese · Car · Ban",
     "topic_id": "us-politics"
   },
   {
@@ -13549,6 +13604,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T23:48:42.913292Z",
+    "id": "t8caaf3bb2f52",
+    "item_ids": [
+      "6a8ccbfe2f7c433c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T23:08:16Z",
+    "state": "pending",
+    "title": "Trump Orders Review of Pardon Industry He Helped Create",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-02T17:48:44.079029Z",
     "id": "t8d14a596d8e4",
     "item_ids": [
@@ -15979,6 +16046,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T23:48:42.913292Z",
+    "id": "ta5a9d5d11359",
+    "item_ids": [
+      "3ac44f90423d06d4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T23:37:32Z",
+    "state": "pending",
+    "title": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T11:48:25.998267Z",
     "id": "ta5e30c41924b",
     "item_ids": [
@@ -16726,6 +16805,18 @@
     "state": "pending",
     "title": "In Movies and Politics, Money Gets You Only So Far",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T23:48:42.913292Z",
+    "id": "tad8884822277",
+    "item_ids": [
+      "f22f5477db3c69c5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T23:24:00Z",
+    "state": "pending",
+    "title": "The Houthis Are Destabilizing the Middle East. Who Are They?",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -20463,6 +20554,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-09T23:48:42.913292Z",
+    "id": "td49b72f88413",
+    "item_ids": [
+      "1f6de7857a624a95"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T23:00:06Z",
+    "state": "pending",
+    "title": "Trump Officials Broke Law by Campaigning Against Mamdani, Watchdog Says",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T11:48:23.043049Z",
     "id": "td4d9f07feb3d",
     "item_ids": [
@@ -20687,12 +20790,13 @@
     "id": "td6d68798bcef",
     "item_ids": [
       "dbf79343294f2698",
-      "acc21b1677425d8e"
+      "acc21b1677425d8e",
+      "cdff14c812e0e7aa"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T05:39:14Z",
+    "last_item_at": "2026-12-09T22:49:00Z",
     "state": "active",
-    "title": "Morning Bid: The Fed after 'peak Trump'",
+    "title": "The Working Man’s Interest Rate Hike",
     "topic_id": "us-politics"
   },
   {
@@ -23003,6 +23107,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-09T23:48:42.913292Z",
+    "id": "tef38bd6f28d6",
+    "item_ids": [
+      "61ab7e06d68cf8e5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T23:13:10Z",
+    "state": "pending",
+    "title": "More sex abuse survivors sue groups for allegedly covering for César Chavez",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T07:48:38.314750Z",
     "id": "tef48bbe0f75c",
     "item_ids": [
@@ -23129,12 +23245,13 @@
     "id": "tf0ea7df52933",
     "item_ids": [
       "0e9fd7bdc04224b9",
-      "1822493909a15bae"
+      "1822493909a15bae",
+      "f41d0744355e1249"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T22:26:13Z",
+    "last_item_at": "2026-12-09T23:35:57Z",
     "state": "active",
-    "title": "American Bar Association stripped of ability to accredit law schools",
+    "title": "Attorneys · Law · Bar · Arkansas",
     "topic_id": "us-politics"
   },
   {
