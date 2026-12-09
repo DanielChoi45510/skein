@@ -271,10 +271,12 @@
       "6c8638d168d133e0",
       "0d24312979791744",
       "8855bc9babf29b29",
-      "6e6c0702e593b7a9"
+      "6e6c0702e593b7a9",
+      "c9fe481fb2c54542",
+      "1bc874a6c3139366"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T19:05:35Z",
+    "last_item_at": "2026-12-09T20:22:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -2686,6 +2688,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T20:48:32.867376Z",
+    "id": "t15b9138dd526",
+    "item_ids": [
+      "83de0d9748a9ad5a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T20:10:58Z",
+    "state": "pending",
+    "title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T17:48:25.286611Z",
     "id": "t15c3d18d819c",
     "item_ids": [
@@ -3263,7 +3277,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-06T19:59:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Warren · Buffett · Right · Legacy",
     "topic_id": "us-politics"
   },
@@ -4022,6 +4036,18 @@
     "state": "cooling",
     "title": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T20:48:32.867376Z",
+    "id": "t229dd93a0c5c",
+    "item_ids": [
+      "24dced7352059425"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T20:36:40Z",
+    "state": "pending",
+    "title": "Swedish Academic Andreas Malm Was Expelled From France. Why?",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -4889,12 +4915,13 @@
     "id": "t2c366428ebc2",
     "item_ids": [
       "35622e0b48a70173",
-      "78a8ea86b4dcee2f"
+      "78a8ea86b4dcee2f",
+      "bf211f91c32bf302"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T09:43:29Z",
+    "last_item_at": "2026-12-09T20:28:41Z",
     "state": "active",
-    "title": "Pelosi · Farewell · Congress",
+    "title": "Pelosi · Congress · Farewell",
     "topic_id": "us-politics"
   },
   {
@@ -6348,6 +6375,18 @@
     "last_item_at": "2026-11-21T13:58:04Z",
     "state": "dormant",
     "title": "Can a Country Be Guilty of Genocide? Finally, the Answer Is Yes.",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T20:48:32.867376Z",
+    "id": "t39aaa0bf2873",
+    "item_ids": [
+      "99d618937b805f92"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T14:42:04Z",
+    "state": "pending",
+    "title": "EU export ban on battery waste to non-OECD countries takes effect",
     "topic_id": "us-politics"
   },
   {
@@ -9333,12 +9372,13 @@
     "item_ids": [
       "ff7833693fa2a067",
       "a1de396d3910fa2e",
-      "1e64b36b869d8d72"
+      "1e64b36b869d8d72",
+      "9aaa3714ce73d712"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T01:05:00Z",
-    "state": "cooling",
-    "title": "OpenAI · Partnership · Bring · ChatGPT",
+    "last_item_at": "2026-12-09T18:00:00Z",
+    "state": "active",
+    "title": "OpenAI · Partner · Partnership · ChatGPT",
     "topic_id": "ai-news"
   },
   {
@@ -9815,7 +9855,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-25T20:38:48Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Global · Youth",
     "topic_id": "world-news"
   },
@@ -11094,6 +11134,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T20:48:32.867376Z",
+    "id": "t72b15ff71428",
+    "item_ids": [
+      "41b3a88f22173036"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T19:32:35Z",
+    "state": "pending",
+    "title": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-08T11:48:43.348404Z",
     "id": "t72db5daa1440",
     "item_ids": [
@@ -12211,12 +12263,13 @@
       "eda6f02f3e5e03bf",
       "bb1bffedab559a99",
       "bea8c83cc315a3d0",
-      "56ec8e92468d88ea"
+      "56ec8e92468d88ea",
+      "29c1a96868b240c2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T09:47:27Z",
+    "last_item_at": "2026-12-09T19:25:51Z",
     "state": "active",
-    "title": "Trump · Russia · Putin · Xi",
+    "title": "Russia · Putin · Xi · Trump",
     "topic_id": "world-news"
   },
   {
@@ -13609,10 +13662,11 @@
       "dd340761d3366efc",
       "7c01422624a1fc02",
       "437060b1e3cda258",
-      "8bd110fc608d10b4"
+      "8bd110fc608d10b4",
+      "c3395bb51b37b7cf"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T22:41:00Z",
+    "last_item_at": "2026-12-09T20:42:52Z",
     "state": "active",
     "title": "Iran · War · Blockade · U.S",
     "topic_id": "world-news"
@@ -17420,7 +17474,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-06T19:58:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Poland · NATO · Russian · Europe",
     "topic_id": "world-news"
   },
@@ -20642,6 +20696,18 @@
     "last_item_at": "2026-11-25T13:02:14Z",
     "state": "pending",
     "title": "Russian attack damages Ukraine's energy and gas sites, cuts power in five regions",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-09T20:48:32.867376Z",
+    "id": "td95152253706",
+    "item_ids": [
+      "2baa4cd1d7dda0c0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T19:37:00Z",
+    "state": "pending",
+    "title": "The Case for a $1.5 Trillion U.S. Military Budget",
     "topic_id": "world-news"
   },
   {
