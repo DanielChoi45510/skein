@@ -2685,10 +2685,11 @@
       "8fdf28f61edc302e",
       "be1b86c481c302c6",
       "3159b97282b2cc36",
-      "dfd262922e582882"
+      "dfd262922e582882",
+      "8a7d1a62092ecfa4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T23:58:28Z",
+    "last_item_at": "2026-12-09T05:52:48Z",
     "state": "active",
     "title": "Datasette · Advent · Data",
     "topic_id": "ai-news"
@@ -7125,6 +7126,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T06:48:35.940388Z",
+    "id": "t4626aa6aaa64",
+    "item_ids": [
+      "b0c0c86193667635"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T06:00:00Z",
+    "state": "pending",
+    "title": "The Wrong Time for Senator AOC",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-06T17:48:40.107893Z",
     "id": "t462ae5948f59",
     "item_ids": [
@@ -10054,6 +10067,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T06:48:35.940388Z",
+    "id": "t6a00011881d4",
+    "item_ids": [
+      "8dbbf85c9ef68368"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T06:02:00Z",
+    "state": "pending",
+    "title": "The Right’s New Push to Discredit the Ghost of USAID",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T19:48:37.851435Z",
     "id": "t6a04c40ae6a9",
     "item_ids": [
@@ -11794,10 +11819,11 @@
       "5929f2c709094bfb",
       "0c299c460a57888a",
       "eda6f02f3e5e03bf",
-      "bb1bffedab559a99"
+      "bb1bffedab559a99",
+      "bea8c83cc315a3d0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T17:23:03Z",
+    "last_item_at": "2026-12-09T06:00:10Z",
     "state": "active",
     "title": "Russia · Putin · Xi · Trump",
     "topic_id": "world-news"
@@ -11814,6 +11840,18 @@
     "state": "active",
     "title": "Data · Center",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T06:48:35.940388Z",
+    "id": "t7fb26b9bc818",
+    "item_ids": [
+      "a8f206ad39384a27"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T05:58:34Z",
+    "state": "pending",
+    "title": "UN warns drug money is fuelling violence across Africa",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T18:48:44.853502Z",
@@ -15338,6 +15376,18 @@
     "state": "pending",
     "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-09T06:48:35.940388Z",
+    "id": "ta7af364b19e3",
+    "item_ids": [
+      "0607bf69e4a50b77"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T02:54:24Z",
+    "state": "pending",
+    "title": "Senate releases text of temporary spending bill to avert December 12 US government shutdown",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-03T16:48:42.723713Z",
