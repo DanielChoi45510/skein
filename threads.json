@@ -245,10 +245,12 @@
       "22a7b0e4863c7173",
       "28e600f1a6747e40",
       "2e18c8b06a353829",
-      "952cbb32d7588aa6"
+      "952cbb32d7588aa6",
+      "c60aa73561bc82e1",
+      "6805513e990d0860"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T22:13:36Z",
+    "last_item_at": "2026-12-09T01:38:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -349,10 +351,11 @@
       "e661fecb8a62dfdf",
       "04e8e8a202e7600b",
       "8bf6e0215281af53",
-      "4809516effb90a60"
+      "4809516effb90a60",
+      "4e9950b1a5f4b0f4"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-07T14:29:39Z",
+    "last_item_at": "2026-12-09T01:00:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -2674,12 +2677,13 @@
     "item_ids": [
       "8fdf28f61edc302e",
       "be1b86c481c302c6",
-      "3159b97282b2cc36"
+      "3159b97282b2cc36",
+      "dfd262922e582882"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T21:40:29Z",
+    "last_item_at": "2026-12-08T23:58:28Z",
     "state": "active",
-    "title": "Datasette · Data · Advent",
+    "title": "Datasette · Advent · Data",
     "topic_id": "ai-news"
   },
   {
@@ -13125,6 +13129,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T01:48:50.519106Z",
+    "id": "t91af491cbf4f",
+    "item_ids": [
+      "d6305e9604d6978a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T00:26:13Z",
+    "state": "pending",
+    "title": "Trump AI task force to host cybersecurity roundtable with critical infrastructure executives, official says",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-02T16:48:44.051110Z",
     "id": "t91bfbaa452bb",
     "item_ids": [
@@ -20275,6 +20291,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T01:48:50.519106Z",
+    "id": "tde5e29962354",
+    "item_ids": [
+      "3ebb8c2afd4e3886"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T01:00:00Z",
+    "state": "pending",
+    "title": "Robot Soldiers, Satellites Help China Push Boundaries of Military Tech",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-06T11:48:52.466672Z",
     "id": "tde84fcb49944",
     "item_ids": [
@@ -21552,10 +21580,12 @@
       "d71d924b7f2107e0",
       "b58801490867d824",
       "d5add56400aaa91e",
-      "a45b6fe267102956"
+      "a45b6fe267102956",
+      "457df774b85ce941",
+      "549cdbf355b08297"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-08T21:42:07Z",
+    "last_item_at": "2026-12-09T01:21:21Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
