@@ -186,10 +186,11 @@
       "cd89e7cbd8b06875",
       "2174488ae86ea41e",
       "5edbc1fda1a4e024",
-      "9e30a11c43e4f223"
+      "9e30a11c43e4f223",
+      "8b7de5d164fe0716"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T15:27:00Z",
+    "last_item_at": "2026-12-09T02:21:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -247,10 +248,12 @@
       "2e18c8b06a353829",
       "952cbb32d7588aa6",
       "c60aa73561bc82e1",
-      "6805513e990d0860"
+      "6805513e990d0860",
+      "34aa9c38b7ebd265",
+      "49ead186f1c3c493"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T01:38:00Z",
+    "last_item_at": "2026-12-09T02:18:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -352,10 +355,11 @@
       "04e8e8a202e7600b",
       "8bf6e0215281af53",
       "4809516effb90a60",
-      "4e9950b1a5f4b0f4"
+      "4e9950b1a5f4b0f4",
+      "f9b47b8db3eb96fb"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T01:00:00Z",
+    "last_item_at": "2026-12-09T02:00:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -7068,6 +7072,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T02:36:24.003084Z",
+    "id": "t45f0cb444477",
+    "item_ids": [
+      "cef1cd5208dce99b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T02:01:22Z",
+    "state": "pending",
+    "title": "Kazuo Ishiguro on a World Without Work",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t45fb3841fd8f",
     "item_ids": [
@@ -10119,6 +10135,18 @@
     "state": "pending",
     "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T02:36:24.003084Z",
+    "id": "t6b6ae5913ed3",
+    "item_ids": [
+      "96e8052bb397bf64"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-08T23:14:18Z",
+    "state": "pending",
+    "title": "Thailand in diplomatic tug-of-war after detaining Myanmar rebel commander",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -14476,6 +14504,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T02:36:24.003084Z",
+    "id": "t9f4276e2af5f",
+    "item_ids": [
+      "2105c86d91d22a98"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T00:41:00Z",
+    "state": "pending",
+    "title": "Here are the Democrats emerging as potential 2028 US presidential candidates",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t9f492d3d7aeb",
     "item_ids": [
@@ -18557,6 +18597,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T02:36:24.003084Z",
+    "id": "tcb6b2637082a",
+    "item_ids": [
+      "0040ea2932362e2b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T02:13:00Z",
+    "state": "pending",
+    "title": "A Messy, Wide-Open Race for President",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T22:38:09.702477Z",
     "id": "tcb8a5f83859f",
     "item_ids": [
@@ -18634,12 +18686,13 @@
     "created_at": "2026-12-08T18:48:45.332553Z",
     "id": "tcc8dabfdb651",
     "item_ids": [
-      "3405cfd6142e5fe0"
+      "3405cfd6142e5fe0",
+      "798dedfa27a751aa"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T18:31:00Z",
-    "state": "pending",
-    "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+    "last_item_at": "2026-12-09T00:15:44Z",
+    "state": "active",
+    "title": "US civil rights agency drops 60-year-old requirement for companies to report demographic data",
     "topic_id": "us-politics"
   },
   {
@@ -23042,12 +23095,13 @@
     "created_at": "2026-12-08T07:48:41.033947Z",
     "id": "tfa602751c4d8",
     "item_ids": [
-      "d779f687c4f41e6b"
+      "d779f687c4f41e6b",
+      "346e807ef6f43773"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T05:57:20Z",
-    "state": "pending",
-    "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says",
+    "last_item_at": "2026-12-08T23:14:35Z",
+    "state": "active",
+    "title": "How fake news sparked Indonesian Papua's deadliest riots in more than a decade",
     "topic_id": "world-news"
   },
   {
