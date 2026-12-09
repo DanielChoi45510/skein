@@ -39,10 +39,11 @@
       "bd41cad650d9c4bb",
       "b302f0a91c4ebb51",
       "de2f96ecb45cb1d2",
-      "af2fa7e79b3c221b"
+      "af2fa7e79b3c221b",
+      "b5a53e94afb8f3ba"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-03T16:41:50Z",
+    "last_item_at": "2026-12-09T12:44:50Z",
     "state": "active",
     "title": "Consumer Discretionary",
     "topic_id": "markets"
@@ -547,10 +548,11 @@
       "b9835e5b1618d92f",
       "b9eefefb144ddc78",
       "5a8d8381daa95bf7",
-      "f829766266726273"
+      "f829766266726273",
+      "135650285747c2d7"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T00:00:00Z",
+    "last_item_at": "2026-12-09T12:49:43Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -1481,7 +1483,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-06T13:04:25Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Bondi · Beach · Shooting",
     "topic_id": "world-news"
   },
@@ -6090,6 +6092,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-09T13:48:46.485822Z",
+    "id": "t384a5e695f39",
+    "item_ids": [
+      "5c89187b00720cb7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T13:00:00Z",
+    "state": "pending",
+    "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-05T18:48:28.426462Z",
     "id": "t3851aae9d14e",
     "item_ids": [
@@ -6765,6 +6779,18 @@
     "state": "active",
     "title": "Israeli · West · Bank · Attacks",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-09T13:48:46.485822Z",
+    "id": "t3fc8129faca4",
+    "item_ids": [
+      "1b792739e72b2ebc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T12:01:02Z",
+    "state": "pending",
+    "title": "National Australia Bank says cyberattack disrupts banking services",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-01T06:48:39.201242Z",
@@ -10591,6 +10617,18 @@
     "last_item_at": "2026-11-30T06:28:29Z",
     "state": "pending",
     "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-09T13:48:46.485822Z",
+    "id": "t6ed4be82270e",
+    "item_ids": [
+      "1b86eac928ba4e43"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T13:35:00Z",
+    "state": "pending",
+    "title": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports",
     "topic_id": "world-news"
   },
   {
@@ -15017,6 +15055,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T13:48:46.485822Z",
+    "id": "ta2084cc1001b",
+    "item_ids": [
+      "97cf5a651bb3886f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T13:23:58Z",
+    "state": "pending",
+    "title": "Three portfolio plays for investors looking beyond the AI whiplash",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-24T10:48:41.839815Z",
     "id": "ta22f0be232e8",
     "item_ids": [
@@ -18067,7 +18117,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-25T13:27:36Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Watch: How the Russia-Ukraine war tore my family apart",
     "topic_id": "world-news"
   },
@@ -19210,6 +19260,18 @@
     "state": "pending",
     "title": "Euro-Office comes to your desktop with the Nextcloud Office Desktop app",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-09T13:48:46.485822Z",
+    "id": "tce0f9c0a11ba",
+    "item_ids": [
+      "4e49f1a16716e4c6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T11:13:33Z",
+    "state": "pending",
+    "title": "France to hold fresh discussions on changing dates of 2027 presidential election",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -20475,6 +20537,18 @@
     "topic_id": "health-wellbeing"
   },
   {
+    "created_at": "2026-12-09T13:48:46.485822Z",
+    "id": "tdbc44bfbe453",
+    "item_ids": [
+      "26edf30278d560a7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-05T13:10:58Z",
+    "state": "pending",
+    "title": "Why did big pharmaceutical companies abandon antibiotics?",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-08T08:48:30.564743Z",
     "id": "tdbe611270c71",
     "item_ids": [
@@ -21255,6 +21329,18 @@
     "state": "cooling",
     "title": "Ally · Watchdog · Role",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-09T13:48:46.485822Z",
+    "id": "te4a06037bfd1",
+    "item_ids": [
+      "bf46cc18055dce43"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T10:23:16Z",
+    "state": "pending",
+    "title": "India revives talks with Russia's Rosatom on lithium project in Mali, people say",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
