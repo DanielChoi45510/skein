@@ -4760,12 +4760,13 @@
     "created_at": "2026-12-08T23:48:30.998005Z",
     "id": "t2c366428ebc2",
     "item_ids": [
-      "35622e0b48a70173"
+      "35622e0b48a70173",
+      "78a8ea86b4dcee2f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T22:30:30Z",
-    "state": "pending",
-    "title": "Pelosi's farewell address caps nearly 40 years in Congress",
+    "last_item_at": "2026-12-09T09:43:29Z",
+    "state": "active",
+    "title": "Pelosi · Farewell · Congress",
     "topic_id": "us-politics"
   },
   {
@@ -9371,6 +9372,18 @@
     "state": "pending",
     "title": "Where in the World Is Mark Carney? Five Continents and 32 Countries in 113 Days",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-09T09:48:47.262763Z",
+    "id": "t60604948b1e1",
+    "item_ids": [
+      "1f19d5be307dd03e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T09:41:42Z",
+    "state": "pending",
+    "title": "Constitutional law expert on SCOTUS third-country deportations case",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-25T05:48:35.625575Z",
@@ -18173,6 +18186,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-09T09:48:47.262763Z",
+    "id": "tc3e35e85bfba",
+    "item_ids": [
+      "1969809217373501"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T09:17:05Z",
+    "state": "pending",
+    "title": "South Sudan candidate wants to pay presidential nomination fee in cows",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tc3ec1ea900fb",
     "item_ids": [
@@ -22954,12 +22979,13 @@
     "created_at": "2026-12-07T00:48:39.417063Z",
     "id": "tf71ea4b1bd05",
     "item_ids": [
-      "d494854f6d2f86e7"
+      "d494854f6d2f86e7",
+      "c55a19a53dd89b54"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T00:05:38Z",
-    "state": "pending",
-    "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+    "last_item_at": "2026-12-09T09:45:00Z",
+    "state": "active",
+    "title": "Japan Airlines Cancels More Than 100 Domestic Flights on Equipment Issues",
     "topic_id": "world-news"
   },
   {
