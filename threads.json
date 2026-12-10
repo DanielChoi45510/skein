@@ -286,10 +286,11 @@
       "aae1416ad99bdf28",
       "0d0c45a57ca3e1f1",
       "08fc262bbeb440c3",
-      "d24d3bc2b59da240"
+      "d24d3bc2b59da240",
+      "cb6d2388a6e323eb"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T05:20:08Z",
+    "last_item_at": "2026-12-10T10:43:20Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -574,10 +575,14 @@
       "5a8d8381daa95bf7",
       "f829766266726273",
       "135650285747c2d7",
-      "aed9fed892113d81"
+      "aed9fed892113d81",
+      "a090138b68b8bacc",
+      "119ff447357c3177",
+      "a16ca933b5b85136",
+      "49da346c57d843ca"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T00:48:00Z",
+    "last_item_at": "2026-12-10T10:30:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -623,10 +628,11 @@
       "da443d45199d94a7",
       "bcaab0ebf1db97c6",
       "0f8a4a8e12467219",
-      "8b5382694103c16c"
+      "8b5382694103c16c",
+      "d8e6d09d8e7a1334"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T02:34:52Z",
+    "last_item_at": "2026-12-10T10:04:23Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -2782,11 +2788,12 @@
       "f77e1d8f315657dd",
       "a8bec43c4a555382",
       "cd03d99bb93318ae",
-      "98edf07dc1dc8917"
+      "98edf07dc1dc8917",
+      "009ffdb299a1cd12"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T01:03:32Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-10T10:02:50Z",
+    "state": "active",
     "title": "Democrats · House · Seats · Largest",
     "topic_id": "us-politics"
   },
@@ -2838,6 +2845,18 @@
     "state": "pending",
     "title": "A miniature San Francisco with live buses, planes and boats",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-10T10:48:32.592087Z",
+    "id": "t15d8c4592cc4",
+    "item_ids": [
+      "2bb2316dd14f43e7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T05:06:40Z",
+    "state": "pending",
+    "title": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -3152,12 +3171,13 @@
     "item_ids": [
       "9aaf3571db527268",
       "23cb725eb1129b91",
-      "25fb5afb845a5194"
+      "25fb5afb845a5194",
+      "75d01b44882fa6b9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T19:18:24Z",
+    "last_item_at": "2026-12-10T09:46:37Z",
     "state": "active",
-    "title": "Federal · Reserve · Interest · Rates",
+    "title": "Federal · Reserve · Fed · Rates",
     "topic_id": "us-politics"
   },
   {
@@ -3342,6 +3362,18 @@
     "state": "pending",
     "title": "Introducing Claude Ship",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-10T10:48:32.592087Z",
+    "id": "t1ae6b2ffc65d",
+    "item_ids": [
+      "138e64d535dded89"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T10:04:35Z",
+    "state": "pending",
+    "title": "Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-24T13:48:36.047221Z",
@@ -5005,6 +5037,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T10:48:32.592087Z",
+    "id": "t2bd674127c0b",
+    "item_ids": [
+      "1a07725baeee0441"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T08:25:47Z",
+    "state": "pending",
+    "title": "North Korea performs ballistic missile tests for 2nd consecutive day",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-04T10:48:44.667928Z",
     "id": "t2be453ca6b43",
     "item_ids": [
@@ -5541,6 +5585,18 @@
     "last_item_at": "2026-11-29T19:34:00Z",
     "state": "pending",
     "title": "Venezuelans Sour on Trump’s Post-Maduro Strategy",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T10:48:32.592087Z",
+    "id": "t2feba93daa5a",
+    "item_ids": [
+      "4d4d4b7cc2d9fd1b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T10:03:16Z",
+    "state": "pending",
+    "title": "Is Family Just Another Relationship We Can Quit?",
     "topic_id": "world-news"
   },
   {
@@ -7407,6 +7463,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T10:48:32.592087Z",
+    "id": "t436409a229e0",
+    "item_ids": [
+      "033ba975a8fad678"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T06:51:25Z",
+    "state": "pending",
+    "title": "Author Salman Rushdie’s attacker faces sentencing in federal case over on-stage stabbing",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t43aca31d232c",
     "item_ids": [
@@ -7650,7 +7718,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T09:55:10Z",
-    "state": "active",
+    "state": "cooling",
     "title": "The Deadly Business of Fishing in Yemen",
     "topic_id": "world-news"
   },
@@ -8569,6 +8637,18 @@
     "last_item_at": "2026-12-04T09:28:32Z",
     "state": "pending",
     "title": "Young Africans increasingly keen to study and work in China, report shows",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T10:48:32.592087Z",
+    "id": "t503da2a387f3",
+    "item_ids": [
+      "df1802f5e1be39aa"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T10:18:59Z",
+    "state": "pending",
+    "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
     "topic_id": "world-news"
   },
   {
@@ -9739,12 +9819,13 @@
     "created_at": "2026-12-10T07:48:32.174814Z",
     "id": "t5d80cc610c88",
     "item_ids": [
-      "a8a3fdede2a5b6be"
+      "a8a3fdede2a5b6be",
+      "aa2137804e0babdb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T05:09:13Z",
-    "state": "pending",
-    "title": "Putin is set to hold his annual year-end news conference",
+    "last_item_at": "2026-12-10T09:57:41Z",
+    "state": "active",
+    "title": "Putin · Annual · Conference",
     "topic_id": "world-news"
   },
   {
@@ -14665,6 +14746,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T10:48:32.592087Z",
+    "id": "t96bd621aeda1",
+    "item_ids": [
+      "653f799c770e4e68"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T10:02:18Z",
+    "state": "pending",
+    "title": "Newly Powerful, State Democrats Collide With Fresh Challenges",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T21:48:23.001305Z",
     "id": "t96d1a027d507",
     "item_ids": [
@@ -15552,6 +15645,18 @@
     "state": "pending",
     "title": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T10:48:32.592087Z",
+    "id": "t9e82f679a272",
+    "item_ids": [
+      "276fc000a2a51b80"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T10:02:08Z",
+    "state": "pending",
+    "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-02T03:48:37.705842Z",
@@ -17299,6 +17404,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T10:48:32.592087Z",
+    "id": "taf073de1bbaa",
+    "item_ids": [
+      "c2a2f4b1e843367c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T10:00:19Z",
+    "state": "pending",
+    "title": "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T21:48:22.806199Z",
     "id": "taf0c54583c65",
     "item_ids": [
@@ -17442,6 +17559,18 @@
     "state": "pending",
     "title": "Notable & Quotable: Progressives’ Math",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T10:48:32.592087Z",
+    "id": "tafcef25ef58a",
+    "item_ids": [
+      "09dd38ecc520100c"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-10T10:00:27Z",
+    "state": "pending",
+    "title": "Want to Get More Flexible? Try Weight Lifting.",
+    "topic_id": "health-training"
   },
   {
     "created_at": "2026-11-27T17:48:40.558263Z",
@@ -18705,10 +18834,11 @@
       "92c28ed97e41ddf8",
       "704e9da3dc420f2d",
       "92d5254d321c163f",
-      "7208abf7d922a9e8"
+      "7208abf7d922a9e8",
+      "314ccb9961cce80f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T10:09:29Z",
+    "last_item_at": "2026-12-10T08:59:51Z",
     "state": "active",
     "title": "Far-Right · Right · Spain · Election",
     "topic_id": "world-news"
@@ -19262,6 +19392,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T10:48:32.592087Z",
+    "id": "tc2c4765ed8b0",
+    "item_ids": [
+      "b7cd287eff222e83"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T10:04:29Z",
+    "state": "pending",
+    "title": "Team Trump Has an Offer American Business Can’t Refuse",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-28T16:48:35.825333Z",
     "id": "tc2d77dfdc426",
     "item_ids": [
@@ -19710,6 +19852,18 @@
     "state": "pending",
     "title": "European Leaders See New Dangers in U.S.-Owned Social-Media Companies",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T10:48:32.592087Z",
+    "id": "tc81e19b07712",
+    "item_ids": [
+      "9b1a2a1d825e5f5d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T10:00:30Z",
+    "state": "pending",
+    "title": "Meta loses fight in EU data dispute, court confirms EU regulatory power",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-02T05:48:31.709811Z",
@@ -20326,6 +20480,18 @@
     "state": "pending",
     "title": "Why are we taking AI executives seriously?",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-10T10:48:32.592087Z",
+    "id": "tcf04b7e92909",
+    "item_ids": [
+      "97a2d56d54bf567d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T10:01:37Z",
+    "state": "pending",
+    "title": "Is Javier Milei Making Argentina Great Again?",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T20:20:33.012568Z",
@@ -20990,7 +21156,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T10:00:12Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Duped · Fighting · Russia",
     "topic_id": "world-news"
   },
@@ -21479,6 +21645,18 @@
     "last_item_at": "2026-12-07T18:53:45Z",
     "state": "pending",
     "title": "More than 100 states sign declaration to uphold rules of war amid rising global violations",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T10:48:32.592087Z",
+    "id": "tda8ccaba04a9",
+    "item_ids": [
+      "13e4a88731afd49b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T10:30:00Z",
+    "state": "pending",
+    "title": "Dehumanizing People and Ignoring Crime Aren’t the Only Options",
     "topic_id": "world-news"
   },
   {
@@ -23297,10 +23475,11 @@
       "8c9da99e78e3a3c3",
       "d04989cb87e38bd3",
       "a3fca2fce28637ce",
-      "c00998024c53e9d5"
+      "c00998024c53e9d5",
+      "f5072ff12623236e"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-10T00:55:59Z",
+    "last_item_at": "2026-12-10T10:45:00Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -24513,11 +24692,12 @@
       "74ed28de1f10e06c",
       "320f4d02f7f4af68",
       "9193887d98523ec0",
-      "3aeacbf842de33b5"
+      "3aeacbf842de33b5",
+      "8d721126c5175125"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T10:04:03Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-10T08:01:38Z",
+    "state": "active",
     "title": "Israel · Netanyahu",
     "topic_id": "us-politics"
   },
@@ -25206,12 +25386,13 @@
     "created_at": "2026-12-08T19:48:28.299639Z",
     "id": "tff487c1cf87b",
     "item_ids": [
-      "5bfcf3f12af00964"
+      "5bfcf3f12af00964",
+      "05ddf8cd4c5f75da"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T17:51:43Z",
-    "state": "pending",
-    "title": "EXCLUSIVE: China secretly tries US seismologist ahead of Trump, Xi meeting, US officials and wife say",
+    "last_item_at": "2026-12-10T10:16:56Z",
+    "state": "active",
+    "title": "U.S. Seismologist",
     "topic_id": "world-news"
   },
   {
