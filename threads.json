@@ -441,10 +441,11 @@
       "445eb682f39a67ba",
       "78f04dabee846971",
       "8e94c49803757b65",
-      "95bd8c898a0b7122"
+      "95bd8c898a0b7122",
+      "8fcfcb15c2240bb3"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T12:20:00Z",
+    "last_item_at": "2026-12-10T16:43:41Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -2042,6 +2043,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T16:48:40.226833Z",
+    "id": "t0ca0fd547127",
+    "item_ids": [
+      "ee4f4fceed03f23a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T15:20:00Z",
+    "state": "pending",
+    "title": "Why New York Sacrificed Its Safe Subways",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T22:48:39.012954Z",
     "id": "t0ca4472719ed",
     "item_ids": [
@@ -2184,6 +2197,18 @@
     "state": "pending",
     "title": "Math Is for Machines Now",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T16:48:40.226833Z",
+    "id": "t0df0ac47dbe7",
+    "item_ids": [
+      "6891138299e9eaaf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T15:43:52Z",
+    "state": "pending",
+    "title": "Six sides discover Women's World Cup play-off fate",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -2975,12 +3000,13 @@
       "ab10e0b13048fd79",
       "c33817265957a248",
       "d90a2e54cadfe9a6",
-      "a2f9515e65adbcbc"
+      "a2f9515e65adbcbc",
+      "c6d330539717f0be"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T22:18:00Z",
-    "state": "cooling",
-    "title": "Left · Right",
+    "last_item_at": "2026-12-10T15:00:00Z",
+    "state": "active",
+    "title": "Right · Left",
     "topic_id": "us-politics"
   },
   {
@@ -3456,6 +3482,18 @@
     "last_item_at": "2026-12-05T00:11:33Z",
     "state": "pending",
     "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T16:48:40.226833Z",
+    "id": "t1b3ae636a837",
+    "item_ids": [
+      "0f86b5bf45972b5f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T16:00:06Z",
+    "state": "pending",
+    "title": "‘We Can Have Faith’: 175 Years of Times Editorials",
     "topic_id": "world-news"
   },
   {
@@ -5811,12 +5849,13 @@
     "created_at": "2026-12-10T02:48:37.497205Z",
     "id": "t3150bc4e4a4d",
     "item_ids": [
-      "0b506c3b24947bb0"
+      "0b506c3b24947bb0",
+      "9e40ca0c22268f28"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T01:37:33Z",
-    "state": "pending",
-    "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says",
+    "last_item_at": "2026-12-10T14:31:11Z",
+    "state": "active",
+    "title": "Attacks · Hit · Unemployment · Systems",
     "topic_id": "us-politics"
   },
   {
@@ -7014,6 +7053,18 @@
     "state": "pending",
     "title": "House Democrats Win an 85-Seat Margin",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T16:48:40.226833Z",
+    "id": "t3d515b67959a",
+    "item_ids": [
+      "db2aa06a415ed592"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T15:55:03Z",
+    "state": "pending",
+    "title": "Trump says US will extend trade truce with China",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T11:48:32.590960Z",
@@ -8550,6 +8601,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T16:48:40.226833Z",
+    "id": "t4e29d283d8ad",
+    "item_ids": [
+      "a1a333ca6356ef7e"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-10T16:14:32Z",
+    "state": "pending",
+    "title": "What Is Post-Traumatic Growth?",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-12-09T22:49:30.719137Z",
     "id": "t4e4af946faba",
     "item_ids": [
@@ -8823,6 +8886,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T16:48:40.226833Z",
+    "id": "t50f2124dc013",
+    "item_ids": [
+      "b531d65344dddd4d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T15:16:36Z",
+    "state": "pending",
+    "title": "Britain publishes draft AI safety standards before G20 talks",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-02T03:48:37.705842Z",
     "id": "t5110db9daaf0",
     "item_ids": [
@@ -9003,7 +9078,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T15:17:42Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Former Philippines President Duterte pleads not guilty to crimes against humanity at ICC",
     "topic_id": "us-politics"
   },
@@ -9178,6 +9253,18 @@
     "last_item_at": "2026-11-24T22:00:00Z",
     "state": "pending",
     "title": "Make America Build Again? The Senate Passes a Bipartisan Permitting Bill",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T16:48:40.226833Z",
+    "id": "t5529c39f25a9",
+    "item_ids": [
+      "481ce54a5dbed68c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T15:03:49Z",
+    "state": "pending",
+    "title": "What Makes Someone Tone-Deaf?",
     "topic_id": "us-politics"
   },
   {
@@ -12087,11 +12174,12 @@
     "item_ids": [
       "3298713995b15316",
       "6545db87281ad58e",
-      "e84826799faf6e6f"
+      "e84826799faf6e6f",
+      "32862f55b034ae5a"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T15:10:04Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-10T15:00:00Z",
+    "state": "active",
     "title": "Anthropic · Put · AI",
     "topic_id": "ai-news"
   },
@@ -12581,11 +12669,12 @@
       "14f6a9d9b6416f6d",
       "ca42fd00d2778d6e",
       "d12a08d3fc781383",
-      "0dfb819f7810be11"
+      "0dfb819f7810be11",
+      "6c02cae49a3c20f2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T14:00:00Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-10T16:00:09Z",
+    "state": "active",
     "title": "AR-15 · Supreme · Court · Gun",
     "topic_id": "us-politics"
   },
@@ -13850,12 +13939,13 @@
       "b3ce698485f9796d",
       "c417349c15d65d6d",
       "4874f0a6f01f5616",
-      "2832f54b4fbad079"
+      "2832f54b4fbad079",
+      "d507c0f6e034b4ae"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T16:17:08Z",
+    "last_item_at": "2026-12-10T16:46:17Z",
     "state": "active",
-    "title": "Eisenkot · Israel · Government · Netanyahu",
+    "title": "Israel · Netanyahu · Eisenkot · Government",
     "topic_id": "world-news"
   },
   {
@@ -14473,7 +14563,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T16:10:05Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Nonprofit that runs the SAT says some of its student accounts were hacked",
     "topic_id": "us-politics"
   },
@@ -14838,7 +14928,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T16:04:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Nvidia · Shipments · Southeast",
     "topic_id": "world-news"
   },
@@ -15417,6 +15507,18 @@
     "last_item_at": "2026-11-27T00:43:03Z",
     "state": "pending",
     "title": "Australia's sandpapergate probe to also include 2017-18 Ashes",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T16:48:40.226833Z",
+    "id": "t9ad7f94d494c",
+    "item_ids": [
+      "f20d2e9ff08d40c7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T16:26:41Z",
+    "state": "pending",
+    "title": "Paraguay races to restore services ahead of potential rains",
     "topic_id": "world-news"
   },
   {
@@ -16457,6 +16559,18 @@
     "topic_id": "health-sleep"
   },
   {
+    "created_at": "2026-12-10T16:48:40.226833Z",
+    "id": "ta548812b0618",
+    "item_ids": [
+      "f244f8d4c7ae9c57"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T16:45:44Z",
+    "state": "pending",
+    "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "ta557c7c0234e",
     "item_ids": [
@@ -17048,6 +17162,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-10T16:48:40.226833Z",
+    "id": "taa4958688813",
+    "item_ids": [
+      "5f52d83c6b1c8885"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T09:09:50Z",
+    "state": "pending",
+    "title": "India, Canada seek safeguards for intelligence sharing after 2023 rupture",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "taa5289816ccf",
     "item_ids": [
@@ -17570,7 +17696,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T16:13:18Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "France's ex-President Sarkozy: what legal battles has he faced?",
     "topic_id": "us-politics"
   },
@@ -20507,6 +20633,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T16:48:40.226833Z",
+    "id": "tccb15f5ff7ed",
+    "item_ids": [
+      "ba6f3a8c02f276e4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T15:08:10Z",
+    "state": "pending",
+    "title": "AfD premier challenges Germany's 'firewall' ahead of state leaders' meeting",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T09:48:40.359719Z",
     "id": "tccbf61aeea44",
     "item_ids": [
@@ -21427,6 +21565,18 @@
     "state": "pending",
     "title": "What’s a “software factory” anyway?",
     "topic_id": "jobs-market"
+  },
+  {
+    "created_at": "2026-12-10T16:48:40.226833Z",
+    "id": "td5b6005ca275",
+    "item_ids": [
+      "41662e5aecd5b067"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T15:00:00Z",
+    "state": "pending",
+    "title": "Investing in San Francisco",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-08T17:48:45.011393Z",
@@ -22791,7 +22941,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T14:59:36Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Unions Put Health Care Atop Wish List for Democrats in Congress",
     "topic_id": "us-politics"
   },
@@ -23637,10 +23787,11 @@
       "439112fd62152b5f",
       "e0b2035401ee348b",
       "b58b7fc18095836e",
-      "9508a9d8e11f3176"
+      "9508a9d8e11f3176",
+      "d10013604e3ab7b2"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-10T14:18:06Z",
+    "last_item_at": "2026-12-10T15:24:07Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
@@ -23761,10 +23912,12 @@
       "c00998024c53e9d5",
       "f5072ff12623236e",
       "0c8776002830425f",
-      "d3cd9c4c43ee89ab"
+      "d3cd9c4c43ee89ab",
+      "75ca5499713aa841",
+      "7d95fc140f1d22e7"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-10T13:06:02Z",
+    "last_item_at": "2026-12-10T15:38:42Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -24106,12 +24259,13 @@
       "291ac92f825a2742",
       "e242a324ac5ae26a",
       "28f9827c32e7f223",
-      "312550c7231f84b4"
+      "312550c7231f84b4",
+      "1e504eecf180b6cf"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T21:38:48Z",
+    "last_item_at": "2026-12-10T16:15:00Z",
     "state": "active",
-    "title": "Colombia · President · Attack",
+    "title": "Colombia · Drone · Attack · President",
     "topic_id": "world-news"
   },
   {
@@ -24301,7 +24455,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T15:34:04Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "France · Presidential",
     "topic_id": "world-news"
   },
