@@ -133,10 +133,11 @@
       "a4c451489944a0e9",
       "480b3a734a9c0275",
       "7b6df53faea6f1bc",
-      "46c58cbcc3cfed89"
+      "46c58cbcc3cfed89",
+      "84788d8fd9f059d5"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T07:23:43Z",
+    "last_item_at": "2026-12-10T11:32:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -287,10 +288,11 @@
       "0d0c45a57ca3e1f1",
       "08fc262bbeb440c3",
       "d24d3bc2b59da240",
-      "cb6d2388a6e323eb"
+      "cb6d2388a6e323eb",
+      "9047bd418237f466"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T10:43:20Z",
+    "last_item_at": "2026-12-10T11:45:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -1188,6 +1190,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T11:48:41.278749Z",
+    "id": "t047b41e0099a",
+    "item_ids": [
+      "6a8c40f945dab465"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T11:00:00Z",
+    "state": "pending",
+    "title": "‘Slopaganda,’ the Word for Our Times",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-08T17:48:45.011393Z",
     "id": "t04cdf45cd94c",
     "item_ids": [
@@ -1392,12 +1406,13 @@
       "e5cf5ccfa3d15ef1",
       "dc584abc65a47f9b",
       "e1339eeac2a7d204",
-      "27996965d1f778d4"
+      "27996965d1f778d4",
+      "7e75d27dc534ea47"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T22:29:48Z",
+    "last_item_at": "2026-12-10T11:00:00Z",
     "state": "active",
-    "title": "Don’t · Democrats · Opportunity · Trump",
+    "title": "Democrats · Don’t · Affordability · Opportunity",
     "topic_id": "us-politics"
   },
   {
@@ -2409,6 +2424,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-10T11:48:41.278749Z",
+    "id": "t10f1ade5221e",
+    "item_ids": [
+      "372ed3155ea723c8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T10:10:33Z",
+    "state": "pending",
+    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-10T09:48:45.477441Z",
     "id": "t10f3ea5aa174",
     "item_ids": [
@@ -2960,6 +2987,18 @@
     "last_item_at": "2026-12-08T16:39:05Z",
     "state": "pending",
     "title": "Juntos Wrapped: What 2026 Looked Like Across the Country",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T11:48:41.278749Z",
+    "id": "t16db3ed0aa61",
+    "item_ids": [
+      "af3e87df80449d7b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T11:00:00Z",
+    "state": "pending",
+    "title": "Art, Theater, Pizza, and Massive Resistance",
     "topic_id": "world-news"
   },
   {
@@ -5062,6 +5101,18 @@
     "topic_id": "health-sleep"
   },
   {
+    "created_at": "2026-12-10T11:48:41.278749Z",
+    "id": "t2bed2ff19a1c",
+    "item_ids": [
+      "9c0ff15802aab5ae"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T11:00:00Z",
+    "state": "pending",
+    "title": "This Is the Editorial Zohran Mamdani Warned You About",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-24T09:48:40.359719Z",
     "id": "t2c00e6c5f03b",
     "item_ids": [
@@ -5987,12 +6038,13 @@
     "created_at": "2026-12-08T23:48:30.998005Z",
     "id": "t338fd8e44521",
     "item_ids": [
-      "c4edf539eef4135c"
+      "c4edf539eef4135c",
+      "01303ebd0b08a0e1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T17:00:16Z",
-    "state": "pending",
-    "title": "State of AI, 2026",
+    "last_item_at": "2026-12-09T13:08:53Z",
+    "state": "active",
+    "title": "Looks like the intelligence explosion will happen in 2027 after all",
     "topic_id": "ai-news"
   },
   {
@@ -7426,6 +7478,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T11:48:41.278749Z",
+    "id": "t42ed388d4548",
+    "item_ids": [
+      "b684781d3f2486d5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T11:05:24Z",
+    "state": "pending",
+    "title": "​In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-10T05:48:36.884859Z",
     "id": "t432894b124ff",
     "item_ids": [
@@ -7870,6 +7934,18 @@
     "last_item_at": "2026-12-03T22:16:57Z",
     "state": "pending",
     "title": "Mississippi Republicans Approve Redrawn State Supreme Court Map",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T11:48:41.278749Z",
+    "id": "t47c4880a6552",
+    "item_ids": [
+      "4c9da92916e035c9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T11:00:00Z",
+    "state": "pending",
+    "title": "Not Free",
     "topic_id": "us-politics"
   },
   {
@@ -12307,6 +12383,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T11:48:41.278749Z",
+    "id": "t7a552ba70a80",
+    "item_ids": [
+      "7df81eef7a869611"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T11:00:00Z",
+    "state": "pending",
+    "title": "Communism Has Always Been Antisemitic",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-26T02:48:24.631999Z",
     "id": "t7a58e02ae68d",
     "item_ids": [
@@ -14162,7 +14250,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T11:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Republicans · Vance · Health · Care",
     "topic_id": "us-politics"
   },
@@ -14908,12 +14996,13 @@
     "id": "t984784da9c73",
     "item_ids": [
       "628958f272485ff5",
-      "5b27c2bb507d4b33"
+      "5b27c2bb507d4b33",
+      "db522412ff5d60f9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T19:37:00Z",
+    "last_item_at": "2026-12-10T11:20:41Z",
     "state": "active",
-    "title": "FBI · Director · Patel",
+    "title": "FBI · Director · Patel · Unannounced",
     "topic_id": "world-news"
   },
   {
@@ -17916,10 +18005,11 @@
       "1b4b38dfa254626b",
       "b0fa82ed50847bbf",
       "5470aed98cec1ae4",
-      "7d9595999f43ea91"
+      "7d9595999f43ea91",
+      "65ca41b870b6d2e8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T03:59:52Z",
+    "last_item_at": "2026-12-10T11:01:00Z",
     "state": "active",
     "title": "Nvidia · Jensen · Huang · China",
     "topic_id": "world-news"
@@ -18498,7 +18588,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T11:00:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Abortion · Warning",
     "topic_id": "us-politics"
   },
@@ -24330,12 +24420,13 @@
       "ad33927bfef7dff6",
       "90caaceca5a28e11",
       "ead51bfbffb1a2d4",
-      "ef96b7bef64e5e3e"
+      "ef96b7bef64e5e3e",
+      "8d8b4d39859948e3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T15:41:11Z",
+    "last_item_at": "2026-12-10T11:00:15Z",
     "state": "active",
-    "title": "Ocasio-Cortez · Schumer · Chuck · Senate",
+    "title": "Schumer · Ocasio-Cortez · Chuck · Senate",
     "topic_id": "us-politics"
   },
   {
@@ -24573,6 +24664,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T11:48:41.278749Z",
+    "id": "tf69adc46b78d",
+    "item_ids": [
+      "379504d28728f7d7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T11:32:50Z",
+    "state": "pending",
+    "title": "ChatGPT spots man is having stroke in chat about tech support",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-01T15:48:37.430861Z",
     "id": "tf6c2d72ebebf",
     "item_ids": [
@@ -24693,12 +24796,13 @@
       "320f4d02f7f4af68",
       "9193887d98523ec0",
       "3aeacbf842de33b5",
-      "8d721126c5175125"
+      "8d721126c5175125",
+      "8e8bc8ffc8bbe8c7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T08:01:38Z",
+    "last_item_at": "2026-12-10T09:45:52Z",
     "state": "active",
-    "title": "Israel · Netanyahu",
+    "title": "Israel · Eisenkot · Netanyahu",
     "topic_id": "us-politics"
   },
   {
