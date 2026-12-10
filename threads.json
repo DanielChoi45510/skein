@@ -964,7 +964,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T20:43:51Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Tornadoes · Hit · Storms",
     "topic_id": "world-news"
   },
@@ -1141,6 +1141,18 @@
     "state": "pending",
     "title": "The Unrecognizable Republican Party",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T20:48:35.232744Z",
+    "id": "t03e3c94786de",
+    "item_ids": [
+      "2f2294c7a403b140"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T19:48:22Z",
+    "state": "pending",
+    "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-26T07:48:33.797897Z",
@@ -1955,6 +1967,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T20:48:35.232744Z",
+    "id": "t0b8e74c62cd0",
+    "item_ids": [
+      "f89bb08cab69c1e8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T19:11:45Z",
+    "state": "pending",
+    "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t0bad3f25ac16",
     "item_ids": [
@@ -2241,6 +2265,18 @@
     "last_item_at": "2026-11-19T16:04:47Z",
     "state": "dormant",
     "title": "MAGA Is Dead. A Cult of Personality Remains.",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T20:48:35.232744Z",
+    "id": "t0e268f655a84",
+    "item_ids": [
+      "0c95d666d021793a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T20:44:34Z",
+    "state": "pending",
+    "title": "The Year’s Best Performances",
     "topic_id": "world-news"
   },
   {
@@ -6466,7 +6502,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T20:03:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Spain · Election",
     "topic_id": "us-politics"
   },
@@ -11333,12 +11369,13 @@
     "created_at": "2026-12-09T21:48:38.396192Z",
     "id": "t6a6a8a005aac",
     "item_ids": [
-      "fb4b58c9cacd627e"
+      "fb4b58c9cacd627e",
+      "aa8226d78c5e5c7e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T21:02:37Z",
-    "state": "pending",
-    "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+    "last_item_at": "2026-12-10T19:59:00Z",
+    "state": "active",
+    "title": "Federal · Reserve",
     "topic_id": "world-news"
   },
   {
@@ -14108,12 +14145,14 @@
       "4874f0a6f01f5616",
       "2832f54b4fbad079",
       "d507c0f6e034b4ae",
-      "8a397a7823cd6b18"
+      "8a397a7823cd6b18",
+      "d6c46b487aaaf02c",
+      "25484645a0682fb2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T18:12:15Z",
+    "last_item_at": "2026-12-10T20:20:00Z",
     "state": "active",
-    "title": "Netanyahu · Eisenkot · Israel · Government",
+    "title": "Eisenkot · Netanyahu · Israel · Government",
     "topic_id": "world-news"
   },
   {
@@ -16576,7 +16615,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T20:36:18Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Lawmakers · Aviation",
     "topic_id": "us-politics"
   },
@@ -16780,12 +16819,13 @@
     "created_at": "2026-12-10T16:48:40.226833Z",
     "id": "ta548812b0618",
     "item_ids": [
-      "f244f8d4c7ae9c57"
+      "f244f8d4c7ae9c57",
+      "d2b9a33e6f5a47ce"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T16:45:44Z",
-    "state": "pending",
-    "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
+    "last_item_at": "2026-12-10T18:01:01Z",
+    "state": "active",
+    "title": "Canada · Foreign · Spy · Carney",
     "topic_id": "world-news"
   },
   {
@@ -16905,12 +16945,13 @@
       "e4eb5086e47129e8",
       "bfa4911907208525",
       "39e8fd68db26f411",
-      "ba0461325f4d693e"
+      "ba0461325f4d693e",
+      "f2de200f13fa81b0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T14:13:46Z",
+    "last_item_at": "2026-12-10T20:19:00Z",
     "state": "active",
-    "title": "Nvidia · CEO · Jensen · Huang",
+    "title": "Jensen · Huang · CEO · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -24716,12 +24757,13 @@
       "0efd2245fe026c4c",
       "ea747cb6a33e56c3",
       "7e2e830257797b85",
-      "d27d68d3be24f989"
+      "d27d68d3be24f989",
+      "f96624556d4bc00d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T18:01:08Z",
+    "last_item_at": "2026-12-10T19:49:19Z",
     "state": "active",
-    "title": "Trump · Republicans · Foreign · Nvidia",
+    "title": "Trump · Republicans · Nvidia · America",
     "topic_id": "us-politics"
   },
   {
@@ -25474,12 +25516,13 @@
       "3aeacbf842de33b5",
       "8d721126c5175125",
       "8e8bc8ffc8bbe8c7",
-      "99cfcb2cdcbcbb59"
+      "99cfcb2cdcbcbb59",
+      "82ba65f3c1d7aaf6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T12:19:15Z",
+    "last_item_at": "2026-12-10T20:25:33Z",
     "state": "active",
-    "title": "Eisenkot · Government · Israel · Netanyahu",
+    "title": "Israel · Government · Eisenkot · Netanyahu",
     "topic_id": "us-politics"
   },
   {
