@@ -198,10 +198,11 @@
       "5b20d8c446f10f7e",
       "8c36372c4c9dca42",
       "c2e057c196928f9b",
-      "c9d6c3efee4db132"
+      "c9d6c3efee4db132",
+      "2193fe28a1916441"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T15:18:00Z",
+    "last_item_at": "2026-12-09T23:05:59Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -2208,6 +2209,18 @@
     "last_item_at": "2026-11-28T11:00:08Z",
     "state": "pending",
     "title": "Behind the Story: Canada’s Border Rules Are Splitting Up Haitian Families",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T01:48:44.564378Z",
+    "id": "t0eed206e4b41",
+    "item_ids": [
+      "c5ed3ad1028bcee1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T01:00:00Z",
+    "state": "pending",
+    "title": "Ukraine’s Radical Idea for Arming Its Military: Let Soldiers Buy Their Own Weapons",
     "topic_id": "world-news"
   },
   {
@@ -5495,7 +5508,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T01:16:02Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Shares · Tech · Slide · Nvidia",
     "topic_id": "world-news"
   },
@@ -9429,7 +9442,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T01:35:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Asia shares bounce, AI and tariffs lurk in background",
     "topic_id": "world-news"
   },
@@ -9847,6 +9860,18 @@
     "state": "pending",
     "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-10T01:48:44.564378Z",
+    "id": "t6041645855e6",
+    "item_ids": [
+      "051c654fb11b9194"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T00:28:17Z",
+    "state": "pending",
+    "title": "'No more dresses from Dubai', Goma finds glamour amid DR Congo war",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-27T06:48:41.542781Z",
@@ -18322,6 +18347,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T01:48:44.564378Z",
+    "id": "tbb585bdaa396",
+    "item_ids": [
+      "a51b3bc63c12200b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T01:22:59Z",
+    "state": "pending",
+    "title": "House Passes Bill Limiting Stock Trades Across the Government",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tbbae3f94e487",
     "item_ids": [
@@ -20036,6 +20073,18 @@
     "state": "pending",
     "title": "The World’s Biggest Climate Conference Just Fell Apart",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T01:48:44.564378Z",
+    "id": "tcf43a2d9b2e6",
+    "item_ids": [
+      "b09fa7726bc58923"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T00:52:00Z",
+    "state": "pending",
+    "title": "Wall Street Won’t Sleep",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-25T18:48:30.856667Z",
@@ -22933,10 +22982,11 @@
       "741346f9d265f52c",
       "8c9da99e78e3a3c3",
       "d04989cb87e38bd3",
-      "a3fca2fce28637ce"
+      "a3fca2fce28637ce",
+      "c00998024c53e9d5"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-09T21:52:43Z",
+    "last_item_at": "2026-12-10T00:55:59Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
