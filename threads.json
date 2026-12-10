@@ -201,10 +201,11 @@
       "c2e057c196928f9b",
       "c9d6c3efee4db132",
       "2193fe28a1916441",
-      "b304de8a6e2197be"
+      "b304de8a6e2197be",
+      "e965dab9295e0e2c"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T02:03:00Z",
+    "last_item_at": "2026-12-10T08:34:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -694,10 +695,11 @@
       "bd190ce6c8745e95",
       "3843bc96b976af29",
       "34bcdaeb0574ec5a",
-      "eb793087edd728e0"
+      "eb793087edd728e0",
+      "c28e22fa612fab1a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T02:51:00Z",
+    "last_item_at": "2026-12-10T08:16:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -966,6 +968,18 @@
     "last_item_at": "2026-11-23T14:50:58Z",
     "state": "pending",
     "title": "US business activity growth eases further in November, survey shows",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T08:48:46.948012Z",
+    "id": "t02b49808654e",
+    "item_ids": [
+      "7e40074a5ef9c1d8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T00:27:48Z",
+    "state": "pending",
+    "title": "Militarised and fractured: 20 years of Mexico's drug war",
     "topic_id": "world-news"
   },
   {
@@ -5806,12 +5820,13 @@
     "created_at": "2026-12-10T05:48:36.884859Z",
     "id": "t32f32af4f12d",
     "item_ids": [
-      "44ef4eef4ace593c"
+      "44ef4eef4ace593c",
+      "c34aa4c1bc8afa51"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T05:43:53Z",
-    "state": "pending",
-    "title": "Nigeria asks US for help to tackle armed groups targeting Christians",
+    "last_item_at": "2026-12-10T07:52:24Z",
+    "state": "active",
+    "title": "Nigeria demands justice after citizen is shot dead by South African police",
     "topic_id": "world-news"
   },
   {
@@ -18430,12 +18445,13 @@
     "created_at": "2026-12-08T08:48:30.564743Z",
     "id": "tba507aead9fe",
     "item_ids": [
-      "df61b7ed0d2814d4"
+      "df61b7ed0d2814d4",
+      "bf3bfa2710660201"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T08:00:00Z",
-    "state": "pending",
-    "title": "Can Corporations Be Pardoned?",
+    "last_item_at": "2026-12-10T08:00:00Z",
+    "state": "active",
+    "title": "The First SCOTUS Decision of the Term",
     "topic_id": "us-politics"
   },
   {
@@ -19580,6 +19596,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T08:48:46.948012Z",
+    "id": "tc6b3e2b8807f",
+    "item_ids": [
+      "0a3c81f21fbcd7d4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T00:10:24Z",
+    "state": "pending",
+    "title": "Rubio says Latin American UN candidate faces 'almost intractable opposition'",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-06T19:48:41.235174Z",
     "id": "tc6b545835d9a",
     "item_ids": [
@@ -20525,6 +20553,18 @@
     "state": "pending",
     "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-10T08:48:46.948012Z",
+    "id": "td199990d4aa9",
+    "item_ids": [
+      "28bdfae9883e55be"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T06:04:26Z",
+    "state": "pending",
+    "title": "South Korean police investigate car fire outside parliament ahead of impeachment vote, Yonhap reports",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-01T12:48:43.393638Z",
@@ -23604,6 +23644,18 @@
     "state": "active",
     "title": "Here’s the latest.",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T08:48:46.948012Z",
+    "id": "tf15dcae566c3",
+    "item_ids": [
+      "429e48242d2f5f09"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T08:43:00Z",
+    "state": "pending",
+    "title": "U.A.E. Combines Dubai, Abu Dhabi Stock Indices in New Benchmark",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-23T05:03:30.236987Z",
