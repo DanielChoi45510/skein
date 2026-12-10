@@ -1812,6 +1812,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-10T05:48:36.884859Z",
+    "id": "t0aaf7f70ec42",
+    "item_ids": [
+      "f80faa99e010b926"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T00:04:00Z",
+    "state": "pending",
+    "title": "US to probe Brazilian-owned meatpackers JBS, National Beef under antitrust law",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T18:48:42.826335Z",
     "id": "t0ac5d86767de",
     "item_ids": [
@@ -4121,7 +4133,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T05:01:06Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts",
     "topic_id": "us-politics"
   },
@@ -5776,6 +5788,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T05:48:36.884859Z",
+    "id": "t32f32af4f12d",
+    "item_ids": [
+      "44ef4eef4ace593c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T05:43:53Z",
+    "state": "pending",
+    "title": "Nigeria asks US for help to tackle armed groups targeting Christians",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T08:13:53.230174Z",
     "id": "t33101e04acc2",
     "item_ids": [
@@ -7300,6 +7324,18 @@
     "last_item_at": "2026-11-18T18:39:00Z",
     "state": "pending",
     "title": "The (Low) Reconciliation Odds",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T05:48:36.884859Z",
+    "id": "t432894b124ff",
+    "item_ids": [
+      "7dee4096411deefd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T05:01:06Z",
+    "state": "pending",
+    "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
     "topic_id": "world-news"
   },
   {
@@ -10225,10 +10261,11 @@
       "dbebf8bcebe81698",
       "726245130a50a41a",
       "2a5d9dc696843489",
-      "3ff5c58647a4bd3d"
+      "3ff5c58647a4bd3d",
+      "0b1e29a4787ac77f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T22:39:42Z",
+    "last_item_at": "2026-12-10T05:01:36Z",
     "state": "active",
     "title": "Chinese · York · Death · Black",
     "topic_id": "us-politics"
@@ -13379,10 +13416,11 @@
       "e3c6fbb11fb88558",
       "41e2050950fb2985",
       "18667c5a5061b53e",
-      "515165888157e83d"
+      "515165888157e83d",
+      "bb8c35d0a2269fec"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T21:00:00Z",
+    "last_item_at": "2026-12-10T00:27:23Z",
     "state": "active",
     "title": "Record-Breaking · El · Ni · Global",
     "topic_id": "world-news"
@@ -13966,12 +14004,13 @@
       "7c01422624a1fc02",
       "437060b1e3cda258",
       "8bd110fc608d10b4",
-      "c3395bb51b37b7cf"
+      "c3395bb51b37b7cf",
+      "cad2c001835bc9cd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T20:42:52Z",
+    "last_item_at": "2026-12-10T05:01:10Z",
     "state": "active",
-    "title": "Iran · War · Blockade · U.S",
+    "title": "U.S · War · Blockade · Iran",
     "topic_id": "world-news"
   },
   {
@@ -16544,10 +16583,11 @@
       "bb5ef2d94863f758",
       "29615f312375ca3a",
       "55a94e00ab9faafe",
-      "1df49d1a730b4301"
+      "1df49d1a730b4301",
+      "1d425e2700e28dce"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T11:57:52Z",
+    "last_item_at": "2026-12-10T05:02:08Z",
     "state": "active",
     "title": "Trump · TikTok · Settlement · D.C",
     "topic_id": "us-politics"
@@ -17579,12 +17619,13 @@
       "9f2b65a75cda9e0c",
       "1b4b38dfa254626b",
       "b0fa82ed50847bbf",
-      "5470aed98cec1ae4"
+      "5470aed98cec1ae4",
+      "7d9595999f43ea91"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T03:00:00Z",
+    "last_item_at": "2026-12-10T03:59:52Z",
     "state": "active",
-    "title": "Jensen · Nvidia · Huang · China",
+    "title": "Nvidia · Jensen · Huang · China",
     "topic_id": "world-news"
   },
   {
@@ -18308,10 +18349,11 @@
       "efb5aa0b0999e234",
       "0f195825b5c7b76b",
       "e5dc7518ef0989c9",
-      "418399d03f55c31a"
+      "418399d03f55c31a",
+      "c32d1004d09f18f1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T05:00:00Z",
+    "last_item_at": "2026-12-10T05:00:00Z",
     "state": "active",
     "title": "Pepper · Salt",
     "topic_id": "us-politics"
@@ -20522,6 +20564,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T05:48:36.884859Z",
+    "id": "td31c801423e4",
+    "item_ids": [
+      "55d9b590243879c0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T05:01:36Z",
+    "state": "pending",
+    "title": "Judge set to decide future of Luigi Mangione’s state murder case amid double jeopardy fight",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T17:48:33.628781Z",
     "id": "td358f49e8410",
     "item_ids": [
@@ -21787,6 +21841,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T05:48:36.884859Z",
+    "id": "te0483cf84bba",
+    "item_ids": [
+      "28fd12da288b970b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T05:09:42Z",
+    "state": "pending",
+    "title": "Russian Court Extends Japanese Journalist’s Detention for 3 Months",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T18:48:30.856667Z",
     "id": "te05f3f8f1ca8",
     "item_ids": [
@@ -22799,7 +22865,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T05:01:04Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Was Japan Prime Minister Takaichi Snubbed at China’s Big Summit?",
     "topic_id": "world-news"
   },
