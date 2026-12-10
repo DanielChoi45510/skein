@@ -2410,6 +2410,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-10T06:48:28.675193Z",
+    "id": "t114e80e7de37",
+    "item_ids": [
+      "b869bb9505716041"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T06:01:00Z",
+    "state": "pending",
+    "title": "The Democratic Debate Over Ending the Filibuster Has Already Begun",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T12:34:08.686149Z",
     "id": "t1174aa16c916",
     "item_ids": [
@@ -10158,6 +10170,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T06:48:28.675193Z",
+    "id": "t62e01e907c75",
+    "item_ids": [
+      "493029757b990d39"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T05:01:37Z",
+    "state": "pending",
+    "title": "Pro sports embrace lucrative betting deals as athletes break laws",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-09T22:49:30.719137Z",
     "id": "t62fe9cb3061e",
     "item_ids": [
@@ -13657,6 +13681,18 @@
     "topic_id": "health-sleep"
   },
   {
+    "created_at": "2026-12-10T06:48:28.675193Z",
+    "id": "t8b784bbec578",
+    "item_ids": [
+      "8e336e367e47b19c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T06:00:00Z",
+    "state": "pending",
+    "title": "America Can’t Ignore Its Commitment to NATO",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-09T17:48:43.778705Z",
     "id": "t8bd89c4b0fc6",
     "item_ids": [
@@ -15145,6 +15181,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T06:48:28.675193Z",
+    "id": "t9c1cd8f97ade",
+    "item_ids": [
+      "0ea38064684a2cde"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T06:01:00Z",
+    "state": "pending",
+    "title": "Women Are Not a Threat to Civilization",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T08:48:37.308051Z",
     "id": "t9c21fb3e3f3f",
     "item_ids": [
@@ -15746,6 +15794,18 @@
     "state": "dormant",
     "title": "House Democrat expands investigation into Donald Trump Jr.'s investment firm",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T06:48:28.675193Z",
+    "id": "ta2319d9bb01c",
+    "item_ids": [
+      "aa4a6ce4a9173195"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T06:00:06Z",
+    "state": "pending",
+    "title": "Donate This Holiday Season: Minnesotans Deserve Your Help",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-04T15:48:46.825284Z",
@@ -24929,12 +24989,13 @@
     "id": "tfdcec669dae7",
     "item_ids": [
       "67898bb2132651d6",
-      "a0d9b258e9f30361"
+      "a0d9b258e9f30361",
+      "45e93db1d674820b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T10:59:38Z",
+    "last_item_at": "2026-12-10T00:26:50Z",
     "state": "active",
-    "title": "The far right could soon take power in Saxony-Anhalt. This is its plan.",
+    "title": "Germany · Far-right · AfD · Power",
     "topic_id": "world-news"
   },
   {
