@@ -135,10 +135,11 @@
       "480b3a734a9c0275",
       "7b6df53faea6f1bc",
       "46c58cbcc3cfed89",
-      "84788d8fd9f059d5"
+      "84788d8fd9f059d5",
+      "4f1519648c823a92"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T11:32:00Z",
+    "last_item_at": "2026-12-10T18:54:04Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -642,10 +643,11 @@
       "8b5382694103c16c",
       "d8e6d09d8e7a1334",
       "c6be6097e123018c",
-      "26dc96ce62096d07"
+      "26dc96ce62096d07",
+      "49182f9f8d068771"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T17:36:52Z",
+    "last_item_at": "2026-12-10T19:37:28Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -4880,11 +4882,12 @@
     "id": "t284b25f87150",
     "item_ids": [
       "d7a4a1e1febff055",
-      "ace6b6732f4a34e3"
+      "ace6b6732f4a34e3",
+      "a894a8967ae81768"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T19:21:36Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-10T19:29:32Z",
+    "state": "active",
     "title": "Google · Gemini · 4",
     "topic_id": "ai-news"
   },
@@ -5978,12 +5981,13 @@
     "id": "t31ce0bd9b2d6",
     "item_ids": [
       "82745f87c33d1446",
-      "628fb3112974cebb"
+      "628fb3112974cebb",
+      "d3ab5d0b3b0d8ce6"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-25T15:48:00Z",
-    "state": "dormant",
-    "title": "Opinion | Why We Must Defeat China",
+    "last_item_at": "2026-12-10T19:02:00Z",
+    "state": "active",
+    "title": "China · AI",
     "topic_id": "world-news"
   },
   {
@@ -7627,6 +7631,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T19:48:46.878322Z",
+    "id": "t42e36fc46ac4",
+    "item_ids": [
+      "db4e211b0a5b4399"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T17:02:34Z",
+    "state": "pending",
+    "title": "Retrial ordered in youth center abuse case after New Hampshire cut $38M award to $475K",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t42e8cf4fad20",
     "item_ids": [
@@ -9161,6 +9177,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T19:48:46.878322Z",
+    "id": "t53c8a422ff9e",
+    "item_ids": [
+      "815849ce1a727de8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T19:45:29Z",
+    "state": "pending",
+    "title": "Trump Breaks the ABA Monopoly over Law Schools",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T20:48:40.987096Z",
     "id": "t53e5c855dcae",
     "item_ids": [
@@ -9780,6 +9808,18 @@
     "state": "pending",
     "title": "US draft law that could restrict publication of open weights AI models [pdf]",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-10T19:48:46.878322Z",
+    "id": "t5a1707bca42a",
+    "item_ids": [
+      "1fa713bec6a3959a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T19:06:00Z",
+    "state": "pending",
+    "title": "Goodbye Red Tape. Hello Forest Management",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-09T11:48:40.892959Z",
@@ -10540,6 +10580,18 @@
     "state": "pending",
     "title": "German Ifo business sentiment rises for the seventh consecutive month",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T19:48:46.878322Z",
+    "id": "t614017aab5f6",
+    "item_ids": [
+      "56e43291d649d163"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T19:05:00Z",
+    "state": "pending",
+    "title": "Does Vanderbilt Truly Welcome Open Debate?",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T15:48:33.493735Z",
@@ -12782,6 +12834,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T19:48:46.878322Z",
+    "id": "t7bb7bff08302",
+    "item_ids": [
+      "b2439aa128a46ab9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T18:25:46Z",
+    "state": "pending",
+    "title": "UN to delay poll on next leader as Britain holds firm against UAE candidate, sources say",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T16:48:43.548621Z",
     "id": "t7bc6aea86cd9",
     "item_ids": [
@@ -12818,6 +12882,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T19:48:46.878322Z",
+    "id": "t7c1eb5c2a7ed",
+    "item_ids": [
+      "59450d9d4f2fa5bc"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-10T19:00:06Z",
+    "state": "pending",
+    "title": "Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-11-30T09:48:37.764472Z",
     "id": "t7c50e8f1349d",
     "item_ids": [
@@ -12827,6 +12903,18 @@
     "last_item_at": "2026-11-30T09:37:14Z",
     "state": "pending",
     "title": "New Mexico will start to pay lawmakers, but some question if standards will also rise",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T19:48:46.878322Z",
+    "id": "t7c6126b418db",
+    "item_ids": [
+      "93f0b72bcc4590df"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T19:04:00Z",
+    "state": "pending",
+    "title": "Healthcare Isn’t a Normal Competitive Market",
     "topic_id": "us-politics"
   },
   {
@@ -13113,10 +13201,11 @@
       "bb1bffedab559a99",
       "bea8c83cc315a3d0",
       "56ec8e92468d88ea",
-      "29c1a96868b240c2"
+      "29c1a96868b240c2",
+      "10ee26b274ab94f0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T19:25:51Z",
+    "last_item_at": "2026-12-10T16:07:17Z",
     "state": "active",
     "title": "Russia · Putin · Xi · Trump",
     "topic_id": "world-news"
@@ -14578,10 +14667,11 @@
       "437060b1e3cda258",
       "8bd110fc608d10b4",
       "c3395bb51b37b7cf",
-      "cad2c001835bc9cd"
+      "cad2c001835bc9cd",
+      "070ce28f37e5ca94"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T05:01:10Z",
+    "last_item_at": "2026-12-10T19:01:00Z",
     "state": "active",
     "title": "U.S · War · Blockade · Iran",
     "topic_id": "world-news"
@@ -14621,6 +14711,18 @@
     "state": "pending",
     "title": "The Call for Civility in a Divided Government",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T19:48:46.878322Z",
+    "id": "t90f42001b8d2",
+    "item_ids": [
+      "d1cd68bce54d5495"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T19:31:11Z",
+    "state": "pending",
+    "title": "Investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-04T16:48:37.185810Z",
@@ -14961,6 +15063,18 @@
     "state": "pending",
     "title": "New UK-EU treaty has 10-year termination clause, BBC understands",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T19:48:46.878322Z",
+    "id": "t948596f69d6b",
+    "item_ids": [
+      "ea32c4fca10d601f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T19:20:17Z",
+    "state": "pending",
+    "title": "The Battle of Oriel College: My Harrowing Experience at a Nathan Cofnas Lecture",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-30T18:48:44.853502Z",
@@ -16861,6 +16975,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T19:48:46.878322Z",
+    "id": "ta60a601723a3",
+    "item_ids": [
+      "dc01b5307a45becf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T19:12:38Z",
+    "state": "pending",
+    "title": "Trump vows a crackdown on violent crime and says killers have 'scrambled' brains",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-01T22:48:49.674337Z",
     "id": "ta61033fc1361",
     "item_ids": [
@@ -17304,12 +17430,13 @@
       "29615f312375ca3a",
       "55a94e00ab9faafe",
       "1df49d1a730b4301",
-      "1d425e2700e28dce"
+      "1d425e2700e28dce",
+      "849119dfdbbbe02a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T05:02:08Z",
+    "last_item_at": "2026-12-10T19:02:13Z",
     "state": "active",
-    "title": "Trump · TikTok · Settlement · D.C",
+    "title": "Trump · Fund · TikTok · Settlement",
     "topic_id": "us-politics"
   },
   {
@@ -18545,6 +18672,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T19:48:46.878322Z",
+    "id": "tb484ce7a5b00",
+    "item_ids": [
+      "113212810b553251"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T15:55:53Z",
+    "state": "pending",
+    "title": "Nigeria failing to stem election-related violence ahead of 2027 vote, Amnesty says",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-07T10:48:26.621181Z",
     "id": "tb4e4002b0b32",
     "item_ids": [
@@ -18790,7 +18929,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T17:06:40Z",
-    "state": "pending",
+    "state": "active",
     "title": "Accurate, robust transcription for real-world audio",
     "topic_id": "ai-news"
   },
@@ -20076,6 +20215,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T19:48:46.878322Z",
+    "id": "tc4c79181ffa6",
+    "item_ids": [
+      "adad99073bbacc75"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T18:33:43Z",
+    "state": "pending",
+    "title": "Trump administration proposes a rule barring some immigrant kids from Head Start preschools",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-01T01:48:27.171775Z",
     "id": "tc4cffafcbfcc",
     "item_ids": [
@@ -20181,6 +20332,18 @@
     "last_item_at": "2026-11-29T13:02:40Z",
     "state": "pending",
     "title": "After helping Democrats win, left-wing creators consider how to champion and challenge them",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T19:48:46.878322Z",
+    "id": "tc6259ed8c766",
+    "item_ids": [
+      "e00cbeb0c73b0eb9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T16:19:39Z",
+    "state": "pending",
+    "title": "The House faces a decisive vote on a Trump-backed effort to overhaul college sports",
     "topic_id": "us-politics"
   },
   {
@@ -23343,7 +23506,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T19:21:43Z",
-    "state": "active",
+    "state": "cooling",
     "title": "F-16 · Iran · Downed · Hormuz",
     "topic_id": "world-news"
   },
@@ -24111,10 +24274,11 @@
       "3b4a893f945c8a9f",
       "7005d5820a1bf6d5",
       "2c2bb1467be73117",
-      "726333916a7a8879"
+      "726333916a7a8879",
+      "677ea01d49e8325d"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-10T13:01:32Z",
+    "last_item_at": "2026-12-10T19:00:20Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
@@ -24409,12 +24573,13 @@
       "e242a324ac5ae26a",
       "28f9827c32e7f223",
       "312550c7231f84b4",
-      "1e504eecf180b6cf"
+      "1e504eecf180b6cf",
+      "4b72081bcc4013d7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T16:15:00Z",
+    "last_item_at": "2026-12-10T18:57:04Z",
     "state": "active",
-    "title": "Colombia · Drone · Attack · President",
+    "title": "Drone · Colombia · Attack · President",
     "topic_id": "world-news"
   },
   {
@@ -25062,7 +25227,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T19:27:49Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Houston · Top · AP · 25",
     "topic_id": "us-politics"
   },
