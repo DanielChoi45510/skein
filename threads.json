@@ -297,10 +297,11 @@
       "504d889d176ccd7a",
       "0f5895e9cc7a9ff2",
       "4739a8f12b3778cb",
-      "5767c5f6ed9b14f8"
+      "5767c5f6ed9b14f8",
+      "c216ccf73bae7ee7"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T17:44:47Z",
+    "last_item_at": "2026-12-10T21:00:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -591,10 +592,12 @@
       "a090138b68b8bacc",
       "119ff447357c3177",
       "a16ca933b5b85136",
-      "49da346c57d843ca"
+      "49da346c57d843ca",
+      "015d516c45ddd82b",
+      "c56a97d05495247a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T10:30:00Z",
+    "last_item_at": "2026-12-10T21:31:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -1938,7 +1941,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T21:42:37Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Don’t · FAA · Air · Control",
     "topic_id": "us-politics"
   },
@@ -4943,12 +4946,13 @@
     "created_at": "2026-12-10T12:48:46.258708Z",
     "id": "t28863e27d2e0",
     "item_ids": [
-      "aca5a5053251d17b"
+      "aca5a5053251d17b",
+      "2998763048b6ea2b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T12:34:28Z",
-    "state": "pending",
-    "title": "Eisenkot faces the daunting challenge of repairing ties with the United States.",
+    "last_item_at": "2026-12-10T21:08:03Z",
+    "state": "active",
+    "title": "Here are some of the challenges Eisenkot’s minority government will face.",
     "topic_id": "world-news"
   },
   {
@@ -6143,10 +6147,11 @@
       "ba6e84b552ffe317",
       "9f253171f61bb28c",
       "f3ce020785b14be6",
-      "8e6b1c07d0ac437b"
+      "8e6b1c07d0ac437b",
+      "4009cd96dd729370"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T16:00:00Z",
+    "last_item_at": "2026-12-10T08:00:00Z",
     "state": "active",
     "title": "OpenAI · Frontier · Anthropic · AI",
     "topic_id": "ai-news"
@@ -6891,6 +6896,18 @@
     "state": "dormant",
     "title": "Trump Toasted a Troubled Boxer as a V.I.P. at Crypto Gala",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T21:48:36.465083Z",
+    "id": "t39ecb2515d4d",
+    "item_ids": [
+      "36d55a5f669fb913"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T15:35:15Z",
+    "state": "pending",
+    "title": "Canada plans to boost foreign intelligence capability amid US strains",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-07T06:48:43.456946Z",
@@ -8069,12 +8086,13 @@
       "058d83d6e59a3359",
       "afd1f365ec23a283",
       "f369ea64ceaa2ef7",
-      "48ff8100ef0bae8d"
+      "48ff8100ef0bae8d",
+      "c7c951487d1a0530"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T06:00:00Z",
-    "state": "cooling",
-    "title": "Tariffs · Administration · Trump",
+    "last_item_at": "2026-12-10T21:01:11Z",
+    "state": "active",
+    "title": "Administration · Tariffs · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -9942,6 +9960,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T21:48:36.465083Z",
+    "id": "t5b47a56b6ab7",
+    "item_ids": [
+      "b743eb6d761afd58"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T21:12:11Z",
+    "state": "pending",
+    "title": "Man detained by ICE for 2 years severely burns hands while doing electrical work",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T17:48:40.558263Z",
     "id": "t5b4c4508b05f",
     "item_ids": [
@@ -10720,12 +10750,13 @@
     "created_at": "2026-12-10T06:48:28.675193Z",
     "id": "t62e01e907c75",
     "item_ids": [
-      "493029757b990d39"
+      "493029757b990d39",
+      "0c16145f976b7a95"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T05:01:37Z",
-    "state": "pending",
-    "title": "Pro sports embrace lucrative betting deals as athletes break laws",
+    "last_item_at": "2026-12-10T20:56:56Z",
+    "state": "active",
+    "title": "Suspended UFC coach and 2 fighters charged in scheme to help sports bettors",
     "topic_id": "us-politics"
   },
   {
@@ -10959,7 +10990,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T20:51:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Nvidia · Scandal",
     "topic_id": "us-politics"
   },
@@ -14147,12 +14178,13 @@
       "d507c0f6e034b4ae",
       "8a397a7823cd6b18",
       "d6c46b487aaaf02c",
-      "25484645a0682fb2"
+      "25484645a0682fb2",
+      "7400921e9682a099"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T20:20:00Z",
+    "last_item_at": "2026-12-10T21:18:00Z",
     "state": "active",
-    "title": "Eisenkot · Netanyahu · Israel · Government",
+    "title": "Israel · Eisenkot · Netanyahu · Government",
     "topic_id": "world-news"
   },
   {
@@ -16052,6 +16084,18 @@
     "state": "pending",
     "title": "Colombia’s Armed Groups Are on the Rise Again",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T21:48:36.465083Z",
+    "id": "t9cffcfb94b9c",
+    "item_ids": [
+      "262bf506e3e1dae9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T12:00:00Z",
+    "state": "pending",
+    "title": "Additional privacy information for Australian users",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-03T05:48:36.578194Z",
@@ -19242,6 +19286,18 @@
     "state": "pending",
     "title": "We’re at the Kennedy Center Honors. But Where Are We Really?",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T21:48:36.465083Z",
+    "id": "tba42da98f3f6",
+    "item_ids": [
+      "4b5e079fb4673a5f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T17:07:02Z",
+    "state": "pending",
+    "title": "Heating bills top Americans' holiday spending worry list, Reuters/Ipsos poll finds",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-08T08:48:30.564743Z",
@@ -24265,10 +24321,11 @@
       "339125ee705bf764",
       "6313188234acae00",
       "6249a9bbdc3a388b",
-      "205819720fd89f85"
+      "205819720fd89f85",
+      "f34e16c637f1a4a5"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-10T18:44:27Z",
+    "last_item_at": "2026-12-10T20:49:22Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -24316,10 +24373,11 @@
       "7005d5820a1bf6d5",
       "2c2bb1467be73117",
       "726333916a7a8879",
-      "677ea01d49e8325d"
+      "677ea01d49e8325d",
+      "9e5d5bb7fbe05dcd"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-10T19:00:20Z",
+    "last_item_at": "2026-12-10T21:33:20Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
@@ -25517,12 +25575,13 @@
       "8d721126c5175125",
       "8e8bc8ffc8bbe8c7",
       "99cfcb2cdcbcbb59",
-      "82ba65f3c1d7aaf6"
+      "82ba65f3c1d7aaf6",
+      "38405fa8389a4c30"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T20:25:33Z",
+    "last_item_at": "2026-12-10T21:35:25Z",
     "state": "active",
-    "title": "Israel · Government · Eisenkot · Netanyahu",
+    "title": "Netanyahu · Israel · Government · Eisenkot",
     "topic_id": "us-politics"
   },
   {
@@ -25987,12 +26046,13 @@
       "0834003b9a9c3910",
       "1d455940003fd120",
       "215836d68b712716",
-      "602e2687e6bc14b6"
+      "602e2687e6bc14b6",
+      "b9382a098cc3bf6a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T21:15:28Z",
+    "last_item_at": "2026-12-10T21:28:16Z",
     "state": "active",
-    "title": "Trump · Jensen · Huang · Nvidia",
+    "title": "Jensen · Trump · Huang · Nvidia",
     "topic_id": "ai-news"
   },
   {
@@ -26157,6 +26217,18 @@
     "last_item_at": "2026-12-10T00:26:50Z",
     "state": "active",
     "title": "Germany · Far-right · AfD · Power",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T21:48:36.465083Z",
+    "id": "tfddc630178df",
+    "item_ids": [
+      "52828aac138ccc29"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T20:48:24Z",
+    "state": "pending",
+    "title": "EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings",
     "topic_id": "world-news"
   },
   {
