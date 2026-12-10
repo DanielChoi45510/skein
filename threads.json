@@ -132,10 +132,11 @@
       "0fd7ccbc82b5627d",
       "a4c451489944a0e9",
       "480b3a734a9c0275",
-      "7b6df53faea6f1bc"
+      "7b6df53faea6f1bc",
+      "46c58cbcc3cfed89"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T22:18:00Z",
+    "last_item_at": "2026-12-10T07:23:43Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -2557,12 +2558,13 @@
     "item_ids": [
       "faf2bac6aa5b36a3",
       "f09c7d99e35640ac",
-      "6da8c769188274e4"
+      "6da8c769188274e4",
+      "68c382e2a7c3cd69"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T10:59:47Z",
-    "state": "cooling",
-    "title": "000 · Russian · Ukraine",
+    "last_item_at": "2026-12-09T19:35:58Z",
+    "state": "active",
+    "title": "000 · Russian · Deaths · Ukraine",
     "topic_id": "world-news"
   },
   {
@@ -7599,6 +7601,18 @@
     "topic_id": "health-wellbeing"
   },
   {
+    "created_at": "2026-12-10T07:48:32.174814Z",
+    "id": "t4600d9e9572e",
+    "item_ids": [
+      "1afa4d536df81d85"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T07:27:46Z",
+    "state": "pending",
+    "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T10:48:44.901744Z",
     "id": "t460eec35b57b",
     "item_ids": [
@@ -9351,6 +9365,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T07:48:32.174814Z",
+    "id": "t59fdc537f705",
+    "item_ids": [
+      "8f147ba9fed4a2f6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T04:24:35Z",
+    "state": "pending",
+    "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-09T11:48:40.892959Z",
     "id": "t5a3ed1c14039",
     "item_ids": [
@@ -9679,6 +9705,18 @@
     "state": "pending",
     "title": "Why We Can’t Have Nice Things",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T07:48:32.174814Z",
+    "id": "t5d80cc610c88",
+    "item_ids": [
+      "a8a3fdede2a5b6be"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T05:09:13Z",
+    "state": "pending",
+    "title": "Putin is set to hold his annual year-end news conference",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-09T21:48:38.396192Z",
@@ -14609,6 +14647,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T07:48:32.174814Z",
+    "id": "t96e554c28fe0",
+    "item_ids": [
+      "0a912669613dc52a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T07:08:53Z",
+    "state": "pending",
+    "title": "Indian state races to fight spread of deadly Nipah virus",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T13:48:35.499939Z",
     "id": "t96f2d9908ce7",
     "item_ids": [
@@ -15038,6 +15088,18 @@
     "last_item_at": "2026-11-27T00:43:03Z",
     "state": "pending",
     "title": "Australia's sandpapergate probe to also include 2017-18 Ashes",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T07:48:32.174814Z",
+    "id": "t9aee355dd1eb",
+    "item_ids": [
+      "a08cd702dc33f787"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T05:29:24Z",
+    "state": "pending",
+    "title": "Japan's military buildup reaches an island paradise where war ghosts linger",
     "topic_id": "world-news"
   },
   {
@@ -16321,6 +16383,18 @@
     "last_item_at": "2026-12-08T19:53:50Z",
     "state": "pending",
     "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-10T07:48:32.174814Z",
+    "id": "ta740df4d8a9a",
+    "item_ids": [
+      "3b99463b6254763d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T19:05:35Z",
+    "state": "pending",
+    "title": "GPUI Has Its Own Repository",
     "topic_id": "ai-news"
   },
   {
