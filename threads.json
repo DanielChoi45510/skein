@@ -199,10 +199,11 @@
       "8c36372c4c9dca42",
       "c2e057c196928f9b",
       "c9d6c3efee4db132",
-      "2193fe28a1916441"
+      "2193fe28a1916441",
+      "b304de8a6e2197be"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T23:05:59Z",
+    "last_item_at": "2026-12-10T02:03:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -280,10 +281,12 @@
       "35cc269f0b8e1b6c",
       "68ed6fbbf3a1e393",
       "17ec5dce62a20479",
-      "aae1416ad99bdf28"
+      "aae1416ad99bdf28",
+      "0d0c45a57ca3e1f1",
+      "08fc262bbeb440c3"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T22:45:00Z",
+    "last_item_at": "2026-12-10T02:36:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -3103,6 +3106,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T02:48:37.497205Z",
+    "id": "t18950315eeed",
+    "item_ids": [
+      "5a206ad1bb43101e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T01:28:19Z",
+    "state": "pending",
+    "title": "Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-08T11:48:43.348404Z",
     "id": "t18c20ed28fac",
     "item_ids": [
@@ -5597,6 +5612,18 @@
     "state": "pending",
     "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
     "topic_id": "jobs-market"
+  },
+  {
+    "created_at": "2026-12-10T02:48:37.497205Z",
+    "id": "t3150bc4e4a4d",
+    "item_ids": [
+      "0b506c3b24947bb0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T01:37:33Z",
+    "state": "pending",
+    "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-02T14:48:31.588161Z",
@@ -18350,12 +18377,13 @@
     "created_at": "2026-12-10T01:48:44.564378Z",
     "id": "tbb585bdaa396",
     "item_ids": [
-      "a51b3bc63c12200b"
+      "a51b3bc63c12200b",
+      "14b62f09ce29a424"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T01:22:59Z",
-    "state": "pending",
-    "title": "House Passes Bill Limiting Stock Trades Across the Government",
+    "last_item_at": "2026-12-10T02:07:07Z",
+    "state": "active",
+    "title": "House · Passes · Bill",
     "topic_id": "us-politics"
   },
   {
