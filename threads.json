@@ -4803,7 +4803,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T23:03:16Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Died · Hong · Kong · Fire",
     "topic_id": "world-news"
   },
@@ -6060,12 +6060,13 @@
     "id": "t32aa509e3e23",
     "item_ids": [
       "7835b8a4e83126fa",
-      "7dcabaf282f53945"
+      "7dcabaf282f53945",
+      "819eadf981239a11"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T03:11:56Z",
-    "state": "cooling",
-    "title": "Iran · War",
+    "last_item_at": "2026-12-10T22:56:15Z",
+    "state": "active",
+    "title": "Trump · War · Iran",
     "topic_id": "us-politics"
   },
   {
@@ -7075,12 +7076,13 @@
       "fc048162feea255b",
       "b381c843424a8bdf",
       "e8751c8c9edff912",
-      "81df7536954da3da"
+      "81df7536954da3da",
+      "e3ccbcdabc0c6de6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T20:02:47Z",
+    "last_item_at": "2026-12-10T23:14:57Z",
     "state": "active",
-    "title": "Bill · Government · Avoid · Shutdown",
+    "title": "Shutdown · Government · Avoid · Bill",
     "topic_id": "us-politics"
   },
   {
@@ -7226,6 +7228,18 @@
     "state": "pending",
     "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T23:48:28.476486Z",
+    "id": "t3dbf89630462",
+    "item_ids": [
+      "9df9332232cf9e14"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T23:01:14Z",
+    "state": "pending",
+    "title": "Repeal the Pardon Power",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-07T12:48:42.267133Z",
@@ -9240,7 +9254,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T22:52:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Med School Discrimination Recalls Bigotry of the Past",
     "topic_id": "us-politics"
   },
@@ -11695,6 +11709,18 @@
     "last_item_at": "2026-12-08T15:08:13Z",
     "state": "pending",
     "title": "Arizona has a long and complicated history with proof of citizenship.",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T23:48:28.476486Z",
+    "id": "t6e56b43b9070",
+    "item_ids": [
+      "bbf117f6a61ce772"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T22:49:00Z",
+    "state": "pending",
+    "title": "America Wasn’t Always Divided by Red vs. Blue",
     "topic_id": "us-politics"
   },
   {
@@ -14236,12 +14262,13 @@
       "65de93a77f64ce65",
       "f54c26acd6221623",
       "85ed08d07b2bf6bd",
-      "0378b22f683aa968"
+      "0378b22f683aa968",
+      "124246dd7547d198"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T22:09:25Z",
+    "last_item_at": "2026-12-10T22:57:00Z",
     "state": "active",
-    "title": "Eisenkot · Netanyahu · Israel · Government",
+    "title": "Israel · Eisenkot · Government · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -15643,12 +15670,13 @@
       "c182140a394be117",
       "fbabb4935b1e8851",
       "674932bceb0dfb5b",
-      "381c105f53041608"
+      "381c105f53041608",
+      "bfbcb23c3d6ce2c5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T09:31:05Z",
+    "last_item_at": "2026-12-10T22:06:30Z",
     "state": "active",
-    "title": "Strikes · Russia · Ukraine · Russian",
+    "title": "Russian · Strikes · Attack · Ukraine",
     "topic_id": "world-news"
   },
   {
@@ -18367,7 +18395,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T23:26:57Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Chips · AI · Chinese · Nvidia",
     "topic_id": "us-politics"
   },
@@ -24518,12 +24546,13 @@
       "908a5a2ceb5600e7",
       "e3f9eacfa7e0c4f5",
       "f1133dc75990caec",
-      "4d5f5485002d4dda"
+      "4d5f5485002d4dda",
+      "697ed885a73e9e2d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T15:30:39Z",
-    "state": "cooling",
-    "title": "Democrats · House · Contractors · Trump",
+    "last_item_at": "2026-12-10T23:15:04Z",
+    "state": "active",
+    "title": "Democrats · Bill · Contractors · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -24632,6 +24661,18 @@
     "last_item_at": "2026-11-20T13:04:58Z",
     "state": "pending",
     "title": "AP reporter says Texas execution was like no other he's witnessed before",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T23:48:28.476486Z",
+    "id": "tefa3fd73afeb",
+    "item_ids": [
+      "1625f2af2683c993"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T23:12:01Z",
+    "state": "pending",
+    "title": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks on kingdom escalate",
     "topic_id": "world-news"
   },
   {
@@ -24889,10 +24930,11 @@
       "ea747cb6a33e56c3",
       "7e2e830257797b85",
       "d27d68d3be24f989",
-      "f96624556d4bc00d"
+      "f96624556d4bc00d",
+      "f4247b1fe58e58e0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T19:49:19Z",
+    "last_item_at": "2026-12-10T23:01:44Z",
     "state": "active",
     "title": "Trump · Republicans · Nvidia · America",
     "topic_id": "us-politics"
