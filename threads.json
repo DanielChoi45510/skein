@@ -691,10 +691,11 @@
       "faea661602fd9fdf",
       "bd190ce6c8745e95",
       "3843bc96b976af29",
-      "34bcdaeb0574ec5a"
+      "34bcdaeb0574ec5a",
+      "eb793087edd728e0"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T11:27:00Z",
+    "last_item_at": "2026-12-10T02:51:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -17564,12 +17565,13 @@
       "d8b8ade0c9a31764",
       "9f2b65a75cda9e0c",
       "1b4b38dfa254626b",
-      "b0fa82ed50847bbf"
+      "b0fa82ed50847bbf",
+      "5470aed98cec1ae4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T14:45:00Z",
+    "last_item_at": "2026-12-10T03:00:00Z",
     "state": "active",
-    "title": "Jensen · Huang · Nvidia · China",
+    "title": "Jensen · Nvidia · Huang · China",
     "topic_id": "world-news"
   },
   {
@@ -21623,12 +21625,13 @@
     "created_at": "2026-12-09T01:48:50.519106Z",
     "id": "tde5e29962354",
     "item_ids": [
-      "3ebb8c2afd4e3886"
+      "3ebb8c2afd4e3886",
+      "81ca14ea261d89de"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T01:00:00Z",
-    "state": "pending",
-    "title": "Robot Soldiers, Satellites Help China Push Boundaries of Military Tech",
+    "last_item_at": "2026-12-10T01:57:19Z",
+    "state": "active",
+    "title": "Robot · China",
     "topic_id": "world-news"
   },
   {
@@ -22788,6 +22791,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T03:48:37.122160Z",
+    "id": "teca5454d12ff",
+    "item_ids": [
+      "de42f5e6bf97a1c2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T02:44:15Z",
+    "state": "pending",
+    "title": "Australia calls for global response to wave of AI-fuelled hacks",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T18:48:28.277541Z",
     "id": "tecd93f55e494",
     "item_ids": [
@@ -23326,12 +23341,13 @@
     "item_ids": [
       "0e9fd7bdc04224b9",
       "1822493909a15bae",
-      "f41d0744355e1249"
+      "f41d0744355e1249",
+      "b024169e2ea6026a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T23:35:57Z",
+    "last_item_at": "2026-12-10T02:41:44Z",
     "state": "active",
-    "title": "Attorneys · Law · Bar · Arkansas",
+    "title": "American · Bar · Association · Law",
     "topic_id": "us-politics"
   },
   {
