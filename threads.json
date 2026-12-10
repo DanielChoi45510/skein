@@ -566,10 +566,11 @@
       "b9eefefb144ddc78",
       "5a8d8381daa95bf7",
       "f829766266726273",
-      "135650285747c2d7"
+      "135650285747c2d7",
+      "aed9fed892113d81"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T12:49:43Z",
+    "last_item_at": "2026-12-10T00:48:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -6518,7 +6519,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T00:28:13Z",
-    "state": "active",
+    "state": "cooling",
     "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
     "topic_id": "world-news"
   },
@@ -16000,12 +16001,13 @@
       "a6f3fedb9631e0ab",
       "df72021c513a4bbf",
       "02ac3ac8f37b9027",
-      "e4eb5086e47129e8"
+      "e4eb5086e47129e8",
+      "bfa4911907208525"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T12:10:33Z",
+    "last_item_at": "2026-12-09T23:47:39Z",
     "state": "active",
-    "title": "Jensen · Huang · CEO · Nvidia",
+    "title": "Nvidia · Jensen · Huang · CEO",
     "topic_id": "us-politics"
   },
   {
