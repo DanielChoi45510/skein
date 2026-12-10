@@ -7850,6 +7850,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T04:48:41.481764Z",
+    "id": "t49a189f5a906",
+    "item_ids": [
+      "24e0f6616006568a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T01:39:20Z",
+    "state": "pending",
+    "title": "PSF Fundraiser campaign for 2026",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-23T01:41:04.329483Z",
     "id": "t49defd2d5d61",
     "item_ids": [
@@ -12411,12 +12423,13 @@
       "77b871659814b034",
       "b331a244d62b8fc8",
       "8309588c20e1138e",
-      "c187802d395a215b"
+      "c187802d395a215b",
+      "c26f5b39a1db71b9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T17:34:13Z",
-    "state": "cooling",
-    "title": "Muse · Meta · Charm",
+    "last_item_at": "2026-12-10T04:44:23Z",
+    "state": "active",
+    "title": "Meta · Muse · Charm",
     "topic_id": "ai-news"
   },
   {
