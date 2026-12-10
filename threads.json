@@ -40,10 +40,11 @@
       "b302f0a91c4ebb51",
       "de2f96ecb45cb1d2",
       "af2fa7e79b3c221b",
-      "b5a53e94afb8f3ba"
+      "b5a53e94afb8f3ba",
+      "a37ac16854d2be02"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T12:44:50Z",
+    "last_item_at": "2026-12-10T17:32:00Z",
     "state": "active",
     "title": "Consumer Discretionary",
     "topic_id": "markets"
@@ -292,10 +293,13 @@
       "9047bd418237f466",
       "e8d4793a8530a7ed",
       "04adf5fd3b2c381c",
-      "504d889d176ccd7a"
+      "504d889d176ccd7a",
+      "0f5895e9cc7a9ff2",
+      "4739a8f12b3778cb",
+      "5767c5f6ed9b14f8"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T13:36:09Z",
+    "last_item_at": "2026-12-10T17:44:47Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -1236,7 +1240,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T16:55:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Myanmar · Genocide · Israel · Ruling",
     "topic_id": "world-news"
   },
@@ -1829,6 +1833,18 @@
     "state": "pending",
     "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-10T17:48:43.487519Z",
+    "id": "t0a35d9d37a54",
+    "item_ids": [
+      "55338ec7edbc76c0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T09:46:36Z",
+    "state": "pending",
+    "title": "The new BAAJA law gets its first test — in the fight over Trump's D.C. golf course",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-24T11:48:45.891620Z",
@@ -4259,6 +4275,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T17:48:43.487519Z",
+    "id": "t22520a5dd599",
+    "item_ids": [
+      "025351d4bc9218f6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T17:19:00Z",
+    "state": "pending",
+    "title": "Kim Jong Un’s Invisible Army: How North Korea Hacks the World",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T23:48:44.783815Z",
     "id": "t2258f059e75c",
     "item_ids": [
@@ -6031,6 +6059,18 @@
     "state": "pending",
     "title": "Spain's swing to the right puts Vox centre stage on policy",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T17:48:43.487519Z",
+    "id": "t3318c0aea4fe",
+    "item_ids": [
+      "6b94948123ab2faa"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T17:37:01Z",
+    "state": "pending",
+    "title": "Cryptography for normies",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -8289,6 +8329,18 @@
     "state": "pending",
     "title": "The Supreme Court Deserves Celebration, Not Condemnation",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T17:48:43.487519Z",
+    "id": "t4b4aa8450e15",
+    "item_ids": [
+      "09584f57c6b55a14"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T17:03:34Z",
+    "state": "pending",
+    "title": "Beyond Occam’s Razor: Why the Trump Administration Is Backing Jensen Huang",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -13959,12 +14011,13 @@
       "9a3c972b02eaa7ea",
       "8d6fbb9cd2fd0f85",
       "0f4dad508d93e8e2",
-      "1d1fde3072f1b56d"
+      "1d1fde3072f1b56d",
+      "199c033d752a5a18"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T15:57:43Z",
+    "last_item_at": "2026-12-10T17:02:47Z",
     "state": "active",
-    "title": "Spirals in a Halo",
+    "title": "Horns on a Cosmic Cloud",
     "topic_id": "world-news"
   },
   {
@@ -14399,6 +14452,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T17:48:43.487519Z",
+    "id": "t8f6072ff3c95",
+    "item_ids": [
+      "19a48f0627d1a4ac"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T17:36:16Z",
+    "state": "pending",
+    "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+    "topic_id": "jobs-market"
+  },
+  {
     "created_at": "2026-11-26T08:48:38.242191Z",
     "id": "t8fb0c749618f",
     "item_ids": [
@@ -14748,6 +14813,18 @@
     "state": "pending",
     "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T17:48:43.487519Z",
+    "id": "t9311316f20dd",
+    "item_ids": [
+      "446eb411de6aa7c5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T17:25:57Z",
+    "state": "pending",
+    "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-27T10:48:43.377378Z",
@@ -17389,12 +17466,13 @@
       "92959906fc2aa382",
       "8a41d1db332e9842",
       "04251fe879739a18",
-      "5b8bcae10fbb1766"
+      "5b8bcae10fbb1766",
+      "41cf0f2cee2dad4d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T09:44:58Z",
+    "last_item_at": "2026-12-10T17:02:31Z",
     "state": "active",
-    "title": "Trump · Case · Supreme · Court",
+    "title": "Third-Country · Deportations · Supreme · Court",
     "topic_id": "us-politics"
   },
   {
@@ -18653,6 +18731,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T17:48:43.487519Z",
+    "id": "tb70b0d418d04",
+    "item_ids": [
+      "ebabe5b2d0a706bd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T17:00:00Z",
+    "state": "pending",
+    "title": "Hand off more to-dos with new connected apps in Gemini.",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-24T19:48:37.851435Z",
     "id": "tb768089af54f",
     "item_ids": [
@@ -18662,6 +18752,18 @@
     "last_item_at": "2026-11-24T00:00:00Z",
     "state": "pending",
     "title": "How Intentful uses dots to make more time for growth",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-10T17:48:43.487519Z",
+    "id": "tb77b5e59c7b1",
+    "item_ids": [
+      "6aa30f785d4a7dc8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T17:06:40Z",
+    "state": "pending",
+    "title": "Accurate, robust transcription for real-world audio",
     "topic_id": "ai-news"
   },
   {
@@ -23551,6 +23653,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T17:48:43.487519Z",
+    "id": "teaf85e1c0971",
+    "item_ids": [
+      "0a9cc5673c64be39"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T16:51:55Z",
+    "state": "pending",
+    "title": "Why I’m Moving My Newsletter to The Dispatch",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-27T10:48:43.377378Z",
     "id": "tebb078905c5f",
     "item_ids": [
@@ -23914,10 +24028,11 @@
       "0c8776002830425f",
       "d3cd9c4c43ee89ab",
       "75ca5499713aa841",
-      "7d95fc140f1d22e7"
+      "7d95fc140f1d22e7",
+      "339125ee705bf764"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-10T15:38:42Z",
+    "last_item_at": "2026-12-10T16:56:31Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -23935,10 +24050,11 @@
       "0b4acab2c6df5b82",
       "c84e60ded1206b94",
       "220495436d184fe8",
-      "567831e7d25e1773"
+      "567831e7d25e1773",
+      "2d13c4721c98829e"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-09T21:02:00Z",
+    "last_item_at": "2026-12-10T16:51:19Z",
     "state": "active",
     "title": "Tablets",
     "topic_id": "tech-trackers"
@@ -24204,12 +24320,13 @@
     "item_ids": [
       "00231392e24bd52a",
       "4aa31e60e7233489",
-      "1b2bc75c868eacde"
+      "1b2bc75c868eacde",
+      "e88e14133cb74987"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T21:32:53Z",
+    "last_item_at": "2026-12-10T16:46:44Z",
     "state": "active",
-    "title": "Deadly · Attack · Chinese · Chef",
+    "title": "Subway · Deadly · Attack · Chinese",
     "topic_id": "world-news"
   },
   {
@@ -25526,6 +25643,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-10T17:48:43.487519Z",
+    "id": "tfb474ea55dba",
+    "item_ids": [
+      "fa1ce911967cac38"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T16:52:46Z",
+    "state": "pending",
+    "title": "Putin wants to convert Arctic coal mines into underground data centres with US",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-07T22:48:42.056191Z",
     "id": "tfb4899c8857b",
     "item_ids": [
@@ -25837,6 +25966,18 @@
     "state": "pending",
     "title": "Annual Review",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T17:48:43.487519Z",
+    "id": "tff2032b648e4",
+    "item_ids": [
+      "c4c5c8e99888229b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T17:15:42Z",
+    "state": "pending",
+    "title": "Insight: The private company at the center of Trump's strategic minerals plan",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-08T19:48:28.299639Z",
