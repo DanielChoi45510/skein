@@ -1,30 +1,30 @@
 {
   "https://9to5mac.com/feed/": {
-    "etag": "W/\"08c642aa5ad3e3da7f34ef32d6005b23\"",
-    "last_modified": "Thu, 10 Dec 2026 17:19:58 GMT"
+    "etag": "W/\"0fc0cdbe96a412e22340ab2f69a882f3\"",
+    "last_modified": "Thu, 10 Dec 2026 18:48:12 GMT"
   },
   "https://antigravity.google/blog/rss.xml": {
     "etag": null,
     "last_modified": "Thu, 10 Dec 2026 07:54:00 GMT"
   },
   "https://arstechnica.com/ai/feed/": {
-    "etag": "\"04e2098e80d6937823f17ac86328813f\"",
-    "last_modified": "Thu, 10 Dec 2026 17:39:53 GMT"
+    "etag": "\"4d3621323808479f2edd3c3da80293f1\"",
+    "last_modified": "Thu, 10 Dec 2026 18:46:24 GMT"
   },
   "https://deepmind.google/blog/rss.xml": {
-    "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 17:06:40 GMT"
+    "etag": "\"Drdn5g\"",
+    "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"9cae-Nn3m/mlU5MVhdA04HdvMT4Hh3xo\"",
+    "etag": "W/\"9c5b-Ug1uc6r8wY+W7WxW6HmU4MMmgBg\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f9aa-j36xqqKErRG9FC7o1VJx7IsRbeY\"",
+    "etag": "W/\"fac2-LpMUBhG/WcxNtQn/hLTj3G6c/NY\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"cb60-LHt20J0ArcCOJiuwNZav3ovOWEU\"",
+    "etag": "W/\"cb80-QyaaUBH7uc7dv+ZrRHpePo7y0kk\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
@@ -32,23 +32,19 @@
     "last_modified": "Thu, 10 Dec 2026 17:16:35 GMT"
   },
   "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss": {
-    "etag": "W/\"b55f-5C3Fe5czRU/Q+x4keC0Pp9vzHow\"",
+    "etag": "W/\"b319-ttfAeGCAS7KlbW6YDUoWnnBrajg\"",
     "last_modified": null
   },
   "https://flipboard.com/@associatedpress/u.s.-news-lhl4uphvz.rss": {
-    "etag": "W/\"b45c-PnAH6h0IrEYsq6UkNnUlu462Qnk\"",
+    "etag": "W/\"b684-WAdA9cIo8HN+uwsP3fw4DXKBmh8\"",
     "last_modified": null
   },
   "https://hnrss.org/frontpage?points=200": {
     "etag": null,
     "last_modified": "Thu, 10 Dec 2026 12:50:21 GMT"
   },
-  "https://latent.space/feeds/news.xml": {
-    "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 17:45:45 GMT"
-  },
   "https://newsletter.pragmaticengineer.com/feed": {
-    "etag": "W/\"b18fc-YpxxeOaV3GVB6LjV1AS2hzqRaHw\"",
+    "etag": "W/\"b18fc-GFQP351xEykvb6Ofxr7BUZdeiaA\"",
     "last_modified": null
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml": {
@@ -72,8 +68,8 @@
     "last_modified": null
   },
   "https://thedispatch.com/feed/": {
-    "etag": "W/\"fc73c2611f4e727bbc444cbee303c781\"",
-    "last_modified": "Thu, 10 Dec 2026 17:43:50 GMT"
+    "etag": "W/\"d6d1473ddea78c539aa90a4580df49b1\"",
+    "last_modified": "Thu, 10 Dec 2026 18:03:52 GMT"
   },
   "https://www.cochrane.org/evidence/rss": {
     "etag": "\"1796910370-gzip\"",
@@ -89,10 +85,10 @@
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 17:48:49 GMT"
+    "last_modified": "Thu, 10 Dec 2026 18:48:38 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
-    "etag": "W/\"e16f5-wDxW7vtlaK/XM0X5+Oa8B8jKCi4\"",
+    "etag": "W/\"e16f5-8aT0gLButA8XswujwQp4+yzVtfQ\"",
     "last_modified": null
   },
   "https://www.rtings.com/latest-rss.xml": {
@@ -105,18 +101,18 @@
   },
   "https://www.theatlantic.com/feed/all/": {
     "etag": null,
-    "last_modified": "Thu, 10 Dec 2026 17:39:30 GMT"
+    "last_modified": "Thu, 10 Dec 2026 18:41:13 GMT"
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-    "etag": "W/\"97e42f6daa49dbefadc2ebbd5e96ba95\"",
+    "etag": "W/\"fb17df37a5e9c7e4e5f2881d4fbe155b\"",
     "last_modified": null
   },
   "https://www.theverge.com/rss/installer-newsletter/index.xml": {
-    "etag": "W/\"97e42f6daa49dbefadc2ebbd5e96ba95\"",
+    "etag": "W/\"7f200b52f0d8b359089dccfd4348433d\"",
     "last_modified": null
   },
   "https://www.theverge.com/rss/reviews/index.xml": {
-    "etag": "W/\"97e42f6daa49dbefadc2ebbd5e96ba95\"",
+    "etag": "W/\"fb17df37a5e9c7e4e5f2881d4fbe155b\"",
     "last_modified": null
   }
 }
