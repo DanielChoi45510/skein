@@ -459,10 +459,11 @@
       "e71264944c69bcd5",
       "61957d68e9dc6136",
       "bb72a3fdb433895e",
-      "7fa2fc257ac569e6"
+      "7fa2fc257ac569e6",
+      "d26205499a70d15d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T12:30:02Z",
+    "last_item_at": "2026-12-10T13:59:24Z",
     "state": "active",
     "title": "Industrials (incl. aerospace & defense)",
     "topic_id": "markets"
@@ -634,10 +635,11 @@
       "bcaab0ebf1db97c6",
       "0f8a4a8e12467219",
       "8b5382694103c16c",
-      "d8e6d09d8e7a1334"
+      "d8e6d09d8e7a1334",
+      "c6be6097e123018c"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T10:04:23Z",
+    "last_item_at": "2026-12-10T14:11:33Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -4612,12 +4614,13 @@
     "created_at": "2026-12-09T15:48:42.360925Z",
     "id": "t263b79dc7872",
     "item_ids": [
-      "0e107069afac7162"
+      "0e107069afac7162",
+      "3fe56767fdc1b55f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T15:38:00Z",
-    "state": "pending",
-    "title": "It Is Up to Schools’ Leaders to Shut Down Antisemitism",
+    "last_item_at": "2026-12-10T14:44:00Z",
+    "state": "active",
+    "title": "America’s Public Schools Have a Communication Problem",
     "topic_id": "us-politics"
   },
   {
@@ -6026,6 +6029,18 @@
     "state": "pending",
     "title": "The Great Estrogen Squeeze",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T14:48:35.012848Z",
+    "id": "t33409b286228",
+    "item_ids": [
+      "454c1a6080b4d980"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T13:59:25Z",
+    "state": "pending",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-09T07:48:31.993707Z",
@@ -7836,7 +7851,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T14:27:44Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
     "topic_id": "ai-news"
   },
@@ -8940,6 +8955,18 @@
     "last_item_at": "2026-12-08T17:47:05Z",
     "state": "pending",
     "title": "World on borrowed time with AI safety, Microsoft warns",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T14:48:35.012848Z",
+    "id": "t5242e02d8f7b",
+    "item_ids": [
+      "5bff157a670a0bbc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-09T20:38:00Z",
+    "state": "pending",
+    "title": "NEWSLETTER: From the Gulf bureau: Nine months of war",
     "topic_id": "world-news"
   },
   {
@@ -10164,6 +10191,18 @@
     "last_item_at": "2026-12-01T11:00:09Z",
     "state": "pending",
     "title": "Goals don't work. Rely on your values",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-10T14:48:35.012848Z",
+    "id": "t5fdcd3335160",
+    "item_ids": [
+      "cf030aa2cfc26279"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T14:00:00Z",
+    "state": "pending",
+    "title": "Honoring human rights defenders",
     "topic_id": "ai-news"
   },
   {
@@ -12546,7 +12585,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T14:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "AR-15 · Supreme · Court · Gun",
     "topic_id": "us-politics"
   },
@@ -16533,10 +16572,11 @@
       "02ac3ac8f37b9027",
       "e4eb5086e47129e8",
       "bfa4911907208525",
-      "39e8fd68db26f411"
+      "39e8fd68db26f411",
+      "ba0461325f4d693e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T09:46:43Z",
+    "last_item_at": "2026-12-10T14:13:46Z",
     "state": "active",
     "title": "Nvidia · CEO · Jensen · Huang",
     "topic_id": "us-politics"
@@ -19750,7 +19790,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T14:22:02Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Top 25 News Photos of 2026",
     "topic_id": "world-news"
   },
@@ -20032,6 +20072,18 @@
     "state": "pending",
     "title": "European Leaders See New Dangers in U.S.-Owned Social-Media Companies",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T14:48:35.012848Z",
+    "id": "tc80fd20533ac",
+    "item_ids": [
+      "7feb776bcf7d1231"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T13:58:50Z",
+    "state": "pending",
+    "title": "Hack of FBI jobs portal compromised personal information on more than 100,000 people, lawmaker says",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-10T10:48:32.592087Z",
@@ -20866,6 +20918,18 @@
     "last_item_at": "2026-12-02T16:42:04Z",
     "state": "pending",
     "title": "Trump clears Syria to receive US military assistance in latest step towards normalising ties",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T14:48:35.012848Z",
+    "id": "td097e9e35303",
+    "item_ids": [
+      "bb233156c963af66"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T14:42:49Z",
+    "state": "pending",
+    "title": "Nobel Peace Laureate Condemns U.S. Sanctions on International Court",
     "topic_id": "world-news"
   },
   {
@@ -21716,6 +21780,18 @@
     "last_item_at": "2026-12-09T19:37:00Z",
     "state": "pending",
     "title": "The Case for a $1.5 Trillion U.S. Military Budget",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-10T14:48:35.012848Z",
+    "id": "td965cac338a4",
+    "item_ids": [
+      "7d7e3ea3828e9099"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T14:39:00Z",
+    "state": "pending",
+    "title": "Putin Uses Fake Call to Justify Adding Weapons on NATO’s Border",
     "topic_id": "world-news"
   },
   {
@@ -23560,10 +23636,11 @@
       "50ed03ce04be2859",
       "439112fd62152b5f",
       "e0b2035401ee348b",
-      "b58b7fc18095836e"
+      "b58b7fc18095836e",
+      "9508a9d8e11f3176"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-08T15:44:25Z",
+    "last_item_at": "2026-12-10T14:18:06Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
@@ -25078,10 +25155,11 @@
     "item_ids": [
       "7fbdbfd5cb782bea",
       "af7d30f58230f923",
-      "4016d3819469a581"
+      "4016d3819469a581",
+      "68e169364fed64d1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T14:30:00Z",
+    "last_item_at": "2026-12-10T14:00:00Z",
     "state": "active",
     "title": "Google · Gemini · AI",
     "topic_id": "ai-news"
@@ -25119,7 +25197,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T14:30:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "WSJ Opinion: What Are You Thankful For?",
     "topic_id": "world-news"
   },
