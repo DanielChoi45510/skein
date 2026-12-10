@@ -2175,12 +2175,13 @@
     "created_at": "2026-12-09T19:48:39.366555Z",
     "id": "t0e4cd1819887",
     "item_ids": [
-      "57c3ec677e77562c"
+      "57c3ec677e77562c",
+      "b53765f2c2568489"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T17:48:29Z",
-    "state": "pending",
-    "title": "The Latest: Rubio plans year-end news conference as the Trump administration juggles crises",
+    "last_item_at": "2026-12-10T09:46:21Z",
+    "state": "active",
+    "title": "Rubio · Conference",
     "topic_id": "us-politics"
   },
   {
@@ -2400,6 +2401,18 @@
     "state": "pending",
     "title": "A 5090 has more transistors than existed on the planet in 1972",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-10T09:48:45.477441Z",
+    "id": "t10f3ea5aa174",
+    "item_ids": [
+      "b4ceb35014383039"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T09:46:29Z",
+    "state": "pending",
+    "title": "Federal restrictions on hemp take effect Friday",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-25T22:30:20.916182Z",
@@ -9568,12 +9581,13 @@
     "id": "t5c2acf3135b7",
     "item_ids": [
       "e791d852b86644ce",
-      "72cf606e7e725150"
+      "72cf606e7e725150",
+      "efcaad3ab73a16dd"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-26T01:35:00Z",
-    "state": "dormant",
-    "title": "Asia shares bounce, AI and tariffs lurk in background",
+    "last_item_at": "2026-12-10T07:49:39Z",
+    "state": "active",
+    "title": "Asian · AI",
     "topic_id": "world-news"
   },
   {
@@ -10043,12 +10057,13 @@
     "created_at": "2026-12-09T09:48:47.262763Z",
     "id": "t60604948b1e1",
     "item_ids": [
-      "1f19d5be307dd03e"
+      "1f19d5be307dd03e",
+      "89b1607cb1c40f69"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T09:41:42Z",
-    "state": "pending",
-    "title": "Constitutional law expert on SCOTUS third-country deportations case",
+    "last_item_at": "2026-12-10T09:44:48Z",
+    "state": "active",
+    "title": "Law · SCOTUS",
     "topic_id": "us-politics"
   },
   {
@@ -16245,12 +16260,13 @@
       "df72021c513a4bbf",
       "02ac3ac8f37b9027",
       "e4eb5086e47129e8",
-      "bfa4911907208525"
+      "bfa4911907208525",
+      "39e8fd68db26f411"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T23:47:39Z",
+    "last_item_at": "2026-12-10T09:46:43Z",
     "state": "active",
-    "title": "Nvidia · Jensen · Huang · CEO",
+    "title": "Nvidia · CEO · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -16922,10 +16938,11 @@
       "a39aded581b85683",
       "92959906fc2aa382",
       "8a41d1db332e9842",
-      "04251fe879739a18"
+      "04251fe879739a18",
+      "5b8bcae10fbb1766"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T15:47:09Z",
+    "last_item_at": "2026-12-10T09:44:58Z",
     "state": "active",
     "title": "Trump · Case · Supreme · Court",
     "topic_id": "us-politics"
@@ -24397,7 +24414,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-26T09:09:49Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Fire · Cairo · Dozens",
     "topic_id": "world-news"
   },
