@@ -704,10 +704,11 @@
       "3843bc96b976af29",
       "34bcdaeb0574ec5a",
       "eb793087edd728e0",
-      "c28e22fa612fab1a"
+      "c28e22fa612fab1a",
+      "69d9a32b78cf88c2"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T08:16:00Z",
+    "last_item_at": "2026-12-10T11:46:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -3913,10 +3914,11 @@
     "id": "t206065b38419",
     "item_ids": [
       "18c19570a448aee2",
-      "7ec12c4476713659"
+      "7ec12c4476713659",
+      "6d7fc51d74b17b1c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T12:30:00Z",
+    "last_item_at": "2026-12-10T12:30:00Z",
     "state": "active",
     "title": "2026 · Photos",
     "topic_id": "world-news"
@@ -4799,6 +4801,18 @@
     "state": "pending",
     "title": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-10T12:48:46.258708Z",
+    "id": "t28863e27d2e0",
+    "item_ids": [
+      "aca5a5053251d17b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T12:34:28Z",
+    "state": "pending",
+    "title": "Eisenkot faces the daunting challenge of repairing ties with the United States.",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-28T12:48:40.119316Z",
@@ -9364,7 +9378,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T12:00:08Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Medicaid recipients face uncertainty over new work requirements despite states’ option to delay",
     "topic_id": "us-politics"
   },
@@ -12431,6 +12445,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T12:48:46.258708Z",
+    "id": "t7a9fdef44e9b",
+    "item_ids": [
+      "15d1f4557f9c3b1e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T12:00:00Z",
+    "state": "pending",
+    "title": "The Most Mysterious ‘Natural’ Ingredient in Your Food",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t7ae8f89369f4",
     "item_ids": [
@@ -13595,6 +13621,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T12:48:46.258708Z",
+    "id": "t882d42330345",
+    "item_ids": [
+      "78c0454cd0a6c2b8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T12:41:43Z",
+    "state": "pending",
+    "title": "Eritrean nationals blocked from UK after row over migrant returns",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t88570b992be5",
     "item_ids": [
@@ -13783,6 +13821,18 @@
     "state": "pending",
     "title": "GameStop exits its entire Bitcoin position at below purchase price",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-10T12:48:46.258708Z",
+    "id": "t8a71d536c65f",
+    "item_ids": [
+      "9e0e3432a6448278"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T11:51:06Z",
+    "state": "pending",
+    "title": "Pete Hegseth’s Shutdown Threat",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-06T21:48:31.367116Z",
@@ -14865,7 +14915,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T07:08:53Z",
-    "state": "pending",
+    "state": "active",
     "title": "Indian state races to fight spread of deadly Nipah virus",
     "topic_id": "world-news"
   },
@@ -21551,7 +21601,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T12:39:15Z",
-    "state": "active",
+    "state": "cooling",
     "title": "China · Trade · Tariffs · Trump",
     "topic_id": "world-news"
   },
@@ -22214,10 +22264,11 @@
       "35ed7f9eae03e038",
       "41af74bc6171e583",
       "f7f5ea8451527677",
-      "fb6c0bd8d1b93fd4"
+      "fb6c0bd8d1b93fd4",
+      "23757c347b229a9e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T20:38:21Z",
+    "last_item_at": "2026-12-10T12:30:00Z",
     "state": "active",
     "title": "Anthropic · Use · Work · AI",
     "topic_id": "us-politics"
@@ -22535,12 +22586,13 @@
     "created_at": "2026-12-09T15:48:42.360925Z",
     "id": "te3743306dbed",
     "item_ids": [
-      "224cb49d0655696b"
+      "224cb49d0655696b",
+      "dcb2491b5f4fa611"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T13:59:50Z",
-    "state": "pending",
-    "title": "EXCLUSIVE: Inside the hunger zone in South Sudan as famine looms",
+    "last_item_at": "2026-12-10T09:55:49Z",
+    "state": "active",
+    "title": "Hunger · South · Sudan · Famine",
     "topic_id": "world-news"
   },
   {
@@ -23566,10 +23618,11 @@
       "d04989cb87e38bd3",
       "a3fca2fce28637ce",
       "c00998024c53e9d5",
-      "f5072ff12623236e"
+      "f5072ff12623236e",
+      "0c8776002830425f"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-10T10:45:00Z",
+    "last_item_at": "2026-12-10T12:31:00Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -24797,12 +24850,13 @@
       "9193887d98523ec0",
       "3aeacbf842de33b5",
       "8d721126c5175125",
-      "8e8bc8ffc8bbe8c7"
+      "8e8bc8ffc8bbe8c7",
+      "99cfcb2cdcbcbb59"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T09:45:52Z",
+    "last_item_at": "2026-12-10T12:19:15Z",
     "state": "active",
-    "title": "Israel · Eisenkot · Netanyahu",
+    "title": "Eisenkot · Government · Israel · Netanyahu",
     "topic_id": "us-politics"
   },
   {
