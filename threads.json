@@ -289,10 +289,13 @@
       "08fc262bbeb440c3",
       "d24d3bc2b59da240",
       "cb6d2388a6e323eb",
-      "9047bd418237f466"
+      "9047bd418237f466",
+      "e8d4793a8530a7ed",
+      "04adf5fd3b2c381c",
+      "504d889d176ccd7a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T11:45:00Z",
+    "last_item_at": "2026-12-10T13:36:09Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -1415,6 +1418,18 @@
     "state": "active",
     "title": "Democrats · Don’t · Affordability · Opportunity",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-10T13:48:56.553216Z",
+    "id": "t06ee4f716500",
+    "item_ids": [
+      "078276251a8e5039"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T13:40:46Z",
+    "state": "pending",
+    "title": "Eisenkot compromises on ultra-Orthodox military service in coalition deal.",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-24T20:48:44.254125Z",
@@ -10545,7 +10560,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T13:32:16Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Supreme · Court · Parental · Transgender",
     "topic_id": "us-politics"
   },
@@ -12092,6 +12107,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-10T13:48:56.553216Z",
+    "id": "t76d06b6d6454",
+    "item_ids": [
+      "33859c4c15410c03"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T13:00:00Z",
+    "state": "pending",
+    "title": "Family Estrangement Is Actually Not That Common",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-06T11:48:52.466672Z",
     "id": "t78062778a88b",
     "item_ids": [
@@ -13624,12 +13651,13 @@
     "created_at": "2026-12-10T12:48:46.258708Z",
     "id": "t882d42330345",
     "item_ids": [
-      "78c0454cd0a6c2b8"
+      "78c0454cd0a6c2b8",
+      "2cace1fb15face91"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T12:41:43Z",
-    "state": "pending",
-    "title": "Eritrean nationals blocked from UK after row over migrant returns",
+    "last_item_at": "2026-12-10T13:25:23Z",
+    "state": "active",
+    "title": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
     "topic_id": "world-news"
   },
   {
@@ -16778,6 +16806,18 @@
     "last_item_at": "2026-12-03T08:00:00Z",
     "state": "pending",
     "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-10T13:48:56.553216Z",
+    "id": "ta7e464b84cc8",
+    "item_ids": [
+      "70da61836f2ccaec"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T11:14:54Z",
+    "state": "pending",
+    "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
     "topic_id": "ai-news"
   },
   {
@@ -20742,6 +20782,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T13:48:56.553216Z",
+    "id": "td00ac66ce0a7",
+    "item_ids": [
+      "f6ce9758e7a4df4b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T11:32:10Z",
+    "state": "pending",
+    "title": "Greenland prefers Denmark ties over US, but PM says he cannot rule out US influence efforts",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T14:48:31.588161Z",
     "id": "td01ace3fbb3c",
     "item_ids": [
@@ -21764,6 +21816,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-10T13:48:56.553216Z",
+    "id": "tda70956ab758",
+    "item_ids": [
+      "aff4ebb8d9456656"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T12:11:35Z",
+    "state": "pending",
+    "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-26T02:48:24.631999Z",
     "id": "tda787c9d719a",
     "item_ids": [
@@ -22480,7 +22544,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T13:07:58Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Explainer · Modi",
     "topic_id": "us-politics"
   },
@@ -23619,10 +23683,11 @@
       "a3fca2fce28637ce",
       "c00998024c53e9d5",
       "f5072ff12623236e",
-      "0c8776002830425f"
+      "0c8776002830425f",
+      "d3cd9c4c43ee89ab"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-10T12:31:00Z",
+    "last_item_at": "2026-12-10T13:06:02Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -23667,10 +23732,11 @@
       "5a2107bb4eae9760",
       "3b4a893f945c8a9f",
       "7005d5820a1bf6d5",
-      "2c2bb1467be73117"
+      "2c2bb1467be73117",
+      "726333916a7a8879"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-09T14:00:00Z",
+    "last_item_at": "2026-12-10T13:01:32Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
