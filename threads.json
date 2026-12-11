@@ -303,10 +303,11 @@
       "c216ccf73bae7ee7",
       "89cedc0f73c028aa",
       "fffa7f0cc148b86e",
-      "8b4edbdbd164c37a"
+      "8b4edbdbd164c37a",
+      "8159233327f31818"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T07:30:00Z",
+    "last_item_at": "2026-12-11T08:16:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -414,10 +415,11 @@
       "9bf15fc39ac3ce31",
       "9c72ff8fb3c4d245",
       "9ed18f0d31041373",
-      "04d8ebc9bb002985"
+      "04d8ebc9bb002985",
+      "e95eae7ae1bf3320"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T16:54:00Z",
+    "last_item_at": "2026-12-11T07:38:12Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -601,10 +603,11 @@
       "015d516c45ddd82b",
       "c56a97d05495247a",
       "5fe1b8c3db9ec56e",
-      "c0d2ebc7c44a3566"
+      "c0d2ebc7c44a3566",
+      "6808e60244fe6ae9"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T02:33:00Z",
+    "last_item_at": "2026-12-11T06:55:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -3209,12 +3212,13 @@
     "created_at": "2026-12-11T05:48:31.902804Z",
     "id": "t173c83f6a40b",
     "item_ids": [
-      "fe80ac89ecd7b3a0"
+      "fe80ac89ecd7b3a0",
+      "42fb291d24878696"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T05:17:00Z",
-    "state": "pending",
-    "title": "Trump Calls China’s Xi Jinping as Friction Emerges Ahead of Meeting Week",
+    "last_item_at": "2026-12-11T07:48:07Z",
+    "state": "active",
+    "title": "Xi · Trump",
     "topic_id": "world-news"
   },
   {
@@ -7605,7 +7609,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T07:49:41Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Australia · Accountant · Accused · China",
     "topic_id": "world-news"
   },
@@ -8017,7 +8021,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T08:13:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "BOE · Inflation · Bailey · Sees",
     "topic_id": "world-news"
   },
@@ -12849,7 +12853,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T08:32:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "China · Policy",
     "topic_id": "world-news"
   },
@@ -17279,10 +17283,11 @@
       "39e8fd68db26f411",
       "ba0461325f4d693e",
       "f2de200f13fa81b0",
-      "ff3af1e1e6f73b62"
+      "ff3af1e1e6f73b62",
+      "afef1a8a1ecac678"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T22:04:38Z",
+    "last_item_at": "2026-12-11T08:00:00Z",
     "state": "active",
     "title": "Nvidia · CEO · Jensen · Huang",
     "topic_id": "us-politics"
@@ -17394,6 +17399,18 @@
     "last_item_at": "2026-11-26T06:01:00Z",
     "state": "pending",
     "title": "Unexpected Forces Closing ’Round You",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T08:48:46.321205Z",
+    "id": "ta684baf18246",
+    "item_ids": [
+      "949bb2f963ce7e27"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T07:31:20Z",
+    "state": "pending",
+    "title": "China's Xi will attend G20 summit in Florida, Beijing says",
     "topic_id": "world-news"
   },
   {
@@ -24192,6 +24209,18 @@
     "state": "pending",
     "title": "The Six Recent Memes That Help Explain Trump’s Psyche",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T08:48:46.321205Z",
+    "id": "te9cffc0924c3",
+    "item_ids": [
+      "25771e1e8cb1ed22"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T08:17:35Z",
+    "state": "pending",
+    "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-04T22:48:29.878620Z",
