@@ -18,10 +18,11 @@
       "ea8b69294d3a96d2",
       "372131e6f065ec8d",
       "542e8def782e0853",
-      "47f4e2337b355f7c"
+      "47f4e2337b355f7c",
+      "264f900bfb3a21a6"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T17:56:02Z",
+    "last_item_at": "2026-12-11T20:15:14Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -682,10 +683,11 @@
       "26dc96ce62096d07",
       "49182f9f8d068771",
       "eddd4195adf4cbf8",
-      "62dcb05bfe428528"
+      "62dcb05bfe428528",
+      "8d03bd569e5f91f4"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T09:16:02Z",
+    "last_item_at": "2026-12-11T19:53:47Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -3784,7 +3786,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T19:59:51Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year",
     "topic_id": "world-news"
   },
@@ -4624,7 +4626,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T20:21:13Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Court · Health · Deal",
     "topic_id": "world-news"
   },
@@ -10508,12 +10510,13 @@
     "item_ids": [
       "e791d852b86644ce",
       "72cf606e7e725150",
-      "efcaad3ab73a16dd"
+      "efcaad3ab73a16dd",
+      "72c5dd8da52110ae"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T07:49:39Z",
+    "last_item_at": "2026-12-11T11:19:18Z",
     "state": "active",
-    "title": "Asian · AI",
+    "title": "Asian · See · Outflows · AI",
     "topic_id": "world-news"
   },
   {
@@ -12606,7 +12609,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T20:41:28Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Pete Hegseth Deepens the Pentagon’s Politicization",
     "topic_id": "world-news"
   },
@@ -25328,10 +25331,11 @@
       "d331205803f09c76",
       "053b9e749816599d",
       "2d6ebe31be696744",
-      "78c4bbc1d0c05c40"
+      "78c4bbc1d0c05c40",
+      "2959264710ea7a16"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-11T19:07:39Z",
+    "last_item_at": "2026-12-11T20:23:05Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -25382,10 +25386,11 @@
       "677ea01d49e8325d",
       "9e5d5bb7fbe05dcd",
       "851806913d2b20ba",
-      "a2c4d47d0945aec8"
+      "a2c4d47d0945aec8",
+      "3f0ff329a53d5089"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-11T17:23:30Z",
+    "last_item_at": "2026-12-11T20:01:07Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
