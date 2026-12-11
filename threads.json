@@ -1028,6 +1028,18 @@
     "topic_id": "health-sleep"
   },
   {
+    "created_at": "2026-12-11T22:48:47.693176Z",
+    "id": "t027eff771168",
+    "item_ids": [
+      "d484682436d04d6a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T22:42:53Z",
+    "state": "pending",
+    "title": "The Gadfly",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T15:48:33.493735Z",
     "id": "t02a8a3aa92f9",
     "item_ids": [
@@ -3554,6 +3566,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-11T22:48:47.693176Z",
+    "id": "t1969288baa91",
+    "item_ids": [
+      "5bac73e625f6fdb3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T22:44:00Z",
+    "state": "pending",
+    "title": "The ABA Pays for Its Political Bias",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-24T19:48:37.851435Z",
     "id": "t19734a551958",
     "item_ids": [
@@ -5201,6 +5225,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-11T22:48:47.693176Z",
+    "id": "t2998d2764f62",
+    "item_ids": [
+      "5c239b5a3a95191d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T19:58:07Z",
+    "state": "pending",
+    "title": "'Lock the clock' effort to make daylight saving time permanent slows passage of US government funding bill",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-01T19:48:47.589824Z",
     "id": "t29a0b138d547",
     "item_ids": [
@@ -5237,6 +5273,18 @@
     "state": "pending",
     "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
     "topic_id": "jobs-market"
+  },
+  {
+    "created_at": "2026-12-11T22:48:47.693176Z",
+    "id": "t29c3bca6e965",
+    "item_ids": [
+      "9076af98f3e879db"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T22:11:38Z",
+    "state": "pending",
+    "title": "Did White Racism Cause the NYC Subway Murder?",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-30T08:13:53.230174Z",
@@ -5419,12 +5467,13 @@
     "created_at": "2026-12-10T11:48:41.278749Z",
     "id": "t2bed2ff19a1c",
     "item_ids": [
-      "9c0ff15802aab5ae"
+      "9c0ff15802aab5ae",
+      "3b28b676c2d4985b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T11:00:00Z",
-    "state": "pending",
-    "title": "This Is the Editorial Zohran Mamdani Warned You About",
+    "last_item_at": "2026-12-11T22:21:20Z",
+    "state": "active",
+    "title": "Zohran · Mamdani",
     "topic_id": "us-politics"
   },
   {
@@ -5780,6 +5829,18 @@
     "state": "pending",
     "title": "Electricity Ended Chandlers",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T22:48:47.693176Z",
+    "id": "t2e752e5a3928",
+    "item_ids": [
+      "32b726aa66496feb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T22:04:53Z",
+    "state": "pending",
+    "title": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-25T17:48:40.108094Z",
@@ -6831,7 +6892,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T22:33:29Z",
-    "state": "active",
+    "state": "cooling",
     "title": "A.I · Outages",
     "topic_id": "us-politics"
   },
@@ -7466,6 +7527,18 @@
     "last_item_at": "2026-11-18T22:32:47Z",
     "state": "dormant",
     "title": "William · Kate · Mumbai",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T22:48:47.693176Z",
+    "id": "t3d392c7566f0",
+    "item_ids": [
+      "a8a5fb5fb3c89316"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T22:28:00Z",
+    "state": "pending",
+    "title": "Opinion | Venezuela’s Oil Industry Is Back in Business",
     "topic_id": "world-news"
   },
   {
@@ -8785,7 +8858,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T22:25:29Z",
-    "state": "active",
+    "state": "cooling",
     "title": "USAID · Agency · Documents",
     "topic_id": "us-politics"
   },
@@ -9552,6 +9625,18 @@
     "last_item_at": "2026-12-03T18:41:57Z",
     "state": "pending",
     "title": "DEI’s Return and the Definition of Insanity",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T22:48:47.693176Z",
+    "id": "t51635f428884",
+    "item_ids": [
+      "793b9bf0f8b3649a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T22:48:00Z",
+    "state": "pending",
+    "title": "Squandering the GOP’s Final Days",
     "topic_id": "us-politics"
   },
   {
@@ -10433,6 +10518,18 @@
     "state": "pending",
     "title": "Millions of wives in South Asia unprotected from marital rape - study",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T22:48:47.693176Z",
+    "id": "t5b07ed99791f",
+    "item_ids": [
+      "2be30054eb6b4407"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T22:42:00Z",
+    "state": "pending",
+    "title": "Public Unions Take Control in Wisconsin",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-09T23:48:42.913292Z",
@@ -12546,6 +12643,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-11T22:48:47.693176Z",
+    "id": "t7175d87fa3c4",
+    "item_ids": [
+      "493c25d80ccb88f0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T22:39:00Z",
+    "state": "pending",
+    "title": "Michigan’s Speech Police Lose in Court",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t717dcd042f2c",
     "item_ids": [
@@ -12720,12 +12829,13 @@
     "id": "t7320df6da390",
     "item_ids": [
       "25c155bb70589eed",
-      "d739af90afbc17cd"
+      "d739af90afbc17cd",
+      "e791bf50ee107717"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T17:21:15Z",
+    "last_item_at": "2026-12-11T20:56:01Z",
     "state": "active",
-    "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+    "title": "Harry · Passport · Breach",
     "topic_id": "world-news"
   },
   {
@@ -13700,6 +13810,18 @@
     "topic_id": "health-wellbeing"
   },
   {
+    "created_at": "2026-12-11T22:48:47.693176Z",
+    "id": "t7d36e819d709",
+    "item_ids": [
+      "7531d0f959062d8e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T21:49:25Z",
+    "state": "pending",
+    "title": "A Cuban Coup for the Holidays",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T11:48:32.590960Z",
     "id": "t7d432cc0658e",
     "item_ids": [
@@ -13927,12 +14049,13 @@
       "10ee26b274ab94f0",
       "4e844d3644c2025b",
       "ebc7534417a4f2a7",
-      "1889dd6fc3c6ae10"
+      "1889dd6fc3c6ae10",
+      "afcca09af93dd4dd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T19:37:14Z",
+    "last_item_at": "2026-12-11T22:08:16Z",
     "state": "active",
-    "title": "Putin · Trump · Xi · Russia",
+    "title": "Putin · Ukraine · Trump · Russia",
     "topic_id": "world-news"
   },
   {
@@ -16487,6 +16610,18 @@
     "topic_id": "health-wellbeing"
   },
   {
+    "created_at": "2026-12-11T22:48:47.693176Z",
+    "id": "t9a545d483b05",
+    "item_ids": [
+      "6d0987d870b0659d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T22:04:52Z",
+    "state": "pending",
+    "title": "Democrats Embrace Generational Change — Just Not All at Once",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T09:48:40.518489Z",
     "id": "t9a5b9916738a",
     "item_ids": [
@@ -17086,7 +17221,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T22:26:44Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Halt · Aid · Government",
     "topic_id": "us-politics"
   },
@@ -20743,6 +20878,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T22:48:47.693176Z",
+    "id": "tbf2694cb885b",
+    "item_ids": [
+      "94f198aeb6dce6e4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T22:36:00Z",
+    "state": "pending",
+    "title": "The Permitting Law Upgrades Older Resources",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T12:48:38.475626Z",
     "id": "tbf36bc4b8241",
     "item_ids": [
@@ -24016,12 +24163,13 @@
       "f7f5ea8451527677",
       "fb6c0bd8d1b93fd4",
       "23757c347b229a9e",
-      "ca160eb3460885ac"
+      "ca160eb3460885ac",
+      "677cb9554e2724af"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T18:00:00Z",
+    "last_item_at": "2026-12-11T22:29:00Z",
     "state": "active",
-    "title": "Anthropic · Use · Work · AI",
+    "title": "Anthropic · AI · Use · Work",
     "topic_id": "us-politics"
   },
   {
