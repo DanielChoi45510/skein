@@ -9785,6 +9785,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T00:06:26.809843Z",
+    "id": "t58c035f0a897",
+    "item_ids": [
+      "373f879b81956bdc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T00:00:00Z",
+    "state": "pending",
+    "title": "AI’s ‘Three Mile Island’ Is Coming in 2027",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-05T16:48:39.210820Z",
     "id": "t58d921613e46",
     "item_ids": [
@@ -24423,10 +24435,11 @@
       "6313188234acae00",
       "6249a9bbdc3a388b",
       "205819720fd89f85",
-      "f34e16c637f1a4a5"
+      "f34e16c637f1a4a5",
+      "3b5f74cbb0c70d61"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-10T20:49:22Z",
+    "last_item_at": "2026-12-10T23:50:57Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -24730,12 +24743,13 @@
       "00231392e24bd52a",
       "4aa31e60e7233489",
       "1b2bc75c868eacde",
-      "e88e14133cb74987"
+      "e88e14133cb74987",
+      "3c158a31338dc675"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T16:46:44Z",
+    "last_item_at": "2026-12-10T23:43:05Z",
     "state": "active",
-    "title": "Subway · Deadly · Attack · Chinese",
+    "title": "Subway · China · Deadly · Chef",
     "topic_id": "world-news"
   },
   {
