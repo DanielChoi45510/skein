@@ -302,10 +302,11 @@
       "5767c5f6ed9b14f8",
       "c216ccf73bae7ee7",
       "89cedc0f73c028aa",
-      "fffa7f0cc148b86e"
+      "fffa7f0cc148b86e",
+      "8b4edbdbd164c37a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T01:36:00Z",
+    "last_item_at": "2026-12-11T07:30:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -1444,10 +1445,11 @@
       "e1339eeac2a7d204",
       "27996965d1f778d4",
       "7e75d27dc534ea47",
-      "26d5ab526515e6ff"
+      "26d5ab526515e6ff",
+      "ded76936e71de041"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T18:23:00Z",
+    "last_item_at": "2026-12-11T05:03:05Z",
     "state": "active",
     "title": "Democrats · Don’t · Affordability · Opportunity",
     "topic_id": "us-politics"
@@ -10018,7 +10020,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T07:23:19Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Stocks · Nvidia · Wall · Street",
     "topic_id": "us-politics"
   },
@@ -20099,6 +20101,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-11T07:48:28.397672Z",
+    "id": "tbf12a55fd002",
+    "item_ids": [
+      "cdd12cad80301a70"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T07:43:00Z",
+    "state": "pending",
+    "title": "U.K. Economy Stalled in October",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-27T19:48:40.898196Z",
     "id": "tbf17da1674fe",
     "item_ids": [
@@ -23902,6 +23916,18 @@
     "last_item_at": "2026-12-08T18:00:00Z",
     "state": "pending",
     "title": "Scaling a coordinated response to critical vulnerabilities",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-11T07:48:28.397672Z",
+    "id": "te6b16c071219",
+    "item_ids": [
+      "ecd1b873a8d97f04"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T05:00:21Z",
+    "state": "pending",
+    "title": "Is your son an open source AI hacker?",
     "topic_id": "ai-news"
   },
   {
