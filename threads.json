@@ -144,7 +144,8 @@
       "5088ee9e723bee5b",
       "d418ee3da6d5d7d4",
       "5f2d361bb1283910",
-      "29016a7e2ac9f34b"
+      "29016a7e2ac9f34b",
+      "c896fd3d48972a21"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-11T11:35:00Z",
@@ -215,10 +216,11 @@
       "b304de8a6e2197be",
       "e965dab9295e0e2c",
       "6d8ab352dcce6c57",
-      "c9d3b747f9470347"
+      "c9d3b747f9470347",
+      "b56cf78b09be004b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T12:15:00Z",
+    "last_item_at": "2026-12-11T14:30:54Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -5269,7 +5271,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T14:05:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Iran · Oil · Tankers · Hormuz",
     "topic_id": "world-news"
   },
@@ -22463,6 +22465,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-11T14:48:38.339432Z",
+    "id": "td4babe673bb1",
+    "item_ids": [
+      "590c3a64d0b46a18"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T14:32:03Z",
+    "state": "pending",
+    "title": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T11:48:23.043049Z",
     "id": "td4d9f07feb3d",
     "item_ids": [
@@ -24991,10 +25005,11 @@
       "205819720fd89f85",
       "f34e16c637f1a4a5",
       "3b5f74cbb0c70d61",
-      "dbefb0409e5fb77c"
+      "dbefb0409e5fb77c",
+      "4cce3a081e9e598a"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-11T01:26:52Z",
+    "last_item_at": "2026-12-11T14:37:11Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -25043,10 +25058,11 @@
       "2c2bb1467be73117",
       "726333916a7a8879",
       "677ea01d49e8325d",
-      "9e5d5bb7fbe05dcd"
+      "9e5d5bb7fbe05dcd",
+      "851806913d2b20ba"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-10T21:33:20Z",
+    "last_item_at": "2026-12-11T14:28:37Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
@@ -25800,6 +25816,18 @@
     "last_item_at": "2026-11-25T06:13:00Z",
     "state": "pending",
     "title": "South African rand eases, with US inflation data in focus",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T14:48:38.339432Z",
+    "id": "tf4415ca9d68e",
+    "item_ids": [
+      "cb1d90ee6445853d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T14:30:00Z",
+    "state": "pending",
+    "title": "The ‘Banal Horror’ of Third-Country Removals",
     "topic_id": "world-news"
   },
   {
