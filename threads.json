@@ -138,10 +138,11 @@
       "84788d8fd9f059d5",
       "4f1519648c823a92",
       "1cc07a55f020480e",
-      "151c7fadc7a9320e"
+      "151c7fadc7a9320e",
+      "f81fafdccaddce9b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T05:47:30Z",
+    "last_item_at": "2026-12-11T09:35:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -5796,6 +5797,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-11T09:48:41.404562Z",
+    "id": "t2f6bf8a2cd75",
+    "item_ids": [
+      "15192b221ddbcae2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T09:07:13Z",
+    "state": "pending",
+    "title": "After outcry, Chamberlain decides it doesn’t own your data",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-23T12:48:37.980822Z",
     "id": "t2f6c26bccbc5",
     "item_ids": [
@@ -5916,6 +5929,18 @@
     "last_item_at": "2026-12-04T22:33:40Z",
     "state": "pending",
     "title": "Former Homeland Security Secretary Kristi Noem’s divorce from husband of 34 years is finalized",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T09:48:41.404562Z",
+    "id": "t30c646d8622e",
+    "item_ids": [
+      "8e1a469705d8a6b6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T06:00:10Z",
+    "state": "pending",
+    "title": "Morning Bid: AI, AI, AI... so who pays for it?",
     "topic_id": "us-politics"
   },
   {
@@ -7163,12 +7188,13 @@
       "b381c843424a8bdf",
       "e8751c8c9edff912",
       "81df7536954da3da",
-      "e3ccbcdabc0c6de6"
+      "e3ccbcdabc0c6de6",
+      "d842b27a8182807b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T23:14:57Z",
+    "last_item_at": "2026-12-11T09:38:02Z",
     "state": "active",
-    "title": "Shutdown · Government · Avoid · Bill",
+    "title": "Government · Shutdown · Senate · Bill",
     "topic_id": "us-politics"
   },
   {
@@ -17284,12 +17310,14 @@
       "ba0461325f4d693e",
       "f2de200f13fa81b0",
       "ff3af1e1e6f73b62",
-      "afef1a8a1ecac678"
+      "afef1a8a1ecac678",
+      "d9b97da213b6bca1",
+      "e83bdcafc9c1699e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T08:00:00Z",
+    "last_item_at": "2026-12-11T09:42:32Z",
     "state": "active",
-    "title": "Nvidia · CEO · Jensen · Huang",
+    "title": "CEO · Nvidia · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -20296,7 +20324,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T08:58:08Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Guinea-Bissau · Military · Elections · Extending",
     "topic_id": "world-news"
   },
