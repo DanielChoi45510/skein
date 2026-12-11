@@ -17,10 +17,11 @@
       "e1fcab7dbb6af025",
       "ea8b69294d3a96d2",
       "372131e6f065ec8d",
-      "542e8def782e0853"
+      "542e8def782e0853",
+      "47f4e2337b355f7c"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T12:15:00Z",
+    "last_item_at": "2026-12-11T17:56:02Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -2004,6 +2005,18 @@
     "state": "pending",
     "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T18:48:42.310446Z",
+    "id": "t0b299978b1e8",
+    "item_ids": [
+      "28eeb9321f314170"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T18:41:00Z",
+    "state": "pending",
+    "title": "The Economics of Moral Outrage",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-06T18:48:24.012020Z",
@@ -7276,12 +7289,15 @@
       "81df7536954da3da",
       "e3ccbcdabc0c6de6",
       "d842b27a8182807b",
-      "c605294f232a6844"
+      "c605294f232a6844",
+      "9a2d8a949a2cd834",
+      "e2aa0e7036fe1c3e",
+      "ae8a26a0d6b1ab5a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T17:04:07Z",
+    "last_item_at": "2026-12-11T18:19:15Z",
     "state": "active",
-    "title": "House · Government · Shutdown · Bill",
+    "title": "Senate · Bill · Shutdown · Government",
     "topic_id": "us-politics"
   },
   {
@@ -7379,6 +7395,18 @@
     "state": "dormant",
     "title": "William · Kate · Mumbai",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T18:48:42.310446Z",
+    "id": "t3d3f0e7a95e8",
+    "item_ids": [
+      "94c587d502ac6dc5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T00:00:00Z",
+    "state": "pending",
+    "title": "Giving defenders the advantage in the AI transition",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-23T23:48:50.044707Z",
@@ -8005,6 +8033,18 @@
     "last_item_at": "2026-12-10T06:51:25Z",
     "state": "pending",
     "title": "Author Salman Rushdie’s attacker faces sentencing in federal case over on-stage stabbing",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T18:48:42.310446Z",
+    "id": "t43876a383042",
+    "item_ids": [
+      "c7fe4d8768a487ab"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T17:00:07Z",
+    "state": "pending",
+    "title": "National Global War on Terrorism Memorial to be redesigned in line with Trump's preferred aesthetic",
     "topic_id": "us-politics"
   },
   {
@@ -11687,6 +11727,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T18:48:42.310446Z",
+    "id": "t69799dba5bf4",
+    "item_ids": [
+      "ec74424d93c48c1a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T17:07:20Z",
+    "state": "pending",
+    "title": "EU envoys agree new Russia sanctions, banning Russian combatants and athletes",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T16:48:37.469686Z",
     "id": "t69a5705cee86",
     "item_ids": [
@@ -13106,6 +13158,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T18:48:42.310446Z",
+    "id": "t7960e182d41a",
+    "item_ids": [
+      "0fffe2f0d04e7f0f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T17:55:00Z",
+    "state": "pending",
+    "title": "The Kind of Travel That Unlocks the Past",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T22:48:39.012954Z",
     "id": "t796680c9ed63",
     "item_ids": [
@@ -13762,12 +13826,13 @@
       "56ec8e92468d88ea",
       "29c1a96868b240c2",
       "10ee26b274ab94f0",
-      "4e844d3644c2025b"
+      "4e844d3644c2025b",
+      "ebc7534417a4f2a7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T21:37:53Z",
+    "last_item_at": "2026-12-11T18:26:00Z",
     "state": "active",
-    "title": "Russia · Putin · Xi · Trump",
+    "title": "Trump · Xi · Russia · Putin",
     "topic_id": "world-news"
   },
   {
@@ -17055,12 +17120,13 @@
     "created_at": "2026-12-11T17:48:51.751712Z",
     "id": "ta05a1bf17a83",
     "item_ids": [
-      "f9e3caa4b2afa6a9"
+      "f9e3caa4b2afa6a9",
+      "54b9f874ea49f888"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T17:18:35Z",
-    "state": "pending",
-    "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+    "last_item_at": "2026-12-11T17:52:02Z",
+    "state": "active",
+    "title": "India · Canada",
     "topic_id": "world-news"
   },
   {
@@ -19976,6 +20042,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T18:48:42.310446Z",
+    "id": "tb9932bab5e1f",
+    "item_ids": [
+      "bf5e86166fa1d351"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T18:14:15Z",
+    "state": "pending",
+    "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T18:48:44.853502Z",
     "id": "tb9c1c8010e2f",
     "item_ids": [
@@ -21275,7 +21353,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T18:45:46Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Plane · Drops · Leaflets · Calling",
     "topic_id": "world-news"
   },
@@ -21923,10 +22001,11 @@
       "b3cfc4a6cd73070a",
       "3c8bd49014502bb3",
       "50ae360832f8f707",
-      "b4d06c6113855fc6"
+      "b4d06c6113855fc6",
+      "e7d6d27b5c35ae8a"
     ],
     "kind": "question",
-    "last_item_at": "2026-11-23T15:42:57Z",
+    "last_item_at": "2026-12-11T18:05:31Z",
     "state": "active",
     "title": "Measles · United · States",
     "topic_id": "health-wellbeing"
@@ -23243,6 +23322,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T18:48:42.310446Z",
+    "id": "tda7f26ed6c80",
+    "item_ids": [
+      "3881154459108093"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T13:10:19Z",
+    "state": "pending",
+    "title": "Brazil leading opposition to US energy, trade proposals at G20",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-07T22:48:42.056191Z",
     "id": "tda7feb81ccf7",
     "item_ids": [
@@ -23276,6 +23367,18 @@
     "last_item_at": "2026-11-19T18:47:57Z",
     "state": "pending",
     "title": "Dutch and Austrian Embassies Are Damaged as Russian Drones Swarm Kyiv",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T18:48:42.310446Z",
+    "id": "tdad0b484760b",
+    "item_ids": [
+      "a0ec87e236c2339f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T18:38:08Z",
+    "state": "pending",
+    "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
     "topic_id": "world-news"
   },
   {
@@ -23744,10 +23847,11 @@
       "41af74bc6171e583",
       "f7f5ea8451527677",
       "fb6c0bd8d1b93fd4",
-      "23757c347b229a9e"
+      "23757c347b229a9e",
+      "ca160eb3460885ac"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T12:30:00Z",
+    "last_item_at": "2026-12-11T18:00:00Z",
     "state": "active",
     "title": "Anthropic · Use · Work · AI",
     "topic_id": "us-politics"
@@ -24475,10 +24579,11 @@
       "276a43137ea7b095",
       "2c5090405db27c7a",
       "95b19989a596548b",
-      "1df3feaf8aedb8b3"
+      "1df3feaf8aedb8b3",
+      "0bfb6749bdfd01b4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T20:56:19Z",
+    "last_item_at": "2026-12-11T14:51:20Z",
     "state": "active",
     "title": "Houthis · Houthi · Attack · Saudi",
     "topic_id": "world-news"
@@ -25175,10 +25280,11 @@
       "dbefb0409e5fb77c",
       "4cce3a081e9e598a",
       "d331205803f09c76",
-      "053b9e749816599d"
+      "053b9e749816599d",
+      "2d6ebe31be696744"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-11T16:49:03Z",
+    "last_item_at": "2026-12-11T18:40:04Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
