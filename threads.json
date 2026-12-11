@@ -3413,6 +3413,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T04:48:28.300075Z",
+    "id": "t195a23701d08",
+    "item_ids": [
+      "b69cbde6f6055de0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T02:19:17Z",
+    "state": "pending",
+    "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-01T16:48:39.556753Z",
     "id": "t195ec5971d31",
     "item_ids": [
@@ -6719,6 +6731,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-11T04:48:28.300075Z",
+    "id": "t37e9c63a070c",
+    "item_ids": [
+      "788a3c50a6788321"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T21:12:37Z",
+    "state": "pending",
+    "title": "Black Sea transit deal \"not rocket science\", needs political will, UN says",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t380d6791b0a3",
     "item_ids": [
@@ -8372,6 +8396,18 @@
     "state": "pending",
     "title": "These Documents Are Missing From the Epstein Files",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T04:48:28.300075Z",
+    "id": "t4966c579adf9",
+    "item_ids": [
+      "3b1398fe715f0c42"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T04:17:38Z",
+    "state": "pending",
+    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-10T04:48:41.481764Z",
@@ -16814,12 +16850,13 @@
     "id": "ta2f0c50fe1dd",
     "item_ids": [
       "b323256fab245d6b",
-      "a4c0e74eb39087a4"
+      "a4c0e74eb39087a4",
+      "e3ba72eadd77112e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T20:36:18Z",
-    "state": "cooling",
-    "title": "Lawmakers · Aviation",
+    "last_item_at": "2026-12-11T02:52:27Z",
+    "state": "active",
+    "title": "Lawmakers · Landmark · Aviation · Safety",
     "topic_id": "us-politics"
   },
   {
