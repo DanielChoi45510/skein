@@ -3014,6 +3014,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-11T17:48:51.751712Z",
+    "id": "t15bbaf1b9a97",
+    "item_ids": [
+      "81ae27f290820ffe"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T17:11:48Z",
+    "state": "pending",
+    "title": "Obama Tries to Fix a Patriotism Deficit He Made Worse",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T17:48:25.286611Z",
     "id": "t15c3d18d819c",
     "item_ids": [
@@ -7263,12 +7275,13 @@
       "e8751c8c9edff912",
       "81df7536954da3da",
       "e3ccbcdabc0c6de6",
-      "d842b27a8182807b"
+      "d842b27a8182807b",
+      "c605294f232a6844"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T09:38:02Z",
+    "last_item_at": "2026-12-11T17:04:07Z",
     "state": "active",
-    "title": "Government · Shutdown · Senate · Bill",
+    "title": "House · Government · Shutdown · Bill",
     "topic_id": "us-politics"
   },
   {
@@ -7659,7 +7672,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T17:06:02Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Israeli · West · Bank · Attacks",
     "topic_id": "world-news"
   },
@@ -12084,6 +12097,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T17:48:51.751712Z",
+    "id": "t6e761bdce7b9",
+    "item_ids": [
+      "eb5b788cb2eb22b7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T16:59:00Z",
+    "state": "pending",
+    "title": "Caught Between Trump and China, Japan Sets Big Uplift in Defense Spending",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-28T12:48:40.119316Z",
     "id": "t6e8b69a36396",
     "item_ids": [
@@ -12543,12 +12568,13 @@
     "created_at": "2026-12-11T11:48:36.932439Z",
     "id": "t7320df6da390",
     "item_ids": [
-      "25c155bb70589eed"
+      "25c155bb70589eed",
+      "d739af90afbc17cd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T11:28:33Z",
-    "state": "pending",
-    "title": "Nigeria says AI has blocked millions of cyber-attacks after passport data breach",
+    "last_item_at": "2026-12-11T17:21:15Z",
+    "state": "active",
+    "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
     "topic_id": "world-news"
   },
   {
@@ -14407,6 +14433,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-11T17:48:51.751712Z",
+    "id": "t879a61f81d6e",
+    "item_ids": [
+      "c37faab81875ea73"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T17:00:00Z",
+    "state": "pending",
+    "title": "Netanyahu Confronts a Perilous Legal and Political Path as He Leaves Top Office",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-07T20:48:35.178881Z",
     "id": "t87afd668eaf3",
     "item_ids": [
@@ -14701,12 +14739,13 @@
       "8d6fbb9cd2fd0f85",
       "0f4dad508d93e8e2",
       "1d1fde3072f1b56d",
-      "199c033d752a5a18"
+      "199c033d752a5a18",
+      "5e56dac73f724018"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T17:02:47Z",
+    "last_item_at": "2026-12-11T16:50:06Z",
     "state": "active",
-    "title": "Horns on a Cosmic Cloud",
+    "title": "Enormous Plasma Jets",
     "topic_id": "world-news"
   },
   {
@@ -17013,6 +17052,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-11T17:48:51.751712Z",
+    "id": "ta05a1bf17a83",
+    "item_ids": [
+      "f9e3caa4b2afa6a9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T17:18:35Z",
+    "state": "pending",
+    "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T18:48:44.853502Z",
     "id": "ta06dc0749332",
     "item_ids": [
@@ -18138,12 +18189,13 @@
       "1df49d1a730b4301",
       "1d425e2700e28dce",
       "849119dfdbbbe02a",
-      "e294b2d1f22429a0"
+      "e294b2d1f22429a0",
+      "c99072e7d767f8fd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T13:00:06Z",
+    "last_item_at": "2026-12-11T16:10:18Z",
     "state": "active",
-    "title": "TikTok · Settlement · Fund · Trump",
+    "title": "Trump · Fund · TikTok · Settlement",
     "topic_id": "us-politics"
   },
   {
@@ -21520,6 +21572,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T17:48:51.751712Z",
+    "id": "tc9f183378d25",
+    "item_ids": [
+      "90baa293bc434b46"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T16:55:04Z",
+    "state": "pending",
+    "title": "US House passes five-year farm bill, including food-aid provision backed by Democrats",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T09:48:40.518489Z",
     "id": "tca654bae4236",
     "item_ids": [
@@ -23932,7 +23996,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T17:44:17Z",
-    "state": "active",
+    "state": "cooling",
     "title": "US House releases bill to extend government funding through March 2027",
     "topic_id": "us-politics"
   },
@@ -24139,7 +24203,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T17:45:36Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Ally · Watchdog · Role",
     "topic_id": "us-politics"
   },
@@ -24933,10 +24997,11 @@
       "f14499f98ea25fb7",
       "051d04c56f9e829f",
       "407b654ad66604a7",
-      "9b149f574eb9c2da"
+      "9b149f574eb9c2da",
+      "7a8081f6a55383a5"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-09T18:45:15Z",
+    "last_item_at": "2026-12-11T17:16:07Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -25109,10 +25174,11 @@
       "3b5f74cbb0c70d61",
       "dbefb0409e5fb77c",
       "4cce3a081e9e598a",
-      "d331205803f09c76"
+      "d331205803f09c76",
+      "053b9e749816599d"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-11T15:37:41Z",
+    "last_item_at": "2026-12-11T16:49:03Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -25162,10 +25228,11 @@
       "726333916a7a8879",
       "677ea01d49e8325d",
       "9e5d5bb7fbe05dcd",
-      "851806913d2b20ba"
+      "851806913d2b20ba",
+      "a2c4d47d0945aec8"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-11T14:28:37Z",
+    "last_item_at": "2026-12-11T17:23:30Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
