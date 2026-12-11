@@ -16,10 +16,11 @@
       "da001cd0d77afbfd",
       "e1fcab7dbb6af025",
       "ea8b69294d3a96d2",
-      "372131e6f065ec8d"
+      "372131e6f065ec8d",
+      "542e8def782e0853"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T11:36:00Z",
+    "last_item_at": "2026-12-11T12:15:00Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -213,10 +214,11 @@
       "2193fe28a1916441",
       "b304de8a6e2197be",
       "e965dab9295e0e2c",
-      "6d8ab352dcce6c57"
+      "6d8ab352dcce6c57",
+      "c9d3b747f9470347"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T10:00:59Z",
+    "last_item_at": "2026-12-11T12:15:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -464,10 +466,11 @@
       "78f04dabee846971",
       "8e94c49803757b65",
       "95bd8c898a0b7122",
-      "8fcfcb15c2240bb3"
+      "8fcfcb15c2240bb3",
+      "1989bcdbb9a2980e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T16:43:41Z",
+    "last_item_at": "2026-12-11T12:04:00Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -613,10 +616,11 @@
       "c56a97d05495247a",
       "5fe1b8c3db9ec56e",
       "c0d2ebc7c44a3566",
-      "6808e60244fe6ae9"
+      "6808e60244fe6ae9",
+      "4fae39bba4d895b3"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T06:55:00Z",
+    "last_item_at": "2026-12-11T12:00:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -5869,6 +5873,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-11T12:48:37.847203Z",
+    "id": "t2f796f76e560",
+    "item_ids": [
+      "ba25dc3597cfc305"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T22:23:13Z",
+    "state": "pending",
+    "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t2fae688d19b3",
     "item_ids": [
@@ -8670,7 +8686,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T11:45:56Z",
-    "state": "pending",
+    "state": "active",
     "title": "What to Know About the U.S. Blockade of Cuba",
     "topic_id": "us-politics"
   },
@@ -9229,6 +9245,18 @@
     "last_item_at": "2026-12-10T10:18:59Z",
     "state": "pending",
     "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T12:48:37.847203Z",
+    "id": "t5058e4630f82",
+    "item_ids": [
+      "8aac115b6daff09b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T12:00:00Z",
+    "state": "pending",
+    "title": "19 Years Old and Suddenly In Charge",
     "topic_id": "world-news"
   },
   {
@@ -16036,12 +16064,13 @@
       "fbabb4935b1e8851",
       "674932bceb0dfb5b",
       "381c105f53041608",
-      "bfbcb23c3d6ce2c5"
+      "bfbcb23c3d6ce2c5",
+      "87dcf70cfdb67728"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T22:06:30Z",
+    "last_item_at": "2026-12-11T12:10:30Z",
     "state": "active",
-    "title": "Russian · Strikes · Attack · Ukraine",
+    "title": "Russian · Kyiv · Attack · Ukraine",
     "topic_id": "world-news"
   },
   {
@@ -18295,6 +18324,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-11T12:48:37.847203Z",
+    "id": "taceb65c06bc3",
+    "item_ids": [
+      "a11bc4aca152cfa5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T12:00:00Z",
+    "state": "pending",
+    "title": "The 10 Best Albums of 2026",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tad412901fa0c",
     "item_ids": [
@@ -19308,7 +19349,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T12:00:01Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Ishiguro on Sam Altman’s Vision of the Future",
     "topic_id": "us-politics"
   },
@@ -24979,6 +25020,18 @@
     "topic_id": "tech-trackers"
   },
   {
+    "created_at": "2026-12-11T12:48:37.847203Z",
+    "id": "ted13040ca65d",
+    "item_ids": [
+      "1d9296b2c905a9df"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T12:30:00Z",
+    "state": "pending",
+    "title": "Hopeful Images of 2026",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-28T10:23:02.528772Z",
     "id": "ted3ee218fd45",
     "item_ids": [
@@ -26203,12 +26256,13 @@
       "38405fa8389a4c30",
       "83db45750eec0315",
       "d5caccf9f9dcd52c",
-      "acb31509a2140c39"
+      "acb31509a2140c39",
+      "f6012a0bd05bcfa5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T11:44:42Z",
+    "last_item_at": "2026-12-11T12:14:30Z",
     "state": "active",
-    "title": "Netanyahu · Eisenkot · Government · Israel",
+    "title": "Netanyahu · Eisenkot · Israel · Government",
     "topic_id": "us-politics"
   },
   {
