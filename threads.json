@@ -217,10 +217,11 @@
       "e965dab9295e0e2c",
       "6d8ab352dcce6c57",
       "c9d3b747f9470347",
-      "b56cf78b09be004b"
+      "b56cf78b09be004b",
+      "2ca45cab6eba6eb1"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T14:30:54Z",
+    "last_item_at": "2026-12-11T15:13:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -429,10 +430,11 @@
       "04d8ebc9bb002985",
       "e95eae7ae1bf3320",
       "69b81f251e18d584",
-      "9414c901371f24c9"
+      "9414c901371f24c9",
+      "a39b2a4e26cf99ea"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T11:33:00Z",
+    "last_item_at": "2026-12-11T15:41:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -783,10 +785,11 @@
       "a1e0faef8d8cd2fb",
       "05fdcc15699d5e08",
       "20cd589f04e0e474",
-      "5658a2c15042b74c"
+      "5658a2c15042b74c",
+      "8193edb64648117f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T11:04:31Z",
+    "last_item_at": "2026-12-11T15:53:44Z",
     "state": "active",
     "title": "Real Estate",
     "topic_id": "markets"
@@ -834,10 +837,11 @@
       "43fb546bef3ef83d",
       "aa0af443a2e9c680",
       "bbc9189c30cc9a93",
-      "c98b6e58c7eca6c7"
+      "c98b6e58c7eca6c7",
+      "dd8d658b86675d0d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-08T13:38:18Z",
+    "last_item_at": "2026-12-11T16:05:50Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -1264,12 +1268,13 @@
     "created_at": "2026-12-08T17:48:45.011393Z",
     "id": "t04cdf45cd94c",
     "item_ids": [
-      "11e3c68c741b677c"
+      "11e3c68c741b677c",
+      "96f6aae80f994aa4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T17:16:39Z",
-    "state": "pending",
-    "title": "‘Society’ Is Not to Blame for Jacky Liang’s Death",
+    "last_item_at": "2026-12-11T16:29:23Z",
+    "state": "active",
+    "title": "Jacky · Liang",
     "topic_id": "us-politics"
   },
   {
@@ -7245,7 +7250,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T16:23:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "What’s at Stake for Ukraine in Trump’s Battle With Democrats",
     "topic_id": "world-news"
   },
@@ -9241,6 +9246,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T16:48:32.100171Z",
+    "id": "t5000a8e37e3e",
+    "item_ids": [
+      "99cd28fa8d955d7c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T15:49:40Z",
+    "state": "pending",
+    "title": "Stop the STOP CSAM Act",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-04T09:48:34.326897Z",
     "id": "t5030d7ac73d2",
     "item_ids": [
@@ -10858,6 +10875,18 @@
     "last_item_at": "2026-12-01T13:36:15Z",
     "state": "pending",
     "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-11T16:48:32.100171Z",
+    "id": "t601f52c15bb4",
+    "item_ids": [
+      "b3cba180a81f7dd0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T15:00:00Z",
+    "state": "pending",
+    "title": "The minimalist phones are starting to figure it out",
     "topic_id": "ai-news"
   },
   {
@@ -13465,7 +13494,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T16:00:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "How Congress Can Check the Courts",
     "topic_id": "us-politics"
   },
@@ -16086,12 +16115,13 @@
       "381c105f53041608",
       "bfbcb23c3d6ce2c5",
       "87dcf70cfdb67728",
-      "a8f293090fd9e276"
+      "a8f293090fd9e276",
+      "0b7e9de2f2576822"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T12:20:40Z",
+    "last_item_at": "2026-12-11T15:05:00Z",
     "state": "active",
-    "title": "Russian · Kyiv · Ukraine · Attack",
+    "title": "Russian · Ukraine · Kyiv · Attack",
     "topic_id": "world-news"
   },
   {
@@ -17386,6 +17416,18 @@
     "topic_id": "health-sleep"
   },
   {
+    "created_at": "2026-12-11T16:48:32.100171Z",
+    "id": "ta4fc65ebfbde",
+    "item_ids": [
+      "121f09b93061dcdd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T00:50:27Z",
+    "state": "pending",
+    "title": "What to know about the new US ban on popular hemp products",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-10T16:48:40.226833Z",
     "id": "ta548812b0618",
     "item_ids": [
@@ -18025,7 +18067,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T15:18:51Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "John Simpson: Ukraine is bowed but still unbroken as freezing weather sets in",
     "topic_id": "world-news"
   },
@@ -18975,6 +19017,18 @@
     "last_item_at": "2026-12-01T12:08:57Z",
     "state": "pending",
     "title": "Foreign inflows to India stocks should stretch into 2027, BlackRock Investment Institute says",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T16:48:32.100171Z",
+    "id": "tb161c6907db0",
+    "item_ids": [
+      "b3739bb170bb9d6a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T13:57:11Z",
+    "state": "pending",
+    "title": "Japan sets $410 billion defence plan as US presses allies for more",
     "topic_id": "world-news"
   },
   {
@@ -20806,6 +20860,18 @@
     "state": "pending",
     "title": "Trump says US taking 'very seriously' any Iranian plot against Washington",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T16:48:32.100171Z",
+    "id": "tc3c6f05104e6",
+    "item_ids": [
+      "0f096e9a0f2ca6b6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T12:16:48Z",
+    "state": "pending",
+    "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-01T19:48:47.589824Z",
@@ -23658,7 +23724,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T16:32:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Big · Green · Defeat",
     "topic_id": "us-politics"
   },
@@ -25042,10 +25108,11 @@
       "f34e16c637f1a4a5",
       "3b5f74cbb0c70d61",
       "dbefb0409e5fb77c",
-      "4cce3a081e9e598a"
+      "4cce3a081e9e598a",
+      "d331205803f09c76"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-11T14:37:11Z",
+    "last_item_at": "2026-12-11T15:37:41Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -26427,12 +26494,13 @@
     "item_ids": [
       "1244d47de048b56b",
       "7802a59072dbb173",
-      "eb5160b319797e10"
+      "eb5160b319797e10",
+      "a9f91039a6795c04"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T12:07:37Z",
-    "state": "cooling",
-    "title": "Bill · Speed · Permitting · Energy",
+    "last_item_at": "2026-12-11T15:27:08Z",
+    "state": "active",
+    "title": "Permitting · Bill · Speed · Energy",
     "topic_id": "us-politics"
   },
   {
