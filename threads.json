@@ -7425,12 +7425,13 @@
       "c605294f232a6844",
       "9a2d8a949a2cd834",
       "e2aa0e7036fe1c3e",
-      "ae8a26a0d6b1ab5a"
+      "ae8a26a0d6b1ab5a",
+      "710ccf5429307e3a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T18:19:15Z",
+    "last_item_at": "2026-12-11T22:29:00Z",
     "state": "active",
-    "title": "Senate · Bill · Shutdown · Government",
+    "title": "Senate · Shutdown · Bill · Government",
     "topic_id": "us-politics"
   },
   {
@@ -8731,12 +8732,13 @@
       "0ab970f62827df79",
       "9ce468acf71052d1",
       "3f67c678fcb7be23",
-      "fa715b405afeaf70"
+      "fa715b405afeaf70",
+      "949b57bb70f36f95"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T22:21:00Z",
+    "last_item_at": "2026-12-11T20:33:00Z",
     "state": "active",
-    "title": "AOC · Ocasio-Cortez · Senate · Run",
+    "title": "Ocasio-Cortez · AOC · Senate · Run",
     "topic_id": "us-politics"
   },
   {
@@ -8822,6 +8824,18 @@
     "state": "pending",
     "title": "The US pastor who wants to see women's right to vote overturned",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T23:48:25.149259Z",
+    "id": "t4a4f1aeb7614",
+    "item_ids": [
+      "c72a2442198b03e7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T22:50:00Z",
+    "state": "pending",
+    "title": "Does Anyone in Washington Want to Avoid a Debt Crisis?",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-04T18:48:38.820920Z",
@@ -9674,7 +9688,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T23:33:52Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Supreme · Court · Excessive · Alaska",
     "topic_id": "us-politics"
   },
@@ -11501,12 +11515,13 @@
       "726245130a50a41a",
       "2a5d9dc696843489",
       "3ff5c58647a4bd3d",
-      "0b1e29a4787ac77f"
+      "0b1e29a4787ac77f",
+      "048e61bc2599ce7f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T05:01:36Z",
+    "last_item_at": "2026-12-11T22:46:17Z",
     "state": "active",
-    "title": "Chinese · York · Death · Black",
+    "title": "York · Subway · Chinese · Death",
     "topic_id": "us-politics"
   },
   {
@@ -13040,7 +13055,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T22:53:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump · Clean · Air · Pardons",
     "topic_id": "us-politics"
   },
@@ -17943,12 +17958,13 @@
       "afef1a8a1ecac678",
       "d9b97da213b6bca1",
       "e83bdcafc9c1699e",
-      "6f695ca7a265d6a5"
+      "6f695ca7a265d6a5",
+      "3708b791c30482ae"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T20:55:06Z",
+    "last_item_at": "2026-12-11T22:48:00Z",
     "state": "active",
-    "title": "CEO · Jensen · Huang · Nvidia",
+    "title": "CEO · Huang · Jensen · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -26901,6 +26917,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T23:48:25.149259Z",
+    "id": "tf7b28d4fb178",
+    "item_ids": [
+      "bf81f85f80fb0163"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T23:13:05Z",
+    "state": "pending",
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tf7b931f35ee8",
     "item_ids": [
@@ -27254,7 +27282,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T23:14:35Z",
-    "state": "active",
+    "state": "cooling",
     "title": "How fake news sparked Indonesian Papua's deadliest riots in more than a decade",
     "topic_id": "world-news"
   },
@@ -27507,7 +27535,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T23:11:19Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Severe · Storms · Power · Thanksgiving",
     "topic_id": "world-news"
   },
