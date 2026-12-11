@@ -219,10 +219,11 @@
       "6d8ab352dcce6c57",
       "c9d3b747f9470347",
       "b56cf78b09be004b",
-      "2ca45cab6eba6eb1"
+      "2ca45cab6eba6eb1",
+      "cdebaaa2cd338423"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T15:13:00Z",
+    "last_item_at": "2026-12-11T18:50:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -432,10 +433,11 @@
       "e95eae7ae1bf3320",
       "69b81f251e18d584",
       "9414c901371f24c9",
-      "a39b2a4e26cf99ea"
+      "a39b2a4e26cf99ea",
+      "b0dab7bc07bbc356"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T15:41:00Z",
+    "last_item_at": "2026-12-11T19:35:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -473,10 +475,11 @@
       "95bd8c898a0b7122",
       "8fcfcb15c2240bb3",
       "1989bcdbb9a2980e",
-      "9fe67270921f4485"
+      "9fe67270921f4485",
+      "75d058a9771e0bdd"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T13:18:02Z",
+    "last_item_at": "2026-12-11T19:11:32Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -868,7 +871,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T19:22:29Z",
-    "state": "active",
+    "state": "cooling",
     "title": "York · Times · SpaceX · Grok",
     "topic_id": "ai-news"
   },
@@ -5706,7 +5709,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-20T18:50:19Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
     "topic_id": "ai-news"
   },
@@ -5855,6 +5858,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-11T19:48:35.205056Z",
+    "id": "t2f32d918a382",
+    "item_ids": [
+      "40d1840c9772c301"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T19:00:00Z",
+    "state": "pending",
+    "title": "It Found Shackleton’s Lost Ship. Now It’s Hunting for Flight MH370.",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T07:48:33.797897Z",
     "id": "t2f55cd11516b",
     "item_ids": [
@@ -5941,6 +5956,18 @@
     "last_item_at": "2026-11-20T16:15:30Z",
     "state": "pending",
     "title": "Trump administration use of encrypted messaging apps like Signal is scrutinized by House Democrat",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T19:48:35.205056Z",
+    "id": "t2fbd95fd8cdc",
+    "item_ids": [
+      "ae22960cafc4cde5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T18:51:00Z",
+    "state": "pending",
+    "title": "The ‘Montana Plan’ Can’t Undo Citizens United",
     "topic_id": "us-politics"
   },
   {
@@ -6286,12 +6313,13 @@
     "id": "t32f32af4f12d",
     "item_ids": [
       "44ef4eef4ace593c",
-      "c34aa4c1bc8afa51"
+      "c34aa4c1bc8afa51",
+      "e5aed9208359a433"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T07:52:24Z",
+    "last_item_at": "2026-12-11T18:55:17Z",
     "state": "active",
-    "title": "Nigeria demands justice after citizen is shot dead by South African police",
+    "title": "Nigeria · Christians",
     "topic_id": "world-news"
   },
   {
@@ -10245,12 +10273,13 @@
       "f66c793c3c739acd",
       "c0511d8df051ee01",
       "6a12d5ca29ab5ae6",
-      "59509ded611fdbb4"
+      "59509ded611fdbb4",
+      "b62aae3afea81856"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T07:23:19Z",
-    "state": "cooling",
-    "title": "Stocks · Nvidia · Wall · Street",
+    "last_item_at": "2026-12-11T18:51:49Z",
+    "state": "active",
+    "title": "Wall · Street · AI · Stocks",
     "topic_id": "us-politics"
   },
   {
@@ -10776,11 +10805,12 @@
       "8f6af8c44a4a1bfb",
       "db9b81401cb73d7b",
       "8145fefb47ff1ca9",
-      "812322b76008ba03"
+      "812322b76008ba03",
+      "0377ef84a0e9eaf7"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-22T16:44:48Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-11T19:00:00Z",
+    "state": "active",
     "title": "GPT-6.2 · Astra · Model · Sol",
     "topic_id": "ai-news"
   },
@@ -13274,7 +13304,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T19:44:47Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Microsoft · AI",
     "topic_id": "ai-news"
   },
@@ -13827,12 +13857,13 @@
       "29c1a96868b240c2",
       "10ee26b274ab94f0",
       "4e844d3644c2025b",
-      "ebc7534417a4f2a7"
+      "ebc7534417a4f2a7",
+      "1889dd6fc3c6ae10"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T18:26:00Z",
+    "last_item_at": "2026-12-11T19:37:14Z",
     "state": "active",
-    "title": "Trump · Xi · Russia · Putin",
+    "title": "Putin · Trump · Xi · Russia",
     "topic_id": "world-news"
   },
   {
@@ -16981,12 +17012,13 @@
     "created_at": "2026-12-09T02:36:24.003084Z",
     "id": "t9f4276e2af5f",
     "item_ids": [
-      "2105c86d91d22a98"
+      "2105c86d91d22a98",
+      "47dae3af31fd48b7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T00:41:00Z",
-    "state": "pending",
-    "title": "Here are the Democrats emerging as potential 2028 US presidential candidates",
+    "last_item_at": "2026-12-11T12:33:47Z",
+    "state": "active",
+    "title": "Meet the key US swing voters of 2028: Blue-collar millennials",
     "topic_id": "us-politics"
   },
   {
@@ -20042,15 +20074,28 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T19:48:35.205056Z",
+    "id": "tb97b09b34551",
+    "item_ids": [
+      "55cc0c9ac5595834"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T19:20:14Z",
+    "state": "pending",
+    "title": "Spanberger Sides with Teachers’ Unions Against Virginia Families",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-11T18:48:42.310446Z",
     "id": "tb9932bab5e1f",
     "item_ids": [
-      "bf5e86166fa1d351"
+      "bf5e86166fa1d351",
+      "257e79f8ba1a881f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T18:14:15Z",
-    "state": "pending",
-    "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
+    "last_item_at": "2026-12-11T18:46:05Z",
+    "state": "active",
+    "title": "Cook · Ambush",
     "topic_id": "us-politics"
   },
   {
@@ -24022,12 +24067,13 @@
     "created_at": "2026-12-11T05:48:31.902804Z",
     "id": "te0fc46a2275d",
     "item_ids": [
-      "30a72a297d744ff5"
+      "30a72a297d744ff5",
+      "e15c20c523013a3f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T05:01:06Z",
-    "state": "pending",
-    "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+    "last_item_at": "2026-12-11T19:26:25Z",
+    "state": "active",
+    "title": "State · Cyberattacks · Agencies",
     "topic_id": "us-politics"
   },
   {
@@ -25281,10 +25327,11 @@
       "4cce3a081e9e598a",
       "d331205803f09c76",
       "053b9e749816599d",
-      "2d6ebe31be696744"
+      "2d6ebe31be696744",
+      "78c4bbc1d0c05c40"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-11T18:40:04Z",
+    "last_item_at": "2026-12-11T19:07:39Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -25604,12 +25651,13 @@
       "4aa31e60e7233489",
       "1b2bc75c868eacde",
       "e88e14133cb74987",
-      "3c158a31338dc675"
+      "3c158a31338dc675",
+      "7d293ea58998d6bb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T23:43:05Z",
+    "last_item_at": "2026-12-11T19:30:35Z",
     "state": "active",
-    "title": "Subway · China · Deadly · Chef",
+    "title": "Subway · Killing · China · Chef",
     "topic_id": "world-news"
   },
   {
@@ -27017,7 +27065,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T19:10:03Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump administration says DC golf course will close for 4 years as part of redevelopment",
     "topic_id": "world-news"
   },
