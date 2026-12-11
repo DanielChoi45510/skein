@@ -2547,12 +2547,13 @@
     "created_at": "2026-12-10T09:48:45.477441Z",
     "id": "t10f3ea5aa174",
     "item_ids": [
-      "b4ceb35014383039"
+      "b4ceb35014383039",
+      "e0629089ac404c6f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T09:46:29Z",
-    "state": "pending",
-    "title": "Federal restrictions on hemp take effect Friday",
+    "last_item_at": "2026-12-11T05:01:06Z",
+    "state": "active",
+    "title": "Hemp · Effect · Friday",
     "topic_id": "us-politics"
   },
   {
@@ -3199,6 +3200,18 @@
     "last_item_at": "2026-12-01T06:00:04Z",
     "state": "cooling",
     "title": "Burnham · Reset · Britain · Brexit",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T05:48:31.902804Z",
+    "id": "t173c83f6a40b",
+    "item_ids": [
+      "fe80ac89ecd7b3a0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T05:17:00Z",
+    "state": "pending",
+    "title": "Trump Calls China’s Xi Jinping as Friction Emerges Ahead of Meeting Week",
     "topic_id": "world-news"
   },
   {
@@ -5504,6 +5517,18 @@
     "state": "pending",
     "title": "Expanding AI access for California’s public servants",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-11T05:48:31.902804Z",
+    "id": "t2da1fb66aa97",
+    "item_ids": [
+      "cbd7c65e20d61c9f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T04:44:15Z",
+    "state": "pending",
+    "title": "Who is Time Person of The Year Dario Amodei?",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-01T08:48:37.075525Z",
@@ -9940,6 +9965,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T05:48:31.902804Z",
+    "id": "t597d26a23f3d",
+    "item_ids": [
+      "309b6646a1e06beb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T05:01:08Z",
+    "state": "pending",
+    "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t5982932a54e8",
     "item_ids": [
@@ -12050,7 +12087,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T04:52:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Zealand · Election",
     "topic_id": "world-news"
   },
@@ -14360,12 +14397,13 @@
       "85ed08d07b2bf6bd",
       "0378b22f683aa968",
       "124246dd7547d198",
-      "810822b4cae6f45f"
+      "810822b4cae6f45f",
+      "e011a02c1e4ee8d5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T00:12:22Z",
+    "last_item_at": "2026-12-11T05:01:08Z",
     "state": "active",
-    "title": "Eisenkot · Israel · Government · Netanyahu",
+    "title": "Israel · Eisenkot · Government · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -23192,6 +23230,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-11T05:48:31.902804Z",
+    "id": "tdfadcbe1abbb",
+    "item_ids": [
+      "3026c97b0e6ba32b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T19:37:37Z",
+    "state": "pending",
+    "title": "Grafana introduces open-weight models for Observability",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-03T22:48:39.012636Z",
     "id": "tdfe41cc5c5f8",
     "item_ids": [
@@ -23327,6 +23377,18 @@
     "state": "pending",
     "title": "Why BHP is investing in copper smelting as the West retreats",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T05:48:31.902804Z",
+    "id": "te0fc46a2275d",
+    "item_ids": [
+      "30a72a297d744ff5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T05:01:06Z",
+    "state": "pending",
+    "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-03T17:48:25.286611Z",
@@ -26247,6 +26309,18 @@
     "state": "active",
     "title": "Blood · People",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-12-11T05:48:31.902804Z",
+    "id": "tfb5c570729e5",
+    "item_ids": [
+      "ff5432ff1ab8b4d6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T02:39:54Z",
+    "state": "pending",
+    "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
