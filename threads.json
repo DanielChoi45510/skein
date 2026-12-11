@@ -147,10 +147,12 @@
       "d418ee3da6d5d7d4",
       "5f2d361bb1283910",
       "29016a7e2ac9f34b",
-      "c896fd3d48972a21"
+      "c896fd3d48972a21",
+      "9c781e20eb331749",
+      "1f354ea9bbfb0f31"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T11:35:00Z",
+    "last_item_at": "2026-12-11T21:37:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -319,10 +321,11 @@
       "fffa7f0cc148b86e",
       "8b4edbdbd164c37a",
       "8159233327f31818",
-      "e0d1cb09d848714c"
+      "e0d1cb09d848714c",
+      "8feaa45c90c1cc24"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T08:16:00Z",
+    "last_item_at": "2026-12-11T20:27:43Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -628,10 +631,11 @@
       "c0d2ebc7c44a3566",
       "6808e60244fe6ae9",
       "4fae39bba4d895b3",
-      "0913ef983e6fd363"
+      "0913ef983e6fd363",
+      "481aac6b03d09925"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T13:06:36Z",
+    "last_item_at": "2026-12-11T21:31:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -1103,10 +1107,11 @@
       "e26ac677b2fb1830",
       "a78ee26b510c7c40",
       "6315c2edc4b777e7",
-      "f6832f4a62e586f7"
+      "f6832f4a62e586f7",
+      "cff4a3a30a0d511d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T11:00:00Z",
+    "last_item_at": "2026-12-11T20:56:00Z",
     "state": "active",
     "title": "JD · Vance",
     "topic_id": "us-politics"
@@ -2944,6 +2949,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-11T21:48:45.318728Z",
+    "id": "t14b199b1deb0",
+    "item_ids": [
+      "07be4f824b9c6da9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T21:09:41Z",
+    "state": "pending",
+    "title": "Would the Government Be ‘Forced’ to Move Troops Out of Europe if There’s a Shutdown?",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-27T16:48:42.026525Z",
     "id": "t14cbe480774d",
     "item_ids": [
@@ -3010,12 +3027,13 @@
       "a8bec43c4a555382",
       "cd03d99bb93318ae",
       "98edf07dc1dc8917",
-      "009ffdb299a1cd12"
+      "009ffdb299a1cd12",
+      "667aaa01148dbc6b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T10:02:50Z",
+    "last_item_at": "2026-12-11T20:56:09Z",
     "state": "active",
-    "title": "Democrats · House · Seats · Largest",
+    "title": "Democrats · House · Largest · Seats",
     "topic_id": "us-politics"
   },
   {
@@ -5197,6 +5215,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-11T21:48:45.318728Z",
+    "id": "t29a57d2f19ef",
+    "item_ids": [
+      "0649e99eb285db32"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T21:07:58Z",
+    "state": "pending",
+    "title": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T03:51:06.410293Z",
     "id": "t29ac4c5ef682",
     "item_ids": [
@@ -6057,6 +6087,18 @@
     "last_item_at": "2026-12-04T22:33:40Z",
     "state": "pending",
     "title": "Former Homeland Security Secretary Kristi Noem’s divorce from husband of 34 years is finalized",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T21:48:45.318728Z",
+    "id": "t30c5c5270900",
+    "item_ids": [
+      "24c81de6fd8cf500"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T21:27:17Z",
+    "state": "pending",
+    "title": "Supreme Court to weigh challenge to nationwide horse racing anti-doping law",
     "topic_id": "us-politics"
   },
   {
@@ -9923,6 +9965,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-11T21:48:45.318728Z",
+    "id": "t55fe20bace9b",
+    "item_ids": [
+      "0cfc3836e39ed87d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T20:14:45Z",
+    "state": "pending",
+    "title": "US lashes out at Russia on Sudan, despite apparent alignment on UAE UN bid",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T18:48:44.853502Z",
     "id": "t56143cda0d72",
     "item_ids": [
@@ -9956,6 +10010,18 @@
     "last_item_at": "2026-11-26T11:00:00Z",
     "state": "pending",
     "title": "Measles, MAHA, and the Future of Disease in America",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T21:48:45.318728Z",
+    "id": "t563176d837f7",
+    "item_ids": [
+      "1ad2b310d315e9cb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T20:52:00Z",
+    "state": "pending",
+    "title": "All Night in a Canadian Hospital",
     "topic_id": "us-politics"
   },
   {
@@ -13029,7 +13095,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T21:43:14Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Scrutiny · Trump · Man · ICE",
     "topic_id": "us-politics"
   },
@@ -14644,12 +14710,13 @@
     "id": "t882d42330345",
     "item_ids": [
       "78c0454cd0a6c2b8",
-      "2cace1fb15face91"
+      "2cace1fb15face91",
+      "823650dd4f19d95d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T13:25:23Z",
+    "last_item_at": "2026-12-11T19:32:10Z",
     "state": "active",
-    "title": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
+    "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
     "topic_id": "world-news"
   },
   {
@@ -15655,6 +15722,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T21:48:45.318728Z",
+    "id": "t92f069eaecbc",
+    "item_ids": [
+      "3099f0ef2879f124"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T20:54:00Z",
+    "state": "pending",
+    "title": "California Proves Port Emission Controls Work",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-08T01:48:38.995072Z",
     "id": "t930f61ceeeb8",
     "item_ids": [
@@ -16502,6 +16581,18 @@
     "state": "pending",
     "title": "Kenya breached constitution in building US-backed Ebola quarantine site, court says",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T21:48:45.318728Z",
+    "id": "t9af6a5616475",
+    "item_ids": [
+      "7800d727e997022d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T20:49:00Z",
+    "state": "pending",
+    "title": "Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-27T07:48:39.696066Z",
@@ -17535,12 +17626,13 @@
       "c2a5088c704a775e",
       "40a0d4e3b8cff0ee",
       "e70a43e8f3dfa740",
-      "b46e83534dbb84bc"
+      "b46e83534dbb84bc",
+      "816bfe0c5c1dd122"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T01:03:20Z",
-    "state": "cooling",
-    "title": "Judge · Trump · Blocks · Administration",
+    "last_item_at": "2026-12-11T21:42:44Z",
+    "state": "active",
+    "title": "Judge · Trump · Administration · Blocks",
     "topic_id": "us-politics"
   },
   {
@@ -17715,12 +17807,13 @@
       "ff3af1e1e6f73b62",
       "afef1a8a1ecac678",
       "d9b97da213b6bca1",
-      "e83bdcafc9c1699e"
+      "e83bdcafc9c1699e",
+      "6f695ca7a265d6a5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T09:42:32Z",
+    "last_item_at": "2026-12-11T20:55:06Z",
     "state": "active",
-    "title": "CEO · Nvidia · Jensen · Huang",
+    "title": "CEO · Jensen · Huang · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -17732,7 +17825,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T21:26:28Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Military · Disabled · Ship · Breach",
     "topic_id": "world-news"
   },
@@ -18482,12 +18575,13 @@
       "04251fe879739a18",
       "5b8bcae10fbb1766",
       "41cf0f2cee2dad4d",
-      "4e56b9384cce9e83"
+      "4e56b9384cce9e83",
+      "d1d591e04c26ab8a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T18:10:26Z",
+    "last_item_at": "2026-12-11T21:42:57Z",
     "state": "active",
-    "title": "Supreme · Third-Country · Court · Deportations",
+    "title": "Supreme · Court · Third-Country · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -21214,12 +21308,13 @@
     "created_at": "2026-12-08T22:48:44.105321Z",
     "id": "tc4e3ab6d3cb1",
     "item_ids": [
-      "3fe6aefd02c572bf"
+      "3fe6aefd02c572bf",
+      "50dcf218abc7b61f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T22:15:00Z",
-    "state": "pending",
-    "title": "Trump’s Policies May Not Boost Vance",
+    "last_item_at": "2026-12-11T20:53:00Z",
+    "state": "active",
+    "title": "Americans Aren’t Standing in Line for Blue-Collar Jobs",
     "topic_id": "world-news"
   },
   {
@@ -21896,6 +21991,18 @@
     "state": "dormant",
     "title": "2028 · Presidential · Race",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T21:48:45.318728Z",
+    "id": "tcc850d2592fc",
+    "item_ids": [
+      "7ac70846c08f6237"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T21:14:00Z",
+    "state": "pending",
+    "title": "Angels on the Tarmac at O’Hare",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-08T18:48:45.332553Z",
@@ -22892,10 +22999,11 @@
       "20befa488175bfb8",
       "2630f56aaa4dc9ed",
       "2d309876da951494",
-      "00ce26ebb2c366b5"
+      "00ce26ebb2c366b5",
+      "4a7981af39193fa8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T12:07:44Z",
+    "last_item_at": "2026-12-11T17:00:00Z",
     "state": "active",
     "title": "Google · Nano · Banana · 3",
     "topic_id": "ai-news"
@@ -23876,6 +23984,18 @@
     "last_item_at": "2026-12-09T05:03:52Z",
     "state": "pending",
     "title": "Miami’s diplomatic star rises under Trump as city prepares to host G20",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T21:48:45.318728Z",
+    "id": "tdf4b6014f54e",
+    "item_ids": [
+      "60fe558b12007515"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T21:16:39Z",
+    "state": "pending",
+    "title": "How Iraq Became the Iranian Regime’s Lifeline",
     "topic_id": "us-politics"
   },
   {
@@ -25152,10 +25272,11 @@
       "051d04c56f9e829f",
       "407b654ad66604a7",
       "9b149f574eb9c2da",
-      "7a8081f6a55383a5"
+      "7a8081f6a55383a5",
+      "1388419d68de1de8"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-11T17:16:07Z",
+    "last_item_at": "2026-12-11T21:01:33Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -25332,10 +25453,11 @@
       "053b9e749816599d",
       "2d6ebe31be696744",
       "78c4bbc1d0c05c40",
-      "2959264710ea7a16"
+      "2959264710ea7a16",
+      "84759355332e7489"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-11T20:23:05Z",
+    "last_item_at": "2026-12-11T21:41:50Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
