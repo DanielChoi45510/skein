@@ -137,10 +137,11 @@
       "46c58cbcc3cfed89",
       "84788d8fd9f059d5",
       "4f1519648c823a92",
-      "1cc07a55f020480e"
+      "1cc07a55f020480e",
+      "151c7fadc7a9320e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T22:39:27Z",
+    "last_item_at": "2026-12-11T05:47:30Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -5031,7 +5032,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T06:03:39Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Spain · Housing",
     "topic_id": "world-news"
   },
@@ -6287,6 +6288,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-11T06:48:48.263996Z",
+    "id": "t339953a80923",
+    "item_ids": [
+      "4a2dc98350b11eac"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T06:00:03Z",
+    "state": "pending",
+    "title": "This Is the Heart of Europe’s Discontent",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-08T10:48:26.323866Z",
     "id": "t34078a7f8af9",
     "item_ids": [
@@ -7193,7 +7206,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T06:00:10Z",
-    "state": "active",
+    "state": "cooling",
     "title": "The West Is Rushing to Normalize the New Syria. At What Cost?",
     "topic_id": "world-news"
   },
@@ -8339,6 +8352,18 @@
     "state": "pending",
     "title": "The Verge’s 2026 in review",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-11T06:48:48.263996Z",
+    "id": "t48a87c33601a",
+    "item_ids": [
+      "abb1a16bb8e77fa4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T16:21:46Z",
+    "state": "pending",
+    "title": "Why is flooding in Gaza so bad?",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -10382,12 +10407,13 @@
     "item_ids": [
       "a8a3fdede2a5b6be",
       "aa2137804e0babdb",
-      "bed5600c90fa4cbf"
+      "bed5600c90fa4cbf",
+      "f15a97b3fadc2717"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T19:54:35Z",
+    "last_item_at": "2026-12-10T20:06:57Z",
     "state": "active",
-    "title": "Putin · War · Annual · Conference",
+    "title": "Russians · Putin · Conference · War",
     "topic_id": "world-news"
   },
   {
@@ -10854,6 +10880,18 @@
     "state": "pending",
     "title": "Democrats Must Defund Trump’s War in Iran",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T06:48:48.263996Z",
+    "id": "t61fa4c28de1a",
+    "item_ids": [
+      "c0d96b9e1878f6d4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T06:03:06Z",
+    "state": "pending",
+    "title": "Cubans' mental health at breaking point as US blockade bites",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-01T08:48:37.075525Z",
@@ -14398,7 +14436,8 @@
       "0378b22f683aa968",
       "124246dd7547d198",
       "810822b4cae6f45f",
-      "e011a02c1e4ee8d5"
+      "e011a02c1e4ee8d5",
+      "6f1678b965b5630d"
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T05:01:08Z",
@@ -15389,6 +15428,18 @@
     "state": "pending",
     "title": "Who’s an ‘Accredited Investor’?",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T06:48:48.263996Z",
+    "id": "t949e15743777",
+    "item_ids": [
+      "3957351176983cbb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T18:59:39Z",
+    "state": "pending",
+    "title": "President Trump is now an FBI Special Agent. What does that mean?",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T12:48:40.041797Z",
@@ -17547,6 +17598,18 @@
     "last_item_at": "2026-11-20T01:19:32Z",
     "state": "pending",
     "title": "Why C.E.O.s Who Commit Adultery Are Dangerous for Their Companies",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T06:48:48.263996Z",
+    "id": "ta86ea702e847",
+    "item_ids": [
+      "a5ae5bad5f42299b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T06:01:00Z",
+    "state": "pending",
+    "title": "A Slave to Marx",
     "topic_id": "us-politics"
   },
   {
@@ -24364,12 +24427,13 @@
     "created_at": "2026-12-10T03:48:37.122160Z",
     "id": "teca5454d12ff",
     "item_ids": [
-      "de42f5e6bf97a1c2"
+      "de42f5e6bf97a1c2",
+      "fdb2d9cc04ed0010"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T02:44:15Z",
-    "state": "pending",
-    "title": "Australia calls for global response to wave of AI-fuelled hacks",
+    "last_item_at": "2026-12-11T06:29:27Z",
+    "state": "active",
+    "title": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
     "topic_id": "world-news"
   },
   {
