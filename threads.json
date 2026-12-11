@@ -139,10 +139,13 @@
       "4f1519648c823a92",
       "1cc07a55f020480e",
       "151c7fadc7a9320e",
-      "f81fafdccaddce9b"
+      "f81fafdccaddce9b",
+      "5088ee9e723bee5b",
+      "d418ee3da6d5d7d4",
+      "5f2d361bb1283910"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T09:35:00Z",
+    "last_item_at": "2026-12-11T10:06:26Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -208,10 +211,11 @@
       "c9d6c3efee4db132",
       "2193fe28a1916441",
       "b304de8a6e2197be",
-      "e965dab9295e0e2c"
+      "e965dab9295e0e2c",
+      "6d8ab352dcce6c57"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T08:34:00Z",
+    "last_item_at": "2026-12-11T10:00:59Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -305,7 +309,8 @@
       "89cedc0f73c028aa",
       "fffa7f0cc148b86e",
       "8b4edbdbd164c37a",
-      "8159233327f31818"
+      "8159233327f31818",
+      "e0d1cb09d848714c"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-11T08:16:00Z",
@@ -417,10 +422,11 @@
       "9c72ff8fb3c4d245",
       "9ed18f0d31041373",
       "04d8ebc9bb002985",
-      "e95eae7ae1bf3320"
+      "e95eae7ae1bf3320",
+      "69b81f251e18d584"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T07:38:12Z",
+    "last_item_at": "2026-12-11T10:30:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -658,10 +664,12 @@
       "d8e6d09d8e7a1334",
       "c6be6097e123018c",
       "26dc96ce62096d07",
-      "49182f9f8d068771"
+      "49182f9f8d068771",
+      "eddd4195adf4cbf8",
+      "62dcb05bfe428528"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T19:37:28Z",
+    "last_item_at": "2026-12-11T09:16:02Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -1092,7 +1100,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T10:02:08Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Donate This Holiday Season: Food Banks Need Your Help",
     "topic_id": "us-politics"
   },
@@ -1772,7 +1780,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T10:00:42Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "U.S · Boat",
     "topic_id": "us-politics"
   },
@@ -1969,6 +1977,18 @@
     "state": "pending",
     "title": "Notable & Quotable: Justice Alito’s Warning",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T10:48:43.393603Z",
+    "id": "t0b10b9603bac",
+    "item_ids": [
+      "a918e230a16ff8f6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T10:14:19Z",
+    "state": "pending",
+    "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-06T18:48:24.012020Z",
@@ -2555,12 +2575,13 @@
     "id": "t10f3ea5aa174",
     "item_ids": [
       "b4ceb35014383039",
-      "e0629089ac404c6f"
+      "e0629089ac404c6f",
+      "0b75031b88b7fa60"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T05:01:06Z",
+    "last_item_at": "2026-12-11T10:00:00Z",
     "state": "active",
-    "title": "Hemp · Effect · Friday",
+    "title": "Federal · Hemp · Ban · Friday",
     "topic_id": "us-politics"
   },
   {
@@ -3293,6 +3314,18 @@
     "last_item_at": "2026-11-25T11:00:00Z",
     "state": "pending",
     "title": "For ‘Denuclearization,’ Trump Should Build Up to Build Down",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T10:48:43.393603Z",
+    "id": "t180d82b14834",
+    "item_ids": [
+      "8eae2fdba7cf4a95"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T10:02:04Z",
+    "state": "pending",
+    "title": "How to Understand Gen Z",
     "topic_id": "us-politics"
   },
   {
@@ -8356,7 +8389,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T10:02:16Z",
-    "state": "active",
+    "state": "cooling",
     "title": "A.I · Big · Companies · Valley",
     "topic_id": "us-politics"
   },
@@ -8875,6 +8908,18 @@
     "state": "pending",
     "title": "FreeCAD 26.3 released, moving to three releases a year",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-11T10:48:43.393603Z",
+    "id": "t4dd57cbe5052",
+    "item_ids": [
+      "036519c49397714c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T10:00:33Z",
+    "state": "pending",
+    "title": "Anarchy in the U.K. … and Everywhere Else",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-24T15:48:51.224435Z",
@@ -9496,6 +9541,18 @@
     "state": "cooling",
     "title": "Russia · Burnham-Macron · Call · Say",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T10:48:43.393603Z",
+    "id": "t548ba09254c5",
+    "item_ids": [
+      "5183f0610c73e664"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-11T10:03:11Z",
+    "state": "pending",
+    "title": "Surprising Wellness Habits, According to Our Readers",
+    "topic_id": "health-wellbeing"
   },
   {
     "created_at": "2026-11-23T07:48:38.314750Z",
@@ -12028,12 +12085,13 @@
     "created_at": "2026-12-09T22:49:30.719137Z",
     "id": "t6f8ec385945d",
     "item_ids": [
-      "d2b7dbe3522d404c"
+      "d2b7dbe3522d404c",
+      "2acd2574a88ac3da"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T22:00:07Z",
-    "state": "pending",
-    "title": "A Gray Christmas in Japan? Inflation Is Hitting Holiday Joy.",
+    "last_item_at": "2026-12-11T10:01:58Z",
+    "state": "active",
+    "title": "Hanukkah Is the Reason for the Season",
     "topic_id": "world-news"
   },
   {
@@ -12333,6 +12391,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T10:48:43.393603Z",
+    "id": "t72f002e849b0",
+    "item_ids": [
+      "d5629a641e8aa494"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T10:02:16Z",
+    "state": "pending",
+    "title": "This Is How Politicians Should Retire",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T07:48:38.314750Z",
     "id": "t730459894953",
     "item_ids": [
@@ -12477,12 +12547,13 @@
     "item_ids": [
       "1eb7a35b81551dcb",
       "22060533972c5baa",
-      "85cc09394760c20a"
+      "85cc09394760c20a",
+      "95bc56275b26e5cc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T18:27:00Z",
+    "last_item_at": "2026-12-11T10:02:10Z",
     "state": "active",
-    "title": "In Funding the Military, Congress Needs to Choose the Future",
+    "title": "Hegseth Wants $1.5 Trillion From Congress. Can He Be Trusted With It?",
     "topic_id": "us-politics"
   },
   {
@@ -13131,6 +13202,18 @@
     "state": "active",
     "title": "AR-15 · Supreme · Court · Gun",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T10:48:43.393603Z",
+    "id": "t7b231583f7fe",
+    "item_ids": [
+      "0d21a88dad0aef28"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T10:00:16Z",
+    "state": "pending",
+    "title": "The Trump Ally Who Helped Bring MAGA to Latin America",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-04T04:48:40.158121Z",
@@ -14469,10 +14552,11 @@
       "124246dd7547d198",
       "810822b4cae6f45f",
       "e011a02c1e4ee8d5",
-      "6f1678b965b5630d"
+      "6f1678b965b5630d",
+      "0ecd5090044fc780"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T05:01:08Z",
+    "last_item_at": "2026-12-11T10:14:23Z",
     "state": "active",
     "title": "Israel · Eisenkot · Government · Netanyahu",
     "topic_id": "world-news"
@@ -15337,7 +15421,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T10:00:10Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Plaque by Plaque, Russia Erases the Memory of the Gulag’s Horrors",
     "topic_id": "world-news"
   },
@@ -19908,12 +19992,13 @@
       "92d5254d321c163f",
       "7208abf7d922a9e8",
       "314ccb9961cce80f",
-      "eadfcf5daf6c8a9b"
+      "eadfcf5daf6c8a9b",
+      "9fb43ad55061cc0d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T18:24:00Z",
+    "last_item_at": "2026-12-11T10:34:22Z",
     "state": "active",
-    "title": "Far-Right · Right · Spain · Election",
+    "title": "Right · Far-Right · Spain · Election",
     "topic_id": "world-news"
   },
   {
@@ -21074,6 +21159,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T10:48:43.393603Z",
+    "id": "tc8b32e27ac29",
+    "item_ids": [
+      "ea6fe546f8552793"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T10:02:13Z",
+    "state": "pending",
+    "title": "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T00:48:35.466642Z",
     "id": "tc8ca8d37abd6",
     "item_ids": [
@@ -21801,12 +21898,13 @@
       "1c2727d0dc3d650a",
       "ee4eda51b0ed8379",
       "01f5c4c21b2a1833",
-      "0458841a8196403d"
+      "0458841a8196403d",
+      "0ce9138c328c9225"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T11:55:00Z",
+    "last_item_at": "2026-12-11T10:01:26Z",
     "state": "active",
-    "title": "China · A.I · Race",
+    "title": "China · A.I · U.S · Race",
     "topic_id": "world-news"
   },
   {
@@ -24850,7 +24948,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T10:37:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "German Industrial Production Slumps Ahead of ECB Rate Call",
     "topic_id": "world-news"
   },
@@ -26554,7 +26652,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T10:00:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "How the Trump administration is using a post-9/11 counterterrorism tool at home",
     "topic_id": "us-politics"
   },
