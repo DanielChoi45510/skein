@@ -8450,7 +8450,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T14:59:04Z",
-    "state": "active",
+    "state": "cooling",
     "title": "New Images of Attack Satellite Highlight China’s Rapid Space Advances",
     "topic_id": "us-politics"
   },
@@ -16525,6 +16525,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-11T15:00:29.200115Z",
+    "id": "t9c90f792d086",
+    "item_ids": [
+      "34c9d7b5e73b0d86"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T14:59:34Z",
+    "state": "pending",
+    "title": "Easing power grid congestion",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-09T00:48:49.918380Z",
     "id": "t9c91960eebcc",
     "item_ids": [
@@ -16868,6 +16880,18 @@
     "last_item_at": "2026-12-09T11:00:00Z",
     "state": "pending",
     "title": "The Kremlin Is Eating Its Own to Fund the Failing Ukraine War",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T15:00:29.200115Z",
+    "id": "t9f858fc8b927",
+    "item_ids": [
+      "0ef3d091fe76eaaa"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T22:30:49Z",
+    "state": "pending",
+    "title": "Khelif considered quitting boxing after Olympic gender row",
     "topic_id": "world-news"
   },
   {
@@ -17662,6 +17686,18 @@
     "last_item_at": "2026-11-29T21:08:49Z",
     "state": "dormant",
     "title": "Government · Tech",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-11T15:00:29.200115Z",
+    "id": "ta6c63977c014",
+    "item_ids": [
+      "5dce26fcd236cc96"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T22:45:10Z",
+    "state": "pending",
+    "title": "EXCLUSIVE: Chile regulator charges Codelco over mine accident, document shows",
     "topic_id": "us-politics"
   },
   {
