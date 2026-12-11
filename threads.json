@@ -142,10 +142,11 @@
       "f81fafdccaddce9b",
       "5088ee9e723bee5b",
       "d418ee3da6d5d7d4",
-      "5f2d361bb1283910"
+      "5f2d361bb1283910",
+      "29016a7e2ac9f34b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T10:06:26Z",
+    "last_item_at": "2026-12-11T11:35:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -423,10 +424,11 @@
       "9ed18f0d31041373",
       "04d8ebc9bb002985",
       "e95eae7ae1bf3320",
-      "69b81f251e18d584"
+      "69b81f251e18d584",
+      "9414c901371f24c9"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T10:30:00Z",
+    "last_item_at": "2026-12-11T11:33:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -3684,12 +3686,13 @@
       "a3cac6b399d065c2",
       "24894198a32aea73",
       "ab2ab4a9cb3a69c8",
-      "2f51dab8c96bffc6"
+      "2f51dab8c96bffc6",
+      "803e7743c13b1e18"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-06T19:59:00Z",
-    "state": "cooling",
-    "title": "Warren · Buffett · Right · Legacy",
+    "last_item_at": "2026-12-11T11:00:00Z",
+    "state": "active",
+    "title": "Warren · Buffett · Right · Showed",
     "topic_id": "us-politics"
   },
   {
@@ -8341,6 +8344,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T11:48:36.932439Z",
+    "id": "t47570ffac7db",
+    "item_ids": [
+      "a82961a09447d4ae"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T11:18:00Z",
+    "state": "pending",
+    "title": "Chinese Companies’ Confidence in EU Declines, Business Group Says",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T22:48:39.012636Z",
     "id": "t4771aff91fd3",
     "item_ids": [
@@ -8648,6 +8663,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T11:48:36.932439Z",
+    "id": "t4b8b33542d8c",
+    "item_ids": [
+      "9843fc45de88bbd7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T11:45:56Z",
+    "state": "pending",
+    "title": "What to Know About the U.S. Blockade of Cuba",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t4b9de75da4b3",
     "item_ids": [
@@ -8893,7 +8920,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T11:13:58Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Army · Iowa · Lead · Detonation",
     "topic_id": "us-politics"
   },
@@ -12378,6 +12405,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-11T11:48:36.932439Z",
+    "id": "t72d60a87e390",
+    "item_ids": [
+      "21e1f6aa532eef6d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T11:34:31Z",
+    "state": "pending",
+    "title": "Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-08T11:48:43.348404Z",
     "id": "t72db5daa1440",
     "item_ids": [
@@ -12424,6 +12463,18 @@
     "last_item_at": "2026-12-07T02:20:09Z",
     "state": "pending",
     "title": "Gold retreats from over two-week high; Fed decision in focus",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T11:48:36.932439Z",
+    "id": "t7320df6da390",
+    "item_ids": [
+      "25c155bb70589eed"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T11:28:33Z",
+    "state": "pending",
+    "title": "Nigeria says AI has blocked millions of cyber-attacks after passport data breach",
     "topic_id": "world-news"
   },
   {
@@ -14164,7 +14215,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T11:42:50Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Wall · Street · Launch · Trading",
     "topic_id": "world-news"
   },
@@ -23400,6 +23451,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T11:48:36.932439Z",
+    "id": "tdf2c089ac108",
+    "item_ids": [
+      "1fc5a054d2e11245"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T11:00:00Z",
+    "state": "pending",
+    "title": "Remember the Heroes?",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-09T05:48:40.299942Z",
     "id": "tdf409c550f0b",
     "item_ids": [
@@ -26139,10 +26202,11 @@
       "82ba65f3c1d7aaf6",
       "38405fa8389a4c30",
       "83db45750eec0315",
-      "d5caccf9f9dcd52c"
+      "d5caccf9f9dcd52c",
+      "acb31509a2140c39"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T02:32:20Z",
+    "last_item_at": "2026-12-11T11:44:42Z",
     "state": "active",
     "title": "Netanyahu · Eisenkot · Government · Israel",
     "topic_id": "us-politics"
