@@ -597,10 +597,12 @@
       "a16ca933b5b85136",
       "49da346c57d843ca",
       "015d516c45ddd82b",
-      "c56a97d05495247a"
+      "c56a97d05495247a",
+      "5fe1b8c3db9ec56e",
+      "c0d2ebc7c44a3566"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T21:31:00Z",
+    "last_item_at": "2026-12-11T02:33:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -2842,6 +2844,18 @@
     "state": "pending",
     "title": "A Wartime Middle East Is Learning the Limits of American Power",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T02:48:45.790747Z",
+    "id": "t13fcadc5f347",
+    "item_ids": [
+      "5324fadc3be8d02d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T19:17:07Z",
+    "state": "pending",
+    "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+    "topic_id": "jobs-market"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -7461,7 +7475,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T02:28:45Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Indigenous deaths in custody jump to record level in Australia",
     "topic_id": "world-news"
   },
@@ -8970,12 +8984,13 @@
       "26b0a8993aacdbeb",
       "0f98c9e908e309c1",
       "2a65f9c38c789387",
-      "11cf765adec7cdb7"
+      "11cf765adec7cdb7",
+      "02ab9fe6e4972906"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T09:42:25Z",
-    "state": "cooling",
-    "title": "Judge · Washington · Transgender · Ban",
+    "last_item_at": "2026-12-11T01:50:53Z",
+    "state": "active",
+    "title": "Judge · Transgender · Sports · Ban",
     "topic_id": "us-politics"
   },
   {
@@ -9440,12 +9455,13 @@
       "10b473beff74287b",
       "08934d71b1fcc950",
       "0b9a7449e53e4891",
-      "01dc1cd4afa8345c"
+      "01dc1cd4afa8345c",
+      "d38687685d7d1c6f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T14:47:00Z",
+    "last_item_at": "2026-12-11T02:24:00Z",
     "state": "active",
-    "title": "Oil · Prices · Middle · Risks",
+    "title": "Oil · Prices · Supply · Middle",
     "topic_id": "world-news"
   },
   {
@@ -13365,10 +13381,11 @@
       "bea8c83cc315a3d0",
       "56ec8e92468d88ea",
       "29c1a96868b240c2",
-      "10ee26b274ab94f0"
+      "10ee26b274ab94f0",
+      "4e844d3644c2025b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T16:07:17Z",
+    "last_item_at": "2026-12-10T21:37:53Z",
     "state": "active",
     "title": "Russia · Putin · Xi · Trump",
     "topic_id": "world-news"
@@ -14304,12 +14321,13 @@
       "f54c26acd6221623",
       "85ed08d07b2bf6bd",
       "0378b22f683aa968",
-      "124246dd7547d198"
+      "124246dd7547d198",
+      "810822b4cae6f45f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T22:57:00Z",
+    "last_item_at": "2026-12-11T00:12:22Z",
     "state": "active",
-    "title": "Israel · Eisenkot · Government · Netanyahu",
+    "title": "Eisenkot · Israel · Government · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -18584,6 +18602,18 @@
     "last_item_at": "2026-11-26T10:38:00Z",
     "state": "pending",
     "title": "The big fat wedding of politician's daughter making headlines in India",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T02:48:45.790747Z",
+    "id": "tb23009af3e55",
+    "item_ids": [
+      "1821d3b9f0af39a9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-10T18:30:00Z",
+    "state": "pending",
+    "title": "NEWSLETTER: The 2028 race is wide open. Here's what voters think so far",
     "topic_id": "world-news"
   },
   {
@@ -25750,10 +25780,11 @@
       "99cfcb2cdcbcbb59",
       "82ba65f3c1d7aaf6",
       "38405fa8389a4c30",
-      "83db45750eec0315"
+      "83db45750eec0315",
+      "d5caccf9f9dcd52c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T00:08:32Z",
+    "last_item_at": "2026-12-11T02:32:20Z",
     "state": "active",
     "title": "Netanyahu · Eisenkot · Government · Israel",
     "topic_id": "us-politics"
