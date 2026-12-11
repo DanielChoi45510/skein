@@ -467,10 +467,11 @@
       "8e94c49803757b65",
       "95bd8c898a0b7122",
       "8fcfcb15c2240bb3",
-      "1989bcdbb9a2980e"
+      "1989bcdbb9a2980e",
+      "9fe67270921f4485"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T12:04:00Z",
+    "last_item_at": "2026-12-11T13:18:02Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -617,10 +618,11 @@
       "5fe1b8c3db9ec56e",
       "c0d2ebc7c44a3566",
       "6808e60244fe6ae9",
-      "4fae39bba4d895b3"
+      "4fae39bba4d895b3",
+      "0913ef983e6fd363"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T12:00:00Z",
+    "last_item_at": "2026-12-11T13:06:36Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -1815,7 +1817,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T13:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Grand · Theft · Auto · VI",
     "topic_id": "us-politics"
   },
@@ -5773,6 +5775,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T13:48:33.255414Z",
+    "id": "t2eecdcbb54ee",
+    "item_ids": [
+      "cc411dd05d109a35"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-11T13:15:05Z",
+    "state": "pending",
+    "title": "New Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t2efcd097eff6",
     "item_ids": [
@@ -5828,12 +5842,13 @@
       "2828cc005a52ce2b",
       "34ed310d152901dc",
       "cc96aeb28fd95623",
-      "025fc46674bbb4ac"
+      "025fc46674bbb4ac",
+      "0e48d9083483f552"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T22:43:13Z",
-    "state": "cooling",
-    "title": "John · Bolton · Sentenced · Classified",
+    "last_item_at": "2026-12-11T12:18:57Z",
+    "state": "active",
+    "title": "Adviser · John · Bolton · Sentenced",
     "topic_id": "us-politics"
   },
   {
@@ -12692,7 +12707,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-27T13:39:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "French Economy Slips Into Recession as Exports Sag",
     "topic_id": "world-news"
   },
@@ -13556,10 +13571,11 @@
       "b331a244d62b8fc8",
       "8309588c20e1138e",
       "c187802d395a215b",
-      "c26f5b39a1db71b9"
+      "c26f5b39a1db71b9",
+      "6a56f766ef28d043"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T04:44:23Z",
+    "last_item_at": "2026-12-11T13:00:00Z",
     "state": "active",
     "title": "Meta · Muse · Charm",
     "topic_id": "ai-news"
@@ -13787,12 +13803,13 @@
     "created_at": "2026-12-09T12:48:40.045209Z",
     "id": "t808b64264fd0",
     "item_ids": [
-      "0258b8176010c1c1"
+      "0258b8176010c1c1",
+      "afe76e65272a854f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T12:00:00Z",
-    "state": "pending",
-    "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+    "last_item_at": "2026-12-11T13:00:00Z",
+    "state": "active",
+    "title": "Elizabeth Warren is sharpening her knives for AI industry",
     "topic_id": "ai-news"
   },
   {
@@ -13981,12 +13998,13 @@
     "created_at": "2026-12-11T01:48:40.269738Z",
     "id": "t82d53f61549c",
     "item_ids": [
-      "88ab0d834e140996"
+      "88ab0d834e140996",
+      "b63372badf6926ec"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T00:00:00Z",
-    "state": "pending",
-    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+    "last_item_at": "2026-12-11T01:42:06Z",
+    "state": "active",
+    "title": "Pretraining data can play a large role in misalignment",
     "topic_id": "ai-news"
   },
   {
@@ -16065,12 +16083,13 @@
       "674932bceb0dfb5b",
       "381c105f53041608",
       "bfbcb23c3d6ce2c5",
-      "87dcf70cfdb67728"
+      "87dcf70cfdb67728",
+      "a8f293090fd9e276"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T12:10:30Z",
+    "last_item_at": "2026-12-11T12:20:40Z",
     "state": "active",
-    "title": "Russian · Kyiv · Attack · Ukraine",
+    "title": "Russian · Kyiv · Ukraine · Attack",
     "topic_id": "world-news"
   },
   {
@@ -17510,6 +17529,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-11T13:48:33.255414Z",
+    "id": "ta5757e4f45b5",
+    "item_ids": [
+      "727fe1e782b4a36f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T13:00:00Z",
+    "state": "pending",
+    "title": "No, Jared Kushner, Diplomacy Isn’t Golf",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-07T23:48:41.538102Z",
     "id": "ta5a78d60c786",
     "item_ids": [
@@ -18026,12 +18057,13 @@
       "55a94e00ab9faafe",
       "1df49d1a730b4301",
       "1d425e2700e28dce",
-      "849119dfdbbbe02a"
+      "849119dfdbbbe02a",
+      "e294b2d1f22429a0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T19:02:13Z",
+    "last_item_at": "2026-12-11T13:00:06Z",
     "state": "active",
-    "title": "Trump · Fund · TikTok · Settlement",
+    "title": "TikTok · Settlement · Fund · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -25895,6 +25927,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-11T13:48:33.255414Z",
+    "id": "tf4fa15a199f0",
+    "item_ids": [
+      "a41545f9679fff0b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T13:18:53Z",
+    "state": "pending",
+    "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-28T16:48:35.825333Z",
     "id": "tf5121b50e67c",
     "item_ids": [
@@ -26091,6 +26135,18 @@
     "state": "pending",
     "title": "Chile, US sign agreement to improve border security",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-11T13:48:33.255414Z",
+    "id": "tf683cceaa1ca",
+    "item_ids": [
+      "0e6525780b25591f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T12:28:05Z",
+    "state": "pending",
+    "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-06T16:48:38.675343Z",
