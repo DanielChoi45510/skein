@@ -3860,7 +3860,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T23:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Marco · Rubio · Foreign · Policy",
     "topic_id": "world-news"
   },
@@ -4715,6 +4715,18 @@
     "state": "pending",
     "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-12T23:48:32.479199Z",
+    "id": "t239695cb9c7d",
+    "item_ids": [
+      "1db236600f7e55b9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T23:17:00Z",
+    "state": "pending",
+    "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-08T09:48:40.208854Z",
@@ -10952,7 +10964,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T23:19:04Z",
-    "state": "active",
+    "state": "cooling",
     "title": "OpenAI · ChatGPT · Interventions · Partner",
     "topic_id": "ai-news"
   },
@@ -17792,10 +17804,11 @@
       "9e6d555a43d50a36",
       "c92a2727e9e60339",
       "9b6d0fae6b481069",
-      "743238f750f4db50"
+      "743238f750f4db50",
+      "e81fbc4ba66d4c7e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T22:04:07Z",
+    "last_item_at": "2026-12-12T23:22:38Z",
     "state": "active",
     "title": "Canada · India · Modi · Prime",
     "topic_id": "world-news"
@@ -20409,7 +20422,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T23:03:26Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "There’s No Such Thing as the Billionaire Class",
     "topic_id": "us-politics"
   },
@@ -20635,6 +20648,18 @@
     "state": "dormant",
     "title": "Least · Fire",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-12T23:48:32.479199Z",
+    "id": "tb82464942116",
+    "item_ids": [
+      "c4a3aed9aff453ea"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T22:59:55Z",
+    "state": "pending",
+    "title": "500 applications and no luck: A top student's battle to find a job in China",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-01T08:48:37.075525Z",
@@ -23821,7 +23846,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T22:49:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "The Working Man’s Interest Rate Hike",
     "topic_id": "us-politics"
   },
