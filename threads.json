@@ -5117,7 +5117,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T22:24:55Z",
-    "state": "active",
+    "state": "cooling",
     "title": "US Congress backs more money for military, drops plan for closer Israel ties",
     "topic_id": "world-news"
   },
@@ -7522,10 +7522,11 @@
       "ae8a26a0d6b1ab5a",
       "710ccf5429307e3a",
       "2a679aed93deacc4",
-      "ce0c98a827578a5a"
+      "ce0c98a827578a5a",
+      "8b6bea70855d0bf4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T12:40:42Z",
+    "last_item_at": "2026-12-12T20:21:07Z",
     "state": "active",
     "title": "Senate · Bill · Government · Shutdown",
     "topic_id": "us-politics"
@@ -8315,7 +8316,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T22:36:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Opinion | Spain’s Tax Turnaround Opportunity",
     "topic_id": "world-news"
   },
@@ -8855,12 +8856,13 @@
       "9ce468acf71052d1",
       "3f67c678fcb7be23",
       "fa715b405afeaf70",
-      "949b57bb70f36f95"
+      "949b57bb70f36f95",
+      "e5bd894f8a49523e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T20:33:00Z",
+    "last_item_at": "2026-12-12T22:33:45Z",
     "state": "active",
-    "title": "Ocasio-Cortez · AOC · Senate · Run",
+    "title": "AOC · Ocasio-Cortez · Senate · Run",
     "topic_id": "us-politics"
   },
   {
@@ -13014,7 +13016,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T22:13:54Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
     "topic_id": "us-politics"
   },
@@ -17789,12 +17791,13 @@
       "54b9f874ea49f888",
       "9e6d555a43d50a36",
       "c92a2727e9e60339",
-      "9b6d0fae6b481069"
+      "9b6d0fae6b481069",
+      "743238f750f4db50"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T07:09:22Z",
+    "last_item_at": "2026-12-12T22:04:07Z",
     "state": "active",
-    "title": "India · Modi · Prime · Canada",
+    "title": "Canada · India · Modi · Prime",
     "topic_id": "world-news"
   },
   {
@@ -23133,12 +23136,13 @@
     "created_at": "2026-12-12T19:48:39.869013Z",
     "id": "td0fc35d0aa77",
     "item_ids": [
-      "7591862bfb5be5fb"
+      "7591862bfb5be5fb",
+      "2a2acbbbdb2a016a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T19:10:51Z",
-    "state": "pending",
-    "title": "Vance to tell Fortune 100 CEOs that Trump 'won the argument' on immigration",
+    "last_item_at": "2026-12-12T20:45:43Z",
+    "state": "active",
+    "title": "Vance · Tell · CEOs",
     "topic_id": "world-news"
   },
   {
@@ -23522,7 +23526,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T22:05:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Iran · Dead",
     "topic_id": "world-news"
   },
@@ -25829,6 +25833,18 @@
     "state": "pending",
     "title": "Why I’m Moving My Newsletter to The Dispatch",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-12T22:48:45.785871Z",
+    "id": "teb81c5a88261",
+    "item_ids": [
+      "c341cca6dfe2edda"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T22:33:42Z",
+    "state": "pending",
+    "title": "A majority of states will soon be led by Democratic governors",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-27T10:48:43.377378Z",
