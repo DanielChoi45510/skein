@@ -7322,6 +7322,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-12T11:48:38.570874Z",
+    "id": "t3a44a4530a3a",
+    "item_ids": [
+      "24c1bd7f932468b3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T11:00:00Z",
+    "state": "pending",
+    "title": "How States Can Prevent Religious-Freedom Conflicts",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-07T06:48:43.456946Z",
     "id": "t3a997916d58d",
     "item_ids": [
@@ -8350,7 +8362,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T11:45:42Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Protests · Lebanon · Hezbollah · Government",
     "topic_id": "world-news"
   },
@@ -11626,12 +11638,13 @@
       "2a5d9dc696843489",
       "3ff5c58647a4bd3d",
       "0b1e29a4787ac77f",
-      "048e61bc2599ce7f"
+      "048e61bc2599ce7f",
+      "7e059fd4326c9922"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T22:46:17Z",
+    "last_item_at": "2026-12-12T11:00:08Z",
     "state": "active",
-    "title": "York · Subway · Chinese · Death",
+    "title": "NYC · York · Chinese · Death",
     "topic_id": "us-politics"
   },
   {
@@ -11766,6 +11779,18 @@
     "last_item_at": "2026-12-07T20:51:00Z",
     "state": "cooling",
     "title": "Nvidia · Scandal",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-12T11:48:38.570874Z",
+    "id": "t65bdf6369c77",
+    "item_ids": [
+      "9f70653071a28993"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T11:03:52Z",
+    "state": "pending",
+    "title": "Louisiana runoffs to settle final balance in US House",
     "topic_id": "us-politics"
   },
   {
@@ -14800,12 +14825,13 @@
       "f9d9761ccac32590",
       "02b381b7ad7ea820",
       "c35d7c9b1b8e432c",
-      "f96c61dfd8fb43c2"
+      "f96c61dfd8fb43c2",
+      "f0ef0aee095df162"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T11:42:50Z",
-    "state": "cooling",
-    "title": "Wall · Street · Launch · Trading",
+    "last_item_at": "2026-12-12T11:00:00Z",
+    "state": "active",
+    "title": "Wall · Quiz · Street · Trading",
     "topic_id": "world-news"
   },
   {
@@ -15894,7 +15920,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T11:10:54Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump · AI · Cybersecurity",
     "topic_id": "us-politics"
   },
@@ -16054,6 +16080,18 @@
     "state": "pending",
     "title": "And the Fair Land",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-12T11:48:38.570874Z",
+    "id": "t92a8c281fa7f",
+    "item_ids": [
+      "cb3fef39e5f4e547"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T11:00:09Z",
+    "state": "pending",
+    "title": "How to tell if what you are feeling is normal or if there's something really wrong",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-11T21:48:45.318728Z",
@@ -18039,10 +18077,11 @@
     "item_ids": [
       "f244f8d4c7ae9c57",
       "d2b9a33e6f5a47ce",
-      "77bbdb3a511af74a"
+      "77bbdb3a511af74a",
+      "e51537d4d0e34c62"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T21:51:00Z",
+    "last_item_at": "2026-12-12T11:00:10Z",
     "state": "active",
     "title": "Canada · Foreign · Spy · Carney",
     "topic_id": "world-news"
@@ -18171,12 +18210,14 @@
       "d9b97da213b6bca1",
       "e83bdcafc9c1699e",
       "6f695ca7a265d6a5",
-      "3708b791c30482ae"
+      "3708b791c30482ae",
+      "518adfa51e7f7f85",
+      "94011f6c0c3f2576"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T22:48:00Z",
+    "last_item_at": "2026-12-12T11:00:00Z",
     "state": "active",
-    "title": "CEO · Huang · Jensen · Nvidia",
+    "title": "Jensen · Huang · CEO · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -20901,6 +20942,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-12T11:48:38.570874Z",
+    "id": "tbc22a117887a",
+    "item_ids": [
+      "b92a7f54c448b154"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T11:00:00Z",
+    "state": "pending",
+    "title": "The Spanish Mantilla, from Visits with the Pope to RuPaul’s Drag Race",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T18:48:30.856667Z",
     "id": "tbc42195ac518",
     "item_ids": [
@@ -23554,7 +23607,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T11:00:10Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Inside the Freakout Over Encryption",
     "topic_id": "us-politics"
   },
@@ -24154,12 +24207,14 @@
     "created_at": "2026-12-12T08:48:32.571345Z",
     "id": "tdc0281041b5c",
     "item_ids": [
-      "9b20c5e24262c42d"
+      "9b20c5e24262c42d",
+      "c54f330fe93cfe09",
+      "167f8fc7ebe4de3e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T07:33:04Z",
-    "state": "pending",
-    "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+    "last_item_at": "2026-12-12T11:45:14Z",
+    "state": "active",
+    "title": "Serbian · Blast · Explosives · Hundreds",
     "topic_id": "world-news"
   },
   {
@@ -25261,12 +25316,13 @@
       "2c5090405db27c7a",
       "95b19989a596548b",
       "1df3feaf8aedb8b3",
-      "0bfb6749bdfd01b4"
+      "0bfb6749bdfd01b4",
+      "e7f750fcfffadf73"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T14:51:20Z",
+    "last_item_at": "2026-12-12T11:34:42Z",
     "state": "active",
-    "title": "Houthis · Houthi · Attack · Saudi",
+    "title": "Houthis · Attack · Saudi · Houthi",
     "topic_id": "world-news"
   },
   {
