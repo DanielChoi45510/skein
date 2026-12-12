@@ -149,10 +149,11 @@
       "29016a7e2ac9f34b",
       "c896fd3d48972a21",
       "9c781e20eb331749",
-      "1f354ea9bbfb0f31"
+      "1f354ea9bbfb0f31",
+      "a3d6dc42eb5686e5"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T21:37:00Z",
+    "last_item_at": "2026-12-12T13:00:06Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -6602,7 +6603,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T13:08:53Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Looks like the intelligence explosion will happen in 2027 after all",
     "topic_id": "ai-news"
   },
@@ -7495,10 +7496,11 @@
       "e2aa0e7036fe1c3e",
       "ae8a26a0d6b1ab5a",
       "710ccf5429307e3a",
-      "2a679aed93deacc4"
+      "2a679aed93deacc4",
+      "ce0c98a827578a5a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T02:06:18Z",
+    "last_item_at": "2026-12-12T12:40:42Z",
     "state": "active",
     "title": "Senate · Bill · Government · Shutdown",
     "topic_id": "us-politics"
@@ -13246,6 +13248,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-12T13:48:38.125831Z",
+    "id": "t75d85d33c6b1",
+    "item_ids": [
+      "d38bd6a1598ccccd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T12:07:02Z",
+    "state": "pending",
+    "title": "Airlines say data from over half a million customers has been compromised",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-01T11:48:41.485059Z",
     "id": "t75dc8a7e08fb",
     "item_ids": [
@@ -14394,6 +14408,18 @@
     "state": "pending",
     "title": "How Fitness Experts Make Time to Exercise Over the Holidays",
     "topic_id": "health-training"
+  },
+  {
+    "created_at": "2026-12-12T13:48:38.125831Z",
+    "id": "t80ab6619ed2c",
+    "item_ids": [
+      "1c8e8de7da847b5d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T13:38:58Z",
+    "state": "pending",
+    "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-03T01:48:30.637670Z",
@@ -17069,7 +17095,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T13:16:18Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Gulf · Markets · Fall · Saudi-Houthi",
     "topic_id": "world-news"
   },
@@ -18239,12 +18265,13 @@
       "6f695ca7a265d6a5",
       "3708b791c30482ae",
       "518adfa51e7f7f85",
-      "94011f6c0c3f2576"
+      "94011f6c0c3f2576",
+      "5f5934516bf0d247"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T11:00:00Z",
+    "last_item_at": "2026-12-12T12:40:31Z",
     "state": "active",
-    "title": "Jensen · Huang · CEO · Nvidia",
+    "title": "Jensen · Huang · Nvidia · CEO",
     "topic_id": "us-politics"
   },
   {
@@ -24236,12 +24263,13 @@
     "item_ids": [
       "9b20c5e24262c42d",
       "c54f330fe93cfe09",
-      "167f8fc7ebe4de3e"
+      "167f8fc7ebe4de3e",
+      "a9d64f050416bfcd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T11:45:14Z",
+    "last_item_at": "2026-12-12T13:37:00Z",
     "state": "active",
-    "title": "Serbian · Blast · Explosives · Hundreds",
+    "title": "Blasts · Serbian · Explosives · Plant",
     "topic_id": "world-news"
   },
   {
@@ -28028,6 +28056,18 @@
     "last_item_at": "2026-11-23T19:46:35Z",
     "state": "pending",
     "title": "FIFA picks US to co-host 2031 Women's World Cup and UK for 2035 edition",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-12T13:48:38.125831Z",
+    "id": "tfd0d2a5d118a",
+    "item_ids": [
+      "bd009d594fbe18e5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T13:00:00Z",
+    "state": "pending",
+    "title": "The Best Way to Inhabit Someone Else’s World",
     "topic_id": "world-news"
   },
   {
