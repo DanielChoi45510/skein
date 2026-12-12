@@ -10987,12 +10987,13 @@
       "db9b81401cb73d7b",
       "8145fefb47ff1ca9",
       "812322b76008ba03",
-      "0377ef84a0e9eaf7"
+      "0377ef84a0e9eaf7",
+      "a784a5303c5054c8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T19:00:00Z",
+    "last_item_at": "2026-12-11T21:12:51Z",
     "state": "active",
-    "title": "GPT-6.2 · Astra · Model · Sol",
+    "title": "GPT-6.2 · GPT-6.3 · Astra · Model",
     "topic_id": "ai-news"
   },
   {
@@ -17422,12 +17423,13 @@
     "id": "ta05a1bf17a83",
     "item_ids": [
       "f9e3caa4b2afa6a9",
-      "54b9f874ea49f888"
+      "54b9f874ea49f888",
+      "9e6d555a43d50a36"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T17:52:02Z",
+    "last_item_at": "2026-12-12T00:52:00Z",
     "state": "active",
-    "title": "India · Canada",
+    "title": "India · Prime · Minister · Canada",
     "topic_id": "world-news"
   },
   {
@@ -26592,6 +26594,18 @@
     "last_item_at": "2026-11-18T23:10:00Z",
     "state": "pending",
     "title": "WSJ Opinion: U.S.-China Asymmetry Amid Trump’s Electoral Defeat and the Nvidia Crisis",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-12T01:48:39.557840Z",
+    "id": "tf4e400a23f40",
+    "item_ids": [
+      "a405d7fdb1ee7bdf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T00:55:07Z",
+    "state": "pending",
+    "title": "Robert Singleton, a Freedom Rider who shaped African American Studies at UCLA, dies at 90",
     "topic_id": "us-politics"
   },
   {
