@@ -2839,7 +2839,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T19:35:58Z",
-    "state": "active",
+    "state": "cooling",
     "title": "000 · Russian · Deaths · Ukraine",
     "topic_id": "world-news"
   },
@@ -13332,7 +13332,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-28T19:30:30Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Eight countries urge Palestinian Authority to hold elections by early 2027",
     "topic_id": "world-news"
   },
@@ -13385,6 +13385,18 @@
     "last_item_at": "2026-12-10T15:00:00Z",
     "state": "active",
     "title": "Anthropic · Put · AI",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-12T19:48:39.869013Z",
+    "id": "t7676a44af196",
+    "item_ids": [
+      "6cdfccfe5e211bc7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T19:13:02Z",
+    "state": "pending",
+    "title": "Researchers derailed AI cyberattacks with video games",
     "topic_id": "ai-news"
   },
   {
@@ -23048,12 +23060,13 @@
       "ee4eda51b0ed8379",
       "01f5c4c21b2a1833",
       "0458841a8196403d",
-      "0ce9138c328c9225"
+      "0ce9138c328c9225",
+      "c9d796c7c413208d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T10:01:26Z",
+    "last_item_at": "2026-12-12T18:58:29Z",
     "state": "active",
-    "title": "China · A.I · U.S · Race",
+    "title": "A.I · China · U.S.-China · Rivalry",
     "topic_id": "world-news"
   },
   {
@@ -23103,6 +23116,18 @@
     "state": "pending",
     "title": "Attention Costs $100k",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-12T19:48:39.869013Z",
+    "id": "td0fc35d0aa77",
+    "item_ids": [
+      "7591862bfb5be5fb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T19:10:51Z",
+    "state": "pending",
+    "title": "Vance to tell Fortune 100 CEOs that Trump 'won the argument' on immigration",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -24346,12 +24371,14 @@
       "167f8fc7ebe4de3e",
       "a9d64f050416bfcd",
       "937f527e42597bbb",
-      "de15089178452304"
+      "de15089178452304",
+      "add4c30c9ad5a5b2",
+      "2d7fd930c0637771"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T17:59:21Z",
+    "last_item_at": "2026-12-12T19:41:30Z",
     "state": "active",
-    "title": "Explosives · Serbian · Blasts · Blast",
+    "title": "Blasts · Serbian · Explosives · Factory",
     "topic_id": "world-news"
   },
   {
