@@ -17541,12 +17541,13 @@
       "f9e3caa4b2afa6a9",
       "54b9f874ea49f888",
       "9e6d555a43d50a36",
-      "c92a2727e9e60339"
+      "c92a2727e9e60339",
+      "9b6d0fae6b481069"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T02:13:21Z",
+    "last_item_at": "2026-12-12T07:09:22Z",
     "state": "active",
-    "title": "India · Prime · Minister · Canada",
+    "title": "India · Modi · Prime · Canada",
     "topic_id": "world-news"
   },
   {
@@ -20005,6 +20006,18 @@
     "last_item_at": "2026-11-20T23:28:17Z",
     "state": "pending",
     "title": "A new Nepal, an old neighbour - Balendra Shah's India test on first visit",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-12T07:43:11.567903Z",
+    "id": "tb54999a64719",
+    "item_ids": [
+      "ded486f46e4d25f0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T13:44:00Z",
+    "state": "pending",
+    "title": "EU foreign policy chief says new Israeli government can change the region",
     "topic_id": "world-news"
   },
   {
@@ -23050,12 +23063,13 @@
     "created_at": "2026-12-10T05:48:36.884859Z",
     "id": "td31c801423e4",
     "item_ids": [
-      "55d9b590243879c0"
+      "55d9b590243879c0",
+      "2a035e347c224656"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T05:01:36Z",
-    "state": "pending",
-    "title": "Judge set to decide future of Luigi Mangione’s state murder case amid double jeopardy fight",
+    "last_item_at": "2026-12-12T07:20:27Z",
+    "state": "active",
+    "title": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
     "topic_id": "us-politics"
   },
   {
