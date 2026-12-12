@@ -796,10 +796,11 @@
       "05fdcc15699d5e08",
       "20cd589f04e0e474",
       "5658a2c15042b74c",
-      "8193edb64648117f"
+      "8193edb64648117f",
+      "46c986349185a10f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T15:53:44Z",
+    "last_item_at": "2026-12-11T17:29:21Z",
     "state": "active",
     "title": "Real Estate",
     "topic_id": "markets"
@@ -860,10 +861,11 @@
     "created_at": "2026-11-26T16:48:49.717627Z",
     "id": "markets--utilities",
     "item_ids": [
-      "35a215f2cdc89527"
+      "35a215f2cdc89527",
+      "7bf591950eeeb850"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-11-26T15:12:12Z",
+    "last_item_at": "2026-12-12T10:01:52Z",
     "state": "active",
     "title": "Utilities",
     "topic_id": "markets"
@@ -1957,7 +1959,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T10:03:56Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Barack · Obama",
     "topic_id": "us-politics"
   },
@@ -3067,10 +3069,11 @@
       "98edf07dc1dc8917",
       "009ffdb299a1cd12",
       "667aaa01148dbc6b",
-      "e1fe6d09346ee527"
+      "e1fe6d09346ee527",
+      "9405420b7fdceef7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T05:01:36Z",
+    "last_item_at": "2026-12-12T10:02:03Z",
     "state": "active",
     "title": "Democrats · House · Largest · Seats",
     "topic_id": "us-politics"
@@ -6444,11 +6447,12 @@
     "item_ids": [
       "524b1f976e0635f0",
       "e4fd97f775565ece",
-      "27bf8c73f24f90f7"
+      "27bf8c73f24f90f7",
+      "487aca3bc2c704be"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T17:37:00Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-12T09:56:50Z",
+    "state": "active",
     "title": "Troops · Gaza · Mideast",
     "topic_id": "world-news"
   },
@@ -14817,6 +14821,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-12T10:48:41.623806Z",
+    "id": "t867565a554d4",
+    "item_ids": [
+      "4f8e84b0f64b4892"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T11:01:54Z",
+    "state": "pending",
+    "title": "Chinese firms say EU business climate worsened for seventh year",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T01:48:30.637670Z",
     "id": "t86aa1875fae1",
     "item_ids": [
@@ -18347,6 +18363,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-12T10:48:41.623806Z",
+    "id": "ta6ebf39dfa5d",
+    "item_ids": [
+      "6974a26e96ee8d1a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T10:01:04Z",
+    "state": "pending",
+    "title": "Iran War Could Usher in a New Energy World Order",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-08T20:48:38.554619Z",
     "id": "ta7373142fd91",
     "item_ids": [
@@ -19730,7 +19758,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-28T10:23:59Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Explosion · Afghanistan",
     "topic_id": "world-news"
   },
@@ -21643,12 +21671,13 @@
     "id": "tc470e35d1602",
     "item_ids": [
       "011d901126132b8d",
-      "084e2b5725502f08"
+      "084e2b5725502f08",
+      "e3dfa4008d1fe33b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T14:22:02Z",
-    "state": "cooling",
-    "title": "Top 25 News Photos of 2026",
+    "last_item_at": "2026-12-12T10:34:26Z",
+    "state": "active",
+    "title": "Here’s the latest.",
     "topic_id": "world-news"
   },
   {
@@ -23098,6 +23127,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-12T10:48:41.623806Z",
+    "id": "td2f809917744",
+    "item_ids": [
+      "d3f0f775c26cd834"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T10:01:26Z",
+    "state": "pending",
+    "title": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-12T02:48:29.883435Z",
     "id": "td2f9769ca088",
     "item_ids": [
@@ -23343,6 +23384,18 @@
     "state": "pending",
     "title": "Opinion | Congress Can Make a Deal on Tariffs",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-12T10:48:41.623806Z",
+    "id": "td546f9dd110c",
+    "item_ids": [
+      "e3bf09d3be512053"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T10:00:26Z",
+    "state": "pending",
+    "title": "Trump Expands Use of Political Appointees Across Federal Government",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-02T06:48:31.971909Z",
@@ -23696,10 +23749,11 @@
       "4d3e9dd329671495",
       "b00089b97eaf7a16",
       "986670053c8a1428",
-      "6aff1a69cc4054b7"
+      "6aff1a69cc4054b7",
+      "53b39b8a05234e37"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T14:22:53Z",
+    "last_item_at": "2026-12-12T10:01:37Z",
     "state": "active",
     "title": "China · Trump · Trade · Tariffs",
     "topic_id": "world-news"
@@ -25419,7 +25473,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T10:00:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Cuts · Food · Stamps · Children",
     "topic_id": "us-politics"
   },
