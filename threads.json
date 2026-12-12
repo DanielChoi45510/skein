@@ -1857,11 +1857,12 @@
       "07fe62eb4197e45c",
       "052b2598a31c5b4d",
       "b79a2ea55204a82f",
-      "6df4c321a65f4288"
+      "6df4c321a65f4288",
+      "6e5b9131f1a672f5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T13:00:00Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-12T12:00:10Z",
+    "state": "active",
     "title": "Grand · Theft · Auto · VI",
     "topic_id": "us-politics"
   },
@@ -4407,7 +4408,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T12:11:26Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Iran · Flu",
     "topic_id": "world-news"
   },
@@ -11818,6 +11819,19 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-12T12:48:30.460213Z",
+    "id": "t65d4dbaaf467",
+    "item_ids": [
+      "d1f1d922bd463217",
+      "cb8010d3af7158fe"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T12:03:47Z",
+    "state": "active",
+    "title": "2026’s Political Winners, Losers and Everything in Between",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T21:48:23.001305Z",
     "id": "t663f45017bf0",
     "item_ids": [
@@ -12758,12 +12772,13 @@
     "created_at": "2026-12-12T09:48:33.850588Z",
     "id": "t7085584a33b5",
     "item_ids": [
-      "c20f84365c875582"
+      "c20f84365c875582",
+      "414296df0696de1e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T09:16:21Z",
-    "state": "pending",
-    "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+    "last_item_at": "2026-12-12T12:33:50Z",
+    "state": "active",
+    "title": "Separatist · Returns · Spain · Self-imposed",
     "topic_id": "world-news"
   },
   {
@@ -15959,6 +15974,18 @@
     "state": "pending",
     "title": "datasette-mcp 0.4",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-12T12:48:30.460213Z",
+    "id": "t91e41df267e4",
+    "item_ids": [
+      "7e6fe8232f3f9ac9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T12:00:00Z",
+    "state": "pending",
+    "title": "Prepare for the Post-Consumerist Economy",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -24353,6 +24380,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-12T12:48:30.460213Z",
+    "id": "tdd41e258a890",
+    "item_ids": [
+      "a9c456a3b56e835a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T12:00:00Z",
+    "state": "pending",
+    "title": "AI fan films have none of their low-budget predecessors’ human charm",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-25T14:48:56.624988Z",
     "id": "tdd529bf5d191",
     "item_ids": [
@@ -27442,6 +27481,18 @@
     "state": "active",
     "title": "Permitting · Bill · Speed · Energy",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-12T12:48:30.460213Z",
+    "id": "tf820966b4c34",
+    "item_ids": [
+      "eedb6b1ef7fd644f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T12:00:17Z",
+    "state": "pending",
+    "title": "Where Does Netanyahu End and Israel Begin?",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-07T18:48:45.849248Z",
