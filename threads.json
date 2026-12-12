@@ -13260,6 +13260,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-12T20:48:36.528929Z",
+    "id": "t75295078b029",
+    "item_ids": [
+      "df929b9404809b78"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T20:25:01Z",
+    "state": "pending",
+    "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T17:48:33.628781Z",
     "id": "t752acf282f0a",
     "item_ids": [
@@ -25426,7 +25438,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T20:42:32Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "U.S · Hormuz",
     "topic_id": "us-politics"
   },
@@ -26674,7 +26686,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-28T19:54:16Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Macy · Thanksgiving · Parade",
     "topic_id": "world-news"
   },
