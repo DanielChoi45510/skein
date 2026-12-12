@@ -6715,7 +6715,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T14:55:56Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "California Is in a Perpetual State of Disaster",
     "topic_id": "us-politics"
   },
@@ -8237,7 +8237,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T15:41:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Is Letter Grading Better in Medical School?",
     "topic_id": "us-politics"
   },
@@ -8340,6 +8340,18 @@
     "last_item_at": "2026-12-06T11:00:00Z",
     "state": "pending",
     "title": "Turkey’s Fantasy Sea Map Is America’s Problem",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-12T15:48:35.519811Z",
+    "id": "t4436f0db69fd",
+    "item_ids": [
+      "1c76922eb4a03433"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T15:35:57Z",
+    "state": "pending",
+    "title": "ICE Claims Authority to Investigate Its Own Shootings",
     "topic_id": "us-politics"
   },
   {
@@ -10358,12 +10370,13 @@
     "id": "t572f10286289",
     "item_ids": [
       "47c20354dd0b690c",
-      "0cfeb1f5f753e7a4"
+      "0cfeb1f5f753e7a4",
+      "1ec9c8d471701ce1"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T12:00:08Z",
-    "state": "dormant",
-    "title": "Medicaid recipients face uncertainty over new work requirements despite states’ option to delay",
+    "last_item_at": "2026-12-12T15:00:06Z",
+    "state": "active",
+    "title": "States · Medicaid · Work · Option",
     "topic_id": "us-politics"
   },
   {
@@ -12084,7 +12097,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T15:19:19Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Congress · America",
     "topic_id": "us-politics"
   },
@@ -14184,6 +14197,18 @@
     "state": "pending",
     "title": "David Fincher is being dragged for suspected use of AI in his latest film",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-12T15:48:35.519811Z",
+    "id": "t7ebdf219ee76",
+    "item_ids": [
+      "b9afcfaa3192b502"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T15:25:13Z",
+    "state": "pending",
+    "title": "Residents described scenes ‘straight out of an American movie’",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-12T05:48:49.412288Z",
@@ -16927,12 +16952,13 @@
     "created_at": "2026-12-11T22:48:47.693176Z",
     "id": "t9a545d483b05",
     "item_ids": [
-      "6d0987d870b0659d"
+      "6d0987d870b0659d",
+      "5cb87a2bfa91a963"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T22:04:52Z",
-    "state": "pending",
-    "title": "Democrats Embrace Generational Change — Just Not All at Once",
+    "last_item_at": "2026-12-12T14:49:07Z",
+    "state": "active",
+    "title": "What Leadership Shifts Could Mean for Congress",
     "topic_id": "us-politics"
   },
   {
@@ -18411,12 +18437,13 @@
     "created_at": "2026-12-11T08:48:46.321205Z",
     "id": "ta684baf18246",
     "item_ids": [
-      "949bb2f963ce7e27"
+      "949bb2f963ce7e27",
+      "f8d8002ad93526b0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T07:31:20Z",
-    "state": "pending",
-    "title": "China's Xi will attend G20 summit in Florida, Beijing says",
+    "last_item_at": "2026-12-12T15:05:43Z",
+    "state": "active",
+    "title": "Xi · G20 · Summit",
     "topic_id": "world-news"
   },
   {
