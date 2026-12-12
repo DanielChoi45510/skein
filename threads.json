@@ -3342,12 +3342,13 @@
     "id": "t173c83f6a40b",
     "item_ids": [
       "fe80ac89ecd7b3a0",
-      "42fb291d24878696"
+      "42fb291d24878696",
+      "a5a9e0531b05dca1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T07:48:07Z",
+    "last_item_at": "2026-12-12T17:29:40Z",
     "state": "active",
-    "title": "Xi · Trump",
+    "title": "Trump · Xi",
     "topic_id": "world-news"
   },
   {
@@ -6946,7 +6947,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T16:51:28Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Lawmaker · AI",
     "topic_id": "us-politics"
   },
@@ -9221,7 +9222,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T17:34:17Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Post-quantum · Cryptography",
     "topic_id": "ai-news"
   },
@@ -11416,12 +11417,13 @@
     "created_at": "2026-12-09T21:48:38.396192Z",
     "id": "t60e82a03db00",
     "item_ids": [
-      "d07834eb3d561c92"
+      "d07834eb3d561c92",
+      "145f5dd3b2f3ae57"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T09:00:00Z",
-    "state": "pending",
-    "title": "How much water and electricity does AI use?",
+    "last_item_at": "2026-12-12T17:24:57Z",
+    "state": "active",
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
     "topic_id": "ai-news"
   },
   {
@@ -11679,12 +11681,13 @@
       "3ff5c58647a4bd3d",
       "0b1e29a4787ac77f",
       "048e61bc2599ce7f",
-      "7e059fd4326c9922"
+      "7e059fd4326c9922",
+      "cb110f7e9fc4edf5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T11:00:08Z",
+    "last_item_at": "2026-12-12T17:29:10Z",
     "state": "active",
-    "title": "NYC · York · Chinese · Death",
+    "title": "Chinese · NYC · Subway · Death",
     "topic_id": "us-politics"
   },
   {
@@ -15355,12 +15358,13 @@
       "0f4dad508d93e8e2",
       "1d1fde3072f1b56d",
       "199c033d752a5a18",
-      "5e56dac73f724018"
+      "5e56dac73f724018",
+      "7f7303663a1daad7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T16:50:06Z",
+    "last_item_at": "2026-12-12T16:53:24Z",
     "state": "active",
-    "title": "Enormous Plasma Jets",
+    "title": "Galaxy · Nebula",
     "topic_id": "world-news"
   },
   {
