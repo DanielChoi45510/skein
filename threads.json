@@ -3089,7 +3089,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T21:47:46Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Supreme · Court · Privacy",
     "topic_id": "us-politics"
   },
@@ -5592,7 +5592,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T21:34:37Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Nancy · Pelosi · House · Congress",
     "topic_id": "us-politics"
   },
@@ -23170,12 +23170,13 @@
     "id": "td156718ea295",
     "item_ids": [
       "08c8b62af1621d9a",
-      "6e16d6ed23c19ab3"
+      "6e16d6ed23c19ab3",
+      "11eac480ed8e537a"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T23:25:00Z",
-    "state": "cooling",
-    "title": "Opinion | Trump Makes a Strategic Play for Central Asia",
+    "last_item_at": "2026-12-12T21:10:00Z",
+    "state": "active",
+    "title": "Trump · Central · Asia",
     "topic_id": "world-news"
   },
   {
