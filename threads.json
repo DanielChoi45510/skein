@@ -2964,12 +2964,13 @@
     "created_at": "2026-12-11T21:48:45.318728Z",
     "id": "t14b199b1deb0",
     "item_ids": [
-      "07be4f824b9c6da9"
+      "07be4f824b9c6da9",
+      "9bec0049a773ab53"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T21:09:41Z",
-    "state": "pending",
-    "title": "Would the Government Be ‘Forced’ to Move Troops Out of Europe if There’s a Shutdown?",
+    "last_item_at": "2026-12-12T02:16:56Z",
+    "state": "active",
+    "title": "Government · Shutdown",
     "topic_id": "world-news"
   },
   {
@@ -3588,6 +3589,18 @@
     "state": "pending",
     "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
     "topic_id": "jobs-market"
+  },
+  {
+    "created_at": "2026-12-12T03:48:33.905508Z",
+    "id": "t19dc21b3c8f8",
+    "item_ids": [
+      "4689ed2f10fe1e73"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T03:00:00Z",
+    "state": "pending",
+    "title": "See How the Gulf’s Shimmering Skyscrapers Became a Big Point of Vulnerability",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-04T12:48:27.881669Z",
@@ -15647,10 +15660,11 @@
       "8bd110fc608d10b4",
       "c3395bb51b37b7cf",
       "cad2c001835bc9cd",
-      "070ce28f37e5ca94"
+      "070ce28f37e5ca94",
+      "bb24dce3af26df5a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T19:01:00Z",
+    "last_item_at": "2026-12-12T03:00:00Z",
     "state": "active",
     "title": "U.S · War · Blockade · Iran",
     "topic_id": "world-news"
@@ -17830,12 +17844,13 @@
       "40a0d4e3b8cff0ee",
       "e70a43e8f3dfa740",
       "b46e83534dbb84bc",
-      "816bfe0c5c1dd122"
+      "816bfe0c5c1dd122",
+      "3eeefc81d833b51c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T21:42:44Z",
+    "last_item_at": "2026-12-12T01:45:50Z",
     "state": "active",
-    "title": "Judge · Trump · Administration · Blocks",
+    "title": "Judge · Blocks · Trump · Administration",
     "topic_id": "us-politics"
   },
   {
