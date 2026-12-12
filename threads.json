@@ -2101,6 +2101,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-12T08:48:32.571345Z",
+    "id": "t0bf8ff6ef2f1",
+    "item_ids": [
+      "1dff474bfb30f170"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T17:12:56Z",
+    "state": "pending",
+    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-24T01:48:34.521603Z",
     "id": "t0c11382295ff",
     "item_ids": [
@@ -14182,12 +14194,13 @@
       "4e844d3644c2025b",
       "ebc7534417a4f2a7",
       "1889dd6fc3c6ae10",
-      "afcca09af93dd4dd"
+      "afcca09af93dd4dd",
+      "f3fb72ae826ec7cd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T22:08:16Z",
+    "last_item_at": "2026-12-12T08:26:00Z",
     "state": "active",
-    "title": "Putin · Ukraine · Trump · Russia",
+    "title": "Putin · Russia · Trump · Ukraine",
     "topic_id": "world-news"
   },
   {
@@ -14723,6 +14736,18 @@
     "last_item_at": "2026-12-09T17:49:20Z",
     "state": "pending",
     "title": "Democrats are on the cusp of generational change as Schumer, Pelosi make way for new leaders",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-12T08:48:32.571345Z",
+    "id": "t859ea840f687",
+    "item_ids": [
+      "cd767bab2372928b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T08:00:00Z",
+    "state": "pending",
+    "title": "The Cash Value of Ideas | Ruminant",
     "topic_id": "us-politics"
   },
   {
@@ -18954,6 +18979,18 @@
     "state": "dormant",
     "title": "AI-generated political ads didn't sway voters but they're probably not going anywhere",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-12T08:48:32.571345Z",
+    "id": "tac697cf190a7",
+    "item_ids": [
+      "0c39f0490b9793f6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T03:26:49Z",
+    "state": "pending",
+    "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-01T06:48:39.201242Z",
@@ -23621,12 +23658,13 @@
       "884d8191bee678b7",
       "4d3e9dd329671495",
       "b00089b97eaf7a16",
-      "986670053c8a1428"
+      "986670053c8a1428",
+      "6aff1a69cc4054b7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T12:39:15Z",
-    "state": "cooling",
-    "title": "China · Trade · Tariffs · Trump",
+    "last_item_at": "2026-12-11T14:22:53Z",
+    "state": "active",
+    "title": "China · Trump · Trade · Tariffs",
     "topic_id": "world-news"
   },
   {
@@ -24020,6 +24058,18 @@
     "state": "pending",
     "title": "What are the effects of education and training for healthcare workers to prevent sexual harassment?",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-12-12T08:48:32.571345Z",
+    "id": "tdc0281041b5c",
+    "item_ids": [
+      "9b20c5e24262c42d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T07:33:04Z",
+    "state": "pending",
+    "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-02T11:48:44.911641Z",
