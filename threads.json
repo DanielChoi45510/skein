@@ -7534,12 +7534,13 @@
     "created_at": "2026-12-11T22:48:47.693176Z",
     "id": "t3d392c7566f0",
     "item_ids": [
-      "a8a5fb5fb3c89316"
+      "a8a5fb5fb3c89316",
+      "9698f01247d1c8e4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T22:28:00Z",
-    "state": "pending",
-    "title": "Opinion | Venezuela’s Oil Industry Is Back in Business",
+    "last_item_at": "2026-12-12T00:12:45Z",
+    "state": "active",
+    "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
     "topic_id": "world-news"
   },
   {
@@ -12336,6 +12337,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-12T00:48:29.126738Z",
+    "id": "t6e0a3dc9ebd9",
+    "item_ids": [
+      "9516413a7e23fa57"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-12T00:48:29.126738Z",
+    "state": "pending",
+    "title": "What are the benefits and risks of home visits for families with preterm or low-birthweight babies after hospital discharge?",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-12-10T23:48:28.476486Z",
     "id": "t6e56b43b9070",
     "item_ids": [
@@ -14145,6 +14158,18 @@
     "state": "pending",
     "title": "What We Don’t Know About the Iran War",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-12T00:48:29.126738Z",
+    "id": "t8020ac9a71ee",
+    "item_ids": [
+      "1f7f7699f13ee18d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T23:09:09Z",
+    "state": "pending",
+    "title": "US opens tariff probes into imported batteries, storage systems",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T17:48:41.578622Z",
@@ -16954,7 +16979,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T00:09:58Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Nuclear · Deal · Saudi · Arabia",
     "topic_id": "us-politics"
   },
@@ -22176,7 +22201,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T00:15:44Z",
-    "state": "active",
+    "state": "cooling",
     "title": "US civil rights agency drops 60-year-old requirement for companies to report demographic data",
     "topic_id": "us-politics"
   },
@@ -23827,6 +23852,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-12T00:48:29.126738Z",
+    "id": "tdbf768eae8c5",
+    "item_ids": [
+      "e4fb995cfc9f616f"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-12T00:48:29.126738Z",
+    "state": "pending",
+    "title": "What are the effects of education and training for healthcare workers to prevent sexual harassment?",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-12-02T11:48:44.911641Z",
     "id": "tdc0d4ed83e0a",
     "item_ids": [
@@ -24277,6 +24314,18 @@
     "state": "pending",
     "title": "Treasury secretary says no further restrictions are needed for Nvidia chip exports to China",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-12T00:48:29.126738Z",
+    "id": "te02a4e33a786",
+    "item_ids": [
+      "a934efb1271a5743"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T23:54:12Z",
+    "state": "pending",
+    "title": "Here’s How the United States Is Ruling Venezuela",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-10T05:48:36.884859Z",
