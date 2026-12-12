@@ -9557,6 +9557,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-12T04:48:41.637519Z",
+    "id": "t50a0b7cb893c",
+    "item_ids": [
+      "cb13fe0214e053f6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T03:48:59Z",
+    "state": "pending",
+    "title": "Democrats seek hearings after agents say the DEA let fentanyl shipments go unseized",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-04T18:48:38.820920Z",
     "id": "t50a4449fd210",
     "item_ids": [
@@ -11014,10 +11026,11 @@
       "8145fefb47ff1ca9",
       "812322b76008ba03",
       "0377ef84a0e9eaf7",
-      "a784a5303c5054c8"
+      "a784a5303c5054c8",
+      "319eda35164f606a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T21:12:51Z",
+    "last_item_at": "2026-12-12T04:30:34Z",
     "state": "active",
     "title": "GPT-6.2 · GPT-6.3 · Astra · Model",
     "topic_id": "ai-news"
