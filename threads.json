@@ -5936,6 +5936,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-12T18:48:36.839064Z",
+    "id": "t2eacfe7106ec",
+    "item_ids": [
+      "1a398818ee045de9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T18:22:57Z",
+    "state": "pending",
+    "title": "'Tragically predictable' attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t2eb04ed3bc21",
     "item_ids": [
@@ -9208,7 +9220,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T18:27:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "A Better Alternative to Medicare for All",
     "topic_id": "us-politics"
   },
@@ -10826,7 +10838,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T18:01:04Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Germany · Merz · AfD · State",
     "topic_id": "world-news"
   },
@@ -12395,7 +12407,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T18:07:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "War · Lead · Sudan",
     "topic_id": "world-news"
   },
@@ -24333,12 +24345,13 @@
       "c54f330fe93cfe09",
       "167f8fc7ebe4de3e",
       "a9d64f050416bfcd",
-      "937f527e42597bbb"
+      "937f527e42597bbb",
+      "de15089178452304"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T16:46:40Z",
+    "last_item_at": "2026-12-12T17:59:21Z",
     "state": "active",
-    "title": "Serbia · Serbian · Explosives · Blasts",
+    "title": "Explosives · Serbian · Blasts · Blast",
     "topic_id": "world-news"
   },
   {
@@ -28151,6 +28164,18 @@
     "state": "pending",
     "title": "Sierra completes 3 months of work in 2 days with Codex",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-12T18:48:36.839064Z",
+    "id": "tfd35e87f769c",
+    "item_ids": [
+      "fc7666aafb2af73d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T17:59:33Z",
+    "state": "pending",
+    "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
