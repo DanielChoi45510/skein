@@ -1333,6 +1333,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-12T09:48:33.850588Z",
+    "id": "t05a38e7d3e61",
+    "item_ids": [
+      "81318abb8bbafcbe"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T15:31:18Z",
+    "state": "pending",
+    "title": "Research group releases new partial count of deaths in custody in Chinese region of Xinjiang",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T12:48:37.980822Z",
     "id": "t05a46b753734",
     "item_ids": [
@@ -2344,12 +2356,13 @@
     "created_at": "2026-12-10T16:48:40.226833Z",
     "id": "t0df0ac47dbe7",
     "item_ids": [
-      "6891138299e9eaaf"
+      "6891138299e9eaaf",
+      "a071a4d9bc0d778c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T15:43:52Z",
-    "state": "pending",
-    "title": "Six sides discover Women's World Cup play-off fate",
+    "last_item_at": "2026-12-11T17:44:45Z",
+    "state": "active",
+    "title": "Women · World · Cup",
     "topic_id": "world-news"
   },
   {
@@ -8119,7 +8132,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T09:37:02Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Why a Scotch tariff dispute will dominate the UK finance minister's India visit",
     "topic_id": "us-politics"
   },
@@ -12711,6 +12724,18 @@
     "state": "pending",
     "title": "Connected intelligence for in-house legal",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-12T09:48:33.850588Z",
+    "id": "t7085584a33b5",
+    "item_ids": [
+      "c20f84365c875582"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T09:16:21Z",
+    "state": "pending",
+    "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-27T01:48:35.580742Z",
@@ -20836,6 +20861,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-12T09:48:33.850588Z",
+    "id": "tbc111b1f7295",
+    "item_ids": [
+      "c0a078797f4de6d4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T12:35:43Z",
+    "state": "pending",
+    "title": "Brazil's annual inflation hits highest level in over a year",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T18:48:30.856667Z",
     "id": "tbc42195ac518",
     "item_ids": [
@@ -27130,7 +27167,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T09:45:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Japan Airlines Cancels More Than 100 Domestic Flights on Equipment Issues",
     "topic_id": "world-news"
   },

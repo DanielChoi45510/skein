@@ -12,27 +12,27 @@
     "last_modified": "Fri, 11 Dec 2026 23:13:54 GMT"
   },
   "https://deepmind.google/blog/rss.xml": {
-    "etag": "\"bD5UhQ\"",
+    "etag": "\"4bRrbw\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"9e18-cFpWUbZ6v354yiPkqH5UUIghzOM\"",
+    "etag": "W/\"9e18-To7EryQ4zil139txBapHVec6IbI\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f7bb-4abVe2f28TvHE/WVNEHIzZv1xnk\"",
+    "etag": "W/\"f7bb-ZVNnglfcno7DFpmdSLiJEIa/h0c\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"c86c-hOs3wIWaOLWy8ZS58Dhzg8m+brI\"",
+    "etag": "W/\"c86c-HwTMFsRGZ0ngJETYPGkWbXvzbtU\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
-    "etag": "W/\"ee4e0b4a07e05ac3459354e844a7621b\"",
-    "last_modified": "Fri, 11 Dec 2026 14:57:56 GMT"
+    "etag": "W/\"2e2fb38f32ffe35a197252f9f03b8ba7\"",
+    "last_modified": "Sat, 12 Dec 2026 09:43:09 GMT"
   },
   "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss": {
-    "etag": "W/\"b479-kNBj6G/+IvclGI+UQADCd6nulyQ\"",
+    "etag": "W/\"b4a2-qz4Vd7ZFthpJVtv5/aTKPMMtfmo\"",
     "last_modified": null
   },
   "https://flipboard.com/@associatedpress/u.s.-news-lhl4uphvz.rss": {
@@ -43,12 +43,8 @@
     "etag": null,
     "last_modified": "Sat, 12 Dec 2026 01:09:04 GMT"
   },
-  "https://latent.space/feeds/news.xml": {
-    "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 08:46:21 GMT"
-  },
   "https://newsletter.pragmaticengineer.com/feed": {
-    "etag": "W/\"b18fc-JDOsl3XgtJ1xz/OMWAFaLngACjs\"",
+    "etag": "W/\"b18fc-qBK0YmUKR/HlFkoaZ4eXBAuuERA\"",
     "last_modified": null
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml": {
@@ -89,10 +85,10 @@
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 08:48:38 GMT"
+    "last_modified": "Sat, 12 Dec 2026 09:48:41 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
-    "etag": "W/\"e16f5-xHvoOSVgxMqgaYyznyYJDQXNX4U\"",
+    "etag": "W/\"e16f5-c1keOPQ8msr27+/IqDGXF7Mc7h0\"",
     "last_modified": null
   },
   "https://www.rtings.com/latest-rss.xml": {
