@@ -3550,6 +3550,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-12T14:48:41.276585Z",
+    "id": "t18c8fa7ec65e",
+    "item_ids": [
+      "99800a696c0db34d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T14:18:43Z",
+    "state": "pending",
+    "title": "Deadly Explosion Comes as Serbia Awaits a New Government",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-07T11:48:46.953162Z",
     "id": "t18ee29fa8a04",
     "item_ids": [
@@ -21563,7 +21575,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T14:09:57Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Bill · China",
     "topic_id": "us-politics"
   },
@@ -22521,6 +22533,19 @@
     "last_item_at": "2026-11-27T14:33:04Z",
     "state": "dormant",
     "title": "2028 · Presidential · Race",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-12T14:48:41.276585Z",
+    "id": "tcbf437a2f5b1",
+    "item_ids": [
+      "f26c16d3fc63cbc4",
+      "c8db7df2970a0614"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T14:22:27Z",
+    "state": "active",
+    "title": "Esther Perel’s New Approach to the Holidays",
     "topic_id": "us-politics"
   },
   {
@@ -26488,7 +26513,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T14:04:39Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Here’s the latest.",
     "topic_id": "us-politics"
   },
