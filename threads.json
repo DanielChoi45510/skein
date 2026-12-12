@@ -7426,12 +7426,13 @@
       "9a2d8a949a2cd834",
       "e2aa0e7036fe1c3e",
       "ae8a26a0d6b1ab5a",
-      "710ccf5429307e3a"
+      "710ccf5429307e3a",
+      "2a679aed93deacc4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T22:29:00Z",
+    "last_item_at": "2026-12-12T02:06:18Z",
     "state": "active",
-    "title": "Senate · Shutdown · Bill · Government",
+    "title": "Senate · Bill · Government · Shutdown",
     "topic_id": "us-politics"
   },
   {
@@ -10668,6 +10669,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-12T02:48:29.883435Z",
+    "id": "t5c0fcd0aaf0f",
+    "item_ids": [
+      "8472a1b2c22e2aae"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T01:57:00Z",
+    "state": "pending",
+    "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-08T15:48:44.965677Z",
     "id": "t5c184054ffd1",
     "item_ids": [
@@ -11030,6 +11043,18 @@
     "last_item_at": "2026-12-06T13:14:52Z",
     "state": "pending",
     "title": "How 10 AP Breakthrough Entertainers' lives and careers have changed",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-12T02:48:29.883435Z",
+    "id": "t5f8f384f5781",
+    "item_ids": [
+      "32d56ee7959b232e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T02:18:53Z",
+    "state": "pending",
+    "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
     "topic_id": "us-politics"
   },
   {
@@ -17424,10 +17449,11 @@
     "item_ids": [
       "f9e3caa4b2afa6a9",
       "54b9f874ea49f888",
-      "9e6d555a43d50a36"
+      "9e6d555a43d50a36",
+      "c92a2727e9e60339"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T00:52:00Z",
+    "last_item_at": "2026-12-12T02:13:21Z",
     "state": "active",
     "title": "India · Prime · Minister · Canada",
     "topic_id": "world-news"
@@ -22878,6 +22904,18 @@
     "last_item_at": "2026-12-08T03:23:34Z",
     "state": "pending",
     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-12T02:48:29.883435Z",
+    "id": "td2f9769ca088",
+    "item_ids": [
+      "6ee0c22ffe9cfbb6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T21:59:54Z",
+    "state": "pending",
+    "title": "School bus deaths of two boys in Canada fuel calls to bring back winter clock change",
     "topic_id": "world-news"
   },
   {
