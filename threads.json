@@ -3041,10 +3041,11 @@
       "cd03d99bb93318ae",
       "98edf07dc1dc8917",
       "009ffdb299a1cd12",
-      "667aaa01148dbc6b"
+      "667aaa01148dbc6b",
+      "e1fe6d09346ee527"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T20:56:09Z",
+    "last_item_at": "2026-12-12T05:01:36Z",
     "state": "active",
     "title": "Democrats · House · Largest · Seats",
     "topic_id": "us-politics"
@@ -4696,6 +4697,18 @@
     "state": "cooling",
     "title": "Trump Administration Urges California Not to Ban Quartz Countertops",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-12T05:48:49.412288Z",
+    "id": "t2403a2f00835",
+    "item_ids": [
+      "e9241c1d281aae9b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T05:01:08Z",
+    "state": "pending",
+    "title": "Harry Potter and the Prisoners of the Christmas Market Queue",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-03T01:48:30.637670Z",
@@ -10058,12 +10071,13 @@
     "item_ids": [
       "f57224010c1010e6",
       "b3732aec3760dc62",
-      "4be849dc3ae04699"
+      "4be849dc3ae04699",
+      "592d28675e7454ee"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-28T05:01:18Z",
-    "state": "cooling",
-    "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+    "last_item_at": "2026-12-12T05:01:16Z",
+    "state": "active",
+    "title": "French · France",
     "topic_id": "world-news"
   },
   {
@@ -11641,6 +11655,18 @@
     "state": "pending",
     "title": "A Glorious Man",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-12T05:48:49.412288Z",
+    "id": "t655dc8009b6a",
+    "item_ids": [
+      "b3fa37f1f2b427de"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T05:01:06Z",
+    "state": "pending",
+    "title": "Cities are stepping up as a long-term solution to the Colorado River crisis remains murky",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-08T14:48:38.857917Z",
@@ -14037,6 +14063,18 @@
     "state": "pending",
     "title": "David Fincher is being dragged for suspected use of AI in his latest film",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-12T05:48:49.412288Z",
+    "id": "t7ed3f1dd32ce",
+    "item_ids": [
+      "02501a20d6b24462"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T08:06:41Z",
+    "state": "pending",
+    "title": "China, US hold defence working consultation in Beijing, China's defence ministry says",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-07T02:48:43.254618Z",
@@ -17230,6 +17268,18 @@
     "state": "pending",
     "title": "German minister 'shocked' by Trump's intervention on Nvidia",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-12T05:48:49.412288Z",
+    "id": "t9e2a20bf0390",
+    "item_ids": [
+      "42167409d519f2db"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T23:10:41Z",
+    "state": "pending",
+    "title": "Cosmopolitan v5.0",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-30T12:48:40.041797Z",
@@ -22611,6 +22661,18 @@
     "last_item_at": "2026-11-21T13:54:46Z",
     "state": "pending",
     "title": "A New Trump Tactic to Restrict Transit Funding: Rewrite the Rules",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-12T05:48:49.412288Z",
+    "id": "tcfea213de0f8",
+    "item_ids": [
+      "3ea1c853fe0fb03e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T05:12:35Z",
+    "state": "pending",
+    "title": "Hip-hop infuses every class at one of New York City's newest public high schools",
     "topic_id": "us-politics"
   },
   {
