@@ -3249,7 +3249,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T15:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Right · Left",
     "topic_id": "us-politics"
   },
@@ -4781,7 +4781,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T15:03:18Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Trump Administration Urges California Not to Ban Quartz Countertops",
     "topic_id": "us-politics"
   },
@@ -5593,10 +5593,11 @@
     "id": "t2bed2ff19a1c",
     "item_ids": [
       "9c0ff15802aab5ae",
-      "3b28b676c2d4985b"
+      "3b28b676c2d4985b",
+      "2fa1ea9bd35da2a2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T22:21:20Z",
+    "last_item_at": "2026-12-13T15:00:00Z",
     "state": "active",
     "title": "Zohran · Mamdani",
     "topic_id": "us-politics"
@@ -13517,7 +13518,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T15:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Anthropic · Put · AI",
     "topic_id": "ai-news"
   },
@@ -14653,7 +14654,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T14:53:21Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Vatican finds 'exploding' caseload of nuns and friars in religious orders abused by superiors",
     "topic_id": "us-politics"
   },
@@ -24055,12 +24056,13 @@
     "item_ids": [
       "dbf79343294f2698",
       "acc21b1677425d8e",
-      "cdff14c812e0e7aa"
+      "cdff14c812e0e7aa",
+      "28f14670ef20f05d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T22:49:00Z",
-    "state": "cooling",
-    "title": "The Working Man’s Interest Rate Hike",
+    "last_item_at": "2026-12-13T15:01:00Z",
+    "state": "active",
+    "title": "WSJ Opinion: The Fed’s Inflation Fight",
     "topic_id": "us-politics"
   },
   {
@@ -24632,12 +24634,13 @@
       "8d70d362978c9340",
       "422600a668735568",
       "b468a57c85765764",
-      "28ae4668ffb7dceb"
+      "28ae4668ffb7dceb",
+      "7050bcf7566db10d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T10:38:08Z",
+    "last_item_at": "2026-12-13T15:01:31Z",
     "state": "active",
-    "title": "Serbian · Serbia · Blast · Explosives",
+    "title": "Serbian · Factory · Serbia · Blast",
     "topic_id": "world-news"
   },
   {
@@ -24893,12 +24896,13 @@
     "created_at": "2026-12-13T11:48:37.337410Z",
     "id": "tde154876001d",
     "item_ids": [
-      "f913c42c5feb893b"
+      "f913c42c5feb893b",
+      "0cefc0a46ea47923"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T11:09:15Z",
-    "state": "pending",
-    "title": "Weakened Trump goes to G20 in Florida in search of win",
+    "last_item_at": "2026-12-13T15:02:00Z",
+    "state": "active",
+    "title": "WSJ Opinion: On The World Stage",
     "topic_id": "world-news"
   },
   {
@@ -26301,10 +26305,11 @@
       "9b149f574eb9c2da",
       "7a8081f6a55383a5",
       "1388419d68de1de8",
-      "1ffbb9cf19a62055"
+      "1ffbb9cf19a62055",
+      "c607bb4fbbda118c"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-13T14:00:00Z",
+    "last_item_at": "2026-12-13T15:25:00Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -26538,10 +26543,11 @@
       "851806913d2b20ba",
       "a2c4d47d0945aec8",
       "3f0ff329a53d5089",
-      "cc9afb033e3a38da"
+      "cc9afb033e3a38da",
+      "da48878374f7242b"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-12T16:02:49Z",
+    "last_item_at": "2026-12-13T15:24:39Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
