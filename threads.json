@@ -5025,7 +5025,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T14:44:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "America’s Public Schools Have a Communication Problem",
     "topic_id": "us-politics"
   },
@@ -6406,7 +6406,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T14:31:11Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Attacks · Hit · Unemployment · Systems",
     "topic_id": "us-politics"
   },
@@ -17354,12 +17354,13 @@
       "ae9729fbfc426f9c",
       "7d653ec094fc11d2",
       "29d02577d7e535e5",
-      "44a44c1b0b8a1687"
+      "44a44c1b0b8a1687",
+      "1888d021ef616224"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T13:16:18Z",
-    "state": "cooling",
-    "title": "Gulf · Markets · Fall · Saudi-Houthi",
+    "last_item_at": "2026-12-13T13:40:31Z",
+    "state": "active",
+    "title": "Gulf · Markets · Saudi-Houthi · Weigh",
     "topic_id": "world-news"
   },
   {
@@ -17775,6 +17776,18 @@
     "last_item_at": "2026-12-04T20:22:24Z",
     "state": "cooling",
     "title": "Unclassified · U.S · Agencies",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-13T14:48:37.854232Z",
+    "id": "t9f0d5c0794e4",
+    "item_ids": [
+      "17b36485a2a2b9ce"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T14:00:00Z",
+    "state": "pending",
+    "title": "What Does It Mean to Believe?",
     "topic_id": "us-politics"
   },
   {
@@ -24820,7 +24833,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T14:09:46Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Arms · Rules",
     "topic_id": "world-news"
   },
@@ -26287,10 +26300,11 @@
       "407b654ad66604a7",
       "9b149f574eb9c2da",
       "7a8081f6a55383a5",
-      "1388419d68de1de8"
+      "1388419d68de1de8",
+      "1ffbb9cf19a62055"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-11T21:01:33Z",
+    "last_item_at": "2026-12-13T14:00:00Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
