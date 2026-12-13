@@ -18203,10 +18203,11 @@
       "e70a43e8f3dfa740",
       "b46e83534dbb84bc",
       "816bfe0c5c1dd122",
-      "3eeefc81d833b51c"
+      "3eeefc81d833b51c",
+      "eff41f79031ddb07"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T01:45:50Z",
+    "last_item_at": "2026-12-13T05:41:53Z",
     "state": "active",
     "title": "Judge · Blocks · Trump · Administration",
     "topic_id": "us-politics"
@@ -20925,7 +20926,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T05:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Pepper · Salt",
     "topic_id": "us-politics"
   },
