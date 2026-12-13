@@ -4293,7 +4293,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T12:30:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "2026 · Photos",
     "topic_id": "world-news"
   },
@@ -9309,12 +9309,13 @@
     "item_ids": [
       "8c1223663033aeef",
       "d2e12515753be205",
-      "48d7dc1bad7ed808"
+      "48d7dc1bad7ed808",
+      "f5bd341622035275"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T22:00:00Z",
-    "state": "cooling",
-    "title": "Republicans · Debate · Midterms",
+    "last_item_at": "2026-12-13T12:15:52Z",
+    "state": "active",
+    "title": "Republicans · Debate · Midterms · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -13814,6 +13815,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-13T12:48:35.329328Z",
+    "id": "t7995b2f7fd0f",
+    "item_ids": [
+      "625b4eef8d28f76d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T04:16:47Z",
+    "state": "pending",
+    "title": "Ask HN: What are you optimistic about?",
+    "topic_id": "jobs-market"
+  },
+  {
     "created_at": "2026-12-07T10:48:26.621181Z",
     "id": "t79966014b51a",
     "item_ids": [
@@ -14486,10 +14499,11 @@
       "ebc7534417a4f2a7",
       "1889dd6fc3c6ae10",
       "afcca09af93dd4dd",
-      "f3fb72ae826ec7cd"
+      "f3fb72ae826ec7cd",
+      "0b5201dbbcb9a2d9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T08:26:00Z",
+    "last_item_at": "2026-12-13T11:40:34Z",
     "state": "active",
     "title": "Putin · Russia · Trump · Ukraine",
     "topic_id": "world-news"
@@ -15352,6 +15366,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-13T12:48:35.329328Z",
+    "id": "t886e8c54a606",
+    "item_ids": [
+      "5bbdeefa71adb512"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T12:00:00Z",
+    "state": "pending",
+    "title": "Hanukkah’s Case for Jewish Peoplehood—and American Citizenship",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T14:48:56.624988Z",
     "id": "t88aece1b14a7",
     "item_ids": [
@@ -15517,12 +15543,13 @@
       "810822b4cae6f45f",
       "e011a02c1e4ee8d5",
       "6f1678b965b5630d",
-      "0ecd5090044fc780"
+      "0ecd5090044fc780",
+      "41a5440167dc3a31"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T10:14:23Z",
+    "last_item_at": "2026-12-13T12:20:51Z",
     "state": "active",
-    "title": "Israel · Eisenkot · Government · Netanyahu",
+    "title": "Eisenkot · Israel · Government · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -16092,10 +16119,11 @@
       "c3395bb51b37b7cf",
       "cad2c001835bc9cd",
       "070ce28f37e5ca94",
-      "bb24dce3af26df5a"
+      "bb24dce3af26df5a",
+      "f6d0fa6d29c4d849"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T03:00:00Z",
+    "last_item_at": "2026-12-13T12:00:00Z",
     "state": "active",
     "title": "U.S · War · Blockade · Iran",
     "topic_id": "world-news"
@@ -18318,10 +18346,11 @@
       "b46e83534dbb84bc",
       "816bfe0c5c1dd122",
       "3eeefc81d833b51c",
-      "eff41f79031ddb07"
+      "eff41f79031ddb07",
+      "5703ebba1a7bc51b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T05:41:53Z",
+    "last_item_at": "2026-12-13T05:47:32Z",
     "state": "active",
     "title": "Judge · Blocks · Trump · Administration",
     "topic_id": "us-politics"
@@ -19767,6 +19796,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-13T12:48:35.329328Z",
+    "id": "taf415f610a44",
+    "item_ids": [
+      "ffc5b87f7788ec6e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T08:07:24Z",
+    "state": "pending",
+    "title": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T04:48:48.459198Z",
     "id": "taf493bf607c5",
     "item_ids": [
@@ -20241,6 +20282,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-13T12:48:35.329328Z",
+    "id": "tb2e67fad87aa",
+    "item_ids": [
+      "ae3fa460d33269b5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T12:00:05Z",
+    "state": "pending",
+    "title": "A Job Training Program That Helps Self-Starters",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T22:48:44.036065Z",
     "id": "tb2f9cf8e4fb7",
     "item_ids": [
@@ -20614,11 +20667,12 @@
       "06a402121aa1a33e",
       "1f55bc39dbfcd608",
       "23eeac525516e127",
-      "bb96c010511f1120"
+      "bb96c010511f1120",
+      "1531e77aacd6de6e"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-21T12:40:15Z",
-    "state": "dormant",
+    "last_item_at": "2026-12-13T12:15:36Z",
+    "state": "active",
     "title": "Trump · Conference",
     "topic_id": "us-politics"
   },
@@ -23245,12 +23299,13 @@
       "01f5c4c21b2a1833",
       "0458841a8196403d",
       "0ce9138c328c9225",
-      "c9d796c7c413208d"
+      "c9d796c7c413208d",
+      "e2375e707918451c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T18:58:29Z",
+    "last_item_at": "2026-12-13T12:00:08Z",
     "state": "active",
-    "title": "A.I · China · U.S.-China · Rivalry",
+    "title": "A.I · China · World · U.S.-China",
     "topic_id": "world-news"
   },
   {
