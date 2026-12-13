@@ -16,15 +16,15 @@
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"9e18-CRJujhRrmMsKfIevtvWnE+G2uOA\"",
+    "etag": "W/\"9e20-artqN+FOzBTd4TJc/xosJFDS/N4\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f7f4-HJfSDSIKNfwqcc1XDU5c4jLqzzM\"",
+    "etag": "W/\"f7f4-9yRta3XuFg4UhYsY08tZt2NBWSc\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"c704-FeJI9knCtATIUhvd54OY4wgPsiw\"",
+    "etag": "W/\"c704-SxBBoLDYnkzPgDqJbbUCkAY5KA0\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
@@ -32,7 +32,7 @@
     "last_modified": "Sat, 12 Dec 2026 23:22:24 GMT"
   },
   "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss": {
-    "etag": "W/\"b47c-P6PGWzPxMkOA2K8B8EASMTX3f0c\"",
+    "etag": "W/\"b463-WtMOS/X0+2A6QipphJMW9FcOe9Q\"",
     "last_modified": null
   },
   "https://flipboard.com/@associatedpress/u.s.-news-lhl4uphvz.rss": {
@@ -45,7 +45,7 @@
   },
   "https://latent.space/feeds/news.xml": {
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 23:44:21 GMT"
+    "last_modified": "Sun, 13 Dec 2026 00:04:35 GMT"
   },
   "https://newsletter.pragmaticengineer.com/feed": {
     "etag": "W/\"b18fc-gaWMzHvhzVriLQ/h/ForWAzfIDw\"",
@@ -76,8 +76,8 @@
     "last_modified": "Sat, 12 Dec 2026 12:31:59 GMT"
   },
   "https://www.cochrane.org/evidence/rss": {
-    "etag": "\"1797033610-gzip\"",
-    "last_modified": "Sat, 12 Dec 2026 00:00:10 GMT"
+    "etag": "\"1797120018-gzip\"",
+    "last_modified": "Sun, 13 Dec 2026 00:00:18 GMT"
   },
   "https://www.federalreserve.gov/feeds/press_monetary.xml": {
     "etag": "W/\"5878667ff88dd1:0\"",
@@ -89,7 +89,7 @@
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 23:48:38 GMT"
+    "last_modified": "Sun, 13 Dec 2026 00:05:21 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
     "etag": "W/\"e16f5-zWXU6Mgq7xv0zrpOkIdOSFT1ZvI\"",
