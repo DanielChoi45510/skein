@@ -5964,6 +5964,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-13T07:48:41.636665Z",
+    "id": "t2e9d9a79ba2b",
+    "item_ids": [
+      "8213bee8432fcca2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T07:05:42Z",
+    "state": "pending",
+    "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-12T18:48:36.839064Z",
     "id": "t2eacfe7106ec",
     "item_ids": [
@@ -16662,7 +16674,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T07:08:53Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Indian state races to fight spread of deadly Nipah virus",
     "topic_id": "world-news"
   },
@@ -17835,10 +17847,11 @@
       "c92a2727e9e60339",
       "9b6d0fae6b481069",
       "743238f750f4db50",
-      "e81fbc4ba66d4c7e"
+      "e81fbc4ba66d4c7e",
+      "83577d73a11b7d0b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T23:22:38Z",
+    "last_item_at": "2026-12-13T03:36:30Z",
     "state": "active",
     "title": "Canada · India · Modi · Prime",
     "topic_id": "world-news"
@@ -24446,12 +24459,13 @@
       "937f527e42597bbb",
       "de15089178452304",
       "add4c30c9ad5a5b2",
-      "2d7fd930c0637771"
+      "2d7fd930c0637771",
+      "8d70d362978c9340"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T19:41:30Z",
+    "last_item_at": "2026-12-13T06:34:05Z",
     "state": "active",
-    "title": "Blasts · Serbian · Explosives · Factory",
+    "title": "Serbian · Explosives · Factory · Blast",
     "topic_id": "world-news"
   },
   {
