@@ -2417,7 +2417,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T09:46:21Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Rubio · Conference",
     "topic_id": "us-politics"
   },
@@ -3513,7 +3513,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T09:46:37Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Federal · Reserve · Fed · Rates",
     "topic_id": "us-politics"
   },
@@ -11427,7 +11427,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T09:44:48Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Law · SCOTUS",
     "topic_id": "us-politics"
   },
@@ -13235,7 +13235,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T09:42:47Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Bill · House · Passes · Epstein",
     "topic_id": "us-politics"
   },
