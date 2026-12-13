@@ -4482,6 +4482,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-13T11:48:37.337410Z",
+    "id": "t214fa009349b",
+    "item_ids": [
+      "957848bc3334fbc7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T11:00:00Z",
+    "state": "pending",
+    "title": "Russia Is Climbing the Escalation Ladder",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t2152a15ca561",
     "item_ids": [
@@ -6530,12 +6542,13 @@
       "524b1f976e0635f0",
       "e4fd97f775565ece",
       "27bf8c73f24f90f7",
-      "487aca3bc2c704be"
+      "487aca3bc2c704be",
+      "16e533138156726c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T09:56:50Z",
+    "last_item_at": "2026-12-13T10:33:56Z",
     "state": "active",
-    "title": "Troops · Gaza · Mideast",
+    "title": "Troops · Strike · Gaza · Mideast",
     "topic_id": "world-news"
   },
   {
@@ -8436,6 +8449,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-13T11:48:37.337410Z",
+    "id": "t447433fa8d8a",
+    "item_ids": [
+      "49ebd42f971cfde4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T11:11:59Z",
+    "state": "pending",
+    "title": "Explainer: What to expect from this week's G20 summit",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-05T12:48:33.104052Z",
     "id": "t4475d3465f5a",
     "item_ids": [
@@ -10107,6 +10132,18 @@
     "state": "dormant",
     "title": "ICE · Arrest · Seattle · Airport",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-13T11:48:37.337410Z",
+    "id": "t549efcccc0fc",
+    "item_ids": [
+      "7134c7209243ef16"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T11:00:00Z",
+    "state": "pending",
+    "title": "The Incredible Vanishing Moral Crusade",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -15030,6 +15067,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-13T11:48:37.337410Z",
+    "id": "t85fe496642bb",
+    "item_ids": [
+      "588c0b80c8552a6d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T11:00:00Z",
+    "state": "pending",
+    "title": "AI Takes Another Step Toward Dystopia",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-04T16:48:37.185810Z",
     "id": "t866c9a26bde1",
     "item_ids": [
@@ -16849,7 +16898,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T11:20:41Z",
-    "state": "active",
+    "state": "cooling",
     "title": "FBI · Director · Patel · Unannounced",
     "topic_id": "world-news"
   },
@@ -18742,6 +18791,18 @@
     "state": "pending",
     "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-13T11:48:37.337410Z",
+    "id": "ta7a8a5fee7ba",
+    "item_ids": [
+      "2c38c90a195c8df3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T11:00:00Z",
+    "state": "pending",
+    "title": "Notre-Dame’s New Windows Stain the Cathedral",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-09T06:48:35.940388Z",
@@ -24500,12 +24561,14 @@
       "add4c30c9ad5a5b2",
       "2d7fd930c0637771",
       "8d70d362978c9340",
-      "422600a668735568"
+      "422600a668735568",
+      "b468a57c85765764",
+      "28ae4668ffb7dceb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T09:56:21Z",
+    "last_item_at": "2026-12-13T10:38:08Z",
     "state": "active",
-    "title": "Serbian · Explosives · Factory · Serbia",
+    "title": "Serbian · Serbia · Blast · Explosives",
     "topic_id": "world-news"
   },
   {
@@ -24756,6 +24819,18 @@
     "state": "pending",
     "title": "What Happens When Schools Ban Phones",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-13T11:48:37.337410Z",
+    "id": "tde154876001d",
+    "item_ids": [
+      "f913c42c5feb893b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T11:09:15Z",
+    "state": "pending",
+    "title": "Weakened Trump goes to G20 in Florida in search of win",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-08T12:48:28.407576Z",
@@ -27261,7 +27336,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T11:00:15Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Schumer · Ocasio-Cortez · Chuck · Senate",
     "topic_id": "us-politics"
   },
