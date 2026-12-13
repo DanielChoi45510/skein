@@ -19,10 +19,11 @@
       "372131e6f065ec8d",
       "542e8def782e0853",
       "47f4e2337b355f7c",
-      "264f900bfb3a21a6"
+      "264f900bfb3a21a6",
+      "03e575c6abba2007"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T20:15:14Z",
+    "last_item_at": "2026-12-13T18:00:00Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -1128,10 +1129,11 @@
       "a78ee26b510c7c40",
       "6315c2edc4b777e7",
       "f6832f4a62e586f7",
-      "cff4a3a30a0d511d"
+      "cff4a3a30a0d511d",
+      "67e068794cf26fbb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T20:56:00Z",
+    "last_item_at": "2026-12-13T18:42:00Z",
     "state": "active",
     "title": "JD · Vance",
     "topic_id": "us-politics"
@@ -5594,10 +5596,11 @@
     "item_ids": [
       "9c0ff15802aab5ae",
       "3b28b676c2d4985b",
-      "2fa1ea9bd35da2a2"
+      "2fa1ea9bd35da2a2",
+      "4491d1556951c2d2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T15:00:00Z",
+    "last_item_at": "2026-12-13T18:17:00Z",
     "state": "active",
     "title": "Zohran · Mamdani",
     "topic_id": "us-politics"
@@ -6133,12 +6136,13 @@
       "34ed310d152901dc",
       "cc96aeb28fd95623",
       "025fc46674bbb4ac",
-      "0e48d9083483f552"
+      "0e48d9083483f552",
+      "194be0f4837f0f43"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T12:18:57Z",
+    "last_item_at": "2026-12-13T18:16:00Z",
     "state": "active",
-    "title": "Adviser · John · Bolton · Sentenced",
+    "title": "Bolton · Adviser · John · Sentenced",
     "topic_id": "us-politics"
   },
   {
@@ -6508,6 +6512,18 @@
     "last_item_at": "2026-12-03T21:33:44Z",
     "state": "pending",
     "title": "SEC and LSU strike deal to avert expulsion threat after player eligibility dispute",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-13T18:48:36.228148Z",
+    "id": "t325147fe5386",
+    "item_ids": [
+      "0dd37e445d74a430"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T18:38:00Z",
+    "state": "pending",
+    "title": "The Chancellor of Vanderbilt University Sets a Good Example",
     "topic_id": "us-politics"
   },
   {
@@ -12128,6 +12144,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-13T18:48:36.228148Z",
+    "id": "t676c5866e947",
+    "item_ids": [
+      "db7e169a5c61c424"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T18:41:00Z",
+    "state": "pending",
+    "title": "Long Lines for Medical Care",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T06:48:28.734938Z",
     "id": "t67a6d3b09748",
     "item_ids": [
@@ -16099,12 +16127,13 @@
     "created_at": "2026-12-11T01:48:40.269738Z",
     "id": "t90435dc0a333",
     "item_ids": [
-      "c1fbcd1bad3cfdf9"
+      "c1fbcd1bad3cfdf9",
+      "d939d8830851be0b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T00:11:13Z",
-    "state": "pending",
-    "title": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy",
+    "last_item_at": "2026-12-13T18:36:10Z",
+    "state": "active",
+    "title": "Israel · Trump",
     "topic_id": "world-news"
   },
   {
@@ -25036,12 +25065,13 @@
       "fb6c0bd8d1b93fd4",
       "23757c347b229a9e",
       "ca160eb3460885ac",
-      "677cb9554e2724af"
+      "677cb9554e2724af",
+      "ac0de306b8b1f68f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T22:29:00Z",
+    "last_item_at": "2026-12-13T18:43:00Z",
     "state": "active",
-    "title": "Anthropic · AI · Use · Work",
+    "title": "Anthropic · AI · Intelligence · Work",
     "topic_id": "us-politics"
   },
   {
@@ -28353,6 +28383,18 @@
     "last_item_at": "2026-11-22T09:09:42.410739Z",
     "state": "pending",
     "title": "Does electrical stimulation of the leg muscles improve muscle structure and function in adults with kidney failure undergoing dialysis?",
+    "topic_id": "health-sleep"
+  },
+  {
+    "created_at": "2026-12-13T18:48:36.228148Z",
+    "id": "tfb9acf08e7be",
+    "item_ids": [
+      "60d3ec3470a3bf3c"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-13T17:34:55Z",
+    "state": "pending",
+    "title": "The 2026 Sweat Holiday Book List",
     "topic_id": "health-sleep"
   },
   {
