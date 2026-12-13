@@ -12,19 +12,19 @@
     "last_modified": "Sat, 12 Dec 2026 12:11:14 GMT"
   },
   "https://deepmind.google/blog/rss.xml": {
-    "etag": "\"FbyhtA\"",
+    "etag": "\"ccKUaA\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"9f8f-S5xmk48Ybrtmw/4zRELWRtsnXy8\"",
+    "etag": "W/\"9fb9-i3cHSmAbjA359AI1Y/A8zoCz+MY\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f7f4-aYmIZPySqIFH+RBMPyGdTQZcBF0\"",
+    "etag": "W/\"f7f4-pE0/h7F/+u5WE2ggjj8POfmxBlk\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"c6c1-elsGwQ02Jg9pfIxUsR4IIOOfk4Y\"",
+    "etag": "W/\"c69e-5UTFUluMVnxB1zsNsdpbWPN6xRg\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
@@ -32,23 +32,19 @@
     "last_modified": "Sat, 12 Dec 2026 23:22:24 GMT"
   },
   "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss": {
-    "etag": "W/\"b458-m7megMswJbj0BUSo5FL22yHfj1o\"",
+    "etag": "W/\"b44a-5jpqcla8QUE1CpoV5p+tku/o/kM\"",
     "last_modified": null
   },
   "https://flipboard.com/@associatedpress/u.s.-news-lhl4uphvz.rss": {
-    "etag": "W/\"b343-KJmxFtDptwwXzttiR2T1ohhkesY\"",
+    "etag": "W/\"b56f-U/EmtKXH6+l/pw5Cjw5rxiBjkKg\"",
     "last_modified": null
   },
   "https://hnrss.org/frontpage?points=200": {
     "etag": null,
-    "last_modified": "Sat, 12 Dec 2026 21:44:48 GMT"
-  },
-  "https://latent.space/feeds/news.xml": {
-    "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 02:44:09 GMT"
+    "last_modified": "Sat, 12 Dec 2026 22:48:46 GMT"
   },
   "https://newsletter.pragmaticengineer.com/feed": {
-    "etag": "W/\"b18fc-efJR+yzabafON0PwR1zaOSAxNK0\"",
+    "etag": "W/\"b18fc-MCn/4YuLJdZLGbC7pZf6uEusqAA\"",
     "last_modified": null
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml": {
@@ -89,10 +85,10 @@
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Sun, 13 Dec 2026 02:48:31 GMT"
+    "last_modified": "Sun, 13 Dec 2026 03:48:52 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
-    "etag": "W/\"e16f5-bTJVyOkPeONx/49ALex/QUlzBFc\"",
+    "etag": "W/\"e16f5-Brb7PliKHiuu3BeYRZn+QkN1uAo\"",
     "last_modified": null
   },
   "https://www.rtings.com/latest-rss.xml": {
@@ -112,7 +108,7 @@
     "last_modified": null
   },
   "https://www.theverge.com/rss/installer-newsletter/index.xml": {
-    "etag": "W/\"13565c8a35df1bba5d3bb200d99f4474\"",
+    "etag": "W/\"23bb860c51c7f060ce5b6579fe0bb079\"",
     "last_modified": null
   },
   "https://www.theverge.com/rss/reviews/index.xml": {

@@ -3074,10 +3074,11 @@
       "009ffdb299a1cd12",
       "667aaa01148dbc6b",
       "e1fe6d09346ee527",
-      "9405420b7fdceef7"
+      "9405420b7fdceef7",
+      "b927c15a347b772c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T10:02:03Z",
+    "last_item_at": "2026-12-13T03:40:48Z",
     "state": "active",
     "title": "Democrats · House · Largest · Seats",
     "topic_id": "us-politics"
@@ -3765,12 +3766,13 @@
     "item_ids": [
       "32c63d1205433a82",
       "1bb8ecbd5606b57f",
-      "2de2ae6c15c7443a"
+      "2de2ae6c15c7443a",
+      "995435a8f6d70f9c"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-25T05:37:25Z",
-    "state": "dormant",
-    "title": "Xi · Shanghai · Party · Leader",
+    "last_item_at": "2026-12-13T03:00:00Z",
+    "state": "active",
+    "title": "Xi · Shanghai · Boss · Party",
     "topic_id": "world-news"
   },
   {
