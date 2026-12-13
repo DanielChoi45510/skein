@@ -439,10 +439,11 @@
       "69b81f251e18d584",
       "9414c901371f24c9",
       "a39b2a4e26cf99ea",
-      "b0dab7bc07bbc356"
+      "b0dab7bc07bbc356",
+      "f64c9f2ac4e40c50"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T19:35:00Z",
+    "last_item_at": "2026-12-13T01:00:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -5317,6 +5318,18 @@
     "state": "pending",
     "title": "'Lock the clock' effort to make daylight saving time permanent slows passage of US government funding bill",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-13T01:48:38.790993Z",
+    "id": "t299e7554d811",
+    "item_ids": [
+      "072f3c385730ead7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-12T17:02:50Z",
+    "state": "pending",
+    "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-01T19:48:47.589824Z",
@@ -10582,12 +10595,13 @@
     "created_at": "2026-12-11T05:48:31.902804Z",
     "id": "t597d26a23f3d",
     "item_ids": [
-      "309b6646a1e06beb"
+      "309b6646a1e06beb",
+      "f0f1a46e44ab1e21"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T05:01:08Z",
-    "state": "pending",
-    "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
+    "last_item_at": "2026-12-13T00:00:00Z",
+    "state": "active",
+    "title": "These Two Women Are Driving Europe’s Rightward Shift",
     "topic_id": "world-news"
   },
   {
@@ -28329,7 +28343,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T00:26:50Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Germany · Far-right · AfD · Power",
     "topic_id": "world-news"
   },
