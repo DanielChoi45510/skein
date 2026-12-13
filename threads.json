@@ -6595,7 +6595,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T08:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "OpenAI · Frontier · Anthropic · AI",
     "topic_id": "ai-news"
   },
@@ -20897,7 +20897,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T08:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "The First SCOTUS Decision of the Term",
     "topic_id": "us-politics"
   },
