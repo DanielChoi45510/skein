@@ -3364,12 +3364,13 @@
     "item_ids": [
       "fe80ac89ecd7b3a0",
       "42fb291d24878696",
-      "a5a9e0531b05dca1"
+      "a5a9e0531b05dca1",
+      "b53097cfb1bcacd7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T17:29:40Z",
+    "last_item_at": "2026-12-13T17:28:15Z",
     "state": "active",
-    "title": "Trump · Xi",
+    "title": "Trump · Meeting · Xi",
     "topic_id": "world-news"
   },
   {
@@ -5213,7 +5214,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T19:29:32Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Google · Gemini · 4",
     "topic_id": "ai-news"
   },
@@ -5999,12 +6000,13 @@
     "created_at": "2026-12-13T07:48:41.636665Z",
     "id": "t2e9d9a79ba2b",
     "item_ids": [
-      "8213bee8432fcca2"
+      "8213bee8432fcca2",
+      "905b6761e0109a02"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T07:05:42Z",
-    "state": "pending",
-    "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
+    "last_item_at": "2026-12-13T19:02:42Z",
+    "state": "active",
+    "title": "Bondi · Australia",
     "topic_id": "world-news"
   },
   {
@@ -6498,7 +6500,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T19:02:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "China · AI",
     "topic_id": "world-news"
   },
@@ -17553,6 +17555,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-13T19:48:45.385050Z",
+    "id": "t9c920fc58ebb",
+    "item_ids": [
+      "a57ccb9d49f0338e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T12:53:24Z",
+    "state": "pending",
+    "title": "How a cap on credit cards would impact borrowers and rewards programs",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t9c933057dc87",
     "item_ids": [
@@ -18411,6 +18425,18 @@
     "state": "active",
     "title": "Judge · Blocks · Trump · Administration",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-13T19:48:45.385050Z",
+    "id": "ta4a2c10c2e1e",
+    "item_ids": [
+      "cfa68618ad1e5ddb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T14:48:02Z",
+    "state": "pending",
+    "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-08T10:48:26.323866Z",
@@ -19512,6 +19538,18 @@
     "state": "pending",
     "title": "The 10 Best Albums of 2026",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-13T19:48:45.385050Z",
+    "id": "tad1afcbf3931",
+    "item_ids": [
+      "e7b267bbc2342f7e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T17:11:04Z",
+    "state": "pending",
+    "title": "Johnson says he's assessing whether he can have 'a bigger influence on things' from outside Congress",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -22296,6 +22334,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-13T19:48:45.385050Z",
+    "id": "tc60c88ce9a99",
+    "item_ids": [
+      "3b0cbddda0c10553"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T14:59:21Z",
+    "state": "pending",
+    "title": "Fighters loyal to former state president take control of the Somali city of Baidoa",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-29T13:48:40.377927Z",
     "id": "tc61746c68609",
     "item_ids": [
@@ -24100,12 +24150,13 @@
       "dbf79343294f2698",
       "acc21b1677425d8e",
       "cdff14c812e0e7aa",
-      "28f14670ef20f05d"
+      "28f14670ef20f05d",
+      "d5522ce08ddc9026"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T15:01:00Z",
+    "last_item_at": "2026-12-13T18:53:00Z",
     "state": "active",
-    "title": "WSJ Opinion: The Fed’s Inflation Fight",
+    "title": "Fed · Inflation",
     "topic_id": "us-politics"
   },
   {
@@ -24208,7 +24259,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T18:59:28Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "How Terrorists Are Weaponizing A.I.",
     "topic_id": "us-politics"
   },
@@ -24678,12 +24729,14 @@
       "422600a668735568",
       "b468a57c85765764",
       "28ae4668ffb7dceb",
-      "7050bcf7566db10d"
+      "7050bcf7566db10d",
+      "943dc58a11f90567",
+      "b94036e30c9eb6ab"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T15:01:31Z",
+    "last_item_at": "2026-12-13T17:21:17Z",
     "state": "active",
-    "title": "Serbian · Factory · Serbia · Blast",
+    "title": "Serbian · Blast · Factory · Serbia",
     "topic_id": "world-news"
   },
   {
@@ -24940,12 +24993,13 @@
     "id": "tde154876001d",
     "item_ids": [
       "f913c42c5feb893b",
-      "0cefc0a46ea47923"
+      "0cefc0a46ea47923",
+      "9c99447a6bf14b80"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T15:02:00Z",
+    "last_item_at": "2026-12-13T19:19:14Z",
     "state": "active",
-    "title": "WSJ Opinion: On The World Stage",
+    "title": "Trump · G20",
     "topic_id": "world-news"
   },
   {
@@ -26932,7 +26986,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T18:57:04Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Drone · Colombia · Attack · President",
     "topic_id": "world-news"
   },
@@ -27190,6 +27244,18 @@
     "state": "pending",
     "title": "US daily air passengers top 3 million for first time since November 2025",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-13T19:48:45.385050Z",
+    "id": "tf2ef6057e0c1",
+    "item_ids": [
+      "28276e18e4a8ba92"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T17:37:43Z",
+    "state": "pending",
+    "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-04T11:48:30.363237Z",
