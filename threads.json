@@ -26527,6 +26527,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-13T04:48:42.571693Z",
+    "id": "tef9b700d49e1",
+    "item_ids": [
+      "50f14314eeaed36d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T04:28:18Z",
+    "state": "pending",
+    "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-10T23:48:28.476486Z",
     "id": "tefa3fd73afeb",
     "item_ids": [
