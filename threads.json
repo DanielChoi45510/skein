@@ -2826,7 +2826,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T02:17:31Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Taiwan · Elections · Beijing · China",
     "topic_id": "world-news"
   },
@@ -21008,7 +21008,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T02:07:07Z",
-    "state": "active",
+    "state": "cooling",
     "title": "House · Passes · Bill",
     "topic_id": "us-politics"
   },
@@ -24720,7 +24720,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T01:57:19Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Robot · China",
     "topic_id": "world-news"
   },
@@ -26624,7 +26624,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T02:41:44Z",
-    "state": "active",
+    "state": "cooling",
     "title": "American · Bar · Association · Law",
     "topic_id": "us-politics"
   },
