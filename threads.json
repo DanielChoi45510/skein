@@ -7347,7 +7347,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-29T22:28:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Reading · Tea · Leaves · Free",
     "topic_id": "world-news"
   },
@@ -9841,7 +9841,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T22:41:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Hasan · Fort · Hood · Execution",
     "topic_id": "world-news"
   },
@@ -11304,12 +11304,13 @@
       "812322b76008ba03",
       "0377ef84a0e9eaf7",
       "a784a5303c5054c8",
-      "319eda35164f606a"
+      "319eda35164f606a",
+      "e778e8e8502a35e8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T04:30:34Z",
+    "last_item_at": "2026-12-13T22:16:51Z",
     "state": "active",
-    "title": "GPT-6.2 · GPT-6.3 · Astra · Model",
+    "title": "GPT-6.3 · GPT-6.2 · Astra · Video",
     "topic_id": "ai-news"
   },
   {
@@ -11992,6 +11993,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-13T22:48:37.207533Z",
+    "id": "t65b4604fc954",
+    "item_ids": [
+      "6a0478f117dc2c44"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T21:59:12Z",
+    "state": "pending",
+    "title": "Philadelphia to Host 2028 Democratic National Convention",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-12T11:48:38.570874Z",
     "id": "t65bdf6369c77",
     "item_ids": [
@@ -12366,6 +12379,18 @@
     "state": "pending",
     "title": "Flu Cases Are Rising in the U.S. Here’s What to Expect This Season.",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-12-13T22:48:37.207533Z",
+    "id": "t69c0595218e8",
+    "item_ids": [
+      "0a10a67bbaec4888"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T22:14:02Z",
+    "state": "pending",
+    "title": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -15526,7 +15551,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T22:12:08Z",
-    "state": "active",
+    "state": "cooling",
     "title": "El · Record-Breaking · Ni · Global",
     "topic_id": "world-news"
   },
@@ -17220,7 +17245,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T22:41:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Biden vs. Librarians",
     "topic_id": "us-politics"
   },
@@ -19585,12 +19610,13 @@
     "created_at": "2026-12-13T19:48:45.385050Z",
     "id": "tad1afcbf3931",
     "item_ids": [
-      "e7b267bbc2342f7e"
+      "e7b267bbc2342f7e",
+      "4a6284b1ca6084f2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T17:11:04Z",
-    "state": "pending",
-    "title": "Johnson says he's assessing whether he can have 'a bigger influence on things' from outside Congress",
+    "last_item_at": "2026-12-13T22:02:29Z",
+    "state": "active",
+    "title": "Johnson · Congress",
     "topic_id": "us-politics"
   },
   {
@@ -24355,12 +24381,13 @@
       "b00089b97eaf7a16",
       "986670053c8a1428",
       "6aff1a69cc4054b7",
-      "53b39b8a05234e37"
+      "53b39b8a05234e37",
+      "77ea6f75cd98933a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T10:01:37Z",
+    "last_item_at": "2026-12-13T22:44:25Z",
     "state": "active",
-    "title": "China · Trump · Trade · Tariffs",
+    "title": "China · Trade · Tariffs · Trump",
     "topic_id": "world-news"
   },
   {
@@ -25884,6 +25911,18 @@
     "state": "dormant",
     "title": "U.S · Hormuz",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-13T22:48:37.207533Z",
+    "id": "te7413850bebc",
+    "item_ids": [
+      "d751d2796df5e043"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T19:39:58Z",
+    "state": "pending",
+    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-08T14:48:38.857917Z",
@@ -27421,7 +27460,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T22:37:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Jensen · Huang",
     "topic_id": "us-politics"
   },
@@ -28260,7 +28299,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T21:59:56Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Google · Gemini · AI",
     "topic_id": "ai-news"
   },
