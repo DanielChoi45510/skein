@@ -154,7 +154,8 @@
       "1f354ea9bbfb0f31",
       "a3d6dc42eb5686e5",
       "5f3dd51b6df8c2dc",
-      "5eee7fd323686653"
+      "5eee7fd323686653",
+      "8292c80e7f653dcf"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-13T13:45:51Z",
@@ -1440,6 +1441,18 @@
     "last_item_at": "2026-12-03T22:01:10Z",
     "state": "cooling",
     "title": "Carney · Climate",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-13T23:48:40.344991Z",
+    "id": "t064aeac854d1",
+    "item_ids": [
+      "eef1b78c3ec90cd1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T23:34:11Z",
+    "state": "pending",
+    "title": "Should India's bank customers be worried about their money?",
     "topic_id": "world-news"
   },
   {
@@ -6554,7 +6567,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T23:22:15Z",
-    "state": "active",
+    "state": "cooling",
     "title": "House · Trump · Iran · War",
     "topic_id": "us-politics"
   },
@@ -12629,7 +12642,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T23:07:34Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Chinese · Car · Ban · House",
     "topic_id": "us-politics"
   },
@@ -12726,7 +12739,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T22:57:28Z",
-    "state": "active",
+    "state": "cooling",
     "title": "House · Bill · College · Sports",
     "topic_id": "us-politics"
   },
@@ -15066,6 +15079,18 @@
     "state": "pending",
     "title": "Russia grasps US offer on European security to revive old demands",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-13T23:48:40.344991Z",
+    "id": "t84ced324066b",
+    "item_ids": [
+      "ffb159eb4751dd8f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T23:29:41Z",
+    "state": "pending",
+    "title": "Australian prime minister urges human control of AI amid wave of cyberattacks",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-26T00:48:38.780474Z",
@@ -26864,7 +26889,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T23:15:04Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Bill · Contractors · House · Trump",
     "topic_id": "us-politics"
   },
@@ -27263,7 +27288,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T23:01:44Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump · Republicans · Nvidia · America",
     "topic_id": "us-politics"
   },
