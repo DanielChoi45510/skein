@@ -5242,7 +5242,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T21:08:03Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Here are some of the challenges Eisenkot’s minority government will face.",
     "topic_id": "world-news"
   },
@@ -8766,7 +8766,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T21:01:11Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Administration · Tariffs · Trump",
     "topic_id": "us-politics"
   },
@@ -11737,7 +11737,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T20:56:56Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Suspended UFC coach and 2 fighters charged in scheme to help sports bettors",
     "topic_id": "us-politics"
   },
@@ -16677,6 +16677,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-13T21:48:22.692209Z",
+    "id": "t952ec5b3cd47",
+    "item_ids": [
+      "3c02ce52d7feb673"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T21:40:00Z",
+    "state": "pending",
+    "title": "The IMF Raids the Trump Treasury",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-01T00:48:30.028723Z",
     "id": "t9536dd5fd235",
     "item_ids": [
@@ -20390,7 +20402,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T21:17:19Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Huang · Nvidia · Jensen · China",
     "topic_id": "world-news"
   },
@@ -24763,10 +24775,11 @@
       "943dc58a11f90567",
       "b94036e30c9eb6ab",
       "5533e537215d79c7",
-      "6fa460eba916ca1a"
+      "6fa460eba916ca1a",
+      "ff4665a6b12f078e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T20:42:13Z",
+    "last_item_at": "2026-12-13T21:10:00Z",
     "state": "active",
     "title": "Serbia · Serbian · Blast · Factory",
     "topic_id": "world-news"
@@ -25152,10 +25165,11 @@
       "23757c347b229a9e",
       "ca160eb3460885ac",
       "677cb9554e2724af",
-      "ac0de306b8b1f68f"
+      "ac0de306b8b1f68f",
+      "eba54dab98e68822"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T18:43:00Z",
+    "last_item_at": "2026-12-13T20:57:00Z",
     "state": "active",
     "title": "Anthropic · AI · Intelligence · Work",
     "topic_id": "us-politics"
@@ -25297,6 +25311,18 @@
     "state": "pending",
     "title": "Schumer accuses Nvidia CEO of violating US export control law",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-13T21:48:22.692209Z",
+    "id": "te08798bed7ab",
+    "item_ids": [
+      "e12bbbc6998073e3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T21:45:00Z",
+    "state": "pending",
+    "title": "Opinion | Will NATO Intercept Putin’s Missiles?",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-05T12:48:33.104052Z",
@@ -25470,6 +25496,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-13T21:48:22.692209Z",
+    "id": "te319413db66d",
+    "item_ids": [
+      "bedf90e080a84620"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T11:30:43Z",
+    "state": "pending",
+    "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T20:20:33.012568Z",
     "id": "te32e0d9c590a",
     "item_ids": [
@@ -25542,6 +25580,18 @@
     "state": "pending",
     "title": "India flags positive signs from US trade talks in New Delhi",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-13T21:48:22.692209Z",
+    "id": "te38e998e2d41",
+    "item_ids": [
+      "b60a68d83a05cda3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T20:58:00Z",
+    "state": "pending",
+    "title": "Work Gives More Than Charity",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-26T14:48:40.987353Z",
@@ -27704,6 +27754,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-13T21:48:22.692209Z",
+    "id": "tf59a61b3cda6",
+    "item_ids": [
+      "8367a9e8173e63ae"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T21:01:00Z",
+    "state": "pending",
+    "title": "A New Church Committee",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T17:48:40.558263Z",
     "id": "tf5b70df078cc",
     "item_ids": [
@@ -28508,6 +28570,18 @@
     "topic_id": "health-sleep"
   },
   {
+    "created_at": "2026-12-13T21:48:22.692209Z",
+    "id": "tfba04f8d00d8",
+    "item_ids": [
+      "37ac7f9b425dcf30"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T21:47:00Z",
+    "state": "pending",
+    "title": "The Age of Social Security Reform",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T16:48:35.825333Z",
     "id": "tfbb7ab65acad",
     "item_ids": [
@@ -28555,7 +28629,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-10T21:28:16Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Jensen · Trump · Huang · Nvidia",
     "topic_id": "ai-news"
   },
