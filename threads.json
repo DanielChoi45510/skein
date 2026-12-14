@@ -778,10 +778,11 @@
       "c28e22fa612fab1a",
       "69d9a32b78cf88c2",
       "ecb35a2fcd1b0c35",
-      "1089c4638529ba14"
+      "1089c4638529ba14",
+      "36e8399e7183a3e1"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T01:08:00Z",
+    "last_item_at": "2026-12-14T06:46:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -2568,6 +2569,18 @@
     "state": "dormant",
     "title": "Trump Administration Pauses Joint Operations With Ecuador",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T06:48:43.808272Z",
+    "id": "t0f8a203879b3",
+    "item_ids": [
+      "d095f60bc9932068"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T05:26:16Z",
+    "state": "pending",
+    "title": "Merriam-Webster declares 'agency' its word of the year",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-08T23:48:30.998005Z",
@@ -16228,12 +16241,13 @@
     "item_ids": [
       "28043a1c72c1b1c1",
       "a8b770a4c4648968",
-      "11f16d88a811cf42"
+      "11f16d88a811cf42",
+      "65dccf22fac3039e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T11:00:00Z",
-    "state": "cooling",
-    "title": "Republicans · Vance · Health · Care",
+    "last_item_at": "2026-12-14T06:01:00Z",
+    "state": "active",
+    "title": "Republicans · Right · Health · Care",
     "topic_id": "us-politics"
   },
   {
@@ -16255,12 +16269,13 @@
       "c1fbcd1bad3cfdf9",
       "d939d8830851be0b",
       "fc594bf32258ea13",
-      "133a19abe67f0abd"
+      "133a19abe67f0abd",
+      "ca200ec9d903038b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T20:26:00Z",
+    "last_item_at": "2026-12-14T05:17:58Z",
     "state": "active",
-    "title": "Trump · Host · Israeli · Eisenkot",
+    "title": "Trump · Host · Israeli · Florida",
     "topic_id": "world-news"
   },
   {
@@ -20205,12 +20220,13 @@
       "8034c8061a82790b",
       "af46a2bd0a2fe82e",
       "cf756bab66e72885",
-      "336bdee3a965b88a"
+      "336bdee3a965b88a",
+      "60078e4d4708974d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T23:26:57Z",
-    "state": "cooling",
-    "title": "Chips · AI · Chinese · Nvidia",
+    "last_item_at": "2026-12-14T06:00:04Z",
+    "state": "active",
+    "title": "A.I · AI · Chinese · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -20562,6 +20578,18 @@
     "state": "pending",
     "title": "I gave Claude a $100 drone and some instructions",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-14T06:48:43.808272Z",
+    "id": "tb311439e646f",
+    "item_ids": [
+      "88f70dc49c9e9ae6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T06:38:01Z",
+    "state": "pending",
+    "title": "Nigeria ranks world's second-deadliest conflict zone after Ukraine",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-05T08:48:38.207813Z",
@@ -21497,6 +21525,18 @@
     "state": "pending",
     "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-14T06:48:43.808272Z",
+    "id": "tbbd6a7dec919",
+    "item_ids": [
+      "331992b6272e2103"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T06:02:00Z",
+    "state": "pending",
+    "title": "The Israeli Government Nobody Thought Possible",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -22621,12 +22661,13 @@
     "created_at": "2026-12-14T02:48:43.691812Z",
     "id": "tc71827c499ca",
     "item_ids": [
-      "d5bf3c95c75b4286"
+      "d5bf3c95c75b4286",
+      "c8729282d2a0c01c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T02:39:43Z",
-    "state": "pending",
-    "title": "39 dead in earthquake in north-west China - state media",
+    "last_item_at": "2026-12-14T06:25:06Z",
+    "state": "active",
+    "title": "Earthquake · China",
     "topic_id": "world-news"
   },
   {
@@ -23764,6 +23805,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-14T06:48:43.808272Z",
+    "id": "td1f3984811dd",
+    "item_ids": [
+      "002ee93c11ef8db0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T06:22:09Z",
+    "state": "pending",
+    "title": "Explainer: How will South Korea's unprecedented impeachment trial of its chief justice unfold?",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T12:48:38.359677Z",
     "id": "td20199cf1674",
     "item_ids": [
@@ -24133,6 +24186,18 @@
     "last_item_at": "2026-11-23T10:43:19Z",
     "state": "pending",
     "title": "Hundreds of German schools received bomb threats, Bild reports",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T06:48:43.808272Z",
+    "id": "td5255fbcf687",
+    "item_ids": [
+      "f18c5403db9f255f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T06:26:44Z",
+    "state": "pending",
+    "title": "Taiwan says US military exchanges form 'cornerstone' of regional peace",
     "topic_id": "world-news"
   },
   {
@@ -24936,7 +25001,8 @@
       "b94036e30c9eb6ab",
       "5533e537215d79c7",
       "6fa460eba916ca1a",
-      "ff4665a6b12f078e"
+      "ff4665a6b12f078e",
+      "2bd8e38e262fc731"
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T21:10:00Z",
@@ -25211,12 +25277,14 @@
     "item_ids": [
       "f913c42c5feb893b",
       "0cefc0a46ea47923",
-      "9c99447a6bf14b80"
+      "9c99447a6bf14b80",
+      "1db0444a0473affb",
+      "4a51efe81506dca0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T19:19:14Z",
+    "last_item_at": "2026-12-14T06:35:43Z",
     "state": "active",
-    "title": "Trump · G20",
+    "title": "Trump · World · Florida · G20",
     "topic_id": "world-news"
   },
   {
@@ -26622,7 +26690,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T06:29:27Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
     "topic_id": "world-news"
   },
@@ -27242,12 +27310,13 @@
       "0e9fd7bdc04224b9",
       "1822493909a15bae",
       "f41d0744355e1249",
-      "b024169e2ea6026a"
+      "b024169e2ea6026a",
+      "d78cac87fee8c0c1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T02:41:44Z",
-    "state": "cooling",
-    "title": "American · Bar · Association · Law",
+    "last_item_at": "2026-12-14T05:01:07Z",
+    "state": "active",
+    "title": "Law · American · Bar · Association",
     "topic_id": "us-politics"
   },
   {
@@ -28799,6 +28868,18 @@
     "last_item_at": "2026-12-02T19:15:00Z",
     "state": "pending",
     "title": "NEWSLETTER: Is the US-Saudi bond starting to crack?",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T06:48:43.808272Z",
+    "id": "tfbc64e7f00cc",
+    "item_ids": [
+      "1fdd84a5e70252da"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T05:18:43Z",
+    "state": "pending",
+    "title": "Somalia's national airline takes off again after 35 years on the ground",
     "topic_id": "world-news"
   },
   {
