@@ -512,10 +512,11 @@
       "9fe67270921f4485",
       "75d058a9771e0bdd",
       "e154104900329b96",
-      "d988abd422617d5a"
+      "d988abd422617d5a",
+      "7cacf32fe1a55f66"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T11:58:00Z",
+    "last_item_at": "2026-12-14T18:42:00Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -1185,10 +1186,11 @@
       "6315c2edc4b777e7",
       "f6832f4a62e586f7",
       "cff4a3a30a0d511d",
-      "67e068794cf26fbb"
+      "67e068794cf26fbb",
+      "8f82dd7a96c7c0f0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T18:42:00Z",
+    "last_item_at": "2026-12-14T18:13:00Z",
     "state": "active",
     "title": "JD · Vance",
     "topic_id": "us-politics"
@@ -3056,6 +3058,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-14T18:48:39.621538Z",
+    "id": "t137ba9071be7",
+    "item_ids": [
+      "8693c7ddc449773a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T14:59:43Z",
+    "state": "pending",
+    "title": "Belgian parties divided over way forward after government's collapse",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T20:48:43.777103Z",
     "id": "t13acc2f81a9d",
     "item_ids": [
@@ -4455,7 +4469,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T18:19:19Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Ultraprocessed · Food",
     "topic_id": "us-politics"
   },
@@ -8069,6 +8083,18 @@
     "state": "cooling",
     "title": "Bangladesh · Hasina · Planned · Return",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T18:48:39.621538Z",
+    "id": "t3e2edaac2b62",
+    "item_ids": [
+      "5410625b4f9dcddc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T00:00:00Z",
+    "state": "pending",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-29T11:48:24.580678Z",
@@ -15027,10 +15053,11 @@
       "f3fb72ae826ec7cd",
       "0b5201dbbcb9a2d9",
       "3118e39d49838ece",
-      "d5a9a326c153e7e2"
+      "d5a9a326c153e7e2",
+      "5e5d73f58c030a53"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T16:23:19Z",
+    "last_item_at": "2026-12-14T18:26:37Z",
     "state": "active",
     "title": "Putin · Russia · Ukraine · Trump",
     "topic_id": "world-news"
@@ -15532,6 +15559,18 @@
     "last_item_at": "2026-11-25T16:42:11Z",
     "state": "pending",
     "title": "Trump's accounts traded Nvidia shares 44 times this year, records show",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T18:48:39.621538Z",
+    "id": "t8500de1e7c8a",
+    "item_ids": [
+      "ab144cfe2e67a8c6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T18:12:00Z",
+    "state": "pending",
+    "title": "Opinion | Iraq Surge Has Lessons for Iran War",
     "topic_id": "world-news"
   },
   {
@@ -18638,12 +18677,13 @@
       "743238f750f4db50",
       "e81fbc4ba66d4c7e",
       "83577d73a11b7d0b",
-      "d68b9811c6bd1358"
+      "d68b9811c6bd1358",
+      "950dec832abb9774"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T07:50:07Z",
+    "last_item_at": "2026-12-14T14:15:12Z",
     "state": "active",
-    "title": "Canada · India · Trade · Modi",
+    "title": "India · Canada · Trade · Modi",
     "topic_id": "world-news"
   },
   {
@@ -22774,6 +22814,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-14T18:48:39.621538Z",
+    "id": "tc2e25fabdced",
+    "item_ids": [
+      "b51abb30b89b27d7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T18:32:19Z",
+    "state": "pending",
+    "title": "Apple’s iOS 27.3 update expands Siri AI",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T12:34:08.686149Z",
     "id": "tc3327beb07e5",
     "item_ids": [
@@ -24109,6 +24161,18 @@
     "state": "pending",
     "title": "The Reality of Being Disabled",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T18:48:39.621538Z",
+    "id": "tcfa52ff9bba8",
+    "item_ids": [
+      "a8f9f6b7470cac8a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T17:37:01Z",
+    "state": "pending",
+    "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-27T15:48:29.653356Z",
@@ -26305,6 +26369,18 @@
     "topic_id": "jobs-market"
   },
   {
+    "created_at": "2026-12-14T18:48:39.621538Z",
+    "id": "te2a009983621",
+    "item_ids": [
+      "43624d293b903b7c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T17:55:28Z",
+    "state": "pending",
+    "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-06T21:48:31.367116Z",
     "id": "te2c84dcd9b49",
     "item_ids": [
@@ -27435,10 +27511,11 @@
       "9508a9d8e11f3176",
       "d10013604e3ab7b2",
       "112f793b639aa215",
-      "110f045c1cac7336"
+      "110f045c1cac7336",
+      "42d022b852e156ee"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-14T16:13:01Z",
+    "last_item_at": "2026-12-14T18:18:46Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
@@ -27578,10 +27655,13 @@
       "84759355332e7489",
       "9ee89ec21bad2fc3",
       "83cbdf49995b9dd7",
-      "f22c0a90b2d79c2a"
+      "f22c0a90b2d79c2a",
+      "c5e246b5e90fef6d",
+      "c8a1dcfb34c1776e",
+      "cfc261f44fb02b3f"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-14T16:34:59Z",
+    "last_item_at": "2026-12-14T18:25:43Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -27600,10 +27680,11 @@
       "c84e60ded1206b94",
       "220495436d184fe8",
       "567831e7d25e1773",
-      "2d13c4721c98829e"
+      "2d13c4721c98829e",
+      "c9fe02240a7f6b9c"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-10T16:51:19Z",
+    "last_item_at": "2026-12-14T18:13:12Z",
     "state": "active",
     "title": "Tablets",
     "topic_id": "tech-trackers"
@@ -27635,10 +27716,12 @@
       "a2c4d47d0945aec8",
       "3f0ff329a53d5089",
       "cc9afb033e3a38da",
-      "da48878374f7242b"
+      "da48878374f7242b",
+      "eadba0db6a0aaed2",
+      "c59e53baca9ecc7d"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-13T15:24:39Z",
+    "last_item_at": "2026-12-14T18:18:13Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
