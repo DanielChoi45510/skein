@@ -229,10 +229,11 @@
       "c9d3b747f9470347",
       "b56cf78b09be004b",
       "2ca45cab6eba6eb1",
-      "cdebaaa2cd338423"
+      "cdebaaa2cd338423",
+      "4ae404210be5ef74"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T18:50:00Z",
+    "last_item_at": "2026-12-13T23:58:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -641,10 +642,11 @@
       "4fae39bba4d895b3",
       "0913ef983e6fd363",
       "481aac6b03d09925",
-      "23e6043743bf9246"
+      "23e6043743bf9246",
+      "c13b6635612fcdcc"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-13T00:00:00Z",
+    "last_item_at": "2026-12-14T00:30:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -1451,7 +1453,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T23:34:11Z",
-    "state": "pending",
+    "state": "active",
     "title": "Should India's bank customers be worried about their money?",
     "topic_id": "world-news"
   },
@@ -11302,7 +11304,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T00:42:04Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Water · Treaty · Set · Expire",
     "topic_id": "world-news"
   },
@@ -12833,12 +12835,13 @@
     "item_ids": [
       "e5e0f8e941765e24",
       "3ced48759cada343",
-      "0e6e614183d594c7"
+      "0e6e614183d594c7",
+      "db37dedddeb8c20c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T21:56:30Z",
-    "state": "cooling",
-    "title": "Trump · Putin · G20",
+    "last_item_at": "2026-12-13T23:54:25Z",
+    "state": "active",
+    "title": "G20 · Trump · Putin",
     "topic_id": "world-news"
   },
   {
@@ -17768,6 +17771,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-14T00:48:44.884165Z",
+    "id": "t9d4eb66f9a94",
+    "item_ids": [
+      "1d695656a1c44e2c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T23:57:43Z",
+    "state": "pending",
+    "title": "China's Xi meets EU's Costa and von der Leyen in Miami",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T01:48:52.354824Z",
     "id": "t9d5a01eb2d27",
     "item_ids": [
@@ -19919,7 +19934,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T00:01:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump · War · Iran · Shutdown",
     "topic_id": "us-politics"
   },
@@ -23682,6 +23697,18 @@
     "topic_id": "jobs-market"
   },
   {
+    "created_at": "2026-12-14T00:48:44.884165Z",
+    "id": "td20fe1035378",
+    "item_ids": [
+      "edef6dd2ab7f1eab"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T00:39:37Z",
+    "state": "pending",
+    "title": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-07T00:48:39.417063Z",
     "id": "td2290c7c6e61",
     "item_ids": [
@@ -25583,6 +25610,18 @@
     "state": "pending",
     "title": "China's central bank to assess AI impact, keep policy supportive, governor says",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T00:48:44.884165Z",
+    "id": "te36f151a5df9",
+    "item_ids": [
+      "3c28032ff7b9d281"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T00:01:05Z",
+    "state": "pending",
+    "title": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-25T10:48:44.901744Z",
