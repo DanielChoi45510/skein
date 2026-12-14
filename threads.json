@@ -333,10 +333,12 @@
       "8feaa45c90c1cc24",
       "740960631be935cb",
       "5e1eec6af202111f",
-      "2bec44fb258a2806"
+      "2bec44fb258a2806",
+      "03a64be45715e3f6",
+      "5eb6c6195b09b2f1"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T01:11:00Z",
+    "last_item_at": "2026-12-14T07:07:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -646,10 +648,11 @@
       "0913ef983e6fd363",
       "481aac6b03d09925",
       "23e6043743bf9246",
-      "c13b6635612fcdcc"
+      "c13b6635612fcdcc",
+      "5ad9608297e4d527"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T00:30:00Z",
+    "last_item_at": "2026-12-14T06:56:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -4034,6 +4037,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-14T07:48:41.793344Z",
+    "id": "t1d2cfbc4576f",
+    "item_ids": [
+      "6d7fd75cdf98ac7b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T06:51:11Z",
+    "state": "pending",
+    "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T15:48:33.493735Z",
     "id": "t1d7faf813b57",
     "item_ids": [
@@ -6612,12 +6627,13 @@
       "e4fd97f775565ece",
       "27bf8c73f24f90f7",
       "487aca3bc2c704be",
-      "16e533138156726c"
+      "16e533138156726c",
+      "226951e61ddb7246"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T10:33:56Z",
+    "last_item_at": "2026-12-14T06:45:21Z",
     "state": "active",
-    "title": "Troops · Strike · Gaza · Mideast",
+    "title": "Troops · Gaza · Kuwait · Mideast",
     "topic_id": "world-news"
   },
   {
@@ -7358,6 +7374,18 @@
     "last_item_at": "2026-11-19T17:24:00Z",
     "state": "dormant",
     "title": "This Election Proves What We Knew on Race",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T07:48:41.793344Z",
+    "id": "t38bc360ad809",
+    "item_ids": [
+      "404cae7c691e370f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T06:57:45Z",
+    "state": "pending",
+    "title": "Race to find survivors as dozens feared trapped in India coal mine",
     "topic_id": "world-news"
   },
   {
@@ -8599,11 +8627,12 @@
       "cfb885e4436a4ad6",
       "e8eb596f5f26ccaf",
       "86f0c698c3afea0d",
-      "e34039c43513edb2"
+      "e34039c43513edb2",
+      "616f4c75dc585142"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T08:13:00Z",
-    "state": "dormant",
+    "last_item_at": "2026-12-14T07:20:00Z",
+    "state": "active",
     "title": "BOE · Inflation · Bailey · Sees",
     "topic_id": "world-news"
   },
@@ -10735,6 +10764,18 @@
     "state": "pending",
     "title": "Yes, 17M lines of Lean is a lot",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-14T07:48:41.793344Z",
+    "id": "t593bb162a5e2",
+    "item_ids": [
+      "4d145ead158ae5c7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T05:00:07Z",
+    "state": "pending",
+    "title": "David who? Little-known French conservative Lisnard gains momentum in presidential race",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-02T14:48:31.588161Z",
@@ -14053,6 +14094,18 @@
     "state": "cooling",
     "title": "Microsoft · AI",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-14T07:48:41.793344Z",
+    "id": "t7a0a06a4e5bb",
+    "item_ids": [
+      "ec92c9807b027929"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T07:33:08Z",
+    "state": "pending",
+    "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-25T18:48:30.856667Z",
@@ -22662,12 +22715,13 @@
     "id": "tc71827c499ca",
     "item_ids": [
       "d5bf3c95c75b4286",
-      "c8729282d2a0c01c"
+      "c8729282d2a0c01c",
+      "6723b80785aeb5eb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T06:25:06Z",
+    "last_item_at": "2026-12-14T06:58:43Z",
     "state": "active",
-    "title": "Earthquake · China",
+    "title": "Earthquake · Northwest · China · Kills",
     "topic_id": "world-news"
   },
   {
@@ -27283,12 +27337,13 @@
       "1b2bc75c868eacde",
       "e88e14133cb74987",
       "3c158a31338dc675",
-      "7d293ea58998d6bb"
+      "7d293ea58998d6bb",
+      "9ac89d1c5a12038e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T19:30:35Z",
+    "last_item_at": "2026-12-14T05:01:06Z",
     "state": "active",
-    "title": "Subway · Killing · China · Chef",
+    "title": "Killing · Chinese · Subway · Chef",
     "topic_id": "world-news"
   },
   {
