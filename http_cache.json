@@ -1,30 +1,30 @@
 {
   "https://9to5mac.com/feed/": {
-    "etag": "W/\"ffb9831d04058012cef502393fd96702\"",
-    "last_modified": "Mon, 14 Dec 2026 19:34:11 GMT"
+    "etag": "W/\"9192cb67ecc2b9a5ff863fb40a2677fb\"",
+    "last_modified": "Mon, 14 Dec 2026 20:41:31 GMT"
   },
   "https://antigravity.google/blog/rss.xml": {
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 05:20:12 GMT"
+    "last_modified": "Mon, 14 Dec 2026 20:07:02 GMT"
   },
   "https://arstechnica.com/ai/feed/": {
-    "etag": "\"569c9985835441ba2708c7ddb23a7f45\"",
-    "last_modified": "Mon, 14 Dec 2026 19:47:27 GMT"
+    "etag": "\"bb5c2d41a648f546aba37df19da9e42b\"",
+    "last_modified": "Mon, 14 Dec 2026 20:23:03 GMT"
   },
   "https://deepmind.google/blog/rss.xml": {
-    "etag": "\"kamAeQ\"",
+    "etag": "\"CJkJFg\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"a093-Jon54KdIf+7/mJ1kGzE1tOiGhaU\"",
+    "etag": "W/\"a26d-i1BSe/9JmPtVCL6S6vZXFH8qFJ4\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f94d-amhQzKENPnCnmVKZyLl46x91caE\"",
+    "etag": "W/\"f966-xF2eHsnOM5xgnrnR2YsLMIGZris\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"cc43-vKmTUjo4FIL1heMunPK3J/LYb9A\"",
+    "etag": "W/\"cc43-jIuKE0RxSVTUYUzPMSpIGGKhXYM\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
@@ -32,19 +32,19 @@
     "last_modified": "Mon, 14 Dec 2026 13:09:26 GMT"
   },
   "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss": {
-    "etag": "W/\"b311-DNdVFSi2BH1hipVoZ6KZMc6oLX8\"",
+    "etag": "W/\"b305-BF+sna0tWoJD3NQUhMR8BB/oa60\"",
     "last_modified": null
   },
   "https://flipboard.com/@associatedpress/u.s.-news-lhl4uphvz.rss": {
-    "etag": "W/\"b32b-nzPy4L1rIg6n1H+4l0dHfrKPpPU\"",
+    "etag": "W/\"b495-WzHivM+0HY6Q6xLBZUOaa2Gtn+0\"",
     "last_modified": null
   },
   "https://hnrss.org/frontpage?points=200": {
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 18:28:49 GMT"
+    "last_modified": "Mon, 14 Dec 2026 19:02:44 GMT"
   },
   "https://newsletter.pragmaticengineer.com/feed": {
-    "etag": "W/\"b18fc-8hPGYLH2jhauXzk2smcd2BuK8Gg\"",
+    "etag": "W/\"b18fc-BPJ/oMvZjaH6W/ARKymkxqmEDDA\"",
     "last_modified": null
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml": {
@@ -80,19 +80,19 @@
     "last_modified": "Wed, 09 Dec 2026 19:00:03 GMT"
   },
   "https://www.nationalreview.com/feed/": {
-    "etag": "W/\"07283108ea0af56b12648dcf1da491316adffbb363bad0c586267988c979889a\"",
+    "etag": "W/\"49b32f9d2844734b0cd3714be51d5b3249f2de60aaf4a3ecf71b2eea7a2a9f0d\"",
     "last_modified": null
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Mon, 14 Dec 2026 19:48:42 GMT"
+    "last_modified": "Mon, 14 Dec 2026 20:49:05 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
-    "etag": "W/\"e16f5-lTEjEkFyAckrIA0gPaIJvPKSWxQ\"",
+    "etag": "W/\"e16f5-CX+MJ2ccc4pwg9FttCuBDE/ExjU\"",
     "last_modified": null
   },
   "https://www.rtings.com/latest-rss.xml": {
-    "etag": "W/\"0994bb273e5c5160ecdcae8b065c3a94\"",
+    "etag": "W/\"60394d65bfb3c4790b1bebdcf70412f9\"",
     "last_modified": null
   },
   "https://www.strongerbyscience.com/feed/": {
@@ -104,15 +104,15 @@
     "last_modified": "Mon, 14 Dec 2026 19:25:31 GMT"
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-    "etag": "W/\"89b8d33ed467a92639c4f83e2ee18763\"",
+    "etag": "W/\"9e57eb750c794d0e2c7f37c2081a1897\"",
     "last_modified": null
   },
   "https://www.theverge.com/rss/installer-newsletter/index.xml": {
-    "etag": "W/\"2a2cd49e5c0467aefed85db01d2a05c9\"",
+    "etag": "W/\"6308d5e249af12eab70115b6fa46dcc7\"",
     "last_modified": null
   },
   "https://www.theverge.com/rss/reviews/index.xml": {
-    "etag": "W/\"2a2cd49e5c0467aefed85db01d2a05c9\"",
+    "etag": "W/\"8b3d4008614577fcf1069bd48c27c531\"",
     "last_modified": null
   }
 }

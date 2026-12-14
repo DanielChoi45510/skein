@@ -468,10 +468,11 @@
       "93bf94ee26f1d484",
       "292ce61156771106",
       "6d38b425e515134c",
-      "bb0c97c69967b60b"
+      "bb0c97c69967b60b",
+      "437df4001937dbba"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T11:41:00Z",
+    "last_item_at": "2026-12-14T19:51:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -1161,9 +1162,21 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T19:58:14Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "The A.I. Debt Pile, Explained",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T20:48:55.624593Z",
+    "id": "t031cedeb3c45",
+    "item_ids": [
+      "91c3253b30351c96"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T19:19:28Z",
+    "state": "pending",
+    "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-01T23:48:28.984623Z",
@@ -1187,10 +1200,11 @@
       "f6832f4a62e586f7",
       "cff4a3a30a0d511d",
       "67e068794cf26fbb",
-      "8f82dd7a96c7c0f0"
+      "8f82dd7a96c7c0f0",
+      "db7991a15a0a4134"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T18:13:00Z",
+    "last_item_at": "2026-12-14T19:30:00Z",
     "state": "active",
     "title": "JD · Vance",
     "topic_id": "us-politics"
@@ -3890,6 +3904,18 @@
     "state": "pending",
     "title": "Trump envoys to give classified US Senate briefing as new Ukraine talks loom",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T20:48:55.624593Z",
+    "id": "t1abe272d55db",
+    "item_ids": [
+      "b3cac6e8384f8485"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T19:08:27Z",
+    "state": "pending",
+    "title": "US senator probes if firms made White House ballroom donations for favorable treatment",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-09T22:49:30.719137Z",
@@ -7018,6 +7044,18 @@
     "state": "dormant",
     "title": "California Is in a Perpetual State of Disaster",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T20:48:55.624593Z",
+    "id": "t34ecf45eec92",
+    "item_ids": [
+      "d5c24e437f044e7c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T15:21:29Z",
+    "state": "pending",
+    "title": "Service Degradation on Microsoft 365",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-24T11:48:45.891620Z",
@@ -18522,7 +18560,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T20:22:24Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Unclassified · U.S · Agencies",
     "topic_id": "us-politics"
   },
@@ -20846,6 +20884,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-14T20:48:55.624593Z",
+    "id": "tb1100fe0ee1c",
+    "item_ids": [
+      "64efa6ab50b4f6f0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T16:32:17Z",
+    "state": "pending",
+    "title": "Tell Congress: No ID Checks for Open Models",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-02T14:48:31.588161Z",
     "id": "tb1138e931ed1",
     "item_ids": [
@@ -21331,7 +21381,8 @@
     "id": "tb485d22ebcfc",
     "item_ids": [
       "e669ab1b6ab53e34",
-      "34706f9999038b44"
+      "34706f9999038b44",
+      "5f5a8dec92d8f515"
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T15:19:43Z",
@@ -21567,6 +21618,18 @@
     "state": "active",
     "title": "Trump · Conference",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T20:48:55.624593Z",
+    "id": "tb6e8a52fb1d3",
+    "item_ids": [
+      "ce318b58c986a19c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T20:43:27Z",
+    "state": "pending",
+    "title": "Egypt’s Journalists on Trial",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-27T22:48:27.815057Z",
@@ -25733,12 +25796,13 @@
       "6fa460eba916ca1a",
       "ff4665a6b12f078e",
       "2bd8e38e262fc731",
-      "c27076dfe3c04ce3"
+      "c27076dfe3c04ce3",
+      "559bb7f05d1eae4f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T09:21:01Z",
+    "last_item_at": "2026-12-14T18:07:22Z",
     "state": "active",
-    "title": "Serbia · Serbian · Factory · Blast",
+    "title": "Serbian · Serbia · Blast · Factory",
     "topic_id": "world-news"
   },
   {
@@ -27758,10 +27822,12 @@
       "c5e246b5e90fef6d",
       "c8a1dcfb34c1776e",
       "cfc261f44fb02b3f",
-      "6d1bcf72679d9aa9"
+      "6d1bcf72679d9aa9",
+      "5906c6851c7e5895",
+      "40eaf5d52b8a816c"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-14T18:51:20Z",
+    "last_item_at": "2026-12-14T20:36:13Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -27820,10 +27886,11 @@
       "eadba0db6a0aaed2",
       "c59e53baca9ecc7d",
       "c6b651ee4240d7ce",
-      "0fc62e3a8f0eb730"
+      "0fc62e3a8f0eb730",
+      "953e9e595ecbba11"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-14T19:33:08Z",
+    "last_item_at": "2026-12-14T20:41:29Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
