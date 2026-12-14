@@ -1597,12 +1597,13 @@
       "7e75d27dc534ea47",
       "26d5ab526515e6ff",
       "ded76936e71de041",
-      "5a23a854c26af7fe"
+      "5a23a854c26af7fe",
+      "1488969f0fe5589c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T11:32:05Z",
+    "last_item_at": "2026-12-14T15:37:20Z",
     "state": "active",
-    "title": "Democrats · Don’t · Affordability · Opportunity",
+    "title": "Don’t · Affordability · Democrats · Opportunity",
     "topic_id": "us-politics"
   },
   {
@@ -7266,7 +7267,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T15:46:46Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Jobs · Unemployment · Falls",
     "topic_id": "us-politics"
   },
@@ -12497,6 +12498,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-14T15:48:28.893016Z",
+    "id": "t68207342314b",
+    "item_ids": [
+      "5b09cace6bf80544"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T15:34:31Z",
+    "state": "pending",
+    "title": "Japan’s leader seeks to talk defense with Trump.",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t6844d6ed68cf",
     "item_ids": [
@@ -16492,6 +16505,18 @@
     "topic_id": "jobs-market"
   },
   {
+    "created_at": "2026-12-14T15:48:28.893016Z",
+    "id": "t8f9398472db4",
+    "item_ids": [
+      "4d2081e7300d2add"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T15:00:00Z",
+    "state": "pending",
+    "title": "Stack Overflow’s boss insists it isn’t dying",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-26T08:48:38.242191Z",
     "id": "t8fb0c749618f",
     "item_ids": [
@@ -17527,7 +17552,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T15:05:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Russian · Ukraine · Kyiv · Attack",
     "topic_id": "world-news"
   },
@@ -21116,6 +21141,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-14T15:48:28.893016Z",
+    "id": "tb485d22ebcfc",
+    "item_ids": [
+      "e669ab1b6ab53e34"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T15:19:43Z",
+    "state": "pending",
+    "title": "Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-07T10:48:26.621181Z",
     "id": "tb4e4002b0b32",
     "item_ids": [
@@ -22105,6 +22142,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-14T15:48:28.893016Z",
+    "id": "tbd2f8e461ae2",
+    "item_ids": [
+      "812fe5cf18ae0f3c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T14:45:38Z",
+    "state": "pending",
+    "title": "A G20 Snub? Trump Leaves South Africa Off the Invite List",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tbd36848027d3",
     "item_ids": [
@@ -23028,6 +23077,18 @@
     "state": "pending",
     "title": "Capping Credit-Card Interest Rates Will Hurt the Poor Most",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T15:48:28.893016Z",
+    "id": "tc6896509f78b",
+    "item_ids": [
+      "34e3f7bbc21577ad"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T15:27:04Z",
+    "state": "pending",
+    "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-10T08:48:46.948012Z",
@@ -28890,7 +28951,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T15:27:08Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Permitting · Bill · Speed · Energy",
     "topic_id": "us-politics"
   },
@@ -29187,6 +29248,18 @@
     "last_item_at": "2026-11-18T21:57:37Z",
     "state": "pending",
     "title": "Crime Rates in American Cities Have Never Been Lower. Why?",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T15:48:28.893016Z",
+    "id": "tfadb715a49f0",
+    "item_ids": [
+      "4224964c106c1c6e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T13:28:23Z",
+    "state": "pending",
+    "title": "China vows to protect interests over new US quantum, chip export curbs",
     "topic_id": "world-news"
   },
   {
