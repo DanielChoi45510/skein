@@ -672,10 +672,12 @@
       "c13b6635612fcdcc",
       "5ad9608297e4d527",
       "1e73ca77e3a0cecd",
-      "1bafab3b88a50c91"
+      "1bafab3b88a50c91",
+      "8322841ca6ff2ae6",
+      "8594cb2fa3fc1c55"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T14:32:19Z",
+    "last_item_at": "2026-12-14T21:39:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -11128,12 +11130,13 @@
       "c0511d8df051ee01",
       "6a12d5ca29ab5ae6",
       "59509ded611fdbb4",
-      "b62aae3afea81856"
+      "b62aae3afea81856",
+      "617a1df204bebc97"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T18:51:49Z",
-    "state": "cooling",
-    "title": "Wall · Street · AI · Stocks",
+    "last_item_at": "2026-12-14T21:05:38Z",
+    "state": "active",
+    "title": "Wall · Street · Stocks · AI",
     "topic_id": "us-politics"
   },
   {
@@ -13764,7 +13767,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T20:56:01Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Harry · Passport · Breach",
     "topic_id": "world-news"
   },
@@ -16931,12 +16934,13 @@
     "created_at": "2026-12-14T17:48:24.488596Z",
     "id": "t91aa409047dc",
     "item_ids": [
-      "e9c6b6d4486520e1"
+      "e9c6b6d4486520e1",
+      "6b1e7e3867910f98"
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T00:00:00Z",
-    "state": "pending",
-    "title": "Introducing a model router for Claude Enterprise",
+    "state": "active",
+    "title": "Introducing · Claude",
     "topic_id": "ai-news"
   },
   {
@@ -23069,7 +23073,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-23T21:09:37Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "AI · Data · Centers",
     "topic_id": "ai-news"
   },
@@ -23180,7 +23184,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T20:53:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Americans Aren’t Standing in Line for Blue-Collar Jobs",
     "topic_id": "world-news"
   },
@@ -26099,12 +26103,13 @@
       "9c99447a6bf14b80",
       "1db0444a0473affb",
       "4a51efe81506dca0",
-      "8943a699324ea8b4"
+      "8943a699324ea8b4",
+      "7d414907a4a84a23"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T10:30:00Z",
+    "last_item_at": "2026-12-14T20:37:09Z",
     "state": "active",
-    "title": "World · Trump · Florida · G20",
+    "title": "World · Trump · G20 · Florida",
     "topic_id": "world-news"
   },
   {
@@ -27824,10 +27829,11 @@
       "cfc261f44fb02b3f",
       "6d1bcf72679d9aa9",
       "5906c6851c7e5895",
-      "40eaf5d52b8a816c"
+      "40eaf5d52b8a816c",
+      "00c679133ce82508"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-14T20:36:13Z",
+    "last_item_at": "2026-12-14T21:18:16Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -28329,6 +28335,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-14T21:48:41.835346Z",
+    "id": "tf1e86f9c507c",
+    "item_ids": [
+      "1bd8e76096422d39"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T20:53:35Z",
+    "state": "pending",
+    "title": "Congress Votes to Legalize Supersonic Flight Over U.S.",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-04T11:48:30.363237Z",
     "id": "tf1f8eff62b23",
     "item_ids": [
@@ -28480,6 +28498,18 @@
     "last_item_at": "2026-11-21T01:43:40Z",
     "state": "pending",
     "title": "Officials Find Cascade of Problems With ICE Training in Trump’s Immigration Crackdown",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T21:48:41.835346Z",
+    "id": "tf2ad98f8c402",
+    "item_ids": [
+      "14470df9f0b5f460"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T20:54:13Z",
+    "state": "pending",
+    "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
     "topic_id": "us-politics"
   },
   {
