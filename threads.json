@@ -1358,7 +1358,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T16:29:23Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Jacky · Liang",
     "topic_id": "us-politics"
   },
@@ -3470,12 +3470,13 @@
       "42fb291d24878696",
       "a5a9e0531b05dca1",
       "b53097cfb1bcacd7",
-      "ead3ce9b10383e8a"
+      "ead3ce9b10383e8a",
+      "9e2d7908b47032cf"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T20:00:00Z",
+    "last_item_at": "2026-12-14T15:53:00Z",
     "state": "active",
-    "title": "Trump · Meeting · Xi · China",
+    "title": "Trump · Meeting · China · Xi",
     "topic_id": "world-news"
   },
   {
@@ -3760,6 +3761,18 @@
     "state": "pending",
     "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
     "topic_id": "jobs-market"
+  },
+  {
+    "created_at": "2026-12-14T16:48:40.785192Z",
+    "id": "t19d5d8157c82",
+    "item_ids": [
+      "54809235aba86c2f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T16:34:27Z",
+    "state": "pending",
+    "title": "EXCLUSIVE: Barclays reviewing return to office policy after staff backlash, memo shows",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-12T03:48:33.905508Z",
@@ -6482,7 +6495,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T16:30:43Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Supreme · Court · Religious · Maine",
     "topic_id": "us-politics"
   },
@@ -8119,12 +8132,13 @@
     "id": "t3f1bb075515e",
     "item_ids": [
       "e00f9fbc9656008f",
-      "14ac0f25f8f8bd50"
+      "14ac0f25f8f8bd50",
+      "085a977f87cda9ff"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-23T17:00:00Z",
-    "state": "cooling",
-    "title": "Expanding the Antigravity Plugin Ecosystem",
+    "last_item_at": "2026-12-14T10:40:24Z",
+    "state": "active",
+    "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
     "topic_id": "ai-news"
   },
   {
@@ -10351,12 +10365,13 @@
       "8dc76ee04e5261c4",
       "d237c08e534d9d69",
       "7e2990c44b0acb7b",
-      "19e9f8e9983c8948"
+      "19e9f8e9983c8948",
+      "299a2bab250d42c1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T18:34:47Z",
-    "state": "cooling",
-    "title": "Russia · Burnham-Macron · Call · Say",
+    "last_item_at": "2026-12-14T15:57:00Z",
+    "state": "active",
+    "title": "U.K · Russia · Burnham-Macron · Call",
     "topic_id": "world-news"
   },
   {
@@ -14506,7 +14521,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T16:24:06Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Super · PAC · Cash",
     "topic_id": "us-politics"
   },
@@ -14959,10 +14974,11 @@
       "afcca09af93dd4dd",
       "f3fb72ae826ec7cd",
       "0b5201dbbcb9a2d9",
-      "3118e39d49838ece"
+      "3118e39d49838ece",
+      "d5a9a326c153e7e2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T10:15:39Z",
+    "last_item_at": "2026-12-14T16:23:19Z",
     "state": "active",
     "title": "Putin · Russia · Ukraine · Trump",
     "topic_id": "world-news"
@@ -16030,12 +16046,13 @@
       "41a5440167dc3a31",
       "fa7bb87fb8ef7cd5",
       "ba5ee0dc32c4b22b",
-      "0b0a4008f29aa58a"
+      "0b0a4008f29aa58a",
+      "3bcaaa67c868f047"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T10:55:44Z",
+    "last_item_at": "2026-12-14T16:46:00Z",
     "state": "active",
-    "title": "Eisenkot · Government · Netanyahu · Israel",
+    "title": "Israel · Eisenkot · Government · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -16053,12 +16070,13 @@
       "199c033d752a5a18",
       "5e56dac73f724018",
       "7f7303663a1daad7",
-      "6db1dc52f129ad0b"
+      "6db1dc52f129ad0b",
+      "6b513459c90787f6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T15:33:19Z",
+    "last_item_at": "2026-12-14T15:36:34Z",
     "state": "active",
-    "title": "Galaxy · Nebula",
+    "title": "Cosmic · Galaxy · Nebula",
     "topic_id": "world-news"
   },
   {
@@ -19754,7 +19772,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T16:10:18Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump · Fund · TikTok · Settlement",
     "topic_id": "us-politics"
   },
@@ -21144,12 +21162,13 @@
     "created_at": "2026-12-14T15:48:28.893016Z",
     "id": "tb485d22ebcfc",
     "item_ids": [
-      "e669ab1b6ab53e34"
+      "e669ab1b6ab53e34",
+      "34706f9999038b44"
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T15:19:43Z",
-    "state": "pending",
-    "title": "Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts",
+    "state": "active",
+    "title": "Ten · Commandments · Supreme · Court",
     "topic_id": "us-politics"
   },
   {
@@ -24408,7 +24427,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T16:23:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Labor · Major · League · Baseball",
     "topic_id": "us-politics"
   },
@@ -25556,6 +25575,18 @@
     "state": "pending",
     "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T16:48:40.785192Z",
+    "id": "tdc572d482c34",
+    "item_ids": [
+      "7373544f37df380d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T15:49:50Z",
+    "state": "pending",
+    "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-26T00:48:38.780474Z",
@@ -27338,10 +27369,11 @@
       "b58b7fc18095836e",
       "9508a9d8e11f3176",
       "d10013604e3ab7b2",
-      "112f793b639aa215"
+      "112f793b639aa215",
+      "110f045c1cac7336"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-14T13:50:13Z",
+    "last_item_at": "2026-12-14T16:13:01Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
@@ -27479,10 +27511,12 @@
       "78c4bbc1d0c05c40",
       "2959264710ea7a16",
       "84759355332e7489",
-      "9ee89ec21bad2fc3"
+      "9ee89ec21bad2fc3",
+      "83cbdf49995b9dd7",
+      "f22c0a90b2d79c2a"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-14T12:04:51Z",
+    "last_item_at": "2026-12-14T16:34:59Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
