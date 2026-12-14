@@ -1595,11 +1595,12 @@
       "27996965d1f778d4",
       "7e75d27dc534ea47",
       "26d5ab526515e6ff",
-      "ded76936e71de041"
+      "ded76936e71de041",
+      "5a23a854c26af7fe"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T05:03:05Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-14T11:32:05Z",
+    "state": "active",
     "title": "Democrats · Don’t · Affordability · Opportunity",
     "topic_id": "us-politics"
   },
@@ -8159,6 +8160,18 @@
     "state": "pending",
     "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-14T13:48:40.110915Z",
+    "id": "t3f7f78e3cec4",
+    "item_ids": [
+      "1ad27189945aab67"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T13:04:42Z",
+    "state": "pending",
+    "title": "Colombia starts procedure to extradite suspects of attack against president to US",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -14760,7 +14773,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T13:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Meta · Muse · Charm",
     "topic_id": "ai-news"
   },
@@ -15046,7 +15059,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T13:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Elizabeth Warren is sharpening her knives for AI industry",
     "topic_id": "ai-news"
   },
@@ -26558,6 +26571,18 @@
     "state": "dormant",
     "title": "U.S · Hormuz",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T13:48:40.110915Z",
+    "id": "te732a083b07c",
+    "item_ids": [
+      "9325053117672ade"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T11:52:31Z",
+    "state": "pending",
+    "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-13T22:48:37.207533Z",
