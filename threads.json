@@ -339,10 +339,12 @@
       "03a64be45715e3f6",
       "5eb6c6195b09b2f1",
       "16ed2b1e3e70c1cb",
-      "b3e6835cf162c828"
+      "b3e6835cf162c828",
+      "7bdb08b235f221f3",
+      "84942cbf31cf0049"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T10:30:00Z",
+    "last_item_at": "2026-12-14T10:53:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -457,10 +459,12 @@
       "a39b2a4e26cf99ea",
       "b0dab7bc07bbc356",
       "f64c9f2ac4e40c50",
-      "93bf94ee26f1d484"
+      "93bf94ee26f1d484",
+      "292ce61156771106",
+      "6d38b425e515134c"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T10:01:39Z",
+    "last_item_at": "2026-12-14T11:41:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -519,10 +523,11 @@
       "61957d68e9dc6136",
       "bb72a3fdb433895e",
       "7fa2fc257ac569e6",
-      "d26205499a70d15d"
+      "d26205499a70d15d",
+      "f8bcca111fdf3a61"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-10T13:59:24Z",
+    "last_item_at": "2026-12-14T11:00:13Z",
     "state": "active",
     "title": "Industrials (incl. aerospace & defense)",
     "topic_id": "markets"
@@ -655,10 +660,11 @@
       "481aac6b03d09925",
       "23e6043743bf9246",
       "c13b6635612fcdcc",
-      "5ad9608297e4d527"
+      "5ad9608297e4d527",
+      "1e73ca77e3a0cecd"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T06:56:00Z",
+    "last_item_at": "2026-12-14T11:31:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -788,10 +794,12 @@
       "69d9a32b78cf88c2",
       "ecb35a2fcd1b0c35",
       "1089c4638529ba14",
-      "36e8399e7183a3e1"
+      "36e8399e7183a3e1",
+      "4be69508d65b7f4c",
+      "85c93ead6f78803e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T06:46:00Z",
+    "last_item_at": "2026-12-14T11:05:49Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -1349,12 +1357,13 @@
     "id": "t04e4fe0c7ac4",
     "item_ids": [
       "4208332b3da04d93",
-      "88be31aa1986d993"
+      "88be31aa1986d993",
+      "77757f9dbee33499"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T10:30:41Z",
+    "last_item_at": "2026-12-14T11:12:58Z",
     "state": "active",
-    "title": "Israel · Approves · Inquiry · 7",
+    "title": "Israel · Inquiry · Oct · 7",
     "topic_id": "world-news"
   },
   {
@@ -3940,7 +3949,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T11:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Warren · Buffett · Right · Showed",
     "topic_id": "us-politics"
   },
@@ -6979,6 +6988,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-14T11:48:45.759365Z",
+    "id": "t35d683dbfab5",
+    "item_ids": [
+      "eef12fdcac647a74"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T11:13:55Z",
+    "state": "pending",
+    "title": "Five questions US lawmakers are likely to ask Lutnick",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T00:48:37.793432Z",
     "id": "t35ea0b6e7a66",
     "item_ids": [
@@ -7334,6 +7355,18 @@
     "state": "pending",
     "title": "Ron Johnson Stirs a Social Security Debate / Why the U.S. Has Measles Again",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T11:48:45.759365Z",
+    "id": "t3827d530d240",
+    "item_ids": [
+      "051066647ef1301a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T11:00:00Z",
+    "state": "pending",
+    "title": "Evangelicals Discover That Trump Might Not Be Perfect",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-09T13:48:46.485822Z",
@@ -8654,6 +8687,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-14T11:48:45.759365Z",
+    "id": "t451a9610d749",
+    "item_ids": [
+      "16699a3c6f121c18"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T11:00:00Z",
+    "state": "pending",
+    "title": "Three Lessons from America’s First 250 Years",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t4537874e8277",
     "item_ids": [
@@ -8661,12 +8706,13 @@
       "e8eb596f5f26ccaf",
       "86f0c698c3afea0d",
       "e34039c43513edb2",
-      "616f4c75dc585142"
+      "616f4c75dc585142",
+      "56dc70c4f66a8909"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T07:20:00Z",
+    "last_item_at": "2026-12-14T10:51:00Z",
     "state": "active",
-    "title": "BOE · Inflation · Bailey · Sees",
+    "title": "BOE · Bailey · Sees · Inflation",
     "topic_id": "world-news"
   },
   {
@@ -9029,6 +9075,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-14T11:48:45.759365Z",
+    "id": "t486374efcf1c",
+    "item_ids": [
+      "9efdd27e2fd0778b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T11:40:20Z",
+    "state": "pending",
+    "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-08T13:48:48.701142Z",
     "id": "t4866bc7e439d",
     "item_ids": [
@@ -9291,7 +9349,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T11:45:56Z",
-    "state": "active",
+    "state": "cooling",
     "title": "What to Know About the U.S. Blockade of Cuba",
     "topic_id": "us-politics"
   },
@@ -11164,7 +11222,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T11:19:18Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Asian · See · Outflows · AI",
     "topic_id": "world-news"
   },
@@ -13884,6 +13942,19 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-14T11:48:45.759365Z",
+    "id": "t775595754991",
+    "item_ids": [
+      "83eb34dd1dcd5b10",
+      "a084bc8741698cce"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T11:31:19Z",
+    "state": "active",
+    "title": "EU · Sanctions",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-06T11:48:52.466672Z",
     "id": "t78062778a88b",
     "item_ids": [
@@ -14756,6 +14827,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-14T11:48:45.759365Z",
+    "id": "t7f0308ec7c05",
+    "item_ids": [
+      "2523828bb6cc9e8b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T11:00:00Z",
+    "state": "pending",
+    "title": "How to Stop Pushing Labor’s Share Down",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T01:41:04.329483Z",
     "id": "t7f0fc3a98c77",
     "item_ids": [
@@ -14837,12 +14920,13 @@
       "1889dd6fc3c6ae10",
       "afcca09af93dd4dd",
       "f3fb72ae826ec7cd",
-      "0b5201dbbcb9a2d9"
+      "0b5201dbbcb9a2d9",
+      "3118e39d49838ece"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T11:40:34Z",
+    "last_item_at": "2026-12-14T10:15:39Z",
     "state": "active",
-    "title": "Putin · Russia · Trump · Ukraine",
+    "title": "Putin · Russia · Ukraine · Trump",
     "topic_id": "world-news"
   },
   {
@@ -15907,10 +15991,11 @@
       "0ecd5090044fc780",
       "41a5440167dc3a31",
       "fa7bb87fb8ef7cd5",
-      "ba5ee0dc32c4b22b"
+      "ba5ee0dc32c4b22b",
+      "0b0a4008f29aa58a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T10:24:58Z",
+    "last_item_at": "2026-12-14T10:55:44Z",
     "state": "active",
     "title": "Eisenkot · Government · Netanyahu · Israel",
     "topic_id": "world-news"
@@ -16594,6 +16679,18 @@
     "last_item_at": "2026-12-09T11:10:54Z",
     "state": "cooling",
     "title": "Trump · AI · Cybersecurity",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T11:48:45.759365Z",
+    "id": "t91bf68c34363",
+    "item_ids": [
+      "911694b4c1c4d752"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T11:00:00Z",
+    "state": "pending",
+    "title": "Good Riddance to the ABA’s Monopoly over Legal Education",
     "topic_id": "us-politics"
   },
   {
@@ -18451,6 +18548,18 @@
     "last_item_at": "2026-11-28T17:01:43Z",
     "state": "pending",
     "title": "Turnout down sharply at largely peaceful marches across France",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T11:48:45.759365Z",
+    "id": "ta10d4b7c113b",
+    "item_ids": [
+      "f2f70fe869e5071a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T11:19:03Z",
+    "state": "pending",
+    "title": "Donald Trump Remakes the G20",
     "topic_id": "world-news"
   },
   {
@@ -20573,6 +20682,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-14T11:48:45.759365Z",
+    "id": "tb1c7e74fd1ba",
+    "item_ids": [
+      "b96459b98ccfbafd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T11:15:28Z",
+    "state": "pending",
+    "title": "EXCLUSIVE: India warns Walmart unit Myntra, Tiger Global of penalties in e-commerce probe",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-26T10:48:29.270946Z",
     "id": "tb1d272bffd63",
     "item_ids": [
@@ -20985,12 +21106,13 @@
     "created_at": "2026-12-12T07:43:11.567903Z",
     "id": "tb54999a64719",
     "item_ids": [
-      "ded486f46e4d25f0"
+      "ded486f46e4d25f0",
+      "9f58e5093ab40e3c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T13:44:00Z",
-    "state": "pending",
-    "title": "EU foreign policy chief says new Israeli government can change the region",
+    "last_item_at": "2026-12-14T10:58:29Z",
+    "state": "active",
+    "title": "EU's Kallas to visit Israel, suggests priorities for engagement",
     "topic_id": "world-news"
   },
   {
@@ -21685,12 +21807,13 @@
     "created_at": "2026-12-14T01:48:43.315878Z",
     "id": "tbb4478ab4a23",
     "item_ids": [
-      "5a7c730075e701e8"
+      "5a7c730075e701e8",
+      "2a82252bdb08b80d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T00:53:22Z",
-    "state": "pending",
-    "title": "Asia stocks bounce, eyes on central banks and Nvidia",
+    "last_item_at": "2026-12-14T10:49:31Z",
+    "state": "active",
+    "title": "UK stocks edge higher with financials and energy lift",
     "topic_id": "us-politics"
   },
   {
@@ -27618,11 +27741,12 @@
     "id": "tf11a0fa1f116",
     "item_ids": [
       "faaae9959125f611",
-      "98c425969c69018c"
+      "98c425969c69018c",
+      "d34198fca20e8561"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T14:04:39Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-14T11:33:54Z",
+    "state": "active",
     "title": "Here’s the latest.",
     "topic_id": "us-politics"
   },
