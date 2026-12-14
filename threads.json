@@ -2158,6 +2158,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-14T03:48:32.810950Z",
+    "id": "t0bfdd1450522",
+    "item_ids": [
+      "54ca323ba2f1d6ee"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T03:00:00Z",
+    "state": "pending",
+    "title": "Kim Jong Un Wants North Koreans to Use an App to Send Him ‘Donations’",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T01:48:34.521603Z",
     "id": "t0c11382295ff",
     "item_ids": [
@@ -18372,7 +18384,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T02:52:27Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Lawmakers · Landmark · Aviation · Safety",
     "topic_id": "us-politics"
   },
@@ -20819,6 +20831,18 @@
     "state": "pending",
     "title": "Drones and the Quality of Quantity | Interview: Travis Metz",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T03:48:32.810950Z",
+    "id": "tb6297b963dfa",
+    "item_ids": [
+      "04a524ccea9e5acf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T03:00:00Z",
+    "state": "pending",
+    "title": "What It’s Like to Live in a City Struggling to Breathe",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-07T08:48:40.446077Z",
@@ -25040,6 +25064,18 @@
     "state": "pending",
     "title": "Too Many People Are Cutting Off Family Over Politics",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T03:48:32.810950Z",
+    "id": "tdd018dd0afe0",
+    "item_ids": [
+      "a5c9189b98422f60"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-13T23:31:19Z",
+    "state": "pending",
+    "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-12T12:48:30.460213Z",
