@@ -850,10 +850,11 @@
       "8193edb64648117f",
       "46c986349185a10f",
       "02e89665364de232",
-      "8949b805de8624d7"
+      "8949b805de8624d7",
+      "fd49570931c16749"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T10:30:00Z",
+    "last_item_at": "2026-12-14T23:13:00Z",
     "state": "active",
     "title": "Real Estate",
     "topic_id": "markets"
@@ -1621,10 +1622,11 @@
       "26d5ab526515e6ff",
       "ded76936e71de041",
       "5a23a854c26af7fe",
-      "1488969f0fe5589c"
+      "1488969f0fe5589c",
+      "997cca4bc87dac9a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T15:37:20Z",
+    "last_item_at": "2026-12-14T23:34:54Z",
     "state": "active",
     "title": "Don’t · Affordability · Democrats · Opportunity",
     "topic_id": "us-politics"
@@ -3388,6 +3390,18 @@
     "state": "cooling",
     "title": "Datasette · Advent · Data",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-14T23:48:44.602831Z",
+    "id": "t164badb30fda",
+    "item_ids": [
+      "3f30dde916ecc040"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T22:36:01Z",
+    "state": "pending",
+    "title": "‘One Last Hurrah’",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T12:34:08.686149Z",
@@ -6856,11 +6870,13 @@
       "9f253171f61bb28c",
       "f3ce020785b14be6",
       "8e6b1c07d0ac437b",
-      "4009cd96dd729370"
+      "4009cd96dd729370",
+      "062ab09e0119b326",
+      "bd333cb29006a72d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T08:00:00Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-14T23:01:10Z",
+    "state": "active",
     "title": "OpenAI · Frontier · Anthropic · AI",
     "topic_id": "ai-news"
   },
@@ -7451,7 +7467,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T22:38:36Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "New Mexico says 2,600 drums of radioactive waste at US lab pose a significant risk",
     "topic_id": "us-politics"
   },
@@ -9719,6 +9735,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-14T23:48:44.602831Z",
+    "id": "t4cff2b6dd0a8",
+    "item_ids": [
+      "bd44cfafa7d83b79"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T22:45:00Z",
+    "state": "pending",
+    "title": "Happy Winners Day!",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T06:48:28.734938Z",
     "id": "t4d18c78f9e1c",
     "item_ids": [
@@ -10096,6 +10124,18 @@
     "state": "pending",
     "title": "Phoenix Tailings, St George strike rare earths pact linking Brazil mines to US",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T23:48:44.602831Z",
+    "id": "t4fcf1ebcf7fa",
+    "item_ids": [
+      "64400907327512ec"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T23:02:00Z",
+    "state": "pending",
+    "title": "Amy Klobuchar, Minnesota’s Governor-Elect, on Leaving the Senate and 2028 Plans",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-04T12:48:27.881669Z",
@@ -10981,6 +11021,18 @@
     "last_item_at": "2026-11-28T17:30:19Z",
     "state": "pending",
     "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T23:48:44.602831Z",
+    "id": "t57f7a1ab4712",
+    "item_ids": [
+      "2cd98a18b0328cd8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T22:46:00Z",
+    "state": "pending",
+    "title": "The Florida Spending Miracle",
     "topic_id": "us-politics"
   },
   {
@@ -14700,11 +14752,12 @@
       "ca42fd00d2778d6e",
       "d12a08d3fc781383",
       "0dfb819f7810be11",
-      "6c02cae49a3c20f2"
+      "6c02cae49a3c20f2",
+      "be1bcd1611ce87c9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T16:00:09Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-14T23:42:00Z",
+    "state": "active",
     "title": "AR-15 · Supreme · Court · Gun",
     "topic_id": "us-politics"
   },
@@ -19230,10 +19283,11 @@
       "816bfe0c5c1dd122",
       "3eeefc81d833b51c",
       "eff41f79031ddb07",
-      "5703ebba1a7bc51b"
+      "5703ebba1a7bc51b",
+      "bbe95ed972dea5b1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T05:47:32Z",
+    "last_item_at": "2026-12-14T20:34:28Z",
     "state": "active",
     "title": "Judge · Blocks · Trump · Administration",
     "topic_id": "us-politics"
@@ -19428,12 +19482,13 @@
       "3708b791c30482ae",
       "518adfa51e7f7f85",
       "94011f6c0c3f2576",
-      "5f5934516bf0d247"
+      "5f5934516bf0d247",
+      "7c84f9a0691554b3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T12:40:31Z",
+    "last_item_at": "2026-12-14T23:24:35Z",
     "state": "active",
-    "title": "Jensen · Huang · Nvidia · CEO",
+    "title": "Jensen · CEO · Nvidia · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -19911,6 +19966,18 @@
     "topic_id": "health-wellbeing"
   },
   {
+    "created_at": "2026-12-14T23:48:44.602831Z",
+    "id": "ta933b0ebe6f0",
+    "item_ids": [
+      "51665fe7e7d33fd6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T22:45:35Z",
+    "state": "pending",
+    "title": "US states sue to block new federal rule governing prediction markets",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T10:48:43.377378Z",
     "id": "ta959a0567798",
     "item_ids": [
@@ -20358,12 +20425,13 @@
     "item_ids": [
       "b03707473538bb68",
       "e6f6c9229b1eaf2e",
-      "bc01f5bda97b69bb"
+      "bc01f5bda97b69bb",
+      "77f194d4151f16f9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T19:39:51Z",
+    "last_item_at": "2026-12-14T23:06:58Z",
     "state": "active",
-    "title": "World · Leaders · G20",
+    "title": "World · Leaders · G20 · Summit",
     "topic_id": "us-politics"
   },
   {
@@ -21144,6 +21212,18 @@
     "last_item_at": "2026-11-26T02:09:00Z",
     "state": "pending",
     "title": "Uber appoints outsider Rakesh Ranjan as president for India and South Asia",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T23:48:44.602831Z",
+    "id": "tb27e834937f9",
+    "item_ids": [
+      "9bfcc077fd46390d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T18:28:11Z",
+    "state": "pending",
+    "title": "Explainer: What could come next in the UN leadership crisis?",
     "topic_id": "world-news"
   },
   {
@@ -22018,16 +22098,29 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-14T23:48:44.602831Z",
+    "id": "tb97df3deba35",
+    "item_ids": [
+      "26752fce111ee453"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T22:26:34Z",
+    "state": "pending",
+    "title": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-11T18:48:42.310446Z",
     "id": "tb9932bab5e1f",
     "item_ids": [
       "bf5e86166fa1d351",
       "257e79f8ba1a881f",
       "21fce6952e90dea1",
-      "46193ffce6049bbd"
+      "46193ffce6049bbd",
+      "9a34cd80fa39f334"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T12:02:02Z",
+    "last_item_at": "2026-12-14T23:47:09Z",
     "state": "active",
     "title": "White · House · Lisa · Cook",
     "topic_id": "us-politics"
@@ -22494,6 +22587,18 @@
     "last_item_at": "2026-11-22T04:13:45Z",
     "state": "pending",
     "title": "Trump vows to work with Democrats to cap credit card interest rates at 10%",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T23:48:44.602831Z",
+    "id": "tbd4437d9c9e0",
+    "item_ids": [
+      "1e0913db62105ef9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T22:42:00Z",
+    "state": "pending",
+    "title": "A Good Regulatory Last Act From Congress",
     "topic_id": "us-politics"
   },
   {
@@ -23792,6 +23897,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-14T23:48:44.602831Z",
+    "id": "tca0ae623c7c6",
+    "item_ids": [
+      "f8a450d3a1ebb692"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T22:48:00Z",
+    "state": "pending",
+    "title": "Stranger Things: Trump Edition",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T09:48:40.518489Z",
     "id": "tca654bae4236",
     "item_ids": [
@@ -24660,12 +24777,13 @@
     "created_at": "2026-12-14T00:48:44.884165Z",
     "id": "td20fe1035378",
     "item_ids": [
-      "edef6dd2ab7f1eab"
+      "edef6dd2ab7f1eab",
+      "9cc35c90c183274a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T00:39:37Z",
-    "state": "pending",
-    "title": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
+    "last_item_at": "2026-12-14T22:33:00Z",
+    "state": "active",
+    "title": "The Man Who Saved Canada",
     "topic_id": "world-news"
   },
   {
@@ -26181,12 +26299,13 @@
       "1db0444a0473affb",
       "4a51efe81506dca0",
       "8943a699324ea8b4",
-      "7d414907a4a84a23"
+      "7d414907a4a84a23",
+      "077d7fb3aaa6dfa7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T20:37:09Z",
+    "last_item_at": "2026-12-14T23:01:00Z",
     "state": "active",
-    "title": "World · Trump · G20 · Florida",
+    "title": "Summit · Trump · G20 · Florida",
     "topic_id": "world-news"
   },
   {
@@ -27919,10 +28038,11 @@
       "6d1bcf72679d9aa9",
       "5906c6851c7e5895",
       "40eaf5d52b8a816c",
-      "00c679133ce82508"
+      "00c679133ce82508",
+      "f1401e920de4a179"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-14T21:18:16Z",
+    "last_item_at": "2026-12-14T22:49:57Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
