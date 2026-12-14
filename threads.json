@@ -812,10 +812,11 @@
       "20cd589f04e0e474",
       "5658a2c15042b74c",
       "8193edb64648117f",
-      "46c986349185a10f"
+      "46c986349185a10f",
+      "02e89665364de232"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T17:29:21Z",
+    "last_item_at": "2026-12-14T02:00:00Z",
     "state": "active",
     "title": "Real Estate",
     "topic_id": "markets"
@@ -9725,7 +9726,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T01:50:53Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Judge · Transgender · Sports · Ban",
     "topic_id": "us-politics"
   },
@@ -10268,7 +10269,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T02:24:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Oil · Prices · Supply · Middle",
     "topic_id": "world-news"
   },
@@ -15430,6 +15431,18 @@
     "last_item_at": "2026-11-20T05:15:27Z",
     "state": "pending",
     "title": "Love and Carjackings in a Video Game",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T02:48:43.691812Z",
+    "id": "t881e1494413f",
+    "item_ids": [
+      "983ce9a1f6a83ae2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T00:28:12Z",
+    "state": "pending",
+    "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
     "topic_id": "world-news"
   },
   {
@@ -22565,6 +22578,18 @@
     "last_item_at": "2026-12-06T19:12:09Z",
     "state": "pending",
     "title": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T02:48:43.691812Z",
+    "id": "tc71827c499ca",
+    "item_ids": [
+      "d5bf3c95c75b4286"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T02:39:43Z",
+    "state": "pending",
+    "title": "39 dead in earthquake in north-west China - state media",
     "topic_id": "world-news"
   },
   {
