@@ -46,10 +46,11 @@
       "af2fa7e79b3c221b",
       "b5a53e94afb8f3ba",
       "a37ac16854d2be02",
-      "c5de51ca1b7da2b0"
+      "c5de51ca1b7da2b0",
+      "f4c13dedb1a87ebc"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-13T10:00:29Z",
+    "last_item_at": "2026-12-14T08:25:43Z",
     "state": "active",
     "title": "Consumer Discretionary",
     "topic_id": "markets"
@@ -158,10 +159,11 @@
       "8292c80e7f653dcf",
       "8f46f3e6b06e90b8",
       "5a29de9ba8e02953",
-      "ffb5ab1b82f4ef09"
+      "ffb5ab1b82f4ef09",
+      "1aa1eff65d253afa"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T09:54:23Z",
+    "last_item_at": "2026-12-14T10:58:25Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -233,10 +235,11 @@
       "b56cf78b09be004b",
       "2ca45cab6eba6eb1",
       "cdebaaa2cd338423",
-      "4ae404210be5ef74"
+      "4ae404210be5ef74",
+      "a536717a69209b6f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-13T23:58:00Z",
+    "last_item_at": "2026-12-14T11:49:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -461,7 +464,8 @@
       "f64c9f2ac4e40c50",
       "93bf94ee26f1d484",
       "292ce61156771106",
-      "6d38b425e515134c"
+      "6d38b425e515134c",
+      "bb0c97c69967b60b"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-14T11:41:00Z",
@@ -504,10 +508,11 @@
       "1989bcdbb9a2980e",
       "9fe67270921f4485",
       "75d058a9771e0bdd",
-      "e154104900329b96"
+      "e154104900329b96",
+      "d988abd422617d5a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T08:12:00Z",
+    "last_item_at": "2026-12-14T11:58:00Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -717,10 +722,12 @@
       "49182f9f8d068771",
       "eddd4195adf4cbf8",
       "62dcb05bfe428528",
-      "8d03bd569e5f91f4"
+      "8d03bd569e5f91f4",
+      "bccdccbdd280531a",
+      "4d0c631837458c22"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-11T19:53:47Z",
+    "last_item_at": "2026-12-14T11:50:32Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -796,10 +803,12 @@
       "1089c4638529ba14",
       "36e8399e7183a3e1",
       "4be69508d65b7f4c",
-      "85c93ead6f78803e"
+      "85c93ead6f78803e",
+      "5fd8604bc3f3fcf3",
+      "5e777e51af008d62"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T11:05:49Z",
+    "last_item_at": "2026-12-14T12:00:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -8416,12 +8425,13 @@
     "id": "t42b4f5d3034a",
     "item_ids": [
       "bc104da769550b1b",
-      "e65daf647fdfc71b"
+      "e65daf647fdfc71b",
+      "a72102e2a47f783b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T09:37:02Z",
-    "state": "cooling",
-    "title": "Why a Scotch tariff dispute will dominate the UK finance minister's India visit",
+    "last_item_at": "2026-12-14T12:34:55Z",
+    "state": "active",
+    "title": "India · Tax · Foreign",
     "topic_id": "us-politics"
   },
   {
@@ -18351,7 +18361,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T12:33:47Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Meet the key US swing voters of 2028: Blue-collar millennials",
     "topic_id": "us-politics"
   },
@@ -21019,6 +21029,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-14T12:48:38.576391Z",
+    "id": "tb43ba7dad18f",
+    "item_ids": [
+      "45bf72eafc499db1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T12:00:00Z",
+    "state": "pending",
+    "title": "The Pro-Chinese Communists Guiding the Data-Center Revolt",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T11:48:38.683149Z",
     "id": "tb455c8097f1b",
     "item_ids": [
@@ -21618,10 +21640,11 @@
     "item_ids": [
       "bf5e86166fa1d351",
       "257e79f8ba1a881f",
-      "21fce6952e90dea1"
+      "21fce6952e90dea1",
+      "46193ffce6049bbd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T09:18:59Z",
+    "last_item_at": "2026-12-14T12:02:02Z",
     "state": "active",
     "title": "White · House · Lisa · Cook",
     "topic_id": "us-politics"
@@ -25797,7 +25820,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T12:00:01Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Why Factory Farming Still Exists",
     "topic_id": "us-politics"
   },
@@ -26162,12 +26185,13 @@
     "created_at": "2026-12-14T00:48:44.884165Z",
     "id": "te36f151a5df9",
     "item_ids": [
-      "3c28032ff7b9d281"
+      "3c28032ff7b9d281",
+      "51a9e7da227acb4e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T00:01:05Z",
-    "state": "pending",
-    "title": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
+    "last_item_at": "2026-12-14T12:36:25Z",
+    "state": "active",
+    "title": "Russia · Europe · Chief",
     "topic_id": "world-news"
   },
   {
@@ -26290,6 +26314,18 @@
     "state": "pending",
     "title": "In France, to Feast Is Political",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T12:48:38.576391Z",
+    "id": "te47e1bc9d879",
+    "item_ids": [
+      "d4c07f16e262ccb2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T12:00:38Z",
+    "state": "pending",
+    "title": "Qatar tells some Asian, European buyers that LNG flows will increase in 2027, sources say",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-06T18:48:24.012020Z",
@@ -27329,10 +27365,11 @@
       "2d6ebe31be696744",
       "78c4bbc1d0c05c40",
       "2959264710ea7a16",
-      "84759355332e7489"
+      "84759355332e7489",
+      "9ee89ec21bad2fc3"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-11T21:41:50Z",
+    "last_item_at": "2026-12-14T12:04:51Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -27728,12 +27765,13 @@
       "28f9827c32e7f223",
       "312550c7231f84b4",
       "1e504eecf180b6cf",
-      "4b72081bcc4013d7"
+      "4b72081bcc4013d7",
+      "68ac26e34baadefc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T18:57:04Z",
-    "state": "cooling",
-    "title": "Drone · Colombia · Attack · President",
+    "last_item_at": "2026-12-14T12:38:03Z",
+    "state": "active",
+    "title": "Attack · Drone · President · Colombia",
     "topic_id": "world-news"
   },
   {
@@ -28015,6 +28053,18 @@
     "state": "pending",
     "title": "The Week: Permission Granted",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T12:48:38.576391Z",
+    "id": "tf2f8275452f3",
+    "item_ids": [
+      "98cb62bde7e76e14"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T12:00:59Z",
+    "state": "pending",
+    "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -28737,7 +28787,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T12:14:30Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Netanyahu · Eisenkot · Israel · Government",
     "topic_id": "us-politics"
   },
