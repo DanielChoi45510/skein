@@ -22,10 +22,11 @@
       "264f900bfb3a21a6",
       "03e575c6abba2007",
       "e8657f0666c8de63",
-      "4220458f42add0b9"
+      "4220458f42add0b9",
+      "d85be1d6bd515277"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T17:35:33Z",
+    "last_item_at": "2026-12-14T22:11:19Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -1203,12 +1204,13 @@
       "cff4a3a30a0d511d",
       "67e068794cf26fbb",
       "8f82dd7a96c7c0f0",
-      "db7991a15a0a4134"
+      "db7991a15a0a4134",
+      "5f4051c8cd1e5e3a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T19:30:00Z",
+    "last_item_at": "2026-12-14T22:16:16Z",
     "state": "active",
-    "title": "JD · Vance",
+    "title": "JD · Vance · 2028",
     "topic_id": "us-politics"
   },
   {
@@ -7392,6 +7394,19 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-14T22:32:20.128272Z",
+    "id": "t376ccfaba32d",
+    "item_ids": [
+      "01b9d9389ee61559",
+      "71643e28bc1a1ec5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T22:18:00Z",
+    "state": "active",
+    "title": "U.N · Lebanon",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-09T17:48:43.778705Z",
     "id": "t377753cb6e76",
     "item_ids": [
@@ -13275,6 +13290,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-14T22:32:20.128272Z",
+    "id": "t6e9cbbb53284",
+    "item_ids": [
+      "42b1bf7b0380c315"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T22:28:27Z",
+    "state": "pending",
+    "title": "On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-26T17:48:40.240159Z",
     "id": "t6eb3aa6181cf",
     "item_ids": [
@@ -14072,6 +14099,18 @@
     "last_item_at": "2026-12-05T02:19:43Z",
     "state": "pending",
     "title": "Trump touts US industrial revival at defense forum",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T22:32:20.128272Z",
+    "id": "t762c2df1ae07",
+    "item_ids": [
+      "66e9c1c3147e102f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T21:29:43Z",
+    "state": "pending",
+    "title": "Trump says Turkey wants to buy large number of F-35s, talks ongoing",
     "topic_id": "world-news"
   },
   {
@@ -16241,10 +16280,11 @@
       "fa7bb87fb8ef7cd5",
       "ba5ee0dc32c4b22b",
       "0b0a4008f29aa58a",
-      "3bcaaa67c868f047"
+      "3bcaaa67c868f047",
+      "b996710c41c46b43"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T16:46:00Z",
+    "last_item_at": "2026-12-14T22:19:00Z",
     "state": "active",
     "title": "Israel · Eisenkot · Government · Netanyahu",
     "topic_id": "world-news"
@@ -17622,6 +17662,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-14T22:32:20.128272Z",
+    "id": "t97958452b12d",
+    "item_ids": [
+      "2771071e5eb28070"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T21:55:00Z",
+    "state": "pending",
+    "title": "Opinion | China’s WTO Accession Was a Grave Mistake",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T11:48:42.917402Z",
     "id": "t97b9adf1aa78",
     "item_ids": [
@@ -18782,12 +18834,13 @@
       "e81fbc4ba66d4c7e",
       "83577d73a11b7d0b",
       "d68b9811c6bd1358",
-      "950dec832abb9774"
+      "950dec832abb9774",
+      "3859c8ffb9e1b57f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T14:15:12Z",
+    "last_item_at": "2026-12-14T21:26:32Z",
     "state": "active",
-    "title": "India · Canada · Trade · Modi",
+    "title": "India · Canada · Trade · Deal",
     "topic_id": "world-news"
   },
   {
@@ -19881,6 +19934,18 @@
     "last_item_at": "2026-11-25T15:40:38Z",
     "state": "dormant",
     "title": "Do This to Protect Your Data",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T22:32:20.128272Z",
+    "id": "ta9f7518466b3",
+    "item_ids": [
+      "49f6f5b1c36462a1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T21:54:00Z",
+    "state": "pending",
+    "title": "Medical Students Face New Pressure to Publish",
     "topic_id": "us-politics"
   },
   {
@@ -25399,6 +25464,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-14T22:32:20.128272Z",
+    "id": "td8e905b7637a",
+    "item_ids": [
+      "187bcce562824b7c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T21:53:00Z",
+    "state": "pending",
+    "title": "Excessive Government Power Harms Markets",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-02T21:48:22.806199Z",
     "id": "td8fbd0f35cd3",
     "item_ids": [
@@ -27363,6 +27440,18 @@
     "topic_id": "jobs-market"
   },
   {
+    "created_at": "2026-12-14T22:32:20.128272Z",
+    "id": "tea9315e27eac",
+    "item_ids": [
+      "07658956d3a44794"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T18:00:00Z",
+    "state": "pending",
+    "title": "Is insurance the answer?",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-04T02:48:51.138648Z",
     "id": "teac5b77da5f0",
     "item_ids": [
@@ -28011,6 +28100,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-14T22:32:20.128272Z",
+    "id": "teebaa1a59494",
+    "item_ids": [
+      "2f4d270cd241058e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T22:17:00Z",
+    "state": "pending",
+    "title": "Opinion | How to Preserve a Language in the AI Age",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-07T12:48:42.267133Z",
     "id": "teecc24fcf67e",
     "item_ids": [
@@ -28291,7 +28392,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T22:03:24Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Estonia · Border · Russia",
     "topic_id": "world-news"
   },
@@ -28810,12 +28911,13 @@
       "90caaceca5a28e11",
       "ead51bfbffb1a2d4",
       "ef96b7bef64e5e3e",
-      "8d8b4d39859948e3"
+      "8d8b4d39859948e3",
+      "38c0605e1bff0c54"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T11:00:15Z",
-    "state": "cooling",
-    "title": "Schumer · Ocasio-Cortez · Chuck · Senate",
+    "last_item_at": "2026-12-14T21:52:00Z",
+    "state": "active",
+    "title": "Chuck · Ocasio-Cortez · Schumer · Senate",
     "topic_id": "us-politics"
   },
   {
