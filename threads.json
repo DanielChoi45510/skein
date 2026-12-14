@@ -20,10 +20,12 @@
       "542e8def782e0853",
       "47f4e2337b355f7c",
       "264f900bfb3a21a6",
-      "03e575c6abba2007"
+      "03e575c6abba2007",
+      "e8657f0666c8de63",
+      "4220458f42add0b9"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-13T18:00:00Z",
+    "last_item_at": "2026-12-14T17:35:33Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -160,7 +162,8 @@
       "8f46f3e6b06e90b8",
       "5a29de9ba8e02953",
       "ffb5ab1b82f4ef09",
-      "1aa1eff65d253afa"
+      "1aa1eff65d253afa",
+      "1abfc1aefd8c493b"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-14T10:58:25Z",
@@ -2464,7 +2467,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T17:44:45Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Women · World · Cup",
     "topic_id": "world-news"
   },
@@ -5004,6 +5007,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-14T17:48:24.488596Z",
+    "id": "t2494cd5196a6",
+    "item_ids": [
+      "c784ad7d95a79710"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T17:30:00Z",
+    "state": "pending",
+    "title": "The Places Where Trump and Miller Differ on Immigration",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T09:48:37.764472Z",
     "id": "t24beccb341dc",
     "item_ids": [
@@ -5340,11 +5355,12 @@
     "item_ids": [
       "d7a4a1e1febff055",
       "ace6b6732f4a34e3",
-      "a894a8967ae81768"
+      "a894a8967ae81768",
+      "f8f889064aa8048c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T19:29:32Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-14T17:00:00Z",
+    "state": "active",
     "title": "Google · Gemini · 4",
     "topic_id": "ai-news"
   },
@@ -6938,6 +6954,18 @@
     "state": "pending",
     "title": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Infants",
     "topic_id": "health-sleep"
+  },
+  {
+    "created_at": "2026-12-14T17:48:24.488596Z",
+    "id": "t348c9bef64a9",
+    "item_ids": [
+      "974ad9b2839a5e5f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T17:48:24.488596Z",
+    "state": "pending",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-29T19:48:38.045447Z",
@@ -13443,6 +13471,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-14T17:48:24.488596Z",
+    "id": "t71b94a1dfd82",
+    "item_ids": [
+      "5326e922b692b09c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T17:00:00Z",
+    "state": "pending",
+    "title": "Meet the new Gemini agent, built to stay steps ahead",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-25T07:48:38.321733Z",
     "id": "t71dbdd17a422",
     "item_ids": [
@@ -13513,6 +13553,18 @@
     "state": "pending",
     "title": "The GOP’s Post-Trump Future",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T17:48:24.488596Z",
+    "id": "t726ca1056dcd",
+    "item_ids": [
+      "b03e94b876d4de49"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T16:48:21Z",
+    "state": "pending",
+    "title": "Two Books, Two Wars, and a Single Form of Presidential Hubris",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-09T20:48:32.867376Z",
@@ -16735,6 +16787,18 @@
     "state": "dormant",
     "title": "Nonprofit that runs the SAT says some of its student accounts were hacked",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T17:48:24.488596Z",
+    "id": "t91aa409047dc",
+    "item_ids": [
+      "e9c6b6d4486520e1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T00:00:00Z",
+    "state": "pending",
+    "title": "Introducing a model router for Claude Enterprise",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-09T01:48:50.519106Z",
@@ -20083,12 +20147,13 @@
     "created_at": "2026-12-14T10:48:41.296011Z",
     "id": "tace552a85086",
     "item_ids": [
-      "b03707473538bb68"
+      "b03707473538bb68",
+      "e6f6c9229b1eaf2e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T10:03:45Z",
-    "state": "pending",
-    "title": "What to Know About the G20 Meeting of World Leaders",
+    "last_item_at": "2026-12-14T17:00:22Z",
+    "state": "active",
+    "title": "What Is the G20?",
     "topic_id": "us-politics"
   },
   {
@@ -24818,7 +24883,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T17:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Google · Nano · Banana · 3",
     "topic_id": "ai-news"
   },
@@ -29106,12 +29171,13 @@
       "af7d30f58230f923",
       "4016d3819469a581",
       "68e169364fed64d1",
-      "9d5126d864ba81b8"
+      "9d5126d864ba81b8",
+      "a169ae359371af10"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T21:59:56Z",
-    "state": "cooling",
-    "title": "Google · Gemini · AI",
+    "last_item_at": "2026-12-14T17:00:00Z",
+    "state": "active",
+    "title": "Gemini · AI · Google",
     "topic_id": "ai-news"
   },
   {
@@ -29282,6 +29348,18 @@
     "last_item_at": "2026-11-18T21:57:37Z",
     "state": "pending",
     "title": "Crime Rates in American Cities Have Never Been Lower. Why?",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T17:48:24.488596Z",
+    "id": "tfa7de3b8a683",
+    "item_ids": [
+      "5cf9b2f4e4c2bfd0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T17:17:00Z",
+    "state": "pending",
+    "title": "Japanese choose 'storm' as nation's word of the year",
     "topic_id": "world-news"
   },
   {
