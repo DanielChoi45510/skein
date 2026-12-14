@@ -1544,7 +1544,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T05:03:05Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Democrats · Don’t · Affordability · Opportunity",
     "topic_id": "us-politics"
   },
@@ -21361,11 +21361,12 @@
       "0f195825b5c7b76b",
       "e5dc7518ef0989c9",
       "418399d03f55c31a",
-      "c32d1004d09f18f1"
+      "c32d1004d09f18f1",
+      "55189506217fc2ee"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T05:00:00Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-14T05:00:00Z",
+    "state": "active",
     "title": "Pepper · Salt",
     "topic_id": "us-politics"
   },
