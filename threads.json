@@ -666,10 +666,11 @@
       "23e6043743bf9246",
       "c13b6635612fcdcc",
       "5ad9608297e4d527",
-      "1e73ca77e3a0cecd"
+      "1e73ca77e3a0cecd",
+      "1bafab3b88a50c91"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T11:31:00Z",
+    "last_item_at": "2026-12-14T14:32:19Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -7456,12 +7457,13 @@
     "created_at": "2026-12-14T07:48:41.793344Z",
     "id": "t38bc360ad809",
     "item_ids": [
-      "404cae7c691e370f"
+      "404cae7c691e370f",
+      "3c6c2591a7bca690"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T06:57:45Z",
-    "state": "pending",
-    "title": "Race to find survivors as dozens feared trapped in India coal mine",
+    "last_item_at": "2026-12-14T13:54:52Z",
+    "state": "active",
+    "title": "Dozens · India",
     "topic_id": "world-news"
   },
   {
@@ -18442,6 +18444,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-14T14:48:40.316174Z",
+    "id": "t9fbe6791655f",
+    "item_ids": [
+      "974ff4087f0402ab"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T14:43:04Z",
+    "state": "pending",
+    "title": "UK's Burnham to tell China's Xi it's time to act on cyberattacks, AI",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-30T10:48:37.088411Z",
     "id": "t9fe0e1211112",
     "item_ids": [
@@ -18825,7 +18839,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-30T14:28:39Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Ukraine · Press · Freedom",
     "topic_id": "world-news"
   },
@@ -23154,6 +23168,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-14T14:48:40.316174Z",
+    "id": "tc829c0cb3684",
+    "item_ids": [
+      "f0f901b5ebd0507d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T14:00:00Z",
+    "state": "pending",
+    "title": "Two Smug Rich Guys Being Wrong About Stuff",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-02T05:48:31.709811Z",
     "id": "tc83b1d674931",
     "item_ids": [
@@ -27250,10 +27276,11 @@
       "e0b2035401ee348b",
       "b58b7fc18095836e",
       "9508a9d8e11f3176",
-      "d10013604e3ab7b2"
+      "d10013604e3ab7b2",
+      "112f793b639aa215"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-10T15:24:07Z",
+    "last_item_at": "2026-12-14T13:50:13Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
