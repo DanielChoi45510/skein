@@ -3185,6 +3185,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-14T19:48:33.737184Z",
+    "id": "t1543a104e99f",
+    "item_ids": [
+      "2d92666ef073efdb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T18:50:00Z",
+    "state": "pending",
+    "title": "China’s Weary Underclass Turns Economic Bitterness Into Poetry",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t1579378b3483",
     "item_ids": [
@@ -3488,12 +3500,13 @@
       "a5a9e0531b05dca1",
       "b53097cfb1bcacd7",
       "ead3ce9b10383e8a",
-      "9e2d7908b47032cf"
+      "9e2d7908b47032cf",
+      "bfee06ccb768a4b0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T15:53:00Z",
+    "last_item_at": "2026-12-14T19:41:18Z",
     "state": "active",
-    "title": "Trump · Meeting · China · Xi",
+    "title": "Trump · G20 · China · Xi",
     "topic_id": "world-news"
   },
   {
@@ -4655,6 +4668,18 @@
     "state": "pending",
     "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-14T19:48:33.737184Z",
+    "id": "t2156641a299c",
+    "item_ids": [
+      "9b8dfe599bbdfce4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T19:31:20Z",
+    "state": "pending",
+    "title": "Thousands dress up as Santa for annual Mexico City race",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-08T07:48:41.033947Z",
@@ -6755,7 +6780,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T18:55:17Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Nigeria · Christians",
     "topic_id": "world-news"
   },
@@ -8638,6 +8663,18 @@
     "last_item_at": "2026-12-11T17:00:07Z",
     "state": "pending",
     "title": "National Global War on Terrorism Memorial to be redesigned in line with Trump's preferred aesthetic",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T19:48:33.737184Z",
+    "id": "t4390d2fa8187",
+    "item_ids": [
+      "402eba102476dcbe"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T19:38:25Z",
+    "state": "pending",
+    "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
     "topic_id": "us-politics"
   },
   {
@@ -11057,7 +11094,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T18:51:49Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Wall · Street · AI · Stocks",
     "topic_id": "us-politics"
   },
@@ -13085,6 +13122,19 @@
     "state": "pending",
     "title": "China-linked network using AI fakes to smear Taiwan election candidates, BBC Verify finds",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-14T19:48:33.737184Z",
+    "id": "t6d3ccb8a49b9",
+    "item_ids": [
+      "db0dc8bb8f489155",
+      "29af788cd2ea3f59"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T19:00:00Z",
+    "state": "active",
+    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-10T22:48:31.004725Z",
@@ -15331,6 +15381,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-14T19:48:33.737184Z",
+    "id": "t8222dcbfbd0c",
+    "item_ids": [
+      "a39960c54e34ad19"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T19:25:05Z",
+    "state": "pending",
+    "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T17:48:40.108094Z",
     "id": "t827379300b2c",
     "item_ids": [
@@ -15939,7 +16001,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T19:32:10Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
     "topic_id": "world-news"
   },
@@ -20188,12 +20250,13 @@
     "id": "tace552a85086",
     "item_ids": [
       "b03707473538bb68",
-      "e6f6c9229b1eaf2e"
+      "e6f6c9229b1eaf2e",
+      "bc01f5bda97b69bb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T17:00:22Z",
+    "last_item_at": "2026-12-14T19:39:51Z",
     "state": "active",
-    "title": "What Is the G20?",
+    "title": "World · Leaders · G20",
     "topic_id": "us-politics"
   },
   {
@@ -24722,6 +24785,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-14T19:48:33.737184Z",
+    "id": "td44a765d0e2a",
+    "item_ids": [
+      "3a62a2948c5faff2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T17:57:08Z",
+    "state": "pending",
+    "title": "California's Supreme Court to weigh governor's move to change hundreds of death sentences",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T11:48:24.580678Z",
     "id": "td48472046c1b",
     "item_ids": [
@@ -25079,6 +25154,18 @@
     "state": "pending",
     "title": "India's parliament approves landmark bills to expand legislatures, redraw electoral map",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-14T19:48:33.737184Z",
+    "id": "td77eaa4f513a",
+    "item_ids": [
+      "a8d378de80771b34"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T19:35:45Z",
+    "state": "pending",
+    "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-07T22:48:42.056191Z",
@@ -25892,6 +25979,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-14T19:48:33.737184Z",
+    "id": "tddef2c204019",
+    "item_ids": [
+      "9d2357bca481f803"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T18:44:20Z",
+    "state": "pending",
+    "title": "Raffensperger, who stood up to Trump after 2020 election, will work to recruit conservative leaders",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tddfa27787b69",
     "item_ids": [
@@ -26266,7 +26365,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-11T19:26:25Z",
-    "state": "active",
+    "state": "cooling",
     "title": "State · Cyberattacks · Agencies",
     "topic_id": "us-politics"
   },
@@ -27658,10 +27757,11 @@
       "f22c0a90b2d79c2a",
       "c5e246b5e90fef6d",
       "c8a1dcfb34c1776e",
-      "cfc261f44fb02b3f"
+      "cfc261f44fb02b3f",
+      "6d1bcf72679d9aa9"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-14T18:25:43Z",
+    "last_item_at": "2026-12-14T18:51:20Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -27718,10 +27818,12 @@
       "cc9afb033e3a38da",
       "da48878374f7242b",
       "eadba0db6a0aaed2",
-      "c59e53baca9ecc7d"
+      "c59e53baca9ecc7d",
+      "c6b651ee4240d7ce",
+      "0fc62e3a8f0eb730"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-14T18:18:13Z",
+    "last_item_at": "2026-12-14T19:33:08Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
