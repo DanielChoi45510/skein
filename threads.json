@@ -1852,6 +1852,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T19:48:39.552354Z",
+    "id": "t084dcb48ed0f",
+    "item_ids": [
+      "77089bc1b6ac744c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T18:32:37Z",
+    "state": "pending",
+    "title": "Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T10:43:53.978530Z",
     "id": "t085cbb26f6e4",
     "item_ids": [
@@ -2845,7 +2857,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T19:37:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Suspicious · Package",
     "topic_id": "world-news"
   },
@@ -7116,10 +7128,11 @@
       "4009cd96dd729370",
       "062ab09e0119b326",
       "bd333cb29006a72d",
-      "297804c941d40c1c"
+      "297804c941d40c1c",
+      "220902bd6d898580"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T06:00:00Z",
+    "last_item_at": "2026-12-15T19:00:00Z",
     "state": "active",
     "title": "AI · OpenAI · Frontier · Gap",
     "topic_id": "ai-news"
@@ -16770,12 +16783,13 @@
     "created_at": "2026-12-15T17:48:34.139458Z",
     "id": "t88dd7a864bdb",
     "item_ids": [
-      "01e27afe3812ed0f"
+      "01e27afe3812ed0f",
+      "b33ffa563ac062b9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T16:15:32Z",
-    "state": "pending",
-    "title": "Brazil, Canada, Mexico agree to deepen cooperation after G20 talks",
+    "last_item_at": "2026-12-15T17:05:43Z",
+    "state": "active",
+    "title": "Brazil · Canada · Talks",
     "topic_id": "world-news"
   },
   {
@@ -19954,12 +19968,13 @@
       "3eeefc81d833b51c",
       "eff41f79031ddb07",
       "5703ebba1a7bc51b",
-      "bbe95ed972dea5b1"
+      "bbe95ed972dea5b1",
+      "cc122966e02d370b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T20:34:28Z",
+    "last_item_at": "2026-12-15T19:17:49Z",
     "state": "active",
-    "title": "Judge · Blocks · Trump · Administration",
+    "title": "Trump · Judge · Administration · Blocks",
     "topic_id": "us-politics"
   },
   {
@@ -22991,12 +23006,13 @@
     "created_at": "2026-12-15T16:48:10.426611Z",
     "id": "tbaf33acdc0b3",
     "item_ids": [
-      "37cf59f57b777d6b"
+      "37cf59f57b777d6b",
+      "aa74797187b444ee"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T16:46:04Z",
-    "state": "pending",
-    "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+    "last_item_at": "2026-12-15T18:49:20Z",
+    "state": "active",
+    "title": "AI · Hardware · Costs",
     "topic_id": "ai-news"
   },
   {
@@ -26171,6 +26187,18 @@
     "topic_id": "jobs-market"
   },
   {
+    "created_at": "2026-12-15T19:48:39.552354Z",
+    "id": "td650ed180157",
+    "item_ids": [
+      "6fd23c0c21e3f5e7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T18:19:38Z",
+    "state": "pending",
+    "title": "Swiss-based Terra Quantum pushes $3.5 billion listing into 2027",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-27T11:48:38.683149Z",
     "id": "td67f2a70a7f9",
     "item_ids": [
@@ -26417,12 +26445,13 @@
       "6aff1a69cc4054b7",
       "53b39b8a05234e37",
       "77ea6f75cd98933a",
-      "52df000ca9b617de"
+      "52df000ca9b617de",
+      "2be1cf09866fb1f3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T18:26:00Z",
+    "last_item_at": "2026-12-15T19:07:00Z",
     "state": "active",
-    "title": "Trade · Tariffs · China · Trump",
+    "title": "Trump · Trade · Tariffs · China",
     "topic_id": "world-news"
   },
   {
@@ -29003,10 +29032,12 @@
       "8af42c04e2bf5196",
       "7e9c3800f482f6c4",
       "f1700ca895336296",
-      "59fe508b8132d5eb"
+      "59fe508b8132d5eb",
+      "a7371731638010bb",
+      "9e774137e2ab471d"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-15T18:10:42Z",
+    "last_item_at": "2026-12-15T19:15:30Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
