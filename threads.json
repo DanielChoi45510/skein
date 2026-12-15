@@ -23,10 +23,11 @@
       "03e575c6abba2007",
       "e8657f0666c8de63",
       "4220458f42add0b9",
-      "d85be1d6bd515277"
+      "d85be1d6bd515277",
+      "12fe310d21c12960"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T22:11:19Z",
+    "last_item_at": "2026-12-15T10:00:57Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -165,10 +166,11 @@
       "5a29de9ba8e02953",
       "ffb5ab1b82f4ef09",
       "1aa1eff65d253afa",
-      "1abfc1aefd8c493b"
+      "1abfc1aefd8c493b",
+      "6a3e97abf3e7d64f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T10:58:25Z",
+    "last_item_at": "2026-12-15T09:54:37Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -743,10 +745,11 @@
       "62dcb05bfe428528",
       "8d03bd569e5f91f4",
       "bccdccbdd280531a",
-      "4d0c631837458c22"
+      "4d0c631837458c22",
+      "bc2e153ce8d3c30a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T11:50:32Z",
+    "last_item_at": "2026-12-15T09:48:00Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -5474,12 +5477,13 @@
     "created_at": "2026-12-15T09:48:27.467971Z",
     "id": "t27106436e9ca",
     "item_ids": [
-      "d57fb91fce096e11"
+      "d57fb91fce096e11",
+      "e63858889dbba97d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T09:09:20Z",
-    "state": "pending",
-    "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
+    "last_item_at": "2026-12-15T10:00:52Z",
+    "state": "active",
+    "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
     "topic_id": "world-news"
   },
   {
@@ -7139,6 +7143,18 @@
     "state": "cooling",
     "title": "Datasette Charts: Datasette Advent Day 2",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-15T10:48:50.026174Z",
+    "id": "t342732e6c604",
+    "item_ids": [
+      "f5463366bd0e200c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T10:01:49Z",
+    "state": "pending",
+    "title": "In Haiti, the Gangs Are Finally on the Run",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-01T19:48:47.589824Z",
@@ -9925,6 +9941,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-15T10:48:50.026174Z",
+    "id": "t4d1f00823a02",
+    "item_ids": [
+      "a31da3be0964e166"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T09:52:51Z",
+    "state": "pending",
+    "title": "Ukraine, Russia to hold largest-ever prisoner swap over next two days",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T20:20:33.012568Z",
     "id": "t4d21550f3065",
     "item_ids": [
@@ -11639,6 +11667,18 @@
     "state": "cooling",
     "title": "Germany · Merz · AfD · State",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T10:48:50.026174Z",
+    "id": "t5c21d55a8258",
+    "item_ids": [
+      "08867bde5fe425c3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T10:00:10Z",
+    "state": "pending",
+    "title": "A Diagnosis Can Be a Blessing or a Curse",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T05:03:30.236987Z",
@@ -16575,12 +16615,13 @@
       "ba5ee0dc32c4b22b",
       "0b0a4008f29aa58a",
       "3bcaaa67c868f047",
-      "b996710c41c46b43"
+      "b996710c41c46b43",
+      "e397a056bd8c5c56"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T22:19:00Z",
+    "last_item_at": "2026-12-15T10:02:23Z",
     "state": "active",
-    "title": "Israel · Eisenkot · Government · Netanyahu",
+    "title": "Eisenkot · Government · Netanyahu · Israel",
     "topic_id": "world-news"
   },
   {
@@ -16813,7 +16854,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T10:01:59Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "G.O.P · Trump",
     "topic_id": "us-politics"
   },
@@ -17262,6 +17303,18 @@
     "last_item_at": "2026-11-30T16:10:05Z",
     "state": "dormant",
     "title": "Nonprofit that runs the SAT says some of its student accounts were hacked",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T10:48:50.026174Z",
+    "id": "t914ae6a15b9e",
+    "item_ids": [
+      "c57f136e8f74ccc6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T10:01:38Z",
+    "state": "pending",
+    "title": "Why Are Republicans Standing By This Wildly Unpopular School Policy?",
     "topic_id": "us-politics"
   },
   {
@@ -21245,12 +21298,13 @@
       "cf756bab66e72885",
       "336bdee3a965b88a",
       "60078e4d4708974d",
-      "c2c6b65a4ef8238e"
+      "c2c6b65a4ef8238e",
+      "226d7417990a6ebc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T05:17:46Z",
+    "last_item_at": "2026-12-15T06:17:28Z",
     "state": "active",
-    "title": "Nvidia · China · AI · Chips",
+    "title": "Nvidia · China · Chips · AI",
     "topic_id": "us-politics"
   },
   {
@@ -23588,7 +23642,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T10:34:26Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Here’s the latest.",
     "topic_id": "world-news"
   },
@@ -25430,6 +25484,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T10:48:50.026174Z",
+    "id": "td4c17ee3a00e",
+    "item_ids": [
+      "421472b2a137f358"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T10:09:56Z",
+    "state": "pending",
+    "title": "Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-28T11:48:23.043049Z",
     "id": "td4d9f07feb3d",
     "item_ids": [
@@ -25937,6 +26003,30 @@
     "state": "pending",
     "title": "Interdependence brings strength, not risks, China's foreign minister tells German counterpart",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T10:48:50.026174Z",
+    "id": "td9246d5f9027",
+    "item_ids": [
+      "1076a03b0495a34d"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-15T10:00:05Z",
+    "state": "pending",
+    "title": "What Causes Déjà Vu?",
+    "topic_id": "health-sleep"
+  },
+  {
+    "created_at": "2026-12-15T10:48:50.026174Z",
+    "id": "td93b98ff2391",
+    "item_ids": [
+      "14c3bff844bedadc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T10:02:13Z",
+    "state": "pending",
+    "title": "Data Center Wars Coming to the Early States of 2028 Democratic Primary",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-25T14:48:56.624988Z",
@@ -27286,6 +27376,18 @@
     "state": "pending",
     "title": "The Best and Worst of American Business",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T10:48:50.026174Z",
+    "id": "te42160d4fcbf",
+    "item_ids": [
+      "ac26dc1db9517fa9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T10:01:44Z",
+    "state": "pending",
+    "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T06:48:37.854466Z",
@@ -29873,11 +29975,12 @@
       "83db45750eec0315",
       "d5caccf9f9dcd52c",
       "acb31509a2140c39",
-      "f6012a0bd05bcfa5"
+      "f6012a0bd05bcfa5",
+      "467bc58d70ef1a1a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T12:14:30Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-15T10:01:50Z",
+    "state": "active",
     "title": "Netanyahu · Eisenkot · Israel · Government",
     "topic_id": "us-politics"
   },
