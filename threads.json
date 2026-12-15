@@ -348,10 +348,11 @@
       "16ed2b1e3e70c1cb",
       "b3e6835cf162c828",
       "7bdb08b235f221f3",
-      "84942cbf31cf0049"
+      "84942cbf31cf0049",
+      "fb3ed4a832af0f57"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T10:53:00Z",
+    "last_item_at": "2026-12-15T00:47:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -515,10 +516,11 @@
       "75d058a9771e0bdd",
       "e154104900329b96",
       "d988abd422617d5a",
-      "7cacf32fe1a55f66"
+      "7cacf32fe1a55f66",
+      "0f48315aad1ee741"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T18:42:00Z",
+    "last_item_at": "2026-12-15T00:30:00Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -675,7 +677,8 @@
       "1e73ca77e3a0cecd",
       "1bafab3b88a50c91",
       "8322841ca6ff2ae6",
-      "8594cb2fa3fc1c55"
+      "8594cb2fa3fc1c55",
+      "65255355afca577a"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-14T21:39:00Z",
@@ -8031,7 +8034,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T00:12:45Z",
-    "state": "active",
+    "state": "cooling",
     "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
     "topic_id": "world-news"
   },
@@ -8184,12 +8187,13 @@
     "created_at": "2026-12-14T18:48:39.621538Z",
     "id": "t3e2edaac2b62",
     "item_ids": [
-      "5410625b4f9dcddc"
+      "5410625b4f9dcddc",
+      "be7dd943d5814661"
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T00:00:00Z",
-    "state": "pending",
-    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "state": "active",
+    "title": "Software · Codex",
     "topic_id": "ai-news"
   },
   {
@@ -14403,6 +14407,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T00:48:29.186450Z",
+    "id": "t78c7ccd650dd",
+    "item_ids": [
+      "325b74ba2810b2a2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T00:26:28Z",
+    "state": "pending",
+    "title": "How the U.S. Prompted the Rise of the Global Far Right",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t78df06abf96e",
     "item_ids": [
@@ -19483,12 +19499,13 @@
       "518adfa51e7f7f85",
       "94011f6c0c3f2576",
       "5f5934516bf0d247",
-      "7c84f9a0691554b3"
+      "7c84f9a0691554b3",
+      "207dc34dae356e0c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T23:24:35Z",
+    "last_item_at": "2026-12-15T00:30:58Z",
     "state": "active",
-    "title": "Jensen · CEO · Nvidia · Huang",
+    "title": "Jensen · Huang · Nvidia · CEO",
     "topic_id": "us-politics"
   },
   {
@@ -26189,6 +26206,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-15T00:48:29.186450Z",
+    "id": "tdd6f4914dd51",
+    "item_ids": [
+      "a4030a90c84fc77b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T00:31:52Z",
+    "state": "pending",
+    "title": "How India became the world's 'protest capital'",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T10:48:42.909586Z",
     "id": "tdd92153cb9f8",
     "item_ids": [
@@ -26300,12 +26329,13 @@
       "4a51efe81506dca0",
       "8943a699324ea8b4",
       "7d414907a4a84a23",
-      "077d7fb3aaa6dfa7"
+      "077d7fb3aaa6dfa7",
+      "bf11a54699a17c22"
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T23:01:00Z",
     "state": "active",
-    "title": "Summit · Trump · G20 · Florida",
+    "title": "Trump · Summit · G20 · Florida",
     "topic_id": "world-news"
   },
   {
@@ -26626,12 +26656,13 @@
     "id": "te0fc46a2275d",
     "item_ids": [
       "30a72a297d744ff5",
-      "e15c20c523013a3f"
+      "e15c20c523013a3f",
+      "7b293f1fa059f7a2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T19:26:25Z",
-    "state": "cooling",
-    "title": "State · Cyberattacks · Agencies",
+    "last_item_at": "2026-12-14T23:25:46Z",
+    "state": "active",
+    "title": "Cyberattacks · State · Agencies · Security",
     "topic_id": "us-politics"
   },
   {
@@ -28725,12 +28756,13 @@
     "created_at": "2026-12-14T21:48:41.835346Z",
     "id": "tf2ad98f8c402",
     "item_ids": [
-      "14470df9f0b5f460"
+      "14470df9f0b5f460",
+      "68cb0c5ec070f165"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T20:54:13Z",
-    "state": "pending",
-    "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+    "last_item_at": "2026-12-14T23:50:01Z",
+    "state": "active",
+    "title": "Trade · Vietnam",
     "topic_id": "us-politics"
   },
   {
