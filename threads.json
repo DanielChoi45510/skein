@@ -8689,6 +8689,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T23:48:37.344587Z",
+    "id": "t3f8bfc8528f8",
+    "item_ids": [
+      "58cadb10f0fa7818"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T19:23:49Z",
+    "state": "pending",
+    "title": "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t3fa25b1fc063",
     "item_ids": [
@@ -13512,6 +13524,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T23:48:37.344587Z",
+    "id": "t6b2f5ecd338d",
+    "item_ids": [
+      "e3a3af18c0297ba3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T20:56:00Z",
+    "state": "pending",
+    "title": "Ron DeSantis’s Florida Record Renews Chatter About 2028",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-08T02:48:40.043443Z",
     "id": "t6b3eeaac5aba",
     "item_ids": [
@@ -14749,6 +14773,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-15T23:48:37.344587Z",
+    "id": "t766aa86d5bb2",
+    "item_ids": [
+      "33630168e13b4d83"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T22:44:37Z",
+    "state": "pending",
+    "title": "Trump blames election results after stock markets tumble into negative territory for 2026",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-12T19:48:39.869013Z",
     "id": "t7676a44af196",
     "item_ids": [
@@ -15817,6 +15853,18 @@
     "last_item_at": "2026-11-23T12:36:00Z",
     "state": "dormant",
     "title": "The Morning Risk Report: Fugitives Seek New Hideouts as UAE Begins Extraditing",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T23:48:37.344587Z",
+    "id": "t7f2d525e1680",
+    "item_ids": [
+      "fbe4d8f98fc63faa"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T21:59:01Z",
+    "state": "pending",
+    "title": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts",
     "topic_id": "world-news"
   },
   {
@@ -17759,6 +17807,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-15T23:48:37.344587Z",
+    "id": "t913086df9556",
+    "item_ids": [
+      "8c152518c5abb0d4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T21:06:51Z",
+    "state": "pending",
+    "title": "Court ruling could sideline Texas Tech QB Thomas Castellanos for CFP game at Miami",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T22:48:45.555047Z",
     "id": "t91421d2de236",
     "item_ids": [
@@ -18352,6 +18412,18 @@
     "state": "pending",
     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-15T23:48:37.344587Z",
+    "id": "t96212cb99196",
+    "item_ids": [
+      "e6b787584b1fabc2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T23:41:00Z",
+    "state": "pending",
+    "title": "Anthropic’s End of the Beginning",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T05:03:30.236987Z",
@@ -22685,12 +22757,13 @@
       "1531e77aacd6de6e",
       "7bd670c4430bb7c8",
       "ee05329b2d43e3ed",
-      "a4e201268fa11213"
+      "a4e201268fa11213",
+      "dee1dfc30423b57d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T17:01:00Z",
+    "last_item_at": "2026-12-15T21:19:15Z",
     "state": "active",
-    "title": "Trump · Conference · G20 · Miami",
+    "title": "Trump · Xi · Conference · G20",
     "topic_id": "us-politics"
   },
   {
@@ -27461,10 +27534,11 @@
       "7d414907a4a84a23",
       "077d7fb3aaa6dfa7",
       "bf11a54699a17c22",
-      "f503886663c06132"
+      "f503886663c06132",
+      "ba3e40c9ed6e4d5b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T07:42:28Z",
+    "last_item_at": "2026-12-15T23:20:00Z",
     "state": "active",
     "title": "Trump · G20 · Summit · Florida",
     "topic_id": "world-news"
@@ -27789,10 +27863,11 @@
     "item_ids": [
       "30a72a297d744ff5",
       "e15c20c523013a3f",
-      "7b293f1fa059f7a2"
+      "7b293f1fa059f7a2",
+      "8479dea0615ff3b4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T23:25:46Z",
+    "last_item_at": "2026-12-15T22:29:29Z",
     "state": "active",
     "title": "Cyberattacks · State · Agencies · Security",
     "topic_id": "us-politics"
@@ -29253,10 +29328,11 @@
       "4e3e240b90b31044",
       "a53574055ac31d58",
       "500a2201885cda60",
-      "65237c76d9f6bfd1"
+      "65237c76d9f6bfd1",
+      "ca5e6a391073facc"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-15T20:52:43Z",
+    "last_item_at": "2026-12-15T23:45:38Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -31730,12 +31806,13 @@
     "created_at": "2026-12-15T21:48:35.267924Z",
     "id": "tffd0dce8aa2c",
     "item_ids": [
-      "3d7fd15b34ef4043"
+      "3d7fd15b34ef4043",
+      "f55389ba634fcf30"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T19:46:02Z",
-    "state": "pending",
-    "title": "Trump administration abruptly halts disaster aid funds for Minnesota; governor calls it retribution",
+    "last_item_at": "2026-12-15T23:10:00Z",
+    "state": "active",
+    "title": "Trump · Minnesota",
     "topic_id": "us-politics"
   },
   {
