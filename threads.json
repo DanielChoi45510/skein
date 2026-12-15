@@ -168,10 +168,11 @@
       "1aa1eff65d253afa",
       "1abfc1aefd8c493b",
       "6a3e97abf3e7d64f",
-      "fae2c685b7d50d88"
+      "fae2c685b7d50d88",
+      "d6cc731267892476"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T09:54:37Z",
+    "last_item_at": "2026-12-15T13:05:17Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -834,10 +835,11 @@
       "5fd8604bc3f3fcf3",
       "5e777e51af008d62",
       "0e652d08f2403d78",
-      "b08e329e80a5f3a7"
+      "b08e329e80a5f3a7",
+      "37b39c7f376d6bde"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T10:51:06Z",
+    "last_item_at": "2026-12-15T13:04:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -3641,12 +3643,13 @@
       "9e2d7908b47032cf",
       "bfee06ccb768a4b0",
       "e71ebc902ddc8a19",
-      "3150cf82b2e0d73d"
+      "3150cf82b2e0d73d",
+      "2e47cb550ba5c43d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T08:47:52Z",
+    "last_item_at": "2026-12-15T13:33:37Z",
     "state": "active",
-    "title": "Trump · Xi · China · G20",
+    "title": "G20 · Trump · Xi · China",
     "topic_id": "world-news"
   },
   {
@@ -5895,12 +5898,13 @@
       "0753f3b8b3f7a9f3",
       "3ce517c12398616a",
       "03aab4428f598142",
-      "9c924ccf68586e92"
+      "9c924ccf68586e92",
+      "a201b460fd3ff56a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T14:05:00Z",
-    "state": "cooling",
-    "title": "Iran · Oil · Tankers · Hormuz",
+    "last_item_at": "2026-12-15T09:33:45Z",
+    "state": "active",
+    "title": "Oil · Strait · Hormuz · Iran",
     "topic_id": "world-news"
   },
   {
@@ -9790,7 +9794,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T13:03:59Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "China · Issues · Business · Warning",
     "topic_id": "world-news"
   },
@@ -9975,12 +9979,13 @@
     "created_at": "2026-12-15T10:48:50.026174Z",
     "id": "t4d1f00823a02",
     "item_ids": [
-      "a31da3be0964e166"
+      "a31da3be0964e166",
+      "eaa59613200b90a2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T09:52:51Z",
-    "state": "pending",
-    "title": "Ukraine, Russia to hold largest-ever prisoner swap over next two days",
+    "last_item_at": "2026-12-15T13:18:32Z",
+    "state": "active",
+    "title": "Russia · Ukraine · Swap",
     "topic_id": "world-news"
   },
   {
@@ -11435,10 +11440,11 @@
       "6a12d5ca29ab5ae6",
       "59509ded611fdbb4",
       "b62aae3afea81856",
-      "617a1df204bebc97"
+      "617a1df204bebc97",
+      "97a15bdc90ad5c10"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T21:05:38Z",
+    "last_item_at": "2026-12-15T12:53:30Z",
     "state": "active",
     "title": "Wall · Street · Stocks · AI",
     "topic_id": "us-politics"
@@ -19148,7 +19154,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-24T13:23:47Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Anthropic · Initial · IPO · Public",
     "topic_id": "ai-news"
   },
@@ -19222,7 +19228,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T13:34:55Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Modi · Redraw · India · Map",
     "topic_id": "world-news"
   },
@@ -20150,6 +20156,18 @@
     "last_item_at": "2026-11-26T10:02:53Z",
     "state": "pending",
     "title": "After Cyberattacks and Bomb Threats Hit Europe, Survivalism Goes Mainstream",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T13:48:41.258965Z",
+    "id": "ta7646deb5efa",
+    "item_ids": [
+      "c86a9a36805eee7f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T13:00:00Z",
+    "state": "pending",
+    "title": "Winners of the 2026 International Landscape Photographer of the Year",
     "topic_id": "world-news"
   },
   {
@@ -22027,12 +22045,13 @@
     "item_ids": [
       "ded486f46e4d25f0",
       "9f58e5093ab40e3c",
-      "9f094f843015ac93"
+      "9f094f843015ac93",
+      "e3e1058dbb48b95f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T10:45:05Z",
+    "last_item_at": "2026-12-15T11:32:14Z",
     "state": "active",
-    "title": "EU · Israel · Government",
+    "title": "EU · Foreign · Policy · Israel",
     "topic_id": "world-news"
   },
   {
@@ -23767,6 +23786,18 @@
     "state": "pending",
     "title": "A federal grand jury indicts Thomas Markle on child sex abuse material charges",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T13:48:41.258965Z",
+    "id": "tc4c339be4569",
+    "item_ids": [
+      "efb6d3455001d039"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T10:24:57Z",
+    "state": "pending",
+    "title": "UK sanctions South Sudan individuals suspected of driving atrocities and instability",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-10T19:48:46.878322Z",
@@ -28687,10 +28718,11 @@
       "c59e53baca9ecc7d",
       "c6b651ee4240d7ce",
       "0fc62e3a8f0eb730",
-      "953e9e595ecbba11"
+      "953e9e595ecbba11",
+      "7a6668f9acbc4694"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-14T20:41:29Z",
+    "last_item_at": "2026-12-15T13:30:35Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
@@ -30427,6 +30459,18 @@
     "state": "pending",
     "title": "Climate Conference Collapses. The Consensus Already Had",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T13:48:41.258965Z",
+    "id": "tfa45e96099a9",
+    "item_ids": [
+      "b103f445bc70a168"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T12:35:18Z",
+    "state": "pending",
+    "title": "Pope Leo urges global action to avert AI warfare spiral",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-08T07:48:41.033947Z",
