@@ -1,30 +1,30 @@
 {
   "https://9to5mac.com/feed/": {
-    "etag": "W/\"825314a08d2b3b464c91abbd3486b9f9\"",
-    "last_modified": "Tue, 15 Dec 2026 20:30:56 GMT"
+    "etag": "W/\"8788b861f51dfde866d2b478ea61477a\"",
+    "last_modified": "Tue, 15 Dec 2026 20:58:34 GMT"
   },
   "https://antigravity.google/blog/rss.xml": {
     "etag": null,
     "last_modified": "Tue, 15 Dec 2026 17:42:33 GMT"
   },
   "https://arstechnica.com/ai/feed/": {
-    "etag": "\"a3cc74a0c12e4f43891ae16f94783f2b\"",
-    "last_modified": "Tue, 15 Dec 2026 19:50:43 GMT"
+    "etag": "\"dd39478da40165c8722f4c652f29921d\"",
+    "last_modified": "Tue, 15 Dec 2026 20:50:38 GMT"
   },
   "https://deepmind.google/blog/rss.xml": {
-    "etag": "\"79WOJQ\"",
-    "last_modified": null
+    "etag": null,
+    "last_modified": "Tue, 15 Dec 2026 18:01:30 GMT"
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"9ff7-WXPU5MeoT1Hh8voYMeevfAg5TC8\"",
+    "etag": "W/\"9ff0-I64vIAtlVUicw/b1pmdrBmTclLk\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f536-tA2gnJqHT1r4a2017kCikjfGfXc\"",
+    "etag": "W/\"f515-5jksakvtaCR5JSh8EjOIIUXUcr4\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"c797-SeDw6h4YCx6rna635XbFwvFTScM\"",
+    "etag": "W/\"c783-+WoTG2nnV1DxLt2ILfG7XG/EO3M\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
@@ -32,23 +32,19 @@
     "last_modified": "Tue, 15 Dec 2026 18:47:34 GMT"
   },
   "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss": {
-    "etag": "W/\"b464-tX9djFnuX71fWhh5TfLCGS0TYuM\"",
+    "etag": "W/\"b6c6-d3zT2XZLqte0DTUpSXvLnjpr8WY\"",
     "last_modified": null
   },
   "https://flipboard.com/@associatedpress/u.s.-news-lhl4uphvz.rss": {
-    "etag": "W/\"b145-MaujGqBpP9vNiYQGTO1y290hy8E\"",
+    "etag": "W/\"b5e0-R7Vi6EqxsdWBpfJEk8QqT/8EoeA\"",
     "last_modified": null
   },
   "https://hnrss.org/frontpage?points=200": {
     "etag": null,
     "last_modified": "Tue, 15 Dec 2026 19:14:36 GMT"
   },
-  "https://latent.space/feeds/news.xml": {
-    "etag": null,
-    "last_modified": "Tue, 15 Dec 2026 20:47:52 GMT"
-  },
   "https://newsletter.pragmaticengineer.com/feed": {
-    "etag": "W/\"b26f9-woh4VMwgMVuumqMrMA4i5XJDXY8\"",
+    "etag": "W/\"b26f9-JwwnZAK+MeCU0i5hrLu8DDHvAao\"",
     "last_modified": null
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml": {
@@ -60,7 +56,7 @@
     "last_modified": null
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_google_ai.xml": {
-    "etag": "W/\"999c592bf1db0e01730b400f1d99873b28f94de2dcfd98760ef9ab7a309eb21c\"",
+    "etag": "W/\"375d116d4b68cc5c65d366c86e116cba3ec62993f1dd2f69d58f5d9c8e51256f\"",
     "last_modified": null
   },
   "https://simonwillison.net/atom/everything/": {
@@ -89,14 +85,14 @@
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Tue, 15 Dec 2026 20:48:40 GMT"
+    "last_modified": "Tue, 15 Dec 2026 21:48:44 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
-    "etag": "W/\"e16f5-AOY3hojSPE4aqEU3PmN+mvtJMo0\"",
+    "etag": "W/\"e16f5-Rn7f+vAhh2EfL3DKt2aOUhtp7Zw\"",
     "last_modified": null
   },
   "https://www.rtings.com/latest-rss.xml": {
-    "etag": "W/\"2372060dac6113a8de105719a9ed307c\"",
+    "etag": "W/\"96e130fbb0cb3dcd8667a8b04db047bb\"",
     "last_modified": null
   },
   "https://www.strongerbyscience.com/feed/": {
@@ -105,18 +101,18 @@
   },
   "https://www.theatlantic.com/feed/all/": {
     "etag": null,
-    "last_modified": "Tue, 15 Dec 2026 20:40:25 GMT"
+    "last_modified": "Tue, 15 Dec 2026 21:35:43 GMT"
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-    "etag": "W/\"10e2ef9c8c0bde72dfd4c83624fe88dd\"",
+    "etag": "W/\"41a0d081aa8b471c670125408df68d57\"",
     "last_modified": null
   },
   "https://www.theverge.com/rss/installer-newsletter/index.xml": {
-    "etag": "W/\"83a265dc0957ec7d25accde14bf132e4\"",
+    "etag": "W/\"41a0d081aa8b471c670125408df68d57\"",
     "last_modified": null
   },
   "https://www.theverge.com/rss/reviews/index.xml": {
-    "etag": "W/\"f8ee83ede85197a9dac9bbcf59337b03\"",
+    "etag": "W/\"c939491bc0c9ab44be9c9702d6b41bd9\"",
     "last_modified": null
   }
 }

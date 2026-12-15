@@ -698,10 +698,11 @@
       "8322841ca6ff2ae6",
       "8594cb2fa3fc1c55",
       "65255355afca577a",
-      "fa9ae2b0b8dfa3cd"
+      "fa9ae2b0b8dfa3cd",
+      "4faee7c2a9ac78af"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T15:44:03Z",
+    "last_item_at": "2026-12-15T21:47:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -757,10 +758,11 @@
       "8d03bd569e5f91f4",
       "bccdccbdd280531a",
       "4d0c631837458c22",
-      "bc2e153ce8d3c30a"
+      "bc2e153ce8d3c30a",
+      "e1c31f9864d2ffcd"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T09:48:00Z",
+    "last_item_at": "2026-12-15T21:27:00Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -8097,6 +8099,18 @@
     "state": "cooling",
     "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T21:48:35.267924Z",
+    "id": "t3ac41ed109ac",
+    "item_ids": [
+      "db12a41a60bf198f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T19:35:50Z",
+    "state": "pending",
+    "title": "US fires air traffic controllers for time card fraud",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-10T18:48:32.338379Z",
@@ -18861,12 +18875,13 @@
     "created_at": "2026-12-15T14:48:44.125771Z",
     "id": "t9af2431ad4bb",
     "item_ids": [
-      "e7a06d30c2b082d5"
+      "e7a06d30c2b082d5",
+      "8abdb4f6389d272a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T14:06:38Z",
-    "state": "pending",
-    "title": "Tesla's self-driving system approved for whole of EU",
+    "last_item_at": "2026-12-15T21:06:00Z",
+    "state": "active",
+    "title": "Tesla · Self-Driving",
     "topic_id": "world-news"
   },
   {
@@ -22266,6 +22281,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T21:48:35.267924Z",
+    "id": "tb41a701838d1",
+    "item_ids": [
+      "ab546075fe29a37c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T21:09:49Z",
+    "state": "pending",
+    "title": "The New York Times reaches AI licensing deal with Google",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tb41bb24f271b",
     "item_ids": [
@@ -25578,7 +25605,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T21:10:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump · Central · Asia",
     "topic_id": "world-news"
   },
@@ -29121,10 +29148,11 @@
       "9e774137e2ab471d",
       "4e3e240b90b31044",
       "a53574055ac31d58",
-      "500a2201885cda60"
+      "500a2201885cda60",
+      "65237c76d9f6bfd1"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-15T20:19:17Z",
+    "last_item_at": "2026-12-15T20:52:43Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -31580,6 +31608,18 @@
     "last_item_at": "2026-11-17T22:35:00Z",
     "state": "pending",
     "title": "Saving the Franchise Model, for Good",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T21:48:35.267924Z",
+    "id": "tffd0dce8aa2c",
+    "item_ids": [
+      "3d7fd15b34ef4043"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T19:46:02Z",
+    "state": "pending",
+    "title": "Trump administration abruptly halts disaster aid funds for Minnesota; governor calls it retribution",
     "topic_id": "us-politics"
   },
   {
