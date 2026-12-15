@@ -361,10 +361,11 @@
       "84942cbf31cf0049",
       "fb3ed4a832af0f57",
       "9d7035c7e9947455",
-      "b5c920ca859b133d"
+      "b5c920ca859b133d",
+      "f491a48559be4230"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T07:42:00Z",
+    "last_item_at": "2026-12-15T22:35:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -1247,10 +1248,11 @@
       "67e068794cf26fbb",
       "8f82dd7a96c7c0f0",
       "db7991a15a0a4134",
-      "5f4051c8cd1e5e3a"
+      "5f4051c8cd1e5e3a",
+      "78c14a08fe522e1b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T22:16:16Z",
+    "last_item_at": "2026-12-15T22:27:00Z",
     "state": "active",
     "title": "JD · Vance · 2028",
     "topic_id": "us-politics"
@@ -6972,7 +6974,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T22:25:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "UN · Chief · Race · Nusseibeh",
     "topic_id": "world-news"
   },
@@ -8924,6 +8926,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T22:48:30.550000Z",
+    "id": "t41d39a46ddbc",
+    "item_ids": [
+      "a9994c53cc9f8c03"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T22:16:13Z",
+    "state": "pending",
+    "title": "When the Nazis Stole Our Photo Trove",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T12:48:42.229036Z",
     "id": "t41de2ba8fc33",
     "item_ids": [
@@ -9572,6 +9586,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T22:48:30.550000Z",
+    "id": "t4757421bbbe5",
+    "item_ids": [
+      "8beab439dfe90745"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T22:11:20Z",
+    "state": "pending",
+    "title": "Rubio and Witkoff Appear Split on Russia’s Intentions for Ukraine",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T22:48:39.012636Z",
     "id": "t4771aff91fd3",
     "item_ids": [
@@ -9956,7 +9982,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T22:00:05Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Netflix · India · Pakistan",
     "topic_id": "world-news"
   },
@@ -13749,6 +13775,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T22:48:30.550000Z",
+    "id": "t6d8e41cfbcd3",
+    "item_ids": [
+      "649acece8135b6b7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T22:06:56Z",
+    "state": "pending",
+    "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-08T15:48:44.965677Z",
     "id": "t6e02f3b70353",
     "item_ids": [
@@ -15855,12 +15893,14 @@
       "d5a9a326c153e7e2",
       "5e5d73f58c030a53",
       "8b8c6d5816a5d97a",
-      "2a26b060ed9665f3"
+      "2a26b060ed9665f3",
+      "71acad574bdd8354",
+      "2d77b828553ac7f0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T17:39:50Z",
+    "last_item_at": "2026-12-15T22:39:00Z",
     "state": "active",
-    "title": "Putin · Russia · Trump · Ukraine",
+    "title": "Trump · Putin · Russia · Ukraine",
     "topic_id": "world-news"
   },
   {
@@ -16852,6 +16892,19 @@
     "last_item_at": "2026-12-15T17:05:43Z",
     "state": "active",
     "title": "Brazil · Canada · Talks",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T22:48:30.550000Z",
+    "id": "t88e44593ca20",
+    "item_ids": [
+      "c25d495763f0055d",
+      "dc203133e4c31908"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T22:00:00Z",
+    "state": "active",
+    "title": "French · Connection · Changed · My",
     "topic_id": "world-news"
   },
   {
@@ -19692,6 +19745,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T22:48:30.550000Z",
+    "id": "ta0c3ed6756c4",
+    "item_ids": [
+      "c0848f4bfb275366"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T22:39:43Z",
+    "state": "pending",
+    "title": "Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T17:48:45.948540Z",
     "id": "ta10cb06a70b9",
     "item_ids": [
@@ -21213,12 +21278,13 @@
       "e6f6c9229b1eaf2e",
       "bc01f5bda97b69bb",
       "77f194d4151f16f9",
-      "f22d8149866459c1"
+      "f22d8149866459c1",
+      "eda7d1c80efe2357"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T17:26:25Z",
+    "last_item_at": "2026-12-15T22:34:12Z",
     "state": "active",
-    "title": "World · G20 · Leaders · Summit",
+    "title": "G20 · World · Summit · Leaders",
     "topic_id": "us-politics"
   },
   {
@@ -22945,6 +23011,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T22:48:30.550000Z",
+    "id": "tb974a087c61b",
+    "item_ids": [
+      "5efddc4eda891ef0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T09:55:26Z",
+    "state": "pending",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-11T19:48:35.205056Z",
     "id": "tb97b09b34551",
     "item_ids": [
@@ -23546,6 +23624,18 @@
     "state": "dormant",
     "title": "Bad Math Could Fuel Climate Lawsuits",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T22:48:30.550000Z",
+    "id": "tbdfefcad9365",
+    "item_ids": [
+      "18c4d44b746c5f8c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T00:00:00Z",
+    "state": "pending",
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-23T10:43:53.978530Z",
@@ -24633,6 +24723,18 @@
     "last_item_at": "2026-12-09T10:01:25Z",
     "state": "pending",
     "title": "What Can Democrats Do to Make Raising a Family More Affordable?",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T22:48:30.550000Z",
+    "id": "tc88493b4615f",
+    "item_ids": [
+      "f79d1b230a13e8f4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T22:37:17Z",
+    "state": "pending",
+    "title": "BBC lawyers to question Trump under oath next month in defamation case",
     "topic_id": "us-politics"
   },
   {
@@ -27241,7 +27343,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T00:31:52Z",
-    "state": "pending",
+    "state": "active",
     "title": "How India became the world's 'protest capital'",
     "topic_id": "world-news"
   },
@@ -28154,7 +28256,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T22:24:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "End · Ford · Germany",
     "topic_id": "world-news"
   },
@@ -28941,10 +29043,11 @@
       "7a8081f6a55383a5",
       "1388419d68de1de8",
       "1ffbb9cf19a62055",
-      "c607bb4fbbda118c"
+      "c607bb4fbbda118c",
+      "d99b5b907bfcb50c"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-13T15:25:00Z",
+    "last_item_at": "2026-12-15T21:50:11Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -28987,10 +29090,11 @@
       "110f045c1cac7336",
       "42d022b852e156ee",
       "6bfe9c8a04b7347a",
-      "711d308b94cb67ac"
+      "711d308b94cb67ac",
+      "3d5be64dd9e471c2"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-15T18:07:20Z",
+    "last_item_at": "2026-12-15T22:44:13Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
@@ -31548,6 +31652,18 @@
     "state": "pending",
     "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-15T22:48:30.550000Z",
+    "id": "tfef14262e953",
+    "item_ids": [
+      "114670a888632b92"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T22:38:00Z",
+    "state": "pending",
+    "title": "Josh Shapiro Says Yes to School Choice",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-05T12:48:33.104052Z",
