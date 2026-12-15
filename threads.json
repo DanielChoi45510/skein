@@ -352,10 +352,11 @@
       "7bdb08b235f221f3",
       "84942cbf31cf0049",
       "fb3ed4a832af0f57",
-      "9d7035c7e9947455"
+      "9d7035c7e9947455",
+      "b5c920ca859b133d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T02:03:00Z",
+    "last_item_at": "2026-12-15T07:42:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -9005,12 +9006,13 @@
       "86f0c698c3afea0d",
       "e34039c43513edb2",
       "616f4c75dc585142",
-      "56dc70c4f66a8909"
+      "56dc70c4f66a8909",
+      "8b83997a02c28f6d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T10:51:00Z",
+    "last_item_at": "2026-12-15T07:33:00Z",
     "state": "active",
-    "title": "BOE · Bailey · Sees · Inflation",
+    "title": "U.K · Bailey · BOE · Inflation",
     "topic_id": "world-news"
   },
   {
@@ -10661,7 +10663,8 @@
       "d237c08e534d9d69",
       "7e2990c44b0acb7b",
       "19e9f8e9983c8948",
-      "299a2bab250d42c1"
+      "299a2bab250d42c1",
+      "1cb541712232dda4"
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T15:57:00Z",
@@ -13357,12 +13360,13 @@
     "id": "t6d3ccb8a49b9",
     "item_ids": [
       "db0dc8bb8f489155",
-      "29af788cd2ea3f59"
+      "29af788cd2ea3f59",
+      "025282bf58f887a4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T19:00:00Z",
+    "last_item_at": "2026-12-15T07:03:53Z",
     "state": "active",
-    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "title": "OpenAI · Skydive · Computer · Use",
     "topic_id": "ai-news"
   },
   {
@@ -24074,6 +24078,18 @@
     "topic_id": "health-wellbeing"
   },
   {
+    "created_at": "2026-12-15T07:48:32.024024Z",
+    "id": "tc9ead6445788",
+    "item_ids": [
+      "677f4ab39bfb1f73"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T06:10:48Z",
+    "state": "pending",
+    "title": "Beijing to Balmoral: Is UK entering a new era with China?",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-09T04:48:45.988112Z",
     "id": "tc9eef4da4cf8",
     "item_ids": [
@@ -25143,7 +25159,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T07:20:27Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
     "topic_id": "us-politics"
   },
