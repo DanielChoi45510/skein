@@ -1686,12 +1686,13 @@
       "ded76936e71de041",
       "5a23a854c26af7fe",
       "1488969f0fe5589c",
-      "997cca4bc87dac9a"
+      "997cca4bc87dac9a",
+      "d9b9cb61119f51d8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T23:34:54Z",
+    "last_item_at": "2026-12-15T17:25:00Z",
     "state": "active",
-    "title": "Don’t · Affordability · Democrats · Opportunity",
+    "title": "Don’t · Need · Affordability · Democrats",
     "topic_id": "us-politics"
   },
   {
@@ -3655,6 +3656,18 @@
     "last_item_at": "2026-12-15T13:33:37Z",
     "state": "active",
     "title": "G20 · Trump · Xi · China",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T17:48:34.139458Z",
+    "id": "t17a766c989c9",
+    "item_ids": [
+      "7ea2fa286bcdb585"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T16:48:27Z",
+    "state": "pending",
+    "title": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
     "topic_id": "world-news"
   },
   {
@@ -11212,6 +11225,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T17:48:34.139458Z",
+    "id": "t56f48a1ec93f",
+    "item_ids": [
+      "c6ae651e18290f2e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T17:36:19Z",
+    "state": "pending",
+    "title": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T06:48:41.542781Z",
     "id": "t56f521f90078",
     "item_ids": [
@@ -12368,7 +12393,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T17:24:57Z",
-    "state": "active",
+    "state": "cooling",
     "title": "OpenAI’s new water and power numbers are missing the big picture",
     "topic_id": "ai-news"
   },
@@ -12656,7 +12681,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T17:29:10Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Chinese · NYC · Subway · Death",
     "topic_id": "us-politics"
   },
@@ -15070,6 +15095,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T17:48:34.139458Z",
+    "id": "t7a7e2c0f8326",
+    "item_ids": [
+      "8613b98d30c20058"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T00:00:00Z",
+    "state": "pending",
+    "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t7a85acc235dd",
     "item_ids": [
@@ -15417,6 +15454,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T17:48:34.139458Z",
+    "id": "t7dbf30b3d75f",
+    "item_ids": [
+      "924706e51d050e78"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T16:03:32Z",
+    "state": "pending",
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-08T09:48:40.208854Z",
     "id": "t7dc38f26f92b",
     "item_ids": [
@@ -15675,10 +15724,11 @@
       "3118e39d49838ece",
       "d5a9a326c153e7e2",
       "5e5d73f58c030a53",
-      "8b8c6d5816a5d97a"
+      "8b8c6d5816a5d97a",
+      "2a26b060ed9665f3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T09:56:59Z",
+    "last_item_at": "2026-12-15T17:39:50Z",
     "state": "active",
     "title": "Putin · Russia · Trump · Ukraine",
     "topic_id": "world-news"
@@ -16480,6 +16530,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T17:48:34.139458Z",
+    "id": "t87b3f480d9a5",
+    "item_ids": [
+      "a54519d852ed60a0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T17:14:00Z",
+    "state": "pending",
+    "title": "Top Trump Officials Schmoozing With Lavrov Is the G-20’s Viral Moment",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T20:48:33.203473Z",
     "id": "t87d5ef4a7e6c",
     "item_ids": [
@@ -16638,6 +16700,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T17:48:34.139458Z",
+    "id": "t88dd7a864bdb",
+    "item_ids": [
+      "01e27afe3812ed0f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T16:15:32Z",
+    "state": "pending",
+    "title": "Brazil, Canada, Mexico agree to deepen cooperation after G20 talks",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T22:48:39.012636Z",
     "id": "t88ed65fb4408",
     "item_ids": [
@@ -16787,12 +16861,13 @@
       "0b0a4008f29aa58a",
       "3bcaaa67c868f047",
       "b996710c41c46b43",
-      "e397a056bd8c5c56"
+      "e397a056bd8c5c56",
+      "b8eb232989ed806a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T10:02:23Z",
+    "last_item_at": "2026-12-15T17:24:00Z",
     "state": "active",
-    "title": "Eisenkot · Government · Netanyahu · Israel",
+    "title": "Eisenkot · Government · Israel · Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -17962,6 +18037,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-15T17:48:34.139458Z",
+    "id": "t954b5b7199d4",
+    "item_ids": [
+      "9a15bc0e568490de"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T16:49:17Z",
+    "state": "pending",
+    "title": "Belgium confirms raids on houses linked to DR Congo president",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T08:48:38.242191Z",
     "id": "t955171fa3ccc",
     "item_ids": [
@@ -18696,12 +18783,13 @@
       "b56239a4da2ec66c",
       "28cc1ec33c3bad07",
       "4aad2bdf1fe7ed5f",
-      "430f1452d0cb97f8"
+      "430f1452d0cb97f8",
+      "d479c9a88cf52121"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T17:00:00Z",
-    "state": "cooling",
-    "title": "See · Builders · Making · Gemini",
+    "last_item_at": "2026-12-15T17:30:00Z",
+    "state": "active",
+    "title": "Gemini · See · 4 · Builders",
     "topic_id": "ai-news"
   },
   {
@@ -19363,6 +19451,18 @@
     "state": "pending",
     "title": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T17:48:34.139458Z",
+    "id": "ta047b80383c9",
+    "item_ids": [
+      "a07ea9273c66a06c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T17:37:25Z",
+    "state": "pending",
+    "title": "One dev, a new language, three months: the story of Exact",
+    "topic_id": "jobs-market"
   },
   {
     "created_at": "2026-12-06T16:48:38.675343Z",
@@ -20955,12 +21055,13 @@
       "b03707473538bb68",
       "e6f6c9229b1eaf2e",
       "bc01f5bda97b69bb",
-      "77f194d4151f16f9"
+      "77f194d4151f16f9",
+      "f22d8149866459c1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T23:06:58Z",
+    "last_item_at": "2026-12-15T17:26:25Z",
     "state": "active",
-    "title": "World · Leaders · G20 · Summit",
+    "title": "World · G20 · Leaders · Summit",
     "topic_id": "us-politics"
   },
   {
@@ -22333,12 +22434,13 @@
       "bb96c010511f1120",
       "1531e77aacd6de6e",
       "7bd670c4430bb7c8",
-      "ee05329b2d43e3ed"
+      "ee05329b2d43e3ed",
+      "a4e201268fa11213"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T13:44:35Z",
+    "last_item_at": "2026-12-15T17:01:00Z",
     "state": "active",
-    "title": "Trump · Conference · Xi · G20",
+    "title": "Trump · Conference · G20 · Miami",
     "topic_id": "us-politics"
   },
   {
@@ -23022,11 +23124,12 @@
       "7208abf7d922a9e8",
       "314ccb9961cce80f",
       "eadfcf5daf6c8a9b",
-      "9fb43ad55061cc0d"
+      "9fb43ad55061cc0d",
+      "051a859871f4e361"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T10:34:22Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-15T17:02:38Z",
+    "state": "active",
     "title": "Right · Far-Right · Spain · Election",
     "topic_id": "world-news"
   },
@@ -26410,6 +26513,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T17:48:34.139458Z",
+    "id": "td9dc011b75e7",
+    "item_ids": [
+      "4e8d7ac29fe69b03"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T08:00:00Z",
+    "state": "pending",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-01T01:48:27.171775Z",
     "id": "tda5e488e8b36",
     "item_ids": [
@@ -26539,6 +26654,18 @@
     "last_item_at": "2026-12-03T01:13:05Z",
     "state": "pending",
     "title": "Afghans face deportation from US despite fears for their safety",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T17:48:34.139458Z",
+    "id": "tdb592a3600d0",
+    "item_ids": [
+      "034a16f39a452512"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T17:45:32Z",
+    "state": "pending",
+    "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
     "topic_id": "world-news"
   },
   {
@@ -28996,6 +29123,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T17:48:34.139458Z",
+    "id": "teefcd439da6f",
+    "item_ids": [
+      "240245c2df6c5d89"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T17:30:00Z",
+    "state": "pending",
+    "title": "Gemini extends the reach of protein structure prediction",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-04T19:48:43.164152Z",
     "id": "tef16ff65c01a",
     "item_ids": [
@@ -29005,6 +29144,18 @@
     "last_item_at": "2026-12-04T18:48:52Z",
     "state": "pending",
     "title": "November sponsors-only newsletter",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-15T17:48:34.139458Z",
+    "id": "tef1add4a8b8e",
+    "item_ids": [
+      "097f8d2f5ca40b5a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T17:30:00Z",
+    "state": "pending",
+    "title": "Accelerating science's simulation engines with Gemini 4",
     "topic_id": "ai-news"
   },
   {
@@ -29115,6 +29266,18 @@
     "state": "pending",
     "title": "Texas’s Corporate-Law Advantage Is Worth Protecting",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T17:48:34.139458Z",
+    "id": "tf02d1edc94bf",
+    "item_ids": [
+      "10d6932a353ff1de"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T16:49:01Z",
+    "state": "pending",
+    "title": "Europe votes to develop independent astronaut programme",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-01T16:48:39.556753Z",
@@ -29390,12 +29553,13 @@
       "7e2e830257797b85",
       "d27d68d3be24f989",
       "f96624556d4bc00d",
-      "f4247b1fe58e58e0"
+      "f4247b1fe58e58e0",
+      "ee625b020107e87e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T23:01:44Z",
-    "state": "cooling",
-    "title": "Trump · Republicans · Nvidia · America",
+    "last_item_at": "2026-12-15T17:22:56Z",
+    "state": "active",
+    "title": "Republicans · Nvidia · America · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -30914,6 +31078,18 @@
     "last_item_at": "2026-11-30T10:40:54Z",
     "state": "pending",
     "title": "Pakistani astronaut thanks China in Mandarin after returning from space mission",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T17:48:34.139458Z",
+    "id": "tfc8fafddeab5",
+    "item_ids": [
+      "65209285fbfbdcd6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T17:32:59Z",
+    "state": "pending",
+    "title": "Uganda arrests former army commander for 'subversive activities'",
     "topic_id": "world-news"
   },
   {
