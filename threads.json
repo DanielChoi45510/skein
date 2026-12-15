@@ -169,10 +169,11 @@
       "1abfc1aefd8c493b",
       "6a3e97abf3e7d64f",
       "fae2c685b7d50d88",
-      "d6cc731267892476"
+      "d6cc731267892476",
+      "10f8601e992a73c4"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T13:05:17Z",
+    "last_item_at": "2026-12-15T16:00:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -533,10 +534,11 @@
       "e154104900329b96",
       "d988abd422617d5a",
       "7cacf32fe1a55f66",
-      "0f48315aad1ee741"
+      "0f48315aad1ee741",
+      "dc5ed89645c74460"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T00:30:00Z",
+    "last_item_at": "2026-12-15T16:47:20Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -695,10 +697,11 @@
       "1bafab3b88a50c91",
       "8322841ca6ff2ae6",
       "8594cb2fa3fc1c55",
-      "65255355afca577a"
+      "65255355afca577a",
+      "fa9ae2b0b8dfa3cd"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T21:39:00Z",
+    "last_item_at": "2026-12-15T15:44:03Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -5179,6 +5182,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-15T16:48:10.426611Z",
+    "id": "t242ff493e06e",
+    "item_ids": [
+      "22162d103fd5b520"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T16:30:00Z",
+    "state": "pending",
+    "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-24T08:48:33.505341Z",
     "id": "t2445e51ead75",
     "item_ids": [
@@ -8785,12 +8800,13 @@
     "created_at": "2026-12-15T08:48:38.884939Z",
     "id": "t41bab08915af",
     "item_ids": [
-      "e48634333824355d"
+      "e48634333824355d",
+      "ac8e6d050a035a55"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T08:00:00Z",
-    "state": "pending",
-    "title": "Ten Commandments Cases Denied",
+    "last_item_at": "2026-12-15T16:32:52Z",
+    "state": "active",
+    "title": "Is the Christmas Story About Immigration?",
     "topic_id": "world-news"
   },
   {
@@ -9485,12 +9501,13 @@
       "8afc67698d9b5f71",
       "4bddf9210dca2d3b",
       "7a3f00e635f93bcf",
-      "ade41199e4bd714d"
+      "ade41199e4bd714d",
+      "1a1cef4789b229fc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T10:02:16Z",
-    "state": "cooling",
-    "title": "A.I · Big · Companies · Valley",
+    "last_item_at": "2026-12-15T16:00:00Z",
+    "state": "active",
+    "title": "A.I · Big · Companies · Tech",
     "topic_id": "us-politics"
   },
   {
@@ -13961,6 +13978,18 @@
     "last_item_at": "2026-11-25T22:28:00Z",
     "state": "pending",
     "title": "Brace for the Trump-Warren Credit Card",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T16:48:10.426611Z",
+    "id": "t7160a6db96ee",
+    "item_ids": [
+      "883248c899bbf756"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T16:35:19Z",
+    "state": "pending",
+    "title": "The ‘Exposed Cranium’ Nebula",
     "topic_id": "us-politics"
   },
   {
@@ -20355,6 +20384,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T16:48:10.426611Z",
+    "id": "ta849cc180e49",
+    "item_ids": [
+      "ff95f8a8cc405d74"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T16:03:16Z",
+    "state": "pending",
+    "title": "Public’s new trading platform is built around AI",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-11T06:48:48.263996Z",
     "id": "ta86ea702e847",
     "item_ids": [
@@ -22773,6 +22814,18 @@
     "state": "pending",
     "title": "U.N. Fails to Regulate Lethal Autonomous Weapons, but Plans to Try Again",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T16:48:10.426611Z",
+    "id": "tbaf33acdc0b3",
+    "item_ids": [
+      "37cf59f57b777d6b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T16:46:04Z",
+    "state": "pending",
+    "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-24T16:48:53.011391Z",
@@ -28735,10 +28788,11 @@
       "00c679133ce82508",
       "f1401e920de4a179",
       "6be1efade4af75ef",
-      "8af42c04e2bf5196"
+      "8af42c04e2bf5196",
+      "7e9c3800f482f6c4"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-15T15:27:23Z",
+    "last_item_at": "2026-12-15T16:02:24Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
