@@ -248,10 +248,11 @@
       "a536717a69209b6f",
       "3814a96f19d2dbf1",
       "889fa0049c7acc5f",
-      "7b2ed6861ad0e998"
+      "7b2ed6861ad0e998",
+      "4f9f507706c8ea95"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T11:04:02Z",
+    "last_item_at": "2026-12-15T13:47:28Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -6968,12 +6969,13 @@
       "27bf8c73f24f90f7",
       "487aca3bc2c704be",
       "16e533138156726c",
-      "226951e61ddb7246"
+      "226951e61ddb7246",
+      "e866670eec369780"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T06:45:21Z",
+    "last_item_at": "2026-12-15T14:07:12Z",
     "state": "active",
-    "title": "Troops · Gaza · Kuwait · Mideast",
+    "title": "Drone · Gaza · Kuwait · Mideast",
     "topic_id": "world-news"
   },
   {
@@ -7058,12 +7060,13 @@
       "8e6b1c07d0ac437b",
       "4009cd96dd729370",
       "062ab09e0119b326",
-      "bd333cb29006a72d"
+      "bd333cb29006a72d",
+      "297804c941d40c1c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T23:01:10Z",
+    "last_item_at": "2026-12-15T06:00:00Z",
     "state": "active",
-    "title": "OpenAI · Frontier · Anthropic · AI",
+    "title": "AI · OpenAI · Frontier · Gap",
     "topic_id": "ai-news"
   },
   {
@@ -10201,6 +10204,18 @@
     "state": "pending",
     "title": "Thanksgiving Re-Run: Getting Into Law School with Miriam Ingber and Kristi Jobson",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T14:48:44.125771Z",
+    "id": "t4ee691a6572d",
+    "item_ids": [
+      "f0108664c27bcf3b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T21:12:33Z",
+    "state": "pending",
+    "title": "Unauthorized access to the information system of France's Ministry of Finance",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-25T23:48:45.220720Z",
@@ -15162,7 +15177,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T11:21:45Z",
-    "state": "pending",
+    "state": "active",
     "title": "Venezuela pardons more than 1,000 people detained over political protests",
     "topic_id": "world-news"
   },
@@ -15201,6 +15216,18 @@
     "state": "pending",
     "title": "Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-12-15T14:48:44.125771Z",
+    "id": "t7c2e97829e1b",
+    "item_ids": [
+      "150c25ee46555a0c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T14:00:00Z",
+    "state": "pending",
+    "title": "The Man Who Saved France From American Bullying",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T09:48:37.764472Z",
@@ -18546,6 +18573,18 @@
     "last_item_at": "2026-12-10T05:29:24Z",
     "state": "pending",
     "title": "Japan's military buildup reaches an island paradise where war ghosts linger",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T14:48:44.125771Z",
+    "id": "t9af2431ad4bb",
+    "item_ids": [
+      "e7a06d30c2b082d5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T14:06:38Z",
+    "state": "pending",
+    "title": "Tesla's self-driving system approved for whole of EU",
     "topic_id": "world-news"
   },
   {
@@ -22046,12 +22085,13 @@
       "ded486f46e4d25f0",
       "9f58e5093ab40e3c",
       "9f094f843015ac93",
-      "e3e1058dbb48b95f"
+      "e3e1058dbb48b95f",
+      "53d478f019232148"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T11:32:14Z",
+    "last_item_at": "2026-12-15T14:46:47Z",
     "state": "active",
-    "title": "EU · Foreign · Policy · Israel",
+    "title": "Israel · EU · Foreign · Relations",
     "topic_id": "world-news"
   },
   {
@@ -22226,12 +22266,13 @@
       "23eeac525516e127",
       "bb96c010511f1120",
       "1531e77aacd6de6e",
-      "7bd670c4430bb7c8"
+      "7bd670c4430bb7c8",
+      "ee05329b2d43e3ed"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T16:23:15Z",
+    "last_item_at": "2026-12-15T13:44:35Z",
     "state": "active",
-    "title": "Trump · Conference",
+    "title": "Trump · Conference · Xi · G20",
     "topic_id": "us-politics"
   },
   {
@@ -24608,7 +24649,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T14:22:27Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Esther Perel’s New Approach to the Holidays",
     "topic_id": "us-politics"
   },
@@ -25496,6 +25537,18 @@
     "state": "pending",
     "title": "Intolerance of Uncertainty Is Rising in Young Adults",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-12-15T14:48:44.125771Z",
+    "id": "td3ba3c93faca",
+    "item_ids": [
+      "a3e2dab1e224e5e0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T14:10:55Z",
+    "state": "pending",
+    "title": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T12:48:37.980822Z",
