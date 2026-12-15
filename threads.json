@@ -3214,6 +3214,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T18:48:33.640207Z",
+    "id": "t13d403c78d8c",
+    "item_ids": [
+      "4e15380ee7ce05b5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T18:00:00Z",
+    "state": "pending",
+    "title": "The judgement bubble",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-11T02:48:45.790747Z",
     "id": "t13fcadc5f347",
     "item_ids": [
@@ -5562,6 +5574,20 @@
     "state": "cooling",
     "title": "US Congress backs more money for military, drops plan for closer Israel ties",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T18:48:33.640207Z",
+    "id": "t27c507ad0916",
+    "item_ids": [
+      "65243fa546e0dd39",
+      "6b2e7b3a5c370fec",
+      "17ed63382734bfc3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T18:12:17Z",
+    "state": "active",
+    "title": "Google · Lyria · 4 · Music",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-15T02:48:37.761757Z",
@@ -8352,6 +8378,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T18:48:33.640207Z",
+    "id": "t3d96d01606c3",
+    "item_ids": [
+      "6d551ee3b40a8216"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T18:30:37Z",
+    "state": "pending",
+    "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-10T23:48:28.476486Z",
     "id": "t3dbf89630462",
     "item_ids": [
@@ -9298,12 +9336,13 @@
     "item_ids": [
       "d42c22d23182cc47",
       "4132ce33a54cdc2f",
-      "22661aeefa5f5936"
+      "22661aeefa5f5936",
+      "5f629fa1fc480849"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T09:55:10Z",
-    "state": "cooling",
-    "title": "The Deadly Business of Fishing in Yemen",
+    "last_item_at": "2026-12-15T18:29:45Z",
+    "state": "active",
+    "title": "Houthis · Yemen",
     "topic_id": "world-news"
   },
   {
@@ -10026,12 +10065,15 @@
     "id": "t4d1f00823a02",
     "item_ids": [
       "a31da3be0964e166",
-      "eaa59613200b90a2"
+      "eaa59613200b90a2",
+      "ee8afb00eb673fd1",
+      "666b4d2f2298bf4c",
+      "921415d0ea392fbe"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T13:18:32Z",
+    "last_item_at": "2026-12-15T18:27:02Z",
     "state": "active",
-    "title": "Russia · Ukraine · Swap",
+    "title": "Russia · Ukraine · Swap · POWs",
     "topic_id": "world-news"
   },
   {
@@ -13282,6 +13324,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T18:48:33.640207Z",
+    "id": "t69ea8b3892cc",
+    "item_ids": [
+      "7cb8e63aab90eda4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T18:25:00Z",
+    "state": "pending",
+    "title": "Always Read the Fine Print",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-09T06:48:35.940388Z",
     "id": "t6a00011881d4",
     "item_ids": [
@@ -14209,6 +14263,18 @@
     "last_item_at": "2026-11-22T12:00:08Z",
     "state": "pending",
     "title": "Scientists are fighting for their halted funds. Trust of Black communities may be harder to win back",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T18:48:33.640207Z",
+    "id": "t73145f66a22a",
+    "item_ids": [
+      "ac5ab03cc5450b1d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T18:35:23Z",
+    "state": "pending",
+    "title": "What Comes After Globalism?",
     "topic_id": "world-news"
   },
   {
@@ -15546,12 +15612,13 @@
       "8309588c20e1138e",
       "c187802d395a215b",
       "c26f5b39a1db71b9",
-      "6a56f766ef28d043"
+      "6a56f766ef28d043",
+      "7c5a6b862d6d7901"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T13:00:00Z",
-    "state": "cooling",
-    "title": "Meta · Muse · Charm",
+    "last_item_at": "2026-12-15T18:46:25Z",
+    "state": "active",
+    "title": "Muse · Meta · AI · Charm",
     "topic_id": "ai-news"
   },
   {
@@ -21081,10 +21148,11 @@
     "id": "tad1afcbf3931",
     "item_ids": [
       "e7b267bbc2342f7e",
-      "4a6284b1ca6084f2"
+      "4a6284b1ca6084f2",
+      "7322595eb9a67f04"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T22:02:29Z",
+    "last_item_at": "2026-12-15T18:17:14Z",
     "state": "active",
     "title": "Johnson · Congress",
     "topic_id": "us-politics"
@@ -22201,12 +22269,14 @@
       "e669ab1b6ab53e34",
       "34706f9999038b44",
       "5f5a8dec92d8f515",
-      "08ea57b741a1d2ef"
+      "08ea57b741a1d2ef",
+      "c8c9748206250541",
+      "4ceec616c97804ba"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T09:14:00Z",
+    "last_item_at": "2026-12-15T18:41:58Z",
     "state": "active",
-    "title": "Ten · Commandments · Supreme · Court",
+    "title": "Supreme · Court · Ten · Commandments",
     "topic_id": "us-politics"
   },
   {
@@ -26271,6 +26341,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T18:48:33.640207Z",
+    "id": "td86989cebed2",
+    "item_ids": [
+      "87600f9c89a28507"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T11:44:36Z",
+    "state": "pending",
+    "title": "Virginia Democrats, celebrating earlier role in 2028 primary, plan major events to draw candidates",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T18:48:40.454621Z",
     "id": "td86b4b07893a",
     "item_ids": [
@@ -26334,12 +26416,13 @@
       "986670053c8a1428",
       "6aff1a69cc4054b7",
       "53b39b8a05234e37",
-      "77ea6f75cd98933a"
+      "77ea6f75cd98933a",
+      "52df000ca9b617de"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T22:44:25Z",
+    "last_item_at": "2026-12-15T18:26:00Z",
     "state": "active",
-    "title": "China · Trade · Tariffs · Trump",
+    "title": "Trade · Tariffs · China · Trump",
     "topic_id": "world-news"
   },
   {
@@ -27275,12 +27358,13 @@
       "ca160eb3460885ac",
       "677cb9554e2724af",
       "ac0de306b8b1f68f",
-      "eba54dab98e68822"
+      "eba54dab98e68822",
+      "b7143c670c42f952"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T20:57:00Z",
+    "last_item_at": "2026-12-15T18:27:00Z",
     "state": "active",
-    "title": "Anthropic · AI · Intelligence · Work",
+    "title": "Anthropic · Intelligence · AI · Work",
     "topic_id": "us-politics"
   },
   {
@@ -28762,10 +28846,11 @@
       "112f793b639aa215",
       "110f045c1cac7336",
       "42d022b852e156ee",
-      "6bfe9c8a04b7347a"
+      "6bfe9c8a04b7347a",
+      "711d308b94cb67ac"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-15T02:09:36Z",
+    "last_item_at": "2026-12-15T18:07:20Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
@@ -28916,10 +29001,12 @@
       "f1401e920de4a179",
       "6be1efade4af75ef",
       "8af42c04e2bf5196",
-      "7e9c3800f482f6c4"
+      "7e9c3800f482f6c4",
+      "f1700ca895336296",
+      "59fe508b8132d5eb"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-15T16:02:24Z",
+    "last_item_at": "2026-12-15T18:10:42Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -29337,12 +29424,13 @@
       "e88e14133cb74987",
       "3c158a31338dc675",
       "7d293ea58998d6bb",
-      "9ac89d1c5a12038e"
+      "9ac89d1c5a12038e",
+      "24256d12668b33be"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T05:01:06Z",
+    "last_item_at": "2026-12-15T18:24:59Z",
     "state": "active",
-    "title": "Killing · Chinese · Subway · Chef",
+    "title": "York · Subway · Chinese · Chef",
     "topic_id": "world-news"
   },
   {
@@ -30990,6 +31078,18 @@
     "state": "pending",
     "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T18:48:33.640207Z",
+    "id": "tfbbdb3b91e02",
+    "item_ids": [
+      "e86aae62215a24bc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T18:00:00Z",
+    "state": "pending",
+    "title": "Dynamic Weird Machine Programming",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-02T20:48:44.555355Z",
