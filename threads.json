@@ -1050,7 +1050,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T04:05:57Z",
-    "state": "pending",
+    "state": "active",
     "title": "US signs trade deals with Vietnam and India at G20",
     "topic_id": "world-news"
   },
@@ -3264,11 +3264,12 @@
     "created_at": "2026-12-15T03:48:27.463828Z",
     "id": "t15666d5037a4",
     "item_ids": [
-      "1c1bbb76959afbb7"
+      "1c1bbb76959afbb7",
+      "abc5ddb7dbf6c145"
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T02:18:29Z",
-    "state": "pending",
+    "state": "active",
     "title": "Guterres laments deepening conflict and division in farewell to United Nations",
     "topic_id": "world-news"
   },
@@ -10859,7 +10860,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T05:01:16Z",
-    "state": "active",
+    "state": "cooling",
     "title": "French · France",
     "topic_id": "world-news"
   },
@@ -11503,6 +11504,18 @@
     "state": "pending",
     "title": "Brazil announces new credit rules to curb household indebtedness",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T05:48:27.396534Z",
+    "id": "t5bf0ae175007",
+    "item_ids": [
+      "860bf9036f290ec7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T23:36:01Z",
+    "state": "pending",
+    "title": "Saudi Arabia expected to host G20 summit in 2030, sources say",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T02:48:34.635914Z",
@@ -19022,10 +19035,11 @@
       "83577d73a11b7d0b",
       "d68b9811c6bd1358",
       "950dec832abb9774",
-      "3859c8ffb9e1b57f"
+      "3859c8ffb9e1b57f",
+      "4a87e5db9b82ad07"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T21:26:32Z",
+    "last_item_at": "2026-12-15T05:18:00Z",
     "state": "active",
     "title": "India · Canada · Trade · Deal",
     "topic_id": "world-news"
