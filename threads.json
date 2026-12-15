@@ -553,10 +553,11 @@
       "bb72a3fdb433895e",
       "7fa2fc257ac569e6",
       "d26205499a70d15d",
-      "f8bcca111fdf3a61"
+      "f8bcca111fdf3a61",
+      "ec21dce7d3f81670"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T11:00:13Z",
+    "last_item_at": "2026-12-15T15:37:58Z",
     "state": "active",
     "title": "Industrials (incl. aerospace & defense)",
     "topic_id": "markets"
@@ -7660,6 +7661,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T15:48:45.090264Z",
+    "id": "t37b5d4f0f16c",
+    "item_ids": [
+      "3681d10be0013ba1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T15:00:00Z",
+    "state": "pending",
+    "title": "How scientists really use AI, according to new data",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-03T14:48:24.489328Z",
     "id": "t37b5f9601211",
     "item_ids": [
@@ -11523,6 +11536,18 @@
     "state": "pending",
     "title": "Accurate scientific data curation and citation verification with Google Antigravity",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-15T15:48:45.090264Z",
+    "id": "t5a690033adf8",
+    "item_ids": [
+      "5bc928b5c0bc2edb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T13:21:34Z",
+    "state": "pending",
+    "title": "Russian 'indoctrination' of Ukrainian children violates international law, UN probe says",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T03:51:06.410293Z",
@@ -18487,7 +18512,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T14:49:07Z",
-    "state": "active",
+    "state": "cooling",
     "title": "What Leadership Shifts Could Mean for Congress",
     "topic_id": "us-politics"
   },
@@ -20071,7 +20096,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T15:05:43Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Xi · G20 · Summit",
     "topic_id": "world-news"
   },
@@ -28708,10 +28733,12 @@
       "5906c6851c7e5895",
       "40eaf5d52b8a816c",
       "00c679133ce82508",
-      "f1401e920de4a179"
+      "f1401e920de4a179",
+      "6be1efade4af75ef",
+      "8af42c04e2bf5196"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-14T22:49:57Z",
+    "last_item_at": "2026-12-15T15:27:23Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -28772,10 +28799,11 @@
       "c6b651ee4240d7ce",
       "0fc62e3a8f0eb730",
       "953e9e595ecbba11",
-      "7a6668f9acbc4694"
+      "7a6668f9acbc4694",
+      "8d28c0aba52d3494"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-15T13:30:35Z",
+    "last_item_at": "2026-12-15T15:46:34Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
