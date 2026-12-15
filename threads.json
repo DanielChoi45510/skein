@@ -1335,6 +1335,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T08:48:38.884939Z",
+    "id": "t03e6ac70d80e",
+    "item_ids": [
+      "48ebbf722ca28f91"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T06:15:14Z",
+    "state": "pending",
+    "title": "Berlin's economic reform drive stalls as pressure from far right rises",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-29T15:48:39.965133Z",
     "id": "t041ecb84fcf3",
     "item_ids": [
@@ -1847,6 +1859,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T08:48:38.884939Z",
+    "id": "t086ce246b9ca",
+    "item_ids": [
+      "1e8b32eee648685e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T07:24:13Z",
+    "state": "pending",
+    "title": "Two aircraft collide on taxiway at New York's JFK airport, CNN reports",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T17:48:44.079029Z",
     "id": "t0877750ff6b8",
     "item_ids": [
@@ -2213,6 +2237,18 @@
     "state": "pending",
     "title": "The Economics of Moral Outrage",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T08:48:38.884939Z",
+    "id": "t0b4f62dace08",
+    "item_ids": [
+      "5ce57e3d5023944a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T04:52:29Z",
+    "state": "pending",
+    "title": "Driverless taxi begins service in Seoul as South Korea chases US, China",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-06T18:48:24.012020Z",
@@ -3593,12 +3629,13 @@
       "b53097cfb1bcacd7",
       "ead3ce9b10383e8a",
       "9e2d7908b47032cf",
-      "bfee06ccb768a4b0"
+      "bfee06ccb768a4b0",
+      "e71ebc902ddc8a19"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T19:41:18Z",
+    "last_item_at": "2026-12-15T07:28:39Z",
     "state": "active",
-    "title": "Trump · G20 · China · Xi",
+    "title": "Trump · Xi · China · G20",
     "topic_id": "world-news"
   },
   {
@@ -4131,11 +4168,12 @@
       "533f6df34f5c0c1f",
       "8e7d89d8ee2bceb2",
       "9a532622b2072887",
-      "e805c4722a935bf9"
+      "e805c4722a935bf9",
+      "4cccfe3100e50954"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T23:00:00Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-15T08:00:00Z",
+    "state": "active",
     "title": "Marco · Rubio · Foreign · Policy",
     "topic_id": "world-news"
   },
@@ -7706,12 +7744,13 @@
     "id": "t38bc360ad809",
     "item_ids": [
       "404cae7c691e370f",
-      "3c6c2591a7bca690"
+      "3c6c2591a7bca690",
+      "d52af63f256a8e89"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T13:54:52Z",
+    "last_item_at": "2026-12-15T07:53:41Z",
     "state": "active",
-    "title": "Dozens · India",
+    "title": "Dozens · Miners · India · Trapped",
     "topic_id": "world-news"
   },
   {
@@ -8659,6 +8698,18 @@
     "last_item_at": "2026-11-24T16:24:05Z",
     "state": "pending",
     "title": "Brazil crime-fighting AI startup Pax expanding to three more regions",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T08:48:38.884939Z",
+    "id": "t41bab08915af",
+    "item_ids": [
+      "e48634333824355d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T08:00:00Z",
+    "state": "pending",
+    "title": "Ten Commandments Cases Denied",
     "topic_id": "world-news"
   },
   {
@@ -12379,6 +12430,18 @@
     "state": "pending",
     "title": "Jev is probably Qwen3.5-35B-A3B",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-15T08:48:38.884939Z",
+    "id": "t63b81583d598",
+    "item_ids": [
+      "01bb2e9a3858b6c4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T05:09:46Z",
+    "state": "pending",
+    "title": "Aid group criticizes G20 for ignoring conflict proliferation",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-26T21:48:44.228305Z",
@@ -23762,12 +23825,13 @@
       "d5bf3c95c75b4286",
       "c8729282d2a0c01c",
       "6723b80785aeb5eb",
-      "0e6b2e528c9b979b"
+      "0e6b2e528c9b979b",
+      "418d2c59ce077292"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T09:19:52Z",
+    "last_item_at": "2026-12-15T07:18:39Z",
     "state": "active",
-    "title": "Earthquake · Northwest · China · Kills",
+    "title": "Earthquake · Northwest · Kills · China",
     "topic_id": "world-news"
   },
   {
@@ -26554,12 +26618,13 @@
       "8943a699324ea8b4",
       "7d414907a4a84a23",
       "077d7fb3aaa6dfa7",
-      "bf11a54699a17c22"
+      "bf11a54699a17c22",
+      "f503886663c06132"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T23:01:00Z",
+    "last_item_at": "2026-12-15T07:42:28Z",
     "state": "active",
-    "title": "Trump · Summit · G20 · Florida",
+    "title": "Trump · G20 · Summit · Florida",
     "topic_id": "world-news"
   },
   {
@@ -28654,6 +28719,18 @@
     "last_item_at": "2026-11-19T19:47:00Z",
     "state": "pending",
     "title": "Outrage Over Another Cruel ICE Tactic",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T08:48:38.884939Z",
+    "id": "tf06d88017160",
+    "item_ids": [
+      "59e64e3b6d6b5dc4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T06:11:42Z",
+    "state": "pending",
+    "title": "India says US trade deal will benefit textiles, drugs, farm exports",
     "topic_id": "us-politics"
   },
   {
