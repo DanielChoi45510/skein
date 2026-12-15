@@ -475,10 +475,11 @@
       "6d38b425e515134c",
       "bb0c97c69967b60b",
       "437df4001937dbba",
-      "87c0c3a7900322f7"
+      "87c0c3a7900322f7",
+      "b36893139f718182"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T02:36:30Z",
+    "last_item_at": "2026-12-15T06:28:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -3572,12 +3573,13 @@
       "03eb8dde151d689a",
       "eded6eec7dbd1fd8",
       "bd723ffb69fa57e9",
-      "325b5c8bf4e9d9d6"
+      "325b5c8bf4e9d9d6",
+      "f459d89a1ec739fc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T06:00:04Z",
-    "state": "cooling",
-    "title": "Burnham · Reset · Britain · Brexit",
+    "last_item_at": "2026-12-15T06:00:05Z",
+    "state": "active",
+    "title": "Burnham · Europe · Britain · Brexit",
     "topic_id": "world-news"
   },
   {
@@ -9026,7 +9028,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T06:19:22Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Mine · Attack · Mining · Pakistan",
     "topic_id": "world-news"
   },
@@ -14705,6 +14707,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T06:48:29.026319Z",
+    "id": "t79ef7dd053a3",
+    "item_ids": [
+      "bedb3cfc2ff5a9b1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T03:32:53Z",
+    "state": "pending",
+    "title": "Gold drifts higher, US inflation data on radar",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-06T17:48:40.107893Z",
     "id": "t79facd8e30a5",
     "item_ids": [
@@ -15708,6 +15722,18 @@
     "state": "cooling",
     "title": "Pretraining data can play a large role in misalignment",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-15T06:48:29.026319Z",
+    "id": "t82ea8bc5d5bc",
+    "item_ids": [
+      "bb3f2b62adcff980"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T06:02:00Z",
+    "state": "pending",
+    "title": "The Future of Warfare Is Already Here",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T17:48:33.628781Z",
@@ -17844,7 +17870,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-01T06:07:08Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
     "topic_id": "world-news"
   },
@@ -20257,12 +20283,13 @@
       "1d425e2700e28dce",
       "849119dfdbbbe02a",
       "e294b2d1f22429a0",
-      "c99072e7d767f8fd"
+      "c99072e7d767f8fd",
+      "a98282166546b78a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T16:10:18Z",
-    "state": "cooling",
-    "title": "Trump · Fund · TikTok · Settlement",
+    "last_item_at": "2026-12-15T05:03:57Z",
+    "state": "active",
+    "title": "TikTok · Settlement · Fund · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -21124,12 +21151,13 @@
       "af46a2bd0a2fe82e",
       "cf756bab66e72885",
       "336bdee3a965b88a",
-      "60078e4d4708974d"
+      "60078e4d4708974d",
+      "c2c6b65a4ef8238e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T06:00:04Z",
+    "last_item_at": "2026-12-15T05:17:46Z",
     "state": "active",
-    "title": "A.I · AI · Chinese · Nvidia",
+    "title": "Nvidia · China · AI · Chips",
     "topic_id": "us-politics"
   },
   {
@@ -26065,6 +26093,18 @@
     "last_item_at": "2026-12-09T11:54:17Z",
     "state": "pending",
     "title": "Rubio is set to take questions on his political future and divisive Trump policies",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T06:48:29.026319Z",
+    "id": "tdba9f85e5cb7",
+    "item_ids": [
+      "75a7d55835f734a2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T05:05:06Z",
+    "state": "pending",
+    "title": "With hundreds of thousands of immigrant detainees, federal officials look to private prison industry",
     "topic_id": "world-news"
   },
   {
