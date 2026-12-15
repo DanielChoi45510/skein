@@ -817,10 +817,11 @@
       "4be69508d65b7f4c",
       "85c93ead6f78803e",
       "5fd8604bc3f3fcf3",
-      "5e777e51af008d62"
+      "5e777e51af008d62",
+      "0e652d08f2403d78"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T12:00:00Z",
+    "last_item_at": "2026-12-15T01:07:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -9368,10 +9369,11 @@
       "3f67c678fcb7be23",
       "fa715b405afeaf70",
       "949b57bb70f36f95",
-      "e5bd894f8a49523e"
+      "e5bd894f8a49523e",
+      "8e6c658b5388edf3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T22:33:45Z",
+    "last_item_at": "2026-12-15T01:15:55Z",
     "state": "active",
     "title": "AOC · Ocasio-Cortez · Senate · Run",
     "topic_id": "us-politics"
@@ -11412,7 +11414,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T01:05:43Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Xi · Jinping",
     "topic_id": "world-news"
   },
@@ -20718,6 +20720,18 @@
     "topic_id": "health-wellbeing"
   },
   {
+    "created_at": "2026-12-15T01:48:39.322476Z",
+    "id": "taed01780ba8c",
+    "item_ids": [
+      "cf43bdf1328935a6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T00:00:00Z",
+    "state": "pending",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-24T06:48:39.808632Z",
     "id": "taed9ad99c106",
     "item_ids": [
@@ -21242,6 +21256,18 @@
     "state": "pending",
     "title": "Explainer: What could come next in the UN leadership crisis?",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T01:48:39.322476Z",
+    "id": "tb2848fbd9e13",
+    "item_ids": [
+      "ab13cebda4bfaae9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T01:14:42Z",
+    "state": "pending",
+    "title": "Jamelle Bouie Crowns Politics’ Biggest Loser",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
