@@ -50,10 +50,11 @@
       "b5a53e94afb8f3ba",
       "a37ac16854d2be02",
       "c5de51ca1b7da2b0",
-      "f4c13dedb1a87ebc"
+      "f4c13dedb1a87ebc",
+      "50a96a6ecf43a57d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T08:25:43Z",
+    "last_item_at": "2026-12-15T02:28:49Z",
     "state": "active",
     "title": "Consumer Discretionary",
     "topic_id": "markets"
@@ -240,10 +241,11 @@
       "2ca45cab6eba6eb1",
       "cdebaaa2cd338423",
       "4ae404210be5ef74",
-      "a536717a69209b6f"
+      "a536717a69209b6f",
+      "3814a96f19d2dbf1"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T11:49:00Z",
+    "last_item_at": "2026-12-15T01:52:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -349,10 +351,11 @@
       "b3e6835cf162c828",
       "7bdb08b235f221f3",
       "84942cbf31cf0049",
-      "fb3ed4a832af0f57"
+      "fb3ed4a832af0f57",
+      "9d7035c7e9947455"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T00:47:00Z",
+    "last_item_at": "2026-12-15T02:03:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -471,10 +474,11 @@
       "292ce61156771106",
       "6d38b425e515134c",
       "bb0c97c69967b60b",
-      "437df4001937dbba"
+      "437df4001937dbba",
+      "87c0c3a7900322f7"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T19:51:00Z",
+    "last_item_at": "2026-12-15T02:36:30Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -3162,7 +3166,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T02:16:56Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Government · Shutdown",
     "topic_id": "world-news"
   },
@@ -5399,6 +5403,18 @@
     "state": "cooling",
     "title": "US Congress backs more money for military, drops plan for closer Israel ties",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T02:48:37.761757Z",
+    "id": "t27c5de8f22e4",
+    "item_ids": [
+      "1e8e4f4466a12541"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T17:30:31Z",
+    "state": "pending",
+    "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-23T20:48:27.182294Z",
@@ -10403,6 +10419,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T02:48:37.761757Z",
+    "id": "t520c00aff3fc",
+    "item_ids": [
+      "3f43d82ac2e19c50"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T19:25:33Z",
+    "state": "pending",
+    "title": "Technical Review at Oxide",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-30T15:48:47.267746Z",
     "id": "t52129be03873",
     "item_ids": [
@@ -14292,12 +14320,13 @@
       "a866ed0d38af2fcf",
       "48fbc7a8ab9390cb",
       "b0619cff6ff80b10",
-      "54bf84304dec22d9"
+      "54bf84304dec22d9",
+      "3d87181d29822e07"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T21:43:14Z",
-    "state": "cooling",
-    "title": "Scrutiny · Trump · Man · ICE",
+    "last_item_at": "2026-12-15T01:22:05Z",
+    "state": "active",
+    "title": "ICE · Scrutiny · Trump · Man",
     "topic_id": "us-politics"
   },
   {
@@ -27945,10 +27974,11 @@
       "d10013604e3ab7b2",
       "112f793b639aa215",
       "110f045c1cac7336",
-      "42d022b852e156ee"
+      "42d022b852e156ee",
+      "6bfe9c8a04b7347a"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-14T18:18:46Z",
+    "last_item_at": "2026-12-15T02:09:36Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
@@ -28431,6 +28461,18 @@
     "last_item_at": "2026-12-01T16:30:00Z",
     "state": "pending",
     "title": "OpenAI and AWS expand partnership at re:Invent",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-15T02:48:37.761757Z",
+    "id": "tf057cc647150",
+    "item_ids": [
+      "9a36c3e6cd022cc5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-14T18:00:33Z",
+    "state": "pending",
+    "title": "I cut GTA Online loading times by 70% (2021)",
     "topic_id": "ai-news"
   },
   {
