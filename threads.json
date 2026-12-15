@@ -484,10 +484,11 @@
       "87c0c3a7900322f7",
       "b36893139f718182",
       "08c387af89c645b8",
-      "d6a286a6385fc4fc"
+      "d6a286a6385fc4fc",
+      "8894a33f1cf0255b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T11:30:00Z",
+    "last_item_at": "2026-12-15T12:05:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -2054,7 +2055,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T12:00:10Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Grand · Theft · Auto · VI",
     "topic_id": "us-politics"
   },
@@ -6998,6 +6999,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T12:48:39.470540Z",
+    "id": "t32fc12bd7e71",
+    "item_ids": [
+      "fd0352e231f004eb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T11:21:21Z",
+    "state": "pending",
+    "title": "High costs push many Americans to skip holiday travel this year, a new poll finds",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T08:13:53.230174Z",
     "id": "t33101e04acc2",
     "item_ids": [
@@ -11190,12 +11203,13 @@
     "item_ids": [
       "47c20354dd0b690c",
       "0cfeb1f5f753e7a4",
-      "1ec9c8d471701ce1"
+      "1ec9c8d471701ce1",
+      "1c5813e7ac421478"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T15:00:06Z",
+    "last_item_at": "2026-12-15T12:16:20Z",
     "state": "active",
-    "title": "States · Medicaid · Work · Option",
+    "title": "States · Social · Medicaid · Security",
     "topic_id": "us-politics"
   },
   {
@@ -12528,6 +12542,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T12:48:39.470540Z",
+    "id": "t63caeb863014",
+    "item_ids": [
+      "da3dbd5e7f9f000b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T12:31:01Z",
+    "state": "pending",
+    "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T16:48:37.469686Z",
     "id": "t63d5e406c6bf",
     "item_ids": [
@@ -12762,7 +12788,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T12:03:47Z",
-    "state": "active",
+    "state": "cooling",
     "title": "2026’s Political Winners, Losers and Everything in Between",
     "topic_id": "world-news"
   },
@@ -13824,7 +13850,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T12:33:50Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Separatist · Returns · Spain · Self-imposed",
     "topic_id": "world-news"
   },
@@ -14188,12 +14214,13 @@
     "created_at": "2026-11-24T16:48:53.011391Z",
     "id": "t7383344711ac",
     "item_ids": [
-      "1bfb90103b3c1d8e"
+      "1bfb90103b3c1d8e",
+      "02aa10514418946c"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-24T16:09:23Z",
-    "state": "cooling",
-    "title": "The New York Times warns photographers not to update Photoshop over AI features",
+    "last_item_at": "2026-12-15T11:30:59Z",
+    "state": "active",
+    "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
     "topic_id": "ai-news"
   },
   {
@@ -15325,6 +15352,18 @@
     "state": "pending",
     "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T12:48:39.470540Z",
+    "id": "t7e1f1cbcb78d",
+    "item_ids": [
+      "0f4bb9c1bb112a42"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T12:11:39Z",
+    "state": "pending",
+    "title": "Ex-missionary from Ohio who admitted abusing 30 boys in Haiti faces sentencing in federal court",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-09T22:49:30.719137Z",
@@ -16516,12 +16555,13 @@
     "id": "t88ed65fb4408",
     "item_ids": [
       "d6b6a32a1b442e60",
-      "48f4bde22a126992"
+      "48f4bde22a126992",
+      "26b95f4dad397c21"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T12:00:00Z",
-    "state": "cooling",
-    "title": "Reframing reality",
+    "last_item_at": "2026-12-15T12:00:00Z",
+    "state": "active",
+    "title": "2026 · AI",
     "topic_id": "ai-news"
   },
   {
@@ -17011,6 +17051,18 @@
     "state": "pending",
     "title": "I Went Inside Chornobyl as Ukraine Races to Secure It",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T12:48:39.470540Z",
+    "id": "t8dde1f373b10",
+    "item_ids": [
+      "bef5bba5f08a0a11"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T11:58:11Z",
+    "state": "pending",
+    "title": "The Challenge of Defining Hate Crimes",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-08T12:48:28.407576Z",
@@ -21693,11 +21745,12 @@
       "5470aed98cec1ae4",
       "7d9595999f43ea91",
       "65ca41b870b6d2e8",
-      "6f7a8f37697b29cf"
+      "6f7a8f37697b29cf",
+      "c72f3d563525a826"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T21:17:19Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-15T11:55:00Z",
+    "state": "active",
     "title": "Huang · Nvidia · Jensen · China",
     "topic_id": "world-news"
   },
@@ -21973,12 +22026,13 @@
     "id": "tb54999a64719",
     "item_ids": [
       "ded486f46e4d25f0",
-      "9f58e5093ab40e3c"
+      "9f58e5093ab40e3c",
+      "9f094f843015ac93"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T10:58:29Z",
+    "last_item_at": "2026-12-15T10:45:05Z",
     "state": "active",
-    "title": "EU's Kallas to visit Israel, suggests priorities for engagement",
+    "title": "EU · Israel · Government",
     "topic_id": "world-news"
   },
   {
@@ -25043,6 +25097,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T12:48:39.470540Z",
+    "id": "td0babca5bf70",
+    "item_ids": [
+      "7b83604c51138ab4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T12:00:00Z",
+    "state": "pending",
+    "title": "What Makes Cities Work",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-05T12:48:33.104052Z",
     "id": "td0f980c7701d",
     "item_ids": [
@@ -27309,6 +27375,18 @@
     "last_item_at": "2026-12-03T02:27:00Z",
     "state": "pending",
     "title": "China's central bank to assess AI impact, keep policy supportive, governor says",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T12:48:39.470540Z",
+    "id": "te3642abb8f2f",
+    "item_ids": [
+      "27c16510001e56aa"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T11:00:10Z",
+    "state": "pending",
+    "title": "Midterm wins for Democrats raise prospects of fewer book bans in Texas and other red states",
     "topic_id": "us-politics"
   },
   {
