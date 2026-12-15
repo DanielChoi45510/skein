@@ -242,10 +242,11 @@
       "cdebaaa2cd338423",
       "4ae404210be5ef74",
       "a536717a69209b6f",
-      "3814a96f19d2dbf1"
+      "3814a96f19d2dbf1",
+      "889fa0049c7acc5f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T01:52:00Z",
+    "last_item_at": "2026-12-15T08:50:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -3630,10 +3631,11 @@
       "ead3ce9b10383e8a",
       "9e2d7908b47032cf",
       "bfee06ccb768a4b0",
-      "e71ebc902ddc8a19"
+      "e71ebc902ddc8a19",
+      "3150cf82b2e0d73d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T07:28:39Z",
+    "last_item_at": "2026-12-15T08:47:52Z",
     "state": "active",
     "title": "Trump · Xi · China · G20",
     "topic_id": "world-news"
@@ -5467,6 +5469,18 @@
     "state": "pending",
     "title": "Nvidia's rough-and-tumble reputation in Washington won't help it with lawmakers",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T09:48:27.467971Z",
+    "id": "t27106436e9ca",
+    "item_ids": [
+      "d57fb91fce096e11"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T09:09:20Z",
+    "state": "pending",
+    "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-04T22:48:29.878620Z",
@@ -20968,6 +20982,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T09:48:27.467971Z",
+    "id": "taf0301b93960",
+    "item_ids": [
+      "fb8ef183bc5e5b59"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T09:18:26Z",
+    "state": "pending",
+    "title": "Analyst discusses importance of court's ruling on ex-FBI director's case",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-10T10:48:32.592087Z",
     "id": "taf073de1bbaa",
     "item_ids": [
@@ -21799,10 +21825,11 @@
     "item_ids": [
       "e669ab1b6ab53e34",
       "34706f9999038b44",
-      "5f5a8dec92d8f515"
+      "5f5a8dec92d8f515",
+      "08ea57b741a1d2ef"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T15:19:43Z",
+    "last_item_at": "2026-12-15T09:14:00Z",
     "state": "active",
     "title": "Ten · Commandments · Supreme · Court",
     "topic_id": "us-politics"
@@ -25319,12 +25346,13 @@
     "created_at": "2026-12-14T19:48:33.737184Z",
     "id": "td44a765d0e2a",
     "item_ids": [
-      "3a62a2948c5faff2"
+      "3a62a2948c5faff2",
+      "3a8f59744a2eef9d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T17:57:08Z",
-    "state": "pending",
-    "title": "California's Supreme Court to weigh governor's move to change hundreds of death sentences",
+    "last_item_at": "2026-12-15T09:12:28Z",
+    "state": "active",
+    "title": "California · Supreme · Court · Death",
     "topic_id": "us-politics"
   },
   {
