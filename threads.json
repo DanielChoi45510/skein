@@ -2341,6 +2341,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T20:48:31.803380Z",
+    "id": "t0bf4010cd86c",
+    "item_ids": [
+      "6dee9d87e9d020e0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T14:53:47Z",
+    "state": "pending",
+    "title": "Go Contributions in the LLM Era",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-12T08:48:32.571345Z",
     "id": "t0bf8ff6ef2f1",
     "item_ids": [
@@ -2375,6 +2387,18 @@
     "state": "pending",
     "title": "How a Scientist Behind the Mediterranean Diet Got Caught in Trump’s War on Harvard",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-12-15T20:48:31.803380Z",
+    "id": "t0c17911699c6",
+    "item_ids": [
+      "2bdfae2d9a66c789"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T20:05:39Z",
+    "state": "pending",
+    "title": "MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-29T05:48:42.998340Z",
@@ -6383,6 +6407,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T20:48:31.803380Z",
+    "id": "t2e22577e4142",
+    "item_ids": [
+      "d81f86c18fff12c2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T19:59:26Z",
+    "state": "pending",
+    "title": "US Army specialist testifies he committed no crimes in Polymarket bet on Maduro's capture",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t2e30dd16843f",
     "item_ids": [
@@ -8205,7 +8241,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T20:21:07Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Senate · Bill · Government · Shutdown",
     "topic_id": "us-politics"
   },
@@ -9955,7 +9991,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-24T20:34:53Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "What's going on with the Riemann hypothesis?",
     "topic_id": "ai-news"
   },
@@ -15863,6 +15899,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T20:48:31.803380Z",
+    "id": "t80041187f65d",
+    "item_ids": [
+      "a64734cf187cc121"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T19:54:18Z",
+    "state": "pending",
+    "title": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-08T19:48:28.299639Z",
     "id": "t801e4545cf65",
     "item_ids": [
@@ -17429,6 +17477,18 @@
     "state": "pending",
     "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
     "topic_id": "jobs-market"
+  },
+  {
+    "created_at": "2026-12-15T20:48:31.803380Z",
+    "id": "t8f6b4f2deec3",
+    "item_ids": [
+      "7192b0613c4f762d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T20:34:05Z",
+    "state": "pending",
+    "title": "The Chinese Auto Industry Played Us",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-14T15:48:28.893016Z",
@@ -22158,6 +22218,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T20:48:31.803380Z",
+    "id": "tb3c83df02c4b",
+    "item_ids": [
+      "5a295e2e1b61b4f9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T19:56:24Z",
+    "state": "pending",
+    "title": "When Disaster Aid Suddenly Stops",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tb3e124cf20c3",
     "item_ids": [
@@ -25468,7 +25540,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T20:45:43Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Vance · Tell · CEOs",
     "topic_id": "world-news"
   },
@@ -28072,6 +28144,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T20:48:31.803380Z",
+    "id": "te5b77366e680",
+    "item_ids": [
+      "aff6e2db90444f9e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T20:34:19Z",
+    "state": "pending",
+    "title": "Why Modern Wars Last So Long",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-01T07:48:39.968780Z",
     "id": "te5bf7e93c491",
     "item_ids": [
@@ -29034,10 +29118,13 @@
       "f1700ca895336296",
       "59fe508b8132d5eb",
       "a7371731638010bb",
-      "9e774137e2ab471d"
+      "9e774137e2ab471d",
+      "4e3e240b90b31044",
+      "a53574055ac31d58",
+      "500a2201885cda60"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-15T19:15:30Z",
+    "last_item_at": "2026-12-15T20:19:17Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
