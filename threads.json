@@ -1043,6 +1043,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-15T04:48:35.261210Z",
+    "id": "t0184aa935704",
+    "item_ids": [
+      "1a4394b3e1658dbe"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T04:05:57Z",
+    "state": "pending",
+    "title": "US signs trade deals with Vietnam and India at G20",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T16:48:43.548621Z",
     "id": "t019cd83614cc",
     "item_ids": [
@@ -1710,6 +1722,18 @@
     "state": "pending",
     "title": "How Our Reporters Navigate Politics at Thanksgiving",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-15T04:48:35.261210Z",
+    "id": "t0723f1c6d661",
+    "item_ids": [
+      "961f4a0245a8d22f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T04:30:00Z",
+    "state": "pending",
+    "title": "Colombia Severs Diplomatic Ties with Cuba and Nicaragua",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-05T14:48:38.161491Z",
@@ -13442,12 +13466,13 @@
       "e5e0f8e941765e24",
       "3ced48759cada343",
       "0e6e614183d594c7",
-      "db37dedddeb8c20c"
+      "db37dedddeb8c20c",
+      "70d00a8f1a2fc4b4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T23:54:25Z",
+    "last_item_at": "2026-12-15T04:15:13Z",
     "state": "active",
-    "title": "G20 · Trump · Putin",
+    "title": "Trump · Putin · G20",
     "topic_id": "world-news"
   },
   {
@@ -15612,12 +15637,13 @@
     "created_at": "2026-12-14T19:48:33.737184Z",
     "id": "t8222dcbfbd0c",
     "item_ids": [
-      "a39960c54e34ad19"
+      "a39960c54e34ad19",
+      "0235de4f95a9fbbe"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T19:25:05Z",
-    "state": "pending",
-    "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+    "last_item_at": "2026-12-15T04:14:31Z",
+    "state": "active",
+    "title": "Chief · Raoni · Metuktire",
     "topic_id": "world-news"
   },
   {
@@ -17650,6 +17676,18 @@
     "last_item_at": "2026-12-04T13:37:02Z",
     "state": "pending",
     "title": "Remains of another 21 infants found at former mother-and-baby home",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-15T04:48:35.261210Z",
+    "id": "t95c5a38cd9c2",
+    "item_ids": [
+      "259cdaf129374c08"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T04:12:00Z",
+    "state": "pending",
+    "title": "China’s Economy Sputters Further, Leaving Exports as the Only Plus",
     "topic_id": "world-news"
   },
   {
