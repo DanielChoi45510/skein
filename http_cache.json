@@ -1,7 +1,7 @@
 {
   "https://9to5mac.com/feed/": {
-    "etag": "W/\"36606b6785bc8925f26bea1def6d0a0c\"",
-    "last_modified": "Tue, 15 Dec 2026 04:19:57 GMT"
+    "etag": "W/\"9f35ad4a6f0806b093c8a4434ad95cab\"",
+    "last_modified": "Tue, 15 Dec 2026 11:00:04 GMT"
   },
   "https://antigravity.google/blog/rss.xml": {
     "etag": null,
@@ -12,19 +12,19 @@
     "last_modified": "Mon, 14 Dec 2026 22:34:45 GMT"
   },
   "https://deepmind.google/blog/rss.xml": {
-    "etag": "\"qZ6k-A\"",
+    "etag": "\"mTabKw\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"a126-LBn4mgDa6CeI4CjPp32cIgdR2zs\"",
+    "etag": "W/\"a0bd-ztAPu9HuPwvjQw/u4KSMcFDmYuI\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f6bb-nKrInokUuGizLFgx8ZbBiDgJ8rs\"",
+    "etag": "W/\"f6bb-BB7RSkOhosZzZx/Uj2md0CurPBU\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"c79e-9wMnuHWoEs2ZWHFMjzd7NZmHdKE\"",
+    "etag": "W/\"c78b-q9HZ16YgqKKcFdr+tSHqi3lD5eg\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
@@ -32,11 +32,11 @@
     "last_modified": "Mon, 14 Dec 2026 22:50:02 GMT"
   },
   "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss": {
-    "etag": "W/\"b2c0-ucIEQlBMzAKAqO6fj5VA4oNwJ3I\"",
+    "etag": "W/\"b4a6-XU0OFpBsn99A/eojzhhYOg1kX4Q\"",
     "last_modified": null
   },
   "https://flipboard.com/@associatedpress/u.s.-news-lhl4uphvz.rss": {
-    "etag": "W/\"b278-Y+63xMF5itv4fbtycFCL2BQxJJA\"",
+    "etag": "W/\"b6cc-Epv4uSNp0ImMHr4fcGmcIlZvaCU\"",
     "last_modified": null
   },
   "https://hnrss.org/frontpage?points=200": {
@@ -44,7 +44,7 @@
     "last_modified": "Tue, 15 Dec 2026 00:41:50 GMT"
   },
   "https://newsletter.pragmaticengineer.com/feed": {
-    "etag": "W/\"b18fc-bxYGaXLJ8PkN+UDkWRVl3xsmaa0\"",
+    "etag": "W/\"b18fc-LrAEemo8n4YpnBvwqrVrWA++33U\"",
     "last_modified": null
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml": {
@@ -72,23 +72,23 @@
     "last_modified": "Tue, 15 Dec 2026 09:05:13 GMT"
   },
   "https://www.cochrane.org/evidence/rss": {
-    "etag": "\"1797330607-gzip\"",
-    "last_modified": "Tue, 15 Dec 2026 10:30:07 GMT"
+    "etag": "\"1797335107-gzip\"",
+    "last_modified": "Tue, 15 Dec 2026 11:45:07 GMT"
   },
   "https://www.federalreserve.gov/feeds/press_monetary.xml": {
     "etag": "W/\"5878667ff88dd1:0\"",
     "last_modified": "Wed, 09 Dec 2026 19:00:03 GMT"
   },
   "https://www.nationalreview.com/feed/": {
-    "etag": "W/\"d47ac74358624303b028d271d5b73b7a675c847fae311b1083a61f6f2d065f76\"",
+    "etag": "W/\"6b1832e3da000a54d6ca58dd8003da154bf617dfac910b5f1ed5951999822d1b\"",
     "last_modified": null
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Tue, 15 Dec 2026 10:48:59 GMT"
+    "last_modified": "Tue, 15 Dec 2026 11:48:55 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
-    "etag": "W/\"e16f5-/ZEIWQYqY6qXhV30d4sePoO4hiM\"",
+    "etag": "W/\"e16f5-1m6ZshRk08G9ED09540MDxVsdu8\"",
     "last_modified": null
   },
   "https://www.rtings.com/latest-rss.xml": {
@@ -101,18 +101,18 @@
   },
   "https://www.theatlantic.com/feed/all/": {
     "etag": null,
-    "last_modified": "Tue, 15 Dec 2026 02:13:45 GMT"
+    "last_modified": "Tue, 15 Dec 2026 11:01:56 GMT"
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
     "etag": "W/\"638f6b6e700f812f7f44395962325143\"",
     "last_modified": null
   },
   "https://www.theverge.com/rss/installer-newsletter/index.xml": {
-    "etag": "W/\"b94d92831168de75669c4cfbc94cd1e7\"",
+    "etag": "W/\"5995dfbc1377871d2ab3e5e6aad7871f\"",
     "last_modified": null
   },
   "https://www.theverge.com/rss/reviews/index.xml": {
-    "etag": "W/\"b94d92831168de75669c4cfbc94cd1e7\"",
+    "etag": "W/\"779a5dfc471490a0a804f43eb69a4ecf\"",
     "last_modified": null
   }
 }

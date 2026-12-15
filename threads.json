@@ -167,7 +167,8 @@
       "ffb5ab1b82f4ef09",
       "1aa1eff65d253afa",
       "1abfc1aefd8c493b",
-      "6a3e97abf3e7d64f"
+      "6a3e97abf3e7d64f",
+      "fae2c685b7d50d88"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-15T09:54:37Z",
@@ -245,10 +246,11 @@
       "4ae404210be5ef74",
       "a536717a69209b6f",
       "3814a96f19d2dbf1",
-      "889fa0049c7acc5f"
+      "889fa0049c7acc5f",
+      "7b2ed6861ad0e998"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T08:50:00Z",
+    "last_item_at": "2026-12-15T11:04:02Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -480,10 +482,12 @@
       "bb0c97c69967b60b",
       "437df4001937dbba",
       "87c0c3a7900322f7",
-      "b36893139f718182"
+      "b36893139f718182",
+      "08c387af89c645b8",
+      "d6a286a6385fc4fc"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T06:28:00Z",
+    "last_item_at": "2026-12-15T11:30:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -828,10 +832,11 @@
       "85c93ead6f78803e",
       "5fd8604bc3f3fcf3",
       "5e777e51af008d62",
-      "0e652d08f2403d78"
+      "0e652d08f2403d78",
+      "b08e329e80a5f3a7"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T01:07:00Z",
+    "last_item_at": "2026-12-15T10:51:06Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -4683,6 +4688,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-15T11:48:46.952476Z",
+    "id": "t208ef711bef1",
+    "item_ids": [
+      "a244f8478de8aa14"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T11:00:09Z",
+    "state": "pending",
+    "title": "The Toll of E.P.A. Rollbacks in One Texas Town",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-07T20:48:35.178881Z",
     "id": "t209aeeaf46a9",
     "item_ids": [
@@ -7775,12 +7792,13 @@
     "item_ids": [
       "404cae7c691e370f",
       "3c6c2591a7bca690",
-      "d52af63f256a8e89"
+      "d52af63f256a8e89",
+      "15437028b9c43fb3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T07:53:41Z",
+    "last_item_at": "2026-12-15T11:15:07Z",
     "state": "active",
-    "title": "Dozens · Miners · India · Trapped",
+    "title": "Dozens · Miners · Mine · India",
     "topic_id": "world-news"
   },
   {
@@ -14094,6 +14112,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T11:48:46.952476Z",
+    "id": "t73233781b43a",
+    "item_ids": [
+      "6561b4926a439044"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T11:00:00Z",
+    "state": "pending",
+    "title": "The Power of the Tongue",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t73266d4b1fb1",
     "item_ids": [
@@ -14227,12 +14257,13 @@
       "1eb7a35b81551dcb",
       "22060533972c5baa",
       "85cc09394760c20a",
-      "95bc56275b26e5cc"
+      "95bc56275b26e5cc",
+      "7a947ce1da89867a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T10:02:10Z",
-    "state": "cooling",
-    "title": "Hegseth Wants $1.5 Trillion From Congress. Can He Be Trusted With It?",
+    "last_item_at": "2026-12-15T11:00:00Z",
+    "state": "active",
+    "title": "Funding · Bill · Congress",
     "topic_id": "us-politics"
   },
   {
@@ -15091,6 +15122,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T11:48:46.952476Z",
+    "id": "t7bce1036b4dc",
+    "item_ids": [
+      "c6245b586b9aa7c2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T11:21:45Z",
+    "state": "pending",
+    "title": "Venezuela pardons more than 1,000 people detained over political protests",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-08T11:48:43.348404Z",
     "id": "t7bf921b6b8be",
     "item_ids": [
@@ -15505,12 +15548,13 @@
       "0b5201dbbcb9a2d9",
       "3118e39d49838ece",
       "d5a9a326c153e7e2",
-      "5e5d73f58c030a53"
+      "5e5d73f58c030a53",
+      "8b8c6d5816a5d97a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T18:26:37Z",
+    "last_item_at": "2026-12-15T09:56:59Z",
     "state": "active",
-    "title": "Putin · Russia · Ukraine · Trump",
+    "title": "Putin · Russia · Trump · Ukraine",
     "topic_id": "world-news"
   },
   {
@@ -16159,7 +16203,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T11:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Wall · Quiz · Street · Trading",
     "topic_id": "world-news"
   },
@@ -19659,7 +19703,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T11:00:10Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Canada · Foreign · Spy · Carney",
     "topic_id": "world-news"
   },
@@ -23943,6 +23987,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-15T11:48:46.952476Z",
+    "id": "tc7a53a6d2b4f",
+    "item_ids": [
+      "2f7a3e7e46caf230"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T11:00:00Z",
+    "state": "pending",
+    "title": "Slower Population Growth Is Nothing to Panic About",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-04T00:48:57.190767Z",
     "id": "tc7abd19d2b19",
     "item_ids": [
@@ -27736,7 +27792,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-12T11:34:42Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Houthis · Attack · Saudi · Houthi",
     "topic_id": "world-news"
   },
