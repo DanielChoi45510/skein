@@ -256,10 +256,11 @@
       "889fa0049c7acc5f",
       "7b2ed6861ad0e998",
       "4f9f507706c8ea95",
-      "3cfc427885b04c1f"
+      "3cfc427885b04c1f",
+      "3ebb99d0e9b226c4"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T01:18:00Z",
+    "last_item_at": "2026-12-16T11:53:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -862,10 +863,11 @@
       "b08e329e80a5f3a7",
       "37b39c7f376d6bde",
       "4d79c89dcbe0cc05",
-      "8ced61ff9c19abda"
+      "8ced61ff9c19abda",
+      "fab63a1bf34bedad"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T11:05:27Z",
+    "last_item_at": "2026-12-16T12:24:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -1108,6 +1110,18 @@
     "state": "pending",
     "title": "Vance to GOP: Don’t Get Any Ideas About Amnesty",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T12:48:44.028007Z",
+    "id": "t01db4b79ecd9",
+    "item_ids": [
+      "3c5e3fb215126953"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T11:19:08Z",
+    "state": "pending",
+    "title": "Americans’ support for government-run healthcare hits a new high, a new Gallup poll finds",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -7167,6 +7181,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-16T12:48:44.028007Z",
+    "id": "t32d68d63839f",
+    "item_ids": [
+      "709dea572a37bc0f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T12:14:46Z",
+    "state": "pending",
+    "title": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-28T00:48:35.466642Z",
     "id": "t32d989a120cf",
     "item_ids": [
@@ -8045,12 +8071,14 @@
       "3c6c2591a7bca690",
       "d52af63f256a8e89",
       "15437028b9c43fb3",
-      "793a2e98c021ebf7"
+      "793a2e98c021ebf7",
+      "fc46316fb45e6afa",
+      "11f62121f2fe8763"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T11:40:00Z",
+    "last_item_at": "2026-12-16T11:44:47Z",
     "state": "active",
-    "title": "Trapped · India · Indian · Miners",
+    "title": "Miners · Trapped · India · Mine",
     "topic_id": "world-news"
   },
   {
@@ -8748,6 +8776,18 @@
     "state": "pending",
     "title": "Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T12:48:44.028007Z",
+    "id": "t3f16919a8be3",
+    "item_ids": [
+      "862634cb3e745067"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T12:00:00Z",
+    "state": "pending",
+    "title": "An Uncomfortable Echo in Latin America",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-23T18:48:42.826335Z",
@@ -9741,12 +9781,13 @@
     "created_at": "2026-12-15T22:48:30.550000Z",
     "id": "t4757421bbbe5",
     "item_ids": [
-      "8beab439dfe90745"
+      "8beab439dfe90745",
+      "25ed7a23e8824396"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T22:11:20Z",
-    "state": "pending",
-    "title": "Rubio and Witkoff Appear Split on Russia’s Intentions for Ukraine",
+    "last_item_at": "2026-12-16T12:04:02Z",
+    "state": "active",
+    "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
     "topic_id": "us-politics"
   },
   {
@@ -10270,7 +10311,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T12:15:52Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Republicans · Debate · Midterms · Trump",
     "topic_id": "us-politics"
   },
@@ -10322,10 +10363,11 @@
       "ee8afb00eb673fd1",
       "666b4d2f2298bf4c",
       "921415d0ea392fbe",
-      "c50e8f9182609455"
+      "c50e8f9182609455",
+      "5bd20ca58991ed78"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T11:36:02Z",
+    "last_item_at": "2026-12-16T12:47:00Z",
     "state": "active",
     "title": "Russia · Ukraine · Prisoner · Swap",
     "topic_id": "world-news"
@@ -12201,11 +12243,12 @@
       "a1de396d3910fa2e",
       "1e64b36b869d8d72",
       "9aaa3714ce73d712",
-      "55fc62274a1356a0"
+      "55fc62274a1356a0",
+      "4c0036e1229cb19f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T23:19:04Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-16T12:15:53Z",
+    "state": "active",
     "title": "OpenAI · ChatGPT · Interventions · Partner",
     "topic_id": "ai-news"
   },
@@ -12930,12 +12973,13 @@
     "created_at": "2026-12-15T12:48:39.470540Z",
     "id": "t63caeb863014",
     "item_ids": [
-      "da3dbd5e7f9f000b"
+      "da3dbd5e7f9f000b",
+      "f670447966ddc493"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T12:31:01Z",
-    "state": "pending",
-    "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+    "last_item_at": "2026-12-16T12:21:39Z",
+    "state": "active",
+    "title": "Charged · G20",
     "topic_id": "us-politics"
   },
   {
@@ -16217,6 +16261,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T12:48:44.028007Z",
+    "id": "t8012c711176f",
+    "item_ids": [
+      "f9eb557b5387b5cd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T11:02:32Z",
+    "state": "pending",
+    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-08T19:48:28.299639Z",
     "id": "t801e4545cf65",
     "item_ids": [
@@ -17588,6 +17644,18 @@
     "state": "pending",
     "title": "Trump Orders Review of Pardon Industry He Helped Create",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T12:48:44.028007Z",
+    "id": "t8ccc8dbc40cd",
+    "item_ids": [
+      "0c9d65eb605edad2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T12:00:00Z",
+    "state": "pending",
+    "title": "The 12 Best TV Shows of 2026",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-02T17:48:44.079029Z",
@@ -21492,6 +21560,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-16T12:48:44.028007Z",
+    "id": "tabea5f8331a6",
+    "item_ids": [
+      "bcc6d708a481007e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T12:00:00Z",
+    "state": "pending",
+    "title": "AI shopping is glitchy, messy, and maybe great for business",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-08T09:48:40.208854Z",
     "id": "tac13578e53d0",
     "item_ids": [
@@ -21684,12 +21764,13 @@
     "item_ids": [
       "e7b267bbc2342f7e",
       "4a6284b1ca6084f2",
-      "7322595eb9a67f04"
+      "7322595eb9a67f04",
+      "67c7347bb9b16fca"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T18:17:14Z",
+    "last_item_at": "2026-12-16T09:04:12Z",
     "state": "active",
-    "title": "Johnson · Congress",
+    "title": "Speaker · Johnson · Congress",
     "topic_id": "us-politics"
   },
   {
@@ -26054,7 +26135,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T12:00:08Z",
-    "state": "active",
+    "state": "cooling",
     "title": "A.I · China · World · U.S.-China",
     "topic_id": "world-news"
   },
