@@ -1168,7 +1168,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T19:40:33Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Heavy · Hit · Tornadoes · South",
     "topic_id": "world-news"
   },
@@ -8565,12 +8565,13 @@
     "created_at": "2026-12-16T02:48:27.656526Z",
     "id": "t3c29a06e8b2d",
     "item_ids": [
-      "b7134ffd92739dc2"
+      "b7134ffd92739dc2",
+      "c0dea1927c91fa67"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T02:38:00Z",
-    "state": "pending",
-    "title": "Japan Export Growth Slows But Rises for 15th Straight Month on AI Boost",
+    "last_item_at": "2026-12-16T19:04:00Z",
+    "state": "active",
+    "title": "Exoskeletons and Robotic Caregivers: Inside Japan’s Bet on Age Tech",
     "topic_id": "world-news"
   },
   {
@@ -12489,6 +12490,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T19:48:43.629946Z",
+    "id": "t5d4448b1fa6a",
+    "item_ids": [
+      "783832a955e317db"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T16:35:43Z",
+    "state": "pending",
+    "title": "Cuba says no talks happening with US even as Trump administration ramps up pressure",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T15:48:33.493735Z",
     "id": "t5d44ebc559e2",
     "item_ids": [
@@ -13492,6 +13505,18 @@
     "last_item_at": "2026-12-14T10:23:03Z",
     "state": "pending",
     "title": "Residents of city in Russian-controlled Ukraine describe life under drone attack",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T19:48:43.629946Z",
+    "id": "t6658ebaa5b48",
+    "item_ids": [
+      "15f9cda1e10248d4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T19:17:51Z",
+    "state": "pending",
+    "title": "Continuity MAGA Won’t Work",
     "topic_id": "world-news"
   },
   {
@@ -14668,6 +14693,18 @@
     "state": "pending",
     "title": "Congress’ Historic Permitting Overhaul",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T19:48:43.629946Z",
+    "id": "t71a889268340",
+    "item_ids": [
+      "28cfa891bd1a416d"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-16T19:33:33Z",
+    "state": "pending",
+    "title": "Tiny Love Stories: ‘Can It Be Pink?’",
+    "topic_id": "health-sleep"
   },
   {
     "created_at": "2026-12-14T17:48:24.488596Z",
@@ -16509,10 +16546,11 @@
     "item_ids": [
       "a64734cf187cc121",
       "e3c24ef143136ef5",
-      "25e8c45179097fac"
+      "25e8c45179097fac",
+      "25ce72d15abd4c78"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T17:36:54Z",
+    "last_item_at": "2026-12-16T19:26:16Z",
     "state": "active",
     "title": "Immigration · Charged · Alex · Pretti",
     "topic_id": "world-news"
@@ -20081,7 +20119,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T19:33:26Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Lebanon · Former · Attacks",
     "topic_id": "world-news"
   },
@@ -24288,10 +24326,11 @@
       "314ccb9961cce80f",
       "eadfcf5daf6c8a9b",
       "9fb43ad55061cc0d",
-      "051a859871f4e361"
+      "051a859871f4e361",
+      "728c619d8874a2be"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T17:02:38Z",
+    "last_item_at": "2026-12-16T18:56:45Z",
     "state": "active",
     "title": "Right · Far-Right · Spain · Election",
     "topic_id": "world-news"
@@ -26131,6 +26170,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T19:48:43.629946Z",
+    "id": "tccc8b56eda76",
+    "item_ids": [
+      "18506fd3178b6620"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T18:42:01Z",
+    "state": "pending",
+    "title": "The Better-Late-Than-Never China Hawk",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T07:48:38.063668Z",
     "id": "tccc9f14ac9c7",
     "item_ids": [
@@ -27837,6 +27888,18 @@
     "state": "pending",
     "title": "How Meesho lets AI clear low-risk pull requests",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-16T19:48:43.629946Z",
+    "id": "tda00405b97e4",
+    "item_ids": [
+      "6cbe25bd8404ec52"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T19:07:00Z",
+    "state": "pending",
+    "title": "When New York Took the Subway Back",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-01T01:48:27.171775Z",
@@ -30367,10 +30430,11 @@
       "ca5e6a391073facc",
       "66264d7d80bfc0b0",
       "99cdef140a0cdc2e",
-      "78768945e2be9515"
+      "78768945e2be9515",
+      "242b20ce827b1892"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-16T16:24:36Z",
+    "last_item_at": "2026-12-16T19:05:33Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -32323,6 +32387,18 @@
     "last_item_at": "2026-12-14T13:28:23Z",
     "state": "pending",
     "title": "China vows to protect interests over new US quantum, chip export curbs",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T19:48:43.629946Z",
+    "id": "tfaef22d43dd9",
+    "item_ids": [
+      "30be013c163be890"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T17:49:11Z",
+    "state": "pending",
+    "title": "UN Security Council meets in last-ditch effort to break deadlock over UN chief",
     "topic_id": "world-news"
   },
   {
