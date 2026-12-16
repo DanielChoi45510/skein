@@ -1862,6 +1862,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-16T03:48:46.392891Z",
+    "id": "t0835d6d5c25a",
+    "item_ids": [
+      "e76a8dd793ac2ea5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T00:36:57Z",
+    "state": "pending",
+    "title": "We call upon Congress to protect open source and open-weight A.I.",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-15T19:48:39.552354Z",
     "id": "t084dcb48ed0f",
     "item_ids": [
@@ -3710,7 +3722,8 @@
       "e71ebc902ddc8a19",
       "3150cf82b2e0d73d",
       "2e47cb550ba5c43d",
-      "ce1dd38a53e954ed"
+      "ce1dd38a53e954ed",
+      "1732d526c36cdd19"
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T01:00:00Z",
@@ -4014,6 +4027,18 @@
     "topic_id": "jobs-market"
   },
   {
+    "created_at": "2026-12-16T03:48:46.392891Z",
+    "id": "t19a5f1225505",
+    "item_ids": [
+      "65720a434934509b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T21:02:43Z",
+    "state": "pending",
+    "title": "Ask HN: Is Hacker News getting slower?",
+    "topic_id": "jobs-market"
+  },
+  {
     "created_at": "2026-12-14T16:48:40.785192Z",
     "id": "t19d5d8157c82",
     "item_ids": [
@@ -4171,7 +4196,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T03:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Xi · Shanghai · Boss · Party",
     "topic_id": "world-news"
   },
@@ -9619,6 +9644,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-16T03:48:46.392891Z",
+    "id": "t470bb6b4cc7e",
+    "item_ids": [
+      "f9ea57bf6c4894d7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T03:24:47Z",
+    "state": "pending",
+    "title": "Beshear Brings Allies to Kentucky for War Room as 2028 Bid Looms",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T22:48:27.244284Z",
     "id": "t4745e8b99e64",
     "item_ids": [
@@ -13689,7 +13726,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T03:14:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Gold · Jobs · Data · Focus",
     "topic_id": "world-news"
   },
@@ -21448,6 +21485,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T03:48:46.392891Z",
+    "id": "tad131a0960df",
+    "item_ids": [
+      "1331141b491dc772"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T00:26:59Z",
+    "state": "pending",
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-13T19:48:45.385050Z",
     "id": "tad1afcbf3931",
     "item_ids": [
@@ -21991,12 +22040,13 @@
       "336bdee3a965b88a",
       "60078e4d4708974d",
       "c2c6b65a4ef8238e",
-      "226d7417990a6ebc"
+      "226d7417990a6ebc",
+      "b67fca17bfceb41a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T06:17:28Z",
+    "last_item_at": "2026-12-16T03:09:34Z",
     "state": "active",
-    "title": "Nvidia · China · Chips · AI",
+    "title": "Nvidia · A.I · China · AI",
     "topic_id": "us-politics"
   },
   {
@@ -29586,12 +29636,13 @@
       "f1133dc75990caec",
       "4d5f5485002d4dda",
       "697ed885a73e9e2d",
-      "21140809398a6219"
+      "21140809398a6219",
+      "2e9d02e8f5d64d44"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T23:15:04Z",
-    "state": "cooling",
-    "title": "Bill · Contractors · House · Trump",
+    "last_item_at": "2026-12-15T22:35:28Z",
+    "state": "active",
+    "title": "Bill · Contractors · Trump · House",
     "topic_id": "us-politics"
   },
   {
