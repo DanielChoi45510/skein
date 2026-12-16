@@ -251,10 +251,11 @@
       "3814a96f19d2dbf1",
       "889fa0049c7acc5f",
       "7b2ed6861ad0e998",
-      "4f9f507706c8ea95"
+      "4f9f507706c8ea95",
+      "3cfc427885b04c1f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T13:47:28Z",
+    "last_item_at": "2026-12-16T01:18:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -3707,12 +3708,13 @@
       "bfee06ccb768a4b0",
       "e71ebc902ddc8a19",
       "3150cf82b2e0d73d",
-      "2e47cb550ba5c43d"
+      "2e47cb550ba5c43d",
+      "ce1dd38a53e954ed"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T13:33:37Z",
+    "last_item_at": "2026-12-16T01:00:00Z",
     "state": "active",
-    "title": "G20 · Trump · Xi · China",
+    "title": "Trump · G20 · Xi · China",
     "topic_id": "world-news"
   },
   {
@@ -4641,6 +4643,18 @@
     "state": "pending",
     "title": "‘Class Is Not an Identity’",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T01:48:39.652634Z",
+    "id": "t20162b42b95f",
+    "item_ids": [
+      "292ae8b97be3c316"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T01:36:18Z",
+    "state": "pending",
+    "title": "New Zealand lays manslaughter charges over Pike River mine disaster",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-05T12:48:33.104052Z",
@@ -19814,12 +19828,14 @@
       "d68b9811c6bd1358",
       "950dec832abb9774",
       "3859c8ffb9e1b57f",
-      "4a87e5db9b82ad07"
+      "4a87e5db9b82ad07",
+      "392261246d10a0be",
+      "6bdce0f49776d726"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T05:18:00Z",
+    "last_item_at": "2026-12-16T00:42:39Z",
     "state": "active",
-    "title": "India · Canada · Trade · Deal",
+    "title": "India · Trade · Canada · Deal",
     "topic_id": "world-news"
   },
   {
@@ -21395,12 +21411,13 @@
       "bc01f5bda97b69bb",
       "77f194d4151f16f9",
       "f22d8149866459c1",
-      "eda7d1c80efe2357"
+      "eda7d1c80efe2357",
+      "3f109f324786cd54"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T22:34:12Z",
+    "last_item_at": "2026-12-16T01:30:52Z",
     "state": "active",
-    "title": "G20 · World · Summit · Leaders",
+    "title": "Summit · G20 · Leaders · World",
     "topic_id": "us-politics"
   },
   {
@@ -22310,12 +22327,14 @@
       "7d9595999f43ea91",
       "65ca41b870b6d2e8",
       "6f7a8f37697b29cf",
-      "c72f3d563525a826"
+      "c72f3d563525a826",
+      "832342ce015b032f",
+      "e43077c39227953c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T11:55:00Z",
+    "last_item_at": "2026-12-16T01:35:37Z",
     "state": "active",
-    "title": "Huang · Nvidia · Jensen · China",
+    "title": "Nvidia · Huang · Jensen · China",
     "topic_id": "world-news"
   },
   {
@@ -27593,12 +27612,14 @@
       "bf11a54699a17c22",
       "f503886663c06132",
       "ba3e40c9ed6e4d5b",
-      "7b8f6b1bdedd71cb"
+      "7b8f6b1bdedd71cb",
+      "1afadbd8d7dfbe5b",
+      "3f47531a6c481fc7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T00:12:00Z",
+    "last_item_at": "2026-12-16T01:44:27Z",
     "state": "active",
-    "title": "Summit · Trump · G20 · Leaders",
+    "title": "G20 · Summit · Trump · Leaders",
     "topic_id": "world-news"
   },
   {
