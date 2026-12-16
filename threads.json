@@ -3479,12 +3479,13 @@
     "id": "t15666d5037a4",
     "item_ids": [
       "1c1bbb76959afbb7",
-      "abc5ddb7dbf6c145"
+      "abc5ddb7dbf6c145",
+      "1c1d5d7873ad40a2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T02:18:29Z",
+    "last_item_at": "2026-12-16T18:43:12Z",
     "state": "active",
-    "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+    "title": "UN · Chief · Guterres",
     "topic_id": "world-news"
   },
   {
@@ -4529,6 +4530,18 @@
     "state": "dormant",
     "title": "Norway · Ukraine",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T20:48:31.924766Z",
+    "id": "t1cc61b21adaf",
+    "item_ids": [
+      "f6259ce732efc87b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T18:47:43Z",
+    "state": "pending",
+    "title": "US Justice Department targeted in AI-powered cyberattacks, Forbes reports",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-14T07:48:41.793344Z",
@@ -5788,6 +5801,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T20:48:31.924766Z",
+    "id": "t2782f29bb676",
+    "item_ids": [
+      "0329ac54843a9e0d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T20:30:25Z",
+    "state": "pending",
+    "title": "Minnesota Takes on the Federal Government",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-09T04:48:45.988112Z",
     "id": "t2790db51c0a6",
     "item_ids": [
@@ -5881,12 +5906,13 @@
       "d7a4a1e1febff055",
       "ace6b6732f4a34e3",
       "a894a8967ae81768",
-      "f8f889064aa8048c"
+      "f8f889064aa8048c",
+      "f2fa605e58ec3ccf"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T17:00:00Z",
+    "last_item_at": "2026-12-16T20:03:38Z",
     "state": "active",
-    "title": "Google · Gemini · 4",
+    "title": "Google · 4 · Gemini",
     "topic_id": "ai-news"
   },
   {
@@ -11946,6 +11972,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T20:48:31.924766Z",
+    "id": "t58269c8dc523",
+    "item_ids": [
+      "881328b1a34e8f09"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T19:59:18Z",
+    "state": "pending",
+    "title": "Trump administration is ending temporary deportation protections for Sudanese nationals",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-11T00:06:26.809843Z",
     "id": "t58c035f0a897",
     "item_ids": [
@@ -15402,10 +15440,11 @@
       "b0619cff6ff80b10",
       "54bf84304dec22d9",
       "3d87181d29822e07",
-      "e1d939600711e9ef"
+      "e1d939600711e9ef",
+      "ef1ba0e26592c9f0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T12:27:37Z",
+    "last_item_at": "2026-12-16T19:44:04Z",
     "state": "active",
     "title": "ICE · Democrats · Scrutiny · Trump",
     "topic_id": "us-politics"
@@ -17473,6 +17512,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T20:48:31.924766Z",
+    "id": "t884d1cbc137d",
+    "item_ids": [
+      "234b4314dad09bb3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T19:04:39Z",
+    "state": "pending",
+    "title": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t88570b992be5",
     "item_ids": [
@@ -17549,12 +17600,13 @@
     "id": "t88dd7a864bdb",
     "item_ids": [
       "01e27afe3812ed0f",
-      "b33ffa563ac062b9"
+      "b33ffa563ac062b9",
+      "eff2d610b704e7f9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T17:05:43Z",
+    "last_item_at": "2026-12-16T15:32:15Z",
     "state": "active",
-    "title": "Brazil · Canada · Talks",
+    "title": "Mexico · Brazil · Canada · Talks",
     "topic_id": "world-news"
   },
   {
@@ -18451,12 +18503,13 @@
     "created_at": "2026-12-15T23:48:37.344587Z",
     "id": "t913086df9556",
     "item_ids": [
-      "8c152518c5abb0d4"
+      "8c152518c5abb0d4",
+      "34d2df33180e79c4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T21:06:51Z",
-    "state": "pending",
-    "title": "Court ruling could sideline Texas Tech QB Thomas Castellanos for CFP game at Miami",
+    "last_item_at": "2026-12-16T17:34:23Z",
+    "state": "active",
+    "title": "Texas · Tech · QB · Thomas",
     "topic_id": "us-politics"
   },
   {
@@ -18811,6 +18864,18 @@
     "state": "pending",
     "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-16T20:48:31.924766Z",
+    "id": "t93f234168a30",
+    "item_ids": [
+      "770d3853ae053050"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T20:39:13Z",
+    "state": "pending",
+    "title": "Crime and Mass Incarceration Are Shifting for Surprising Reasons",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-02T18:48:28.277541Z",
@@ -21575,12 +21640,13 @@
     "id": "ta892bb3d9c0f",
     "item_ids": [
       "3c37785fd0d99fac",
-      "382a89549f52ab18"
+      "382a89549f52ab18",
+      "c59151606b97b7b4"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-17T18:56:00Z",
-    "state": "dormant",
-    "title": "The Broken Promises Behind Trump’s Tariffs",
+    "last_item_at": "2026-12-16T19:51:00Z",
+    "state": "active",
+    "title": "The Upside of Trump",
     "topic_id": "world-news"
   },
   {
@@ -25727,6 +25793,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-16T20:48:31.924766Z",
+    "id": "tc8b684fa3c00",
+    "item_ids": [
+      "3ee8d58bae1cb09d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T15:30:11Z",
+    "state": "pending",
+    "title": "Outgoing Ohio governor DeWine says after midterms both major parties must figure out 'who they are'",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T00:48:35.466642Z",
     "id": "tc8ca8d37abd6",
     "item_ids": [
@@ -26804,7 +26882,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T19:58:37Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Ask · HN · December · 2026",
     "topic_id": "jobs-market"
   },
@@ -30431,10 +30509,13 @@
       "66264d7d80bfc0b0",
       "99cdef140a0cdc2e",
       "78768945e2be9515",
-      "242b20ce827b1892"
+      "242b20ce827b1892",
+      "f2b3fc4f3154e523",
+      "31abda907e172cbb",
+      "7019ddb885a084ef"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-16T19:05:33Z",
+    "last_item_at": "2026-12-16T20:47:30Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
