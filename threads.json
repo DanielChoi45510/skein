@@ -24,7 +24,8 @@
       "e8657f0666c8de63",
       "4220458f42add0b9",
       "d85be1d6bd515277",
-      "12fe310d21c12960"
+      "12fe310d21c12960",
+      "bfa67e88eee0e2b6"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-15T10:00:57Z",
@@ -844,10 +845,11 @@
       "5e777e51af008d62",
       "0e652d08f2403d78",
       "b08e329e80a5f3a7",
-      "37b39c7f376d6bde"
+      "37b39c7f376d6bde",
+      "4d79c89dcbe0cc05"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T13:04:00Z",
+    "last_item_at": "2026-12-16T00:37:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -934,10 +936,12 @@
       "bbc9189c30cc9a93",
       "c98b6e58c7eca6c7",
       "dd8d658b86675d0d",
-      "1d0c2c6c12f341f9"
+      "1d0c2c6c12f341f9",
+      "9e2df2cca46d2ac4",
+      "209d771d066a668b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T10:03:39Z",
+    "last_item_at": "2026-12-16T00:19:16Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -3548,11 +3552,12 @@
       "be1b86c481c302c6",
       "3159b97282b2cc36",
       "dfd262922e582882",
-      "8a7d1a62092ecfa4"
+      "8a7d1a62092ecfa4",
+      "185080442fe29985"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T05:52:48Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-15T22:27:05Z",
+    "state": "active",
     "title": "Datasette · Advent · Data",
     "topic_id": "ai-news"
   },
@@ -5934,6 +5939,18 @@
     "last_item_at": "2026-12-06T11:00:00Z",
     "state": "pending",
     "title": "What’s Driving the World Liberty Decline",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T00:48:34.714634Z",
+    "id": "t2a5435151e01",
+    "item_ids": [
+      "69cdeeb770070fed"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T23:08:57Z",
+    "state": "pending",
+    "title": "Watch: Trying out South Korea's free official AI chatbot",
     "topic_id": "world-news"
   },
   {
@@ -9214,12 +9231,13 @@
     "created_at": "2026-12-13T11:48:37.337410Z",
     "id": "t447433fa8d8a",
     "item_ids": [
-      "49ebd42f971cfde4"
+      "49ebd42f971cfde4",
+      "a4fce0513044246a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T11:11:59Z",
-    "state": "pending",
-    "title": "Explainer: What to expect from this week's G20 summit",
+    "last_item_at": "2026-12-15T21:52:07Z",
+    "state": "active",
+    "title": "G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI",
     "topic_id": "world-news"
   },
   {
@@ -11634,7 +11652,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T00:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "These Two Women Are Driving Europe’s Rightward Shift",
     "topic_id": "world-news"
   },
@@ -14569,6 +14587,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T00:48:34.714634Z",
+    "id": "t73ec33626bbf",
+    "item_ids": [
+      "1c4611b426102557"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T00:25:42Z",
+    "state": "pending",
+    "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T10:48:41.839815Z",
     "id": "t73fcc3423aaf",
     "item_ids": [
@@ -14857,6 +14887,18 @@
     "state": "pending",
     "title": "Family Estrangement Is Actually Not That Common",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T00:48:34.714634Z",
+    "id": "t76efec73e1a3",
+    "item_ids": [
+      "cd520d394ce4d045"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-16T00:48:34.714634Z",
+    "state": "pending",
+    "title": "Are numbing medicines for a specific area (local anesthetics) an effective treatment for routine intrauterine device (IUD) placement and do they cause unwanted effects?",
+    "topic_id": "health-sleep"
   },
   {
     "created_at": "2026-12-14T11:48:45.759365Z",
@@ -20181,10 +20223,11 @@
       "eff41f79031ddb07",
       "5703ebba1a7bc51b",
       "bbe95ed972dea5b1",
-      "cc122966e02d370b"
+      "cc122966e02d370b",
+      "4a9b7969547b01c8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T19:17:49Z",
+    "last_item_at": "2026-12-16T00:03:10Z",
     "state": "active",
     "title": "Trump · Judge · Administration · Blocks",
     "topic_id": "us-politics"
@@ -20381,10 +20424,11 @@
       "94011f6c0c3f2576",
       "5f5934516bf0d247",
       "7c84f9a0691554b3",
-      "207dc34dae356e0c"
+      "207dc34dae356e0c",
+      "7031f1dfb14ae7ca"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T00:30:58Z",
+    "last_item_at": "2026-12-16T00:12:24Z",
     "state": "active",
     "title": "Jensen · Huang · Nvidia · CEO",
     "topic_id": "us-politics"
@@ -25747,6 +25791,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T00:48:34.714634Z",
+    "id": "td10b1fced8c6",
+    "item_ids": [
+      "b605e9486d51b48e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T00:40:34Z",
+    "state": "pending",
+    "title": "How Fossil Fuels Became the Enemy",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "td12d3a79ca4c",
     "item_ids": [
@@ -26148,12 +26204,13 @@
     "id": "td44a765d0e2a",
     "item_ids": [
       "3a62a2948c5faff2",
-      "3a8f59744a2eef9d"
+      "3a8f59744a2eef9d",
+      "73f7def6dae91cf5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T09:12:28Z",
+    "last_item_at": "2026-12-15T23:15:19Z",
     "state": "active",
-    "title": "California · Supreme · Court · Death",
+    "title": "California · Governor · Supreme · Court",
     "topic_id": "us-politics"
   },
   {
@@ -27535,12 +27592,13 @@
       "077d7fb3aaa6dfa7",
       "bf11a54699a17c22",
       "f503886663c06132",
-      "ba3e40c9ed6e4d5b"
+      "ba3e40c9ed6e4d5b",
+      "7b8f6b1bdedd71cb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T23:20:00Z",
+    "last_item_at": "2026-12-16T00:12:00Z",
     "state": "active",
-    "title": "Trump · G20 · Summit · Florida",
+    "title": "Summit · Trump · G20 · Leaders",
     "topic_id": "world-news"
   },
   {
@@ -29051,6 +29109,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T00:48:34.714634Z",
+    "id": "tecc85a549b64",
+    "item_ids": [
+      "c5c0dead033f4f2b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T00:23:55Z",
+    "state": "pending",
+    "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T18:48:28.277541Z",
     "id": "tecd93f55e494",
     "item_ids": [
@@ -29461,7 +29531,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-06T00:28:49Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Trump · California · John · Wayne",
     "topic_id": "us-politics"
   },
