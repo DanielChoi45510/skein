@@ -25,10 +25,11 @@
       "4220458f42add0b9",
       "d85be1d6bd515277",
       "12fe310d21c12960",
-      "bfa67e88eee0e2b6"
+      "bfa67e88eee0e2b6",
+      "14a8d84bbd0d97bc"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T10:00:57Z",
+    "last_item_at": "2026-12-16T13:28:55Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -717,10 +718,11 @@
       "fa9ae2b0b8dfa3cd",
       "4faee7c2a9ac78af",
       "498b7d75a00943e5",
-      "6d3150d9d45684e8"
+      "6d3150d9d45684e8",
+      "fa5f4abd78e1c8bd"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T10:06:29Z",
+    "last_item_at": "2026-12-16T12:57:15Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -920,10 +922,11 @@
       "82db1e6fd37b17b7",
       "bb02b99ca261f06b",
       "0721522a9542f6e1",
-      "598776ee3216153c"
+      "598776ee3216153c",
+      "0485bb15dd3a578e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-09T23:24:22Z",
+    "last_item_at": "2026-12-16T13:19:44Z",
     "state": "active",
     "title": "Consumer Staples",
     "topic_id": "markets"
@@ -13976,12 +13979,13 @@
     "item_ids": [
       "db0dc8bb8f489155",
       "29af788cd2ea3f59",
-      "025282bf58f887a4"
+      "025282bf58f887a4",
+      "3fce5f4bf46a5d05"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T07:03:53Z",
+    "last_item_at": "2026-12-16T13:00:00Z",
     "state": "active",
-    "title": "OpenAI · Skydive · Computer · Use",
+    "title": "ChatGPT · Skydive · OpenAI · Computer",
     "topic_id": "ai-news"
   },
   {
@@ -16252,12 +16256,13 @@
     "created_at": "2026-12-15T20:48:31.803380Z",
     "id": "t80041187f65d",
     "item_ids": [
-      "a64734cf187cc121"
+      "a64734cf187cc121",
+      "e3c24ef143136ef5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T19:54:18Z",
-    "state": "pending",
-    "title": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis",
+    "last_item_at": "2026-12-16T00:07:01Z",
+    "state": "active",
+    "title": "Immigration · Charged · Alex · Pretti",
     "topic_id": "world-news"
   },
   {
@@ -16970,6 +16975,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-16T13:48:30.046553Z",
+    "id": "t87462737dae0",
+    "item_ids": [
+      "a6568e320e40f9f3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T13:05:51Z",
+    "state": "pending",
+    "title": "Donald Trump’s Golden Idol—Of Himself",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-04T20:48:49.136702Z",
     "id": "t875d36ceac21",
     "item_ids": [
@@ -17176,6 +17193,18 @@
     "state": "pending",
     "title": "Hanukkah’s Case for Jewish Peoplehood—and American Citizenship",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T13:48:30.046553Z",
+    "id": "t88a2857522d9",
+    "item_ids": [
+      "7cbe778296143b40"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T13:13:06Z",
+    "state": "pending",
+    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-25T14:48:56.624988Z",
@@ -29761,10 +29790,11 @@
       "42d022b852e156ee",
       "6bfe9c8a04b7347a",
       "711d308b94cb67ac",
-      "3d5be64dd9e471c2"
+      "3d5be64dd9e471c2",
+      "276e9e4cd28b42e6"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-15T22:44:13Z",
+    "last_item_at": "2026-12-16T13:34:00Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
@@ -30236,7 +30266,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T13:12:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Protest · Israel · Government",
     "topic_id": "world-news"
   },
