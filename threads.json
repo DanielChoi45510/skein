@@ -870,10 +870,11 @@
       "37b39c7f376d6bde",
       "4d79c89dcbe0cc05",
       "8ced61ff9c19abda",
-      "fab63a1bf34bedad"
+      "fab63a1bf34bedad",
+      "498be24c3bb44473"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T12:24:00Z",
+    "last_item_at": "2026-12-16T17:35:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -1674,6 +1675,18 @@
     "last_item_at": "2026-11-24T21:38:56Z",
     "state": "pending",
     "title": "CDC director draws doubts from employees and ire from legislators",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T17:48:45.822512Z",
+    "id": "t06918642d39f",
+    "item_ids": [
+      "843173a5d2d484f1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T17:32:12Z",
+    "state": "pending",
+    "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
     "topic_id": "us-politics"
   },
   {
@@ -3156,6 +3169,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T17:48:45.822512Z",
+    "id": "t12475d3dc1b7",
+    "item_ids": [
+      "0dbca9557666651a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T17:37:46Z",
+    "state": "pending",
+    "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T04:48:41.211473Z",
     "id": "t12bd6b156fde",
     "item_ids": [
@@ -3990,6 +4015,18 @@
     "last_item_at": "2026-12-12T14:18:43Z",
     "state": "pending",
     "title": "Deadly Explosion Comes as Serbia Awaits a New Government",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T17:48:45.822512Z",
+    "id": "t18d3add90298",
+    "item_ids": [
+      "f46a0efb9b8c4a1b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T10:25:56Z",
+    "state": "pending",
+    "title": "EXCLUSIVE: Global confectionery, cola giants rally against India's near-school food curbs",
     "topic_id": "world-news"
   },
   {
@@ -6067,6 +6104,18 @@
     "last_item_at": "2026-12-06T11:00:00Z",
     "state": "pending",
     "title": "What’s Driving the World Liberty Decline",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T17:48:45.822512Z",
+    "id": "t2a43c649bb6f",
+    "item_ids": [
+      "be4160266e564935"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T16:12:51Z",
+    "state": "pending",
+    "title": "G7 nations concerned by reported military build-up along Sudan-Ethiopia border",
     "topic_id": "world-news"
   },
   {
@@ -10717,6 +10766,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T17:48:45.822512Z",
+    "id": "t4f3bf63b99b5",
+    "item_ids": [
+      "1f799485aff43d49"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T14:29:14Z",
+    "state": "pending",
+    "title": "Micron and Apple expand partnership with American-made memory",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-02T10:48:38.078152Z",
     "id": "t4f4472ff0798",
     "item_ids": [
@@ -11868,12 +11929,13 @@
     "created_at": "2026-12-14T07:48:41.793344Z",
     "id": "t593bb162a5e2",
     "item_ids": [
-      "4d145ead158ae5c7"
+      "4d145ead158ae5c7",
+      "7bc3ac7d96796248"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T05:00:07Z",
-    "state": "pending",
-    "title": "David who? Little-known French conservative Lisnard gains momentum in presidential race",
+    "last_item_at": "2026-12-16T17:06:00Z",
+    "state": "active",
+    "title": "French · Presidential · Race",
     "topic_id": "world-news"
   },
   {
@@ -16288,12 +16350,13 @@
       "8b8c6d5816a5d97a",
       "2a26b060ed9665f3",
       "71acad574bdd8354",
-      "2d77b828553ac7f0"
+      "2d77b828553ac7f0",
+      "19cba42596a03386"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T22:39:00Z",
+    "last_item_at": "2026-12-16T16:41:48Z",
     "state": "active",
-    "title": "Trump · Putin · Russia · Ukraine",
+    "title": "Trump · Russia · Putin · Ukraine",
     "topic_id": "world-news"
   },
   {
@@ -17307,7 +17370,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T16:00:35Z",
-    "state": "pending",
+    "state": "active",
     "title": "Advancing frontier cyber defense with Gemini Titanium",
     "topic_id": "ai-news"
   },
@@ -17556,6 +17619,18 @@
     "last_item_at": "2026-12-16T16:10:34Z",
     "state": "active",
     "title": "Cosmic · Galaxy · Nebula",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T17:48:45.822512Z",
+    "id": "t8a43ed103883",
+    "item_ids": [
+      "f30afb554e9e1f25"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T17:45:29Z",
+    "state": "pending",
+    "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
     "topic_id": "world-news"
   },
   {
@@ -19926,6 +20001,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T17:48:45.822512Z",
+    "id": "t9df31a6a8692",
+    "item_ids": [
+      "620dd4cd8a62a45f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T00:00:00Z",
+    "state": "pending",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-24T11:48:45.891620Z",
     "id": "t9e1b65710924",
     "item_ids": [
@@ -20254,12 +20341,13 @@
       "3859c8ffb9e1b57f",
       "4a87e5db9b82ad07",
       "392261246d10a0be",
-      "6bdce0f49776d726"
+      "6bdce0f49776d726",
+      "71c3e9e157f7ec90"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T00:42:39Z",
+    "last_item_at": "2026-12-16T17:29:00Z",
     "state": "active",
-    "title": "India · Trade · Canada · Deal",
+    "title": "India · Canada · Deal · Trade",
     "topic_id": "world-news"
   },
   {
@@ -20563,6 +20651,18 @@
     "last_item_at": "2026-12-02T22:07:00Z",
     "state": "pending",
     "title": "A Permitting Miracle II in Congress",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T17:48:45.822512Z",
+    "id": "ta3dc63a6ff5d",
+    "item_ids": [
+      "22942b9ff01a8128"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T17:30:34Z",
+    "state": "pending",
+    "title": "What Would Cuba’s Transition Look Like?",
     "topic_id": "us-politics"
   },
   {
@@ -22998,12 +23098,13 @@
     "created_at": "2026-12-15T21:48:35.267924Z",
     "id": "tb41a701838d1",
     "item_ids": [
-      "ab546075fe29a37c"
+      "ab546075fe29a37c",
+      "aaa6c19cded24313"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T21:09:49Z",
-    "state": "pending",
-    "title": "The New York Times reaches AI licensing deal with Google",
+    "last_item_at": "2026-12-16T15:54:59Z",
+    "state": "active",
+    "title": "Google · AI",
     "topic_id": "ai-news"
   },
   {
@@ -26909,12 +27010,13 @@
     "id": "td4c17ee3a00e",
     "item_ids": [
       "421472b2a137f358",
-      "c3af213d10bcef9f"
+      "c3af213d10bcef9f",
+      "cc68602d68dc4c31"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T10:07:06Z",
+    "last_item_at": "2026-12-16T17:33:20Z",
     "state": "active",
-    "title": "U.S · Cuba · Economy",
+    "title": "Cuba · U.S · Hunger · Economy",
     "topic_id": "world-news"
   },
   {
