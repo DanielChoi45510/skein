@@ -364,10 +364,11 @@
       "fb3ed4a832af0f57",
       "9d7035c7e9947455",
       "b5c920ca859b133d",
-      "f491a48559be4230"
+      "f491a48559be4230",
+      "95791c8595942158"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T22:35:00Z",
+    "last_item_at": "2026-12-16T02:31:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -8293,6 +8294,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-16T02:48:27.656526Z",
+    "id": "t3c29a06e8b2d",
+    "item_ids": [
+      "b7134ffd92739dc2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T02:38:00Z",
+    "state": "pending",
+    "title": "Japan Export Growth Slows But Rises for 15th Straight Month on AI Boost",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-29T18:48:32.824192Z",
     "id": "t3c2f4ac03ace",
     "item_ids": [
@@ -10566,12 +10579,13 @@
       "0f98c9e908e309c1",
       "2a65f9c38c789387",
       "11cf765adec7cdb7",
-      "02ab9fe6e4972906"
+      "02ab9fe6e4972906",
+      "22e6318cffdd6eed"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T01:50:53Z",
-    "state": "cooling",
-    "title": "Judge · Transgender · Sports · Ban",
+    "last_item_at": "2026-12-16T02:03:40Z",
+    "state": "active",
+    "title": "Judge · Transgender · Ban · Sports",
     "topic_id": "us-politics"
   },
   {
@@ -13822,12 +13836,13 @@
     "id": "t6d4971fffb5d",
     "item_ids": [
       "c5059a9ae1fcb457",
-      "ec1cf3bb223c9983"
+      "ec1cf3bb223c9983",
+      "09940a06601a8229"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T22:57:28Z",
-    "state": "cooling",
-    "title": "House · Bill · College · Sports",
+    "last_item_at": "2026-12-16T01:49:03Z",
+    "state": "active",
+    "title": "House · College · Sports · Bill",
     "topic_id": "us-politics"
   },
   {
@@ -19181,7 +19196,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-25T02:34:21Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
     "topic_id": "ai-news"
   },
@@ -22329,12 +22344,13 @@
       "6f7a8f37697b29cf",
       "c72f3d563525a826",
       "832342ce015b032f",
-      "e43077c39227953c"
+      "e43077c39227953c",
+      "c2eed9b6ce10163d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T01:35:37Z",
+    "last_item_at": "2026-12-16T02:00:00Z",
     "state": "active",
-    "title": "Nvidia · Huang · Jensen · China",
+    "title": "Huang · Jensen · China · Nvidia",
     "topic_id": "world-news"
   },
   {
@@ -23154,7 +23170,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T09:55:26Z",
-    "state": "pending",
+    "state": "active",
     "title": "Gemini Decision 2: A frontier decision model",
     "topic_id": "ai-news"
   },
@@ -29922,6 +29938,18 @@
     "state": "active",
     "title": "Here’s the latest.",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T02:48:27.656526Z",
+    "id": "tf1214ae537c8",
+    "item_ids": [
+      "b1f50b03c72f74b7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T09:57:25Z",
+    "state": "pending",
+    "title": "Uzbekistan makes debut appearance at G20 summit after Trump invitation",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-10T08:48:46.948012Z",
