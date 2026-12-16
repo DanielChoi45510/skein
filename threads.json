@@ -373,10 +373,11 @@
       "f491a48559be4230",
       "95791c8595942158",
       "910ac6ce7f1f76cd",
-      "c5126c0d0c03cefc"
+      "c5126c0d0c03cefc",
+      "745242d97d5908d5"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T09:21:00Z",
+    "last_item_at": "2026-12-16T14:04:47Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -960,10 +961,11 @@
       "1d0c2c6c12f341f9",
       "9e2df2cca46d2ac4",
       "209d771d066a668b",
-      "6bc18b3b1ba89d3e"
+      "6bc18b3b1ba89d3e",
+      "0088005bdda22e2b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T07:17:08Z",
+    "last_item_at": "2026-12-16T14:37:19Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -8892,6 +8894,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T14:48:34.691810Z",
+    "id": "t3fb49d4053dd",
+    "item_ids": [
+      "aee78a7f3426cb34"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T12:26:54Z",
+    "state": "pending",
+    "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-23T01:41:04.329483Z",
     "id": "t3fb94f5d1c90",
     "item_ids": [
@@ -15119,12 +15133,13 @@
       "48fbc7a8ab9390cb",
       "b0619cff6ff80b10",
       "54bf84304dec22d9",
-      "3d87181d29822e07"
+      "3d87181d29822e07",
+      "e1d939600711e9ef"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T01:22:05Z",
+    "last_item_at": "2026-12-16T12:27:37Z",
     "state": "active",
-    "title": "ICE · Scrutiny · Trump · Man",
+    "title": "ICE · Democrats · Scrutiny · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -19480,6 +19495,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T14:48:34.691810Z",
+    "id": "t9bf03d38a907",
+    "item_ids": [
+      "45d2b5f16b4468de"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T14:41:35Z",
+    "state": "pending",
+    "title": "Supreme Court Will Hear Trump’s Appeal of $83 Million E. Jean Carroll Payment",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t9bf886ed4f2c",
     "item_ids": [
@@ -23456,6 +23483,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T14:48:34.691810Z",
+    "id": "tb8854264ea90",
+    "item_ids": [
+      "d3b19072b1cbd37e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T13:56:58Z",
+    "state": "pending",
+    "title": "Police recover an estimated $200M in stolen Nvidia chips after pursuing a fleeing tractor-trailer",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-08T12:48:28.407576Z",
     "id": "tb88996ed2e22",
     "item_ids": [
@@ -24348,6 +24387,18 @@
     "state": "pending",
     "title": "AI Can Keep Americans Safer",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T14:48:34.691810Z",
+    "id": "tc00281f6a718",
+    "item_ids": [
+      "990228b4c04eb1f6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T14:21:56Z",
+    "state": "pending",
+    "title": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-25T04:48:48.459198Z",
