@@ -492,10 +492,11 @@
       "b36893139f718182",
       "08c387af89c645b8",
       "d6a286a6385fc4fc",
-      "8894a33f1cf0255b"
+      "8894a33f1cf0255b",
+      "68fbe3fd719b73ef"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T12:05:00Z",
+    "last_item_at": "2026-12-16T03:53:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -7318,6 +7319,18 @@
     "state": "pending",
     "title": "This Is the Heart of Europe’s Discontent",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T04:48:43.456201Z",
+    "id": "t33cf3424e6b2",
+    "item_ids": [
+      "fa28a12811acb557"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T02:07:14Z",
+    "state": "pending",
+    "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-08T10:48:26.323866Z",
@@ -14228,7 +14241,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T04:13:21Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Injured · Central · African · Republic",
     "topic_id": "world-news"
   },
@@ -27546,7 +27559,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-25T04:31:48Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
     "topic_id": "ai-news"
   },

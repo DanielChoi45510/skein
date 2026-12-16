@@ -12,19 +12,19 @@
     "last_modified": "Tue, 15 Dec 2026 23:33:33 GMT"
   },
   "https://deepmind.google/blog/rss.xml": {
-    "etag": "\"rZVxeQ\"",
+    "etag": "\"E59d8A\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"9bec-j0QIjHPc9ijfPHcjyQsAsICC+s8\"",
+    "etag": "W/\"9d83-DYu8kfUsnJIzgk/Yo73aomgfMtQ\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f2c0-+2b313hQwbwIBA6Fqc0XPSnhWPw\"",
+    "etag": "W/\"f2c0-fRIW517Sy4EdN2gYPy97YDAyIOM\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"cd9c-xOvEN3DmCJFv1HV+vMv5Pzay48Q\"",
+    "etag": "W/\"cd9c-JAWGI9TNwsWQuzkrjHR2TZTphoY\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
@@ -32,7 +32,7 @@
     "last_modified": "Tue, 15 Dec 2026 18:47:34 GMT"
   },
   "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss": {
-    "etag": "W/\"b47b-RfAIttq5/kNnu6W3xm9BsWTE8NU\"",
+    "etag": "W/\"b6b3-J3UC/MnEZQi9uYfhR1b6/W+hCDw\"",
     "last_modified": null
   },
   "https://flipboard.com/@associatedpress/u.s.-news-lhl4uphvz.rss": {
@@ -43,12 +43,8 @@
     "etag": null,
     "last_modified": "Wed, 16 Dec 2026 00:36:57 GMT"
   },
-  "https://latent.space/feeds/news.xml": {
-    "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 03:46:25 GMT"
-  },
   "https://newsletter.pragmaticengineer.com/feed": {
-    "etag": "W/\"b26f9-YIiMyf79H6jFJWo5/UcqdOlkY2s\"",
+    "etag": "W/\"b26f9-jKLpZR5hgPDmVJrMhvCQlnoTk+M\"",
     "last_modified": null
   },
   "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml": {
@@ -89,10 +85,10 @@
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 03:48:52 GMT"
+    "last_modified": "Wed, 16 Dec 2026 04:48:50 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
-    "etag": "W/\"e16f5-TKzvboCzYbSrDkbjMNT64/XJZs0\"",
+    "etag": "W/\"e16f5-UF6VG7l6/54OXzpv5KgKUN2beoo\"",
     "last_modified": null
   },
   "https://www.rtings.com/latest-rss.xml": {
