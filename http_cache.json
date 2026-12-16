@@ -16,15 +16,15 @@
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"9ecf-PTKObEjAyD/HcUfgF/bnIgwOLpU\"",
+    "etag": "W/\"9f23-6hproKdX1gKxvOhNQb65/jElD34\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f2c0-rEMy9zX9i9mlGBuhhlH6bspXLyw\"",
+    "etag": "W/\"f2c0-8U28C43EX3hBAGbV5QziArKSeI4\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"cd8f-Ud5lZzVFjb90mY0Oz+h7HIOdWFM\"",
+    "etag": "W/\"cd8f-GrszXevVWqrlD7a8IroCb70hx1Q\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
@@ -42,10 +42,6 @@
   "https://hnrss.org/frontpage?points=200": {
     "etag": null,
     "last_modified": "Wed, 16 Dec 2026 00:36:57 GMT"
-  },
-  "https://latent.space/feeds/news.xml": {
-    "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 07:46:28 GMT"
   },
   "https://newsletter.pragmaticengineer.com/feed": {
     "etag": "W/\"b26f9-uqvSpgdzkoC+7/7sa43Vd17agl4\"",
@@ -72,12 +68,12 @@
     "last_modified": null
   },
   "https://thedispatch.com/feed/": {
-    "etag": "W/\"cca9cc7f8683e45fdc8ff3fcbcc708c0\"",
-    "last_modified": "Wed, 16 Dec 2026 06:01:19 GMT"
+    "etag": "W/\"b68c0ff2b9bd46295361404073d27353\"",
+    "last_modified": "Wed, 16 Dec 2026 08:00:05 GMT"
   },
   "https://www.cochrane.org/evidence/rss": {
-    "etag": "\"1797406205-gzip\"",
-    "last_modified": "Wed, 16 Dec 2026 07:30:05 GMT"
+    "etag": "\"1797408202-gzip\"",
+    "last_modified": "Wed, 16 Dec 2026 08:03:22 GMT"
   },
   "https://www.federalreserve.gov/feeds/press_monetary.xml": {
     "etag": "W/\"5878667ff88dd1:0\"",
@@ -89,7 +85,7 @@
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 07:48:54 GMT"
+    "last_modified": "Wed, 16 Dec 2026 08:03:18 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
     "etag": "W/\"e16f5-4K1aQZrXu57sUCqSY8ZTmACPVTc\"",

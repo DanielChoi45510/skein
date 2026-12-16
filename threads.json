@@ -25046,6 +25046,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-16T08:03:04.839576Z",
+    "id": "tc93fb47f62b2",
+    "item_ids": [
+      "2ac2879b4f41d67b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T08:00:00Z",
+    "state": "pending",
+    "title": "AI, Small Business, and the Future of Work | Interview: Neil Bradley",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-08T12:48:28.407576Z",
     "id": "tc96986839b7a",
     "item_ids": [
