@@ -174,10 +174,11 @@
       "10f8601e992a73c4",
       "eced5971609bee00",
       "7099037d445fe6c0",
-      "f135cf252fad14f7"
+      "f135cf252fad14f7",
+      "4c7c6a566588e60e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T09:58:07Z",
+    "last_item_at": "2026-12-16T11:13:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -500,10 +501,11 @@
       "8894a33f1cf0255b",
       "68fbe3fd719b73ef",
       "0929c35d7b544e06",
-      "05815ffa1b3bbcb7"
+      "05815ffa1b3bbcb7",
+      "bad9a7644504140d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T08:21:43Z",
+    "last_item_at": "2026-12-16T11:31:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -859,10 +861,11 @@
       "0e652d08f2403d78",
       "b08e329e80a5f3a7",
       "37b39c7f376d6bde",
-      "4d79c89dcbe0cc05"
+      "4d79c89dcbe0cc05",
+      "8ced61ff9c19abda"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T00:37:00Z",
+    "last_item_at": "2026-12-16T11:05:27Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -4299,12 +4302,13 @@
       "8e7d89d8ee2bceb2",
       "9a532622b2072887",
       "e805c4722a935bf9",
-      "4cccfe3100e50954"
+      "4cccfe3100e50954",
+      "43b8499af1bed541"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T08:00:00Z",
+    "last_item_at": "2026-12-16T11:00:00Z",
     "state": "active",
-    "title": "Marco · Rubio · Foreign · Policy",
+    "title": "Rubio · Marco · Foreign · Policy",
     "topic_id": "world-news"
   },
   {
@@ -8040,12 +8044,13 @@
       "404cae7c691e370f",
       "3c6c2591a7bca690",
       "d52af63f256a8e89",
-      "15437028b9c43fb3"
+      "15437028b9c43fb3",
+      "793a2e98c021ebf7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T11:15:07Z",
+    "last_item_at": "2026-12-16T11:40:00Z",
     "state": "active",
-    "title": "Dozens · Miners · Mine · India",
+    "title": "Trapped · India · Indian · Miners",
     "topic_id": "world-news"
   },
   {
@@ -8767,7 +8772,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T11:44:12Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "UN · Israel · Hezbollah",
     "topic_id": "world-news"
   },
@@ -10316,12 +10321,13 @@
       "eaa59613200b90a2",
       "ee8afb00eb673fd1",
       "666b4d2f2298bf4c",
-      "921415d0ea392fbe"
+      "921415d0ea392fbe",
+      "c50e8f9182609455"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T18:27:02Z",
+    "last_item_at": "2026-12-16T11:36:02Z",
     "state": "active",
-    "title": "Russia · Ukraine · Swap · POWs",
+    "title": "Russia · Ukraine · Prisoner · Swap",
     "topic_id": "world-news"
   },
   {
@@ -15255,6 +15261,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T11:48:47.266697Z",
+    "id": "t795b0bc460df",
+    "item_ids": [
+      "6b15db1911353d49"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T11:29:12Z",
+    "state": "pending",
+    "title": "Is Cuba Trump’s Next Venezuela?",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-11T18:48:42.310446Z",
     "id": "t7960e182d41a",
     "item_ids": [
@@ -16002,6 +16020,18 @@
     "last_item_at": "2026-12-07T02:36:56Z",
     "state": "pending",
     "title": "South Korea says intelligence-sharing restrictions with US have eased, News1 reports",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T11:48:47.266697Z",
+    "id": "t7ee0fda26011",
+    "item_ids": [
+      "88bc03c0bc7164b7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T11:21:08Z",
+    "state": "pending",
+    "title": "Italy Joins the List of Countries Trying to Keep Children Off Social Media",
     "topic_id": "world-news"
   },
   {
@@ -17292,10 +17322,11 @@
       "3bcaaa67c868f047",
       "b996710c41c46b43",
       "e397a056bd8c5c56",
-      "b8eb232989ed806a"
+      "b8eb232989ed806a",
+      "baa641c2e39002b5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T17:24:00Z",
+    "last_item_at": "2026-12-16T11:32:23Z",
     "state": "active",
     "title": "Eisenkot · Government · Israel · Netanyahu",
     "topic_id": "world-news"
@@ -18987,6 +19018,18 @@
     "state": "pending",
     "title": "The Times That Tried Men’s Souls",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T11:48:47.266697Z",
+    "id": "t990fb851e78c",
+    "item_ids": [
+      "82f3a5c2a8069901"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T11:00:00Z",
+    "state": "pending",
+    "title": "Don’t Let the DSA Turn America into Illinois",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-08T17:48:45.011393Z",
@@ -22558,12 +22601,13 @@
       "c72f3d563525a826",
       "832342ce015b032f",
       "e43077c39227953c",
-      "c2eed9b6ce10163d"
+      "c2eed9b6ce10163d",
+      "b9765772a7ff2cc6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T02:00:00Z",
+    "last_item_at": "2026-12-16T10:50:00Z",
     "state": "active",
-    "title": "Huang · Jensen · China · Nvidia",
+    "title": "China · Huang · Jensen · Nvidia",
     "topic_id": "world-news"
   },
   {
@@ -24527,6 +24571,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T11:48:47.266697Z",
+    "id": "tc3a6f1b6a94f",
+    "item_ids": [
+      "54d425ace8b801e1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T11:00:00Z",
+    "state": "pending",
+    "title": "Pediatric Gender-Medicine Bans Work — Despite Industry Hostility",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-11T16:48:32.100171Z",
     "id": "tc3c6f05104e6",
     "item_ids": [
@@ -26261,6 +26317,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T11:48:47.266697Z",
+    "id": "td244cd00aac8",
+    "item_ids": [
+      "9479dec18c91bef0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T11:00:00Z",
+    "state": "pending",
+    "title": "The Brokeback History of La Bola Negra",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "td247808b4476",
     "item_ids": [
@@ -27063,10 +27131,11 @@
       "53b39b8a05234e37",
       "77ea6f75cd98933a",
       "52df000ca9b617de",
-      "2be1cf09866fb1f3"
+      "2be1cf09866fb1f3",
+      "87a9f9b9cd752c6e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T19:07:00Z",
+    "last_item_at": "2026-12-16T11:00:00Z",
     "state": "active",
     "title": "Trump · Trade · Tariffs · China",
     "topic_id": "world-news"
@@ -27762,6 +27831,18 @@
     "state": "dormant",
     "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-16T11:48:47.266697Z",
+    "id": "tdd6a6cff2450",
+    "item_ids": [
+      "7b73eebd2206b585"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T11:00:00Z",
+    "state": "pending",
+    "title": "The ‘Lunar Economy’ Should Be Built on Value, Not Spending",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-15T00:48:29.186450Z",
@@ -29410,6 +29491,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T11:48:47.266697Z",
+    "id": "tec57c11e01bc",
+    "item_ids": [
+      "41769856274f9570"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T11:00:00Z",
+    "state": "pending",
+    "title": "Indefensible",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T18:48:40.454621Z",
     "id": "tec59da61a274",
     "item_ids": [
@@ -30154,12 +30247,13 @@
     "created_at": "2026-12-15T08:48:38.884939Z",
     "id": "tf06d88017160",
     "item_ids": [
-      "59e64e3b6d6b5dc4"
+      "59e64e3b6d6b5dc4",
+      "12208465713a800c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T06:11:42Z",
-    "state": "pending",
-    "title": "India says US trade deal will benefit textiles, drugs, farm exports",
+    "last_item_at": "2026-12-16T04:05:14Z",
+    "state": "active",
+    "title": "India · Trade · Deal",
     "topic_id": "us-politics"
   },
   {
