@@ -871,10 +871,11 @@
       "4d79c89dcbe0cc05",
       "8ced61ff9c19abda",
       "fab63a1bf34bedad",
-      "498be24c3bb44473"
+      "498be24c3bb44473",
+      "3e881118be2a4801"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T17:35:00Z",
+    "last_item_at": "2026-12-16T17:55:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -1518,6 +1519,18 @@
     "state": "dormant",
     "title": "Myanmar · Genocide · Israel · Ruling",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T18:48:38.211325Z",
+    "id": "t052bcef134ad",
+    "item_ids": [
+      "0a09da2b7001417a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T03:12:20Z",
+    "state": "pending",
+    "title": "New Mexico refiles charges accusing actor Timothy Busfield of criminal sexual contact with a child",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-15T03:48:27.463828Z",
@@ -2740,6 +2753,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T18:48:38.211325Z",
+    "id": "t0e418e4eefb8",
+    "item_ids": [
+      "510bf064e5d7c4a0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T16:42:55Z",
+    "state": "pending",
+    "title": "Four states sue AI companies to require safety measures before release of ‘high-risk’ models",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-09T19:48:39.366555Z",
     "id": "t0e4cd1819887",
     "item_ids": [
@@ -3786,12 +3811,13 @@
       "3150cf82b2e0d73d",
       "2e47cb550ba5c43d",
       "ce1dd38a53e954ed",
-      "1732d526c36cdd19"
+      "1732d526c36cdd19",
+      "331a98ef1d105f04"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T01:00:00Z",
+    "last_item_at": "2026-12-16T12:42:51Z",
     "state": "active",
-    "title": "Trump · G20 · Xi · China",
+    "title": "China · G20 · Xi · Trump",
     "topic_id": "world-news"
   },
   {
@@ -3815,7 +3841,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T17:56:16Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Photos: Southern California Flooding",
     "topic_id": "world-news"
   },
@@ -5752,12 +5778,13 @@
     "id": "t2719dbac9e8a",
     "item_ids": [
       "d612321e8f161cb7",
-      "1aaeb43075ef1c87"
+      "1aaeb43075ef1c87",
+      "63cf283889537754"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T19:42:08Z",
-    "state": "cooling",
-    "title": "Shot · ICE · San · Antonio",
+    "last_item_at": "2026-12-16T18:12:19Z",
+    "state": "active",
+    "title": "Shot · San · ICE · Antonio",
     "topic_id": "world-news"
   },
   {
@@ -6283,7 +6310,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T18:17:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Zohran · Mamdani",
     "topic_id": "us-politics"
   },
@@ -6861,7 +6888,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T18:16:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Bolton · Adviser · John · Sentenced",
     "topic_id": "us-politics"
   },
@@ -7013,6 +7040,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T18:48:38.211325Z",
+    "id": "t30893b5fe5ec",
+    "item_ids": [
+      "347a751f0803bb93"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T18:00:00Z",
+    "state": "pending",
+    "title": "How Trump Could Stop Congress From Investigating",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-05T00:48:37.804942Z",
     "id": "t30c20cf76c5e",
     "item_ids": [
@@ -7127,12 +7166,13 @@
     "id": "t3150bc4e4a4d",
     "item_ids": [
       "0b506c3b24947bb0",
-      "9e40ca0c22268f28"
+      "9e40ca0c22268f28",
+      "54fd5b0487be8298"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T14:31:11Z",
-    "state": "cooling",
-    "title": "Attacks · Hit · Unemployment · Systems",
+    "last_item_at": "2026-12-16T17:17:05Z",
+    "state": "active",
+    "title": "AI · Attacks · Hit · Unemployment",
     "topic_id": "us-politics"
   },
   {
@@ -7307,12 +7347,14 @@
       "487aca3bc2c704be",
       "16e533138156726c",
       "226951e61ddb7246",
-      "e866670eec369780"
+      "e866670eec369780",
+      "d7b26f82123f8c11",
+      "3c10cfe9740f3c98"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T14:07:12Z",
+    "last_item_at": "2026-12-16T17:33:33Z",
     "state": "active",
-    "title": "Drone · Gaza · Kuwait · Mideast",
+    "title": "UN · Gaza · Kuwait · Mideast",
     "topic_id": "world-news"
   },
   {
@@ -7688,6 +7730,18 @@
     "state": "pending",
     "title": "See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T18:48:38.211325Z",
+    "id": "t35ceaaec9ce6",
+    "item_ids": [
+      "f1233c838e18490f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T18:28:23Z",
+    "state": "pending",
+    "title": "Ohio secretary of state demands local election board resign after missing votes in legislative race",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-14T11:48:45.759365Z",
@@ -10495,12 +10549,13 @@
       "921415d0ea392fbe",
       "c50e8f9182609455",
       "5bd20ca58991ed78",
-      "9eff145b056a8f92"
+      "9eff145b056a8f92",
+      "944181462fdd0942"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T14:35:00Z",
+    "last_item_at": "2026-12-16T17:08:19Z",
     "state": "active",
-    "title": "Russia · Prisoner · Swap · Ukraine",
+    "title": "Russia · Ukraine · Prisoner · Swap",
     "topic_id": "world-news"
   },
   {
@@ -11213,6 +11268,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T18:48:38.211325Z",
+    "id": "t532037d07f9f",
+    "item_ids": [
+      "65813f7641660250"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T12:02:30Z",
+    "state": "pending",
+    "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-01T16:48:39.556753Z",
     "id": "t5352314905b1",
     "item_ids": [
@@ -11407,6 +11474,18 @@
     "state": "pending",
     "title": "Elon Musk Has Regrets",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T18:48:38.211325Z",
+    "id": "t54c03027aead",
+    "item_ids": [
+      "57d64e86778ee493"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T18:47:34Z",
+    "state": "pending",
+    "title": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-03T01:48:30.637670Z",
@@ -11994,10 +12073,11 @@
       "59509ded611fdbb4",
       "b62aae3afea81856",
       "617a1df204bebc97",
-      "97a15bdc90ad5c10"
+      "97a15bdc90ad5c10",
+      "41d7e9ba01e85348"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T12:53:30Z",
+    "last_item_at": "2026-12-16T17:18:57Z",
     "state": "active",
     "title": "Wall · Street · Stocks · AI",
     "topic_id": "us-politics"
@@ -13862,7 +13942,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T17:52:15Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Paraguay · Lady",
     "topic_id": "world-news"
   },
@@ -15789,10 +15869,11 @@
       "0dfb819f7810be11",
       "6c02cae49a3c20f2",
       "be1bcd1611ce87c9",
-      "81035bdbd8f3b904"
+      "81035bdbd8f3b904",
+      "b81bafc2fcfb9a85"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T16:42:30Z",
+    "last_item_at": "2026-12-16T16:49:13Z",
     "state": "active",
     "title": "Supreme · AR-15 · Court · Gun",
     "topic_id": "us-politics"
@@ -16351,7 +16432,8 @@
       "2a26b060ed9665f3",
       "71acad574bdd8354",
       "2d77b828553ac7f0",
-      "19cba42596a03386"
+      "19cba42596a03386",
+      "6bd3013bb3d24bf1"
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T16:41:48Z",
@@ -16413,10 +16495,11 @@
     "id": "t80041187f65d",
     "item_ids": [
       "a64734cf187cc121",
-      "e3c24ef143136ef5"
+      "e3c24ef143136ef5",
+      "25e8c45179097fac"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T00:07:01Z",
+    "last_item_at": "2026-12-16T17:36:54Z",
     "state": "active",
     "title": "Immigration · Charged · Alex · Pretti",
     "topic_id": "world-news"
@@ -19676,12 +19759,13 @@
     "created_at": "2026-12-16T14:48:34.691810Z",
     "id": "t9bf03d38a907",
     "item_ids": [
-      "45d2b5f16b4468de"
+      "45d2b5f16b4468de",
+      "478e210e3f35a3dd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T14:41:35Z",
-    "state": "pending",
-    "title": "Supreme Court Will Hear Trump’s Appeal of $83 Million E. Jean Carroll Payment",
+    "last_item_at": "2026-12-16T16:22:07Z",
+    "state": "active",
+    "title": "Court · Hear · Appeal · Million",
     "topic_id": "us-politics"
   },
   {
@@ -20978,12 +21062,13 @@
       "5f5934516bf0d247",
       "7c84f9a0691554b3",
       "207dc34dae356e0c",
-      "7031f1dfb14ae7ca"
+      "7031f1dfb14ae7ca",
+      "f58431fd7214f28e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T00:12:24Z",
+    "last_item_at": "2026-12-16T18:12:26Z",
     "state": "active",
-    "title": "Jensen · Huang · Nvidia · CEO",
+    "title": "Jensen · Huang · CEO · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -22024,12 +22109,13 @@
       "e7b267bbc2342f7e",
       "4a6284b1ca6084f2",
       "7322595eb9a67f04",
-      "67c7347bb9b16fca"
+      "67c7347bb9b16fca",
+      "de4c80f34c94bd2b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T09:04:12Z",
+    "last_item_at": "2026-12-16T18:19:44Z",
     "state": "active",
-    "title": "Speaker · Johnson · Congress",
+    "title": "Mike · Johnson · House · Speaker",
     "topic_id": "us-politics"
   },
   {
@@ -23099,12 +23185,14 @@
     "id": "tb41a701838d1",
     "item_ids": [
       "ab546075fe29a37c",
-      "aaa6c19cded24313"
+      "aaa6c19cded24313",
+      "6cb439645477d8e7",
+      "4f754e2a41a9af21"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T15:54:59Z",
+    "last_item_at": "2026-12-16T18:20:59Z",
     "state": "active",
-    "title": "Google · AI",
+    "title": "Google · Schools · AI · Search",
     "topic_id": "ai-news"
   },
   {
@@ -23478,6 +23566,18 @@
     "state": "pending",
     "title": "Hand off more to-dos with new connected apps in Gemini.",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-16T18:48:38.211325Z",
+    "id": "tb710ecfa12e4",
+    "item_ids": [
+      "15260feaa5c5792f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T17:49:18Z",
+    "state": "pending",
+    "title": "Google says it will let schools using its search tool opt out of AI in an FTC settlement",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-24T19:48:37.851435Z",
@@ -25599,6 +25699,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-16T18:48:38.211325Z",
+    "id": "tc914c9ad2aeb",
+    "item_ids": [
+      "2685835a81311c8b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T17:02:56Z",
+    "state": "pending",
+    "title": "Retail sales flatten in November from October but lower gas prices masked strong spending elsewhere",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-16T08:03:04.839576Z",
     "id": "tc93fb47f62b2",
     "item_ids": [
@@ -27680,12 +27792,13 @@
     "created_at": "2026-12-16T09:48:38.682567Z",
     "id": "td9c452ce4a05",
     "item_ids": [
-      "9f8fa196a1f04f68"
+      "9f8fa196a1f04f68",
+      "137ac446390a37cd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T03:26:39Z",
-    "state": "pending",
-    "title": "AI attack tools are making margin calls on tech debt",
+    "last_item_at": "2026-12-16T16:22:03Z",
+    "state": "active",
+    "title": "AI · Tools",
     "topic_id": "ai-news"
   },
   {
@@ -28367,12 +28480,13 @@
       "1afadbd8d7dfbe5b",
       "3f47531a6c481fc7",
       "a5bd7a3009384605",
-      "996e5a59295ba643"
+      "996e5a59295ba643",
+      "6db6ab3c22a94f5d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T10:11:10Z",
+    "last_item_at": "2026-12-16T15:45:12Z",
     "state": "active",
-    "title": "Trump · G20 · Summit · Leaders",
+    "title": "Trump · G20 · Summit · Florida",
     "topic_id": "world-news"
   },
   {
@@ -30305,10 +30419,11 @@
       "0fc62e3a8f0eb730",
       "953e9e595ecbba11",
       "7a6668f9acbc4694",
-      "8d28c0aba52d3494"
+      "8d28c0aba52d3494",
+      "24b7e1893beace04"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-15T15:46:34Z",
+    "last_item_at": "2026-12-16T18:37:47Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
