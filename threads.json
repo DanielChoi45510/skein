@@ -26,10 +26,11 @@
       "d85be1d6bd515277",
       "12fe310d21c12960",
       "bfa67e88eee0e2b6",
-      "14a8d84bbd0d97bc"
+      "14a8d84bbd0d97bc",
+      "f8df55302b4f6ab6"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T13:28:55Z",
+    "last_item_at": "2026-12-16T22:28:00Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -375,10 +376,11 @@
       "95791c8595942158",
       "910ac6ce7f1f76cd",
       "c5126c0d0c03cefc",
-      "745242d97d5908d5"
+      "745242d97d5908d5",
+      "407389e7725b5557"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T14:04:47Z",
+    "last_item_at": "2026-12-16T21:50:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -1190,12 +1192,14 @@
     "created_at": "2026-12-16T21:48:41.009627Z",
     "id": "t0215f5fcd945",
     "item_ids": [
-      "e04d7288dcaf0c23"
+      "e04d7288dcaf0c23",
+      "5e9abfa9287444da",
+      "2a1159e711a9e4c5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T20:03:01Z",
-    "state": "pending",
-    "title": "Canada's spy agency says shooting at US consulate in Toronto bears 'hallmarks' of Iran",
+    "last_item_at": "2026-12-16T22:23:27Z",
+    "state": "active",
+    "title": "Canada · Shooting · Spy · Consulate",
     "topic_id": "world-news"
   },
   {
@@ -1618,6 +1622,18 @@
     "state": "cooling",
     "title": "China · Weapon",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T22:48:45.059967Z",
+    "id": "t060cfa4b1f0a",
+    "item_ids": [
+      "1c71ead67358eaf9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T22:02:00Z",
+    "state": "pending",
+    "title": "Notable & Quotable: Peng Zhao on Jacky Liang",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-09T23:48:42.913292Z",
@@ -4317,12 +4333,13 @@
     "created_at": "2026-12-16T16:48:45.847301Z",
     "id": "t1b22ef7d5704",
     "item_ids": [
-      "a0ca5a644587ff7a"
+      "a0ca5a644587ff7a",
+      "e14ef2c3bbd55a78"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T15:37:08Z",
-    "state": "pending",
-    "title": "US Supreme Court throws out ruling against Alabama Republicans in voting map fight",
+    "last_item_at": "2026-12-16T21:35:31Z",
+    "state": "active",
+    "title": "Supreme · Court · Alabama · Map",
     "topic_id": "us-politics"
   },
   {
@@ -12777,7 +12794,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T22:16:51Z",
-    "state": "active",
+    "state": "cooling",
     "title": "GPT-6.3 · GPT-6.2 · Astra · Video",
     "topic_id": "ai-news"
   },
@@ -14783,6 +14800,18 @@
     "topic_id": "health-sleep"
   },
   {
+    "created_at": "2026-12-16T22:48:45.059967Z",
+    "id": "t71acec17ade2",
+    "item_ids": [
+      "bc499f41afae9a0b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T22:15:30Z",
+    "state": "pending",
+    "title": "Latvian security guard jailed for spying for Russia",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-14T17:48:24.488596Z",
     "id": "t71b94a1dfd82",
     "item_ids": [
@@ -15232,6 +15261,18 @@
     "last_item_at": "2026-12-08T22:53:00Z",
     "state": "cooling",
     "title": "Trump · Clean · Air · Pardons",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T22:48:45.059967Z",
+    "id": "t75be3e4f13df",
+    "item_ids": [
+      "4c1ad65c9378b9f2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T22:44:00Z",
+    "state": "pending",
+    "title": "A GOP Tax Embarrassment",
     "topic_id": "us-politics"
   },
   {
@@ -21766,12 +21807,13 @@
     "created_at": "2026-12-14T23:48:44.602831Z",
     "id": "ta933b0ebe6f0",
     "item_ids": [
-      "51665fe7e7d33fd6"
+      "51665fe7e7d33fd6",
+      "500dddd2ee85f960"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T22:45:35Z",
-    "state": "pending",
-    "title": "US states sue to block new federal rule governing prediction markets",
+    "last_item_at": "2026-12-16T22:42:00Z",
+    "state": "active",
+    "title": "Prediction · Markets",
     "topic_id": "us-politics"
   },
   {
@@ -22310,6 +22352,18 @@
     "state": "pending",
     "title": "The Filibuster Is a Pillar of American Government",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T22:48:45.059967Z",
+    "id": "tad64952a4ffe",
+    "item_ids": [
+      "4432c1c62f507bca"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T21:39:49Z",
+    "state": "pending",
+    "title": "Trump tells Reuters that he and Xi discussed AI guardrails",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T12:34:08.686149Z",
@@ -23692,12 +23746,13 @@
       "7bd670c4430bb7c8",
       "ee05329b2d43e3ed",
       "a4e201268fa11213",
-      "dee1dfc30423b57d"
+      "dee1dfc30423b57d",
+      "96533e18be44baf3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T21:19:15Z",
+    "last_item_at": "2026-12-16T22:41:31Z",
     "state": "active",
-    "title": "Trump · Xi · Conference · G20",
+    "title": "Xi · Trump · Conference · G20",
     "topic_id": "us-politics"
   },
   {
@@ -25101,12 +25156,13 @@
     "id": "tc283c4481660",
     "item_ids": [
       "345c415d309e92ec",
-      "568a25f70752736d"
+      "568a25f70752736d",
+      "db63d147f60e470a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-09T14:09:57Z",
-    "state": "cooling",
-    "title": "Bill · China",
+    "last_item_at": "2026-12-16T22:47:00Z",
+    "state": "active",
+    "title": "Chip · Bill · China",
     "topic_id": "us-politics"
   },
   {
@@ -28831,10 +28887,11 @@
       "eba54dab98e68822",
       "b7143c670c42f952",
       "58927d96a9da579c",
-      "bd104b5469e187f4"
+      "bd104b5469e187f4",
+      "ac71708e408ada41"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T14:03:27Z",
+    "last_item_at": "2026-12-16T22:01:00Z",
     "state": "active",
     "title": "AI · Anthropic · Let · Work",
     "topic_id": "us-politics"
