@@ -258,10 +258,11 @@
       "7b2ed6861ad0e998",
       "4f9f507706c8ea95",
       "3cfc427885b04c1f",
-      "3ebb99d0e9b226c4"
+      "3ebb99d0e9b226c4",
+      "23bdc301d02ae660"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T11:53:00Z",
+    "last_item_at": "2026-12-16T16:35:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -505,10 +506,11 @@
       "68fbe3fd719b73ef",
       "0929c35d7b544e06",
       "05815ffa1b3bbcb7",
-      "bad9a7644504140d"
+      "bad9a7644504140d",
+      "5e2301181f829889"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T11:31:00Z",
+    "last_item_at": "2026-12-16T16:35:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -780,10 +782,11 @@
       "bccdccbdd280531a",
       "4d0c631837458c22",
       "bc2e153ce8d3c30a",
-      "e1c31f9864d2ffcd"
+      "e1c31f9864d2ffcd",
+      "8881cd89226ada93"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T21:27:00Z",
+    "last_item_at": "2026-12-16T16:31:09Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -4014,6 +4017,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T16:48:45.847301Z",
+    "id": "t1900ae2d88d1",
+    "item_ids": [
+      "bcc70a397d80671a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T13:51:45Z",
+    "state": "pending",
+    "title": "India opens to free trade with developed world in historic policy pivot",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-11T04:48:28.300075Z",
     "id": "t195a23701d08",
     "item_ids": [
@@ -4218,6 +4233,18 @@
     "last_item_at": "2026-12-10T10:04:35Z",
     "state": "pending",
     "title": "Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T16:48:45.847301Z",
+    "id": "t1b22ef7d5704",
+    "item_ids": [
+      "a0ca5a644587ff7a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T15:37:08Z",
+    "state": "pending",
+    "title": "US Supreme Court throws out ruling against Alabama Republicans in voting map fight",
     "topic_id": "us-politics"
   },
   {
@@ -7109,6 +7136,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T16:48:45.847301Z",
+    "id": "t317d71e48348",
+    "item_ids": [
+      "cf141fdc12f8c7b1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T00:00:00Z",
+    "state": "pending",
+    "title": "Advancing the Model Hardware Standard with Arm",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-09T19:48:39.366555Z",
     "id": "t31aab96c93ad",
     "item_ids": [
@@ -7311,12 +7350,13 @@
       "062ab09e0119b326",
       "bd333cb29006a72d",
       "297804c941d40c1c",
-      "220902bd6d898580"
+      "220902bd6d898580",
+      "7d6eb1fe070a1c38"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T19:00:00Z",
+    "last_item_at": "2026-12-16T16:33:19Z",
     "state": "active",
-    "title": "AI · OpenAI · Frontier · Gap",
+    "title": "OpenAI · Frontier · AI · Gap",
     "topic_id": "ai-news"
   },
   {
@@ -9832,6 +9872,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-16T16:48:45.847301Z",
+    "id": "t477460e707ee",
+    "item_ids": [
+      "4d02bab38bc08edf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T16:00:06Z",
+    "state": "pending",
+    "title": "New York City Wants to Crack Down on Amazon. This Could Be Seismic.",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-10T11:48:41.278749Z",
     "id": "t47c4880a6552",
     "item_ids": [
@@ -10393,12 +10445,13 @@
       "666b4d2f2298bf4c",
       "921415d0ea392fbe",
       "c50e8f9182609455",
-      "5bd20ca58991ed78"
+      "5bd20ca58991ed78",
+      "9eff145b056a8f92"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T12:47:00Z",
+    "last_item_at": "2026-12-16T14:35:00Z",
     "state": "active",
-    "title": "Russia · Ukraine · Prisoner · Swap",
+    "title": "Russia · Prisoner · Swap · Ukraine",
     "topic_id": "world-news"
   },
   {
@@ -15673,12 +15726,13 @@
       "d12a08d3fc781383",
       "0dfb819f7810be11",
       "6c02cae49a3c20f2",
-      "be1bcd1611ce87c9"
+      "be1bcd1611ce87c9",
+      "81035bdbd8f3b904"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T23:42:00Z",
+    "last_item_at": "2026-12-16T16:42:30Z",
     "state": "active",
-    "title": "AR-15 · Supreme · Court · Gun",
+    "title": "Supreme · AR-15 · Court · Gun",
     "topic_id": "us-politics"
   },
   {
@@ -17246,6 +17300,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-16T16:48:45.847301Z",
+    "id": "t886ea2e42742",
+    "item_ids": [
+      "ec20092f3711ddfa"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T16:00:35Z",
+    "state": "pending",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-16T13:48:30.046553Z",
     "id": "t88a2857522d9",
     "item_ids": [
@@ -17483,10 +17549,11 @@
       "5e56dac73f724018",
       "7f7303663a1daad7",
       "6db1dc52f129ad0b",
-      "6b513459c90787f6"
+      "6b513459c90787f6",
+      "f19952e07e0b47a3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T15:36:34Z",
+    "last_item_at": "2026-12-16T16:10:34Z",
     "state": "active",
     "title": "Cosmic · Galaxy · Nebula",
     "topic_id": "world-news"
@@ -26709,7 +26776,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T15:54:46Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Morocco · Senegal · Afcon · Final",
     "topic_id": "world-news"
   },
@@ -27896,6 +27963,18 @@
     "state": "pending",
     "title": "Tell HN: Lots of Ask HNs again",
     "topic_id": "jobs-market"
+  },
+  {
+    "created_at": "2026-12-16T16:48:45.847301Z",
+    "id": "tdc19077fe507",
+    "item_ids": [
+      "6ad790e72d51747c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T16:43:23Z",
+    "state": "pending",
+    "title": "The Ties That Bind the Vanceguard",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-30T00:09:30.976433Z",
@@ -30058,10 +30137,11 @@
       "65237c76d9f6bfd1",
       "ca5e6a391073facc",
       "66264d7d80bfc0b0",
-      "99cdef140a0cdc2e"
+      "99cdef140a0cdc2e",
+      "78768945e2be9515"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-16T15:46:14Z",
+    "last_item_at": "2026-12-16T16:24:36Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -30209,12 +30289,13 @@
       "4d5f5485002d4dda",
       "697ed885a73e9e2d",
       "21140809398a6219",
-      "2e9d02e8f5d64d44"
+      "2e9d02e8f5d64d44",
+      "35acb8bb0659e3c8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T22:35:28Z",
+    "last_item_at": "2026-12-16T16:45:02Z",
     "state": "active",
-    "title": "Bill · Contractors · Trump · House",
+    "title": "Congress · Trump · Bill · House",
     "topic_id": "us-politics"
   },
   {
@@ -32035,7 +32116,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-11-25T16:00:59Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Nothing · AI · Earbuds",
     "topic_id": "ai-news"
   },
