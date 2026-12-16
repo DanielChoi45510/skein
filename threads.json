@@ -6640,6 +6640,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T15:48:43.637900Z",
+    "id": "t2e9f2f215be2",
+    "item_ids": [
+      "aef5335eb7a175c9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T15:45:27Z",
+    "state": "pending",
+    "title": "Photoshop and Lightroom will let you disable generative AI",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-12T18:48:36.839064Z",
     "id": "t2eacfe7106ec",
     "item_ids": [
@@ -12381,6 +12393,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T15:48:43.637900Z",
+    "id": "t5e5f47fe1d46",
+    "item_ids": [
+      "d5a254b1a169270c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T15:23:00Z",
+    "state": "pending",
+    "title": "Grading the 119th Congress",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T00:48:35.466642Z",
     "id": "t5e68550f6de9",
     "item_ids": [
@@ -16498,6 +16522,18 @@
     "state": "pending",
     "title": "Canada imposes sanctions on Russia's missile programme",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T15:48:43.637900Z",
+    "id": "t81d4ed8298b1",
+    "item_ids": [
+      "cd931d52bc128c52"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T15:46:04Z",
+    "state": "pending",
+    "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-03T06:48:28.734938Z",
@@ -27264,6 +27300,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T15:48:43.637900Z",
+    "id": "td88208c36ab0",
+    "item_ids": [
+      "d2321659904b4702"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T15:05:39Z",
+    "state": "pending",
+    "title": "Don’t Eliminate the Filibuster—Fix It",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-26T08:48:38.242191Z",
     "id": "td887e2b62667",
     "item_ids": [
@@ -27631,12 +27679,13 @@
     "created_at": "2026-12-15T17:48:34.139458Z",
     "id": "tdb592a3600d0",
     "item_ids": [
-      "034a16f39a452512"
+      "034a16f39a452512",
+      "41bc622aa5c53daf"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T17:45:32Z",
-    "state": "pending",
-    "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+    "last_item_at": "2026-12-16T15:24:44Z",
+    "state": "active",
+    "title": "Agrees · Trump",
     "topic_id": "world-news"
   },
   {
@@ -28266,12 +28315,13 @@
       "ac0de306b8b1f68f",
       "eba54dab98e68822",
       "b7143c670c42f952",
-      "58927d96a9da579c"
+      "58927d96a9da579c",
+      "bd104b5469e187f4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T06:01:00Z",
+    "last_item_at": "2026-12-16T14:03:27Z",
     "state": "active",
-    "title": "Anthropic · Let · AI · Work",
+    "title": "AI · Anthropic · Let · Work",
     "topic_id": "us-politics"
   },
   {
@@ -29794,10 +29844,11 @@
       "1388419d68de1de8",
       "1ffbb9cf19a62055",
       "c607bb4fbbda118c",
-      "d99b5b907bfcb50c"
+      "d99b5b907bfcb50c",
+      "c9710e780aa6c84b"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-15T21:50:11Z",
+    "last_item_at": "2026-12-16T15:12:28Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -30005,10 +30056,12 @@
       "a53574055ac31d58",
       "500a2201885cda60",
       "65237c76d9f6bfd1",
-      "ca5e6a391073facc"
+      "ca5e6a391073facc",
+      "66264d7d80bfc0b0",
+      "99cdef140a0cdc2e"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-15T23:45:38Z",
+    "last_item_at": "2026-12-16T15:46:14Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -30738,7 +30791,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T15:05:11Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "UK-EU · Deal · Mean",
     "topic_id": "world-news"
   },
@@ -32059,6 +32112,18 @@
     "state": "pending",
     "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-16T15:48:43.637900Z",
+    "id": "tfb8abb7fde07",
+    "item_ids": [
+      "5c16bd19071274f8"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-16T15:41:00Z",
+    "state": "pending",
+    "title": "Is it a Mystery Virus, or Are You Taking Your Covid Test Wrong?",
+    "topic_id": "health-wellbeing"
   },
   {
     "created_at": "2026-12-12T06:48:41.566818Z",
