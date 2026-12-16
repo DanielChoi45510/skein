@@ -15320,6 +15320,18 @@
     "topic_id": "health-sleep"
   },
   {
+    "created_at": "2026-12-16T18:56:15.904726Z",
+    "id": "t77145493d6df",
+    "item_ids": [
+      "78d7237f9cf1f683"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T18:52:00Z",
+    "state": "pending",
+    "title": "Opinion | Europe’s New Liability Regime Is a Threat to Americans",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-14T11:48:45.759365Z",
     "id": "t775595754991",
     "item_ids": [
@@ -16226,12 +16238,13 @@
       "c187802d395a215b",
       "c26f5b39a1db71b9",
       "6a56f766ef28d043",
-      "7c5a6b862d6d7901"
+      "7c5a6b862d6d7901",
+      "a34afa437a6d9b46"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T18:46:25Z",
+    "last_item_at": "2026-12-16T18:30:00Z",
     "state": "active",
-    "title": "Muse · Meta · AI · Charm",
+    "title": "Muse · Charm · Meta · AI",
     "topic_id": "ai-news"
   },
   {
@@ -27424,7 +27437,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T18:53:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Fed · Inflation",
     "topic_id": "us-politics"
   },
