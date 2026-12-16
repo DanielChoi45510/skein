@@ -172,10 +172,11 @@
       "fae2c685b7d50d88",
       "d6cc731267892476",
       "10f8601e992a73c4",
-      "eced5971609bee00"
+      "eced5971609bee00",
+      "7099037d445fe6c0"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T05:20:16Z",
+    "last_item_at": "2026-12-16T08:41:43Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -367,10 +368,11 @@
       "b5c920ca859b133d",
       "f491a48559be4230",
       "95791c8595942158",
-      "910ac6ce7f1f76cd"
+      "910ac6ce7f1f76cd",
+      "c5126c0d0c03cefc"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T07:32:00Z",
+    "last_item_at": "2026-12-16T09:21:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -496,10 +498,11 @@
       "d6a286a6385fc4fc",
       "8894a33f1cf0255b",
       "68fbe3fd719b73ef",
-      "0929c35d7b544e06"
+      "0929c35d7b544e06",
+      "05815ffa1b3bbcb7"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T06:39:00Z",
+    "last_item_at": "2026-12-16T08:21:43Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -707,10 +710,11 @@
       "8594cb2fa3fc1c55",
       "65255355afca577a",
       "fa9ae2b0b8dfa3cd",
-      "4faee7c2a9ac78af"
+      "4faee7c2a9ac78af",
+      "498b7d75a00943e5"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T21:47:00Z",
+    "last_item_at": "2026-12-16T08:27:49Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -5962,6 +5966,18 @@
     "state": "pending",
     "title": "Did White Racism Cause the NYC Subway Murder?",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T09:48:38.682567Z",
+    "id": "t29dc8b614523",
+    "item_ids": [
+      "07bd53367f701891"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T06:31:23Z",
+    "state": "pending",
+    "title": "Europeans willing to trade AI performance for national control, report shows",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T08:13:53.230174Z",
@@ -20336,10 +20352,11 @@
       "5703ebba1a7bc51b",
       "bbe95ed972dea5b1",
       "cc122966e02d370b",
-      "4a9b7969547b01c8"
+      "4a9b7969547b01c8",
+      "d41e5ee0096500b7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T00:03:10Z",
+    "last_item_at": "2026-12-16T09:06:10Z",
     "state": "active",
     "title": "Trump · Judge · Administration · Blocks",
     "topic_id": "us-politics"
@@ -20665,6 +20682,18 @@
     "state": "pending",
     "title": "Unexpected Forces Closing ’Round You",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T09:48:38.682567Z",
+    "id": "ta6433a2d5cb6",
+    "item_ids": [
+      "f3745232613f149d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-15T16:19:24Z",
+    "state": "pending",
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-11T08:48:46.321205Z",
@@ -23171,6 +23200,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T09:48:38.682567Z",
+    "id": "tb875a7a84aca",
+    "item_ids": [
+      "551e4be135e339d5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T08:59:43Z",
+    "state": "pending",
+    "title": "US envoys arrive in Belarus for second day of major prisoner swap",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-05T16:48:39.210820Z",
     "id": "tb8786bc134d1",
     "item_ids": [
@@ -23230,6 +23271,18 @@
     "state": "pending",
     "title": "Software factories and code reviews with Harjot Gill",
     "topic_id": "jobs-market"
+  },
+  {
+    "created_at": "2026-12-16T09:48:38.682567Z",
+    "id": "tb907b9a7d7d7",
+    "item_ids": [
+      "bced23b56c9d44ab"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T09:06:59Z",
+    "state": "pending",
+    "title": "Ret. Army Brig. Gen. Steven M. Anderson on DOJ's arch appeal",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-26T06:48:30.348408Z",
@@ -27097,6 +27150,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-16T09:48:38.682567Z",
+    "id": "td9c452ce4a05",
+    "item_ids": [
+      "9f8fa196a1f04f68"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T03:26:39Z",
+    "state": "pending",
+    "title": "AI attack tools are making margin calls on tech debt",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-24T21:48:40.851210Z",
     "id": "td9d141fc22a2",
     "item_ids": [
@@ -28852,6 +28917,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-16T09:48:38.682567Z",
+    "id": "te8c3e2e6335e",
+    "item_ids": [
+      "a048c06aa8413324"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T09:13:40Z",
+    "state": "pending",
+    "title": "Veterans await vote on benefits bill",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-08T10:48:26.323866Z",
     "id": "te903d3936af2",
     "item_ids": [
@@ -29033,6 +29110,18 @@
     "state": "pending",
     "title": "Greece and Bahrain announce UN \"group of friends\" for freedom of navigation",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-16T09:48:38.682567Z",
+    "id": "tea55d8928edb",
+    "item_ids": [
+      "880d01bce234506e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T09:12:51Z",
+    "state": "pending",
+    "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-09T05:48:40.299942Z",
