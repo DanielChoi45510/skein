@@ -366,10 +366,11 @@
       "9d7035c7e9947455",
       "b5c920ca859b133d",
       "f491a48559be4230",
-      "95791c8595942158"
+      "95791c8595942158",
+      "910ac6ce7f1f76cd"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T02:31:00Z",
+    "last_item_at": "2026-12-16T07:32:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -943,10 +944,11 @@
       "dd8d658b86675d0d",
       "1d0c2c6c12f341f9",
       "9e2df2cca46d2ac4",
-      "209d771d066a668b"
+      "209d771d066a668b",
+      "6bc18b3b1ba89d3e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T00:19:16Z",
+    "last_item_at": "2026-12-16T07:17:08Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -4381,6 +4383,18 @@
     "state": "pending",
     "title": "Paying People to Quit Smoking Is a Real Drag",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T07:48:42.693738Z",
+    "id": "t1c9cd20e7e17",
+    "item_ids": [
+      "a7932c7b275fcb44"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T00:48:04Z",
+    "state": "pending",
+    "title": "Lavrov says Russia found common ground with US, but European views uncertain",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-24T09:48:40.359719Z",
@@ -9382,12 +9396,13 @@
       "e34039c43513edb2",
       "616f4c75dc585142",
       "56dc70c4f66a8909",
-      "8b83997a02c28f6d"
+      "8b83997a02c28f6d",
+      "2b894bdb4b1c91b2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T07:33:00Z",
+    "last_item_at": "2026-12-16T07:46:00Z",
     "state": "active",
-    "title": "U.K · Bailey · BOE · Inflation",
+    "title": "U.K · Inflation · BOE · Rate",
     "topic_id": "world-news"
   },
   {
@@ -18437,7 +18452,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T16:49:17Z",
-    "state": "pending",
+    "state": "active",
     "title": "Belgium confirms raids on houses linked to DR Congo president",
     "topic_id": "world-news"
   },
@@ -30372,6 +30387,18 @@
     "state": "pending",
     "title": "A Short Workout to Strengthen Your Neck",
     "topic_id": "health-training"
+  },
+  {
+    "created_at": "2026-12-16T07:48:42.693738Z",
+    "id": "tf30243a482da",
+    "item_ids": [
+      "6788e37ed331eaed"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T06:36:58Z",
+    "state": "pending",
+    "title": "China enters 2027 with upper hand as US trade tensions rumble on",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-27T11:48:38.683149Z",
