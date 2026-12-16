@@ -722,10 +722,12 @@
       "4faee7c2a9ac78af",
       "498b7d75a00943e5",
       "6d3150d9d45684e8",
-      "fa5f4abd78e1c8bd"
+      "fa5f4abd78e1c8bd",
+      "0e292b0aaf9560a1",
+      "c271f05bfb95334f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T12:57:15Z",
+    "last_item_at": "2026-12-16T21:41:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -1183,6 +1185,18 @@
     "state": "pending",
     "title": "The Good List: 5 Things to Add Delight to Your Day",
     "topic_id": "health-sleep"
+  },
+  {
+    "created_at": "2026-12-16T21:48:41.009627Z",
+    "id": "t0215f5fcd945",
+    "item_ids": [
+      "e04d7288dcaf0c23"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T20:03:01Z",
+    "state": "pending",
+    "title": "Canada's spy agency says shooting at US consulate in Toronto bears 'hallmarks' of Iran",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-11T22:48:47.693176Z",
@@ -5225,6 +5239,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-16T21:48:41.009627Z",
+    "id": "t225ae1ae76c6",
+    "item_ids": [
+      "4cba952f4264fa3a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T21:32:50Z",
+    "state": "pending",
+    "title": "National Park Service will now allow guns in visitor centers, other public building areas",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-04T18:48:38.820920Z",
     "id": "t227638c3d7bc",
     "item_ids": [
@@ -5862,6 +5888,18 @@
     "state": "pending",
     "title": "Nespresso's project to reduce grams of coffee per capsule",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-16T21:48:41.009627Z",
+    "id": "t27fdf99ba1b3",
+    "item_ids": [
+      "2f051bc24886a09b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T20:47:00Z",
+    "state": "pending",
+    "title": "Lowering the Fiduciary Bar",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-15T03:48:27.463828Z",
@@ -15441,12 +15479,13 @@
       "54bf84304dec22d9",
       "3d87181d29822e07",
       "e1d939600711e9ef",
-      "ef1ba0e26592c9f0"
+      "ef1ba0e26592c9f0",
+      "1347f6842a0f5041"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T19:44:04Z",
+    "last_item_at": "2026-12-16T20:08:01Z",
     "state": "active",
-    "title": "ICE · Democrats · Scrutiny · Trump",
+    "title": "Democrats · Scrutiny · Trump · ICE",
     "topic_id": "us-politics"
   },
   {
@@ -18538,6 +18577,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-16T21:48:41.009627Z",
+    "id": "t918d001f9b61",
+    "item_ids": [
+      "15822fb5f618d81a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T20:49:00Z",
+    "state": "pending",
+    "title": "JD Vance Is Trying to Rebuild the Free Market",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-14T17:48:24.488596Z",
     "id": "t91aa409047dc",
     "item_ids": [
@@ -18567,12 +18618,13 @@
     "created_at": "2026-12-14T11:48:45.759365Z",
     "id": "t91bf68c34363",
     "item_ids": [
-      "911694b4c1c4d752"
+      "911694b4c1c4d752",
+      "2ee3d2fae844d8be"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T11:00:00Z",
-    "state": "pending",
-    "title": "Good Riddance to the ABA’s Monopoly over Legal Education",
+    "last_item_at": "2026-12-16T20:49:00Z",
+    "state": "active",
+    "title": "We Keep Our Politics Out of the ABA Council",
     "topic_id": "us-politics"
   },
   {
@@ -24462,6 +24514,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-16T21:48:41.009627Z",
+    "id": "tbcd451a38ab3",
+    "item_ids": [
+      "4ca68f0088e9ba35"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T20:50:00Z",
+    "state": "pending",
+    "title": "Opinion | The Two-Tier Reality of Canadian Healthcare",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-06T20:48:35.254034Z",
     "id": "tbcd5d752400d",
     "item_ids": [
@@ -27127,11 +27191,12 @@
       "596cc50988815b56",
       "a2ffc72d8fea86ff",
       "76d768548bd1199c",
-      "3edf563066b246f1"
+      "3edf563066b246f1",
+      "59d3eb3d4011e4d7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-02T15:54:46Z",
-    "state": "dormant",
+    "last_item_at": "2026-12-16T17:57:44Z",
+    "state": "active",
     "title": "Morocco · Senegal · Afcon · Final",
     "topic_id": "world-news"
   },
@@ -28635,10 +28700,11 @@
       "3f47531a6c481fc7",
       "a5bd7a3009384605",
       "996e5a59295ba643",
-      "6db6ab3c22a94f5d"
+      "6db6ab3c22a94f5d",
+      "fc108b25185cff87"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T15:45:12Z",
+    "last_item_at": "2026-12-16T20:00:00Z",
     "state": "active",
     "title": "Trump · G20 · Summit · Florida",
     "topic_id": "world-news"
@@ -29486,6 +29552,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-16T21:48:41.009627Z",
+    "id": "te60cbc4b5e48",
+    "item_ids": [
+      "bc2f2166f9010e69"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-16T20:58:31Z",
+    "state": "pending",
+    "title": "The Good List: 6 Things to Add Joy to Your Day",
+    "topic_id": "health-sleep"
+  },
+  {
     "created_at": "2026-12-09T21:48:38.396192Z",
     "id": "te61d06953cf9",
     "item_ids": [
@@ -30294,10 +30372,11 @@
       "1ffbb9cf19a62055",
       "c607bb4fbbda118c",
       "d99b5b907bfcb50c",
-      "c9710e780aa6c84b"
+      "c9710e780aa6c84b",
+      "e128f81ceda5ddb9"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-16T15:12:28Z",
+    "last_item_at": "2026-12-16T20:40:00Z",
     "state": "active",
     "title": "Headphones & earbuds",
     "topic_id": "tech-trackers"
@@ -33000,6 +33079,18 @@
     "state": "pending",
     "title": "Josh Shapiro Says Yes to School Choice",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T21:48:41.009627Z",
+    "id": "tfef513ac0f59",
+    "item_ids": [
+      "22e6edbf55f21d87"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T20:52:50Z",
+    "state": "pending",
+    "title": "The Resurgence of Hamas",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-05T12:48:33.104052Z",
