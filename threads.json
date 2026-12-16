@@ -27,10 +27,11 @@
       "12fe310d21c12960",
       "bfa67e88eee0e2b6",
       "14a8d84bbd0d97bc",
-      "f8df55302b4f6ab6"
+      "f8df55302b4f6ab6",
+      "8f1b6737a4f8c50e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T22:28:00Z",
+    "last_item_at": "2026-12-16T23:30:06Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -260,10 +261,11 @@
       "4f9f507706c8ea95",
       "3cfc427885b04c1f",
       "3ebb99d0e9b226c4",
-      "23bdc301d02ae660"
+      "23bdc301d02ae660",
+      "fd38a9e4b96103f2"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T16:35:00Z",
+    "last_item_at": "2026-12-16T23:05:37Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -1692,7 +1694,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T23:34:11Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Should India's bank customers be worried about their money?",
     "topic_id": "world-news"
   },
@@ -1791,10 +1793,11 @@
       "1488969f0fe5589c",
       "997cca4bc87dac9a",
       "d9b9cb61119f51d8",
-      "f4e8a66222d5a2e9"
+      "f4e8a66222d5a2e9",
+      "2378d13db00385eb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T10:03:23Z",
+    "last_item_at": "2026-12-16T23:23:00Z",
     "state": "active",
     "title": "Democrats · Don’t · Need · Affordability",
     "topic_id": "us-politics"
@@ -6387,12 +6390,13 @@
       "9c0ff15802aab5ae",
       "3b28b676c2d4985b",
       "2fa1ea9bd35da2a2",
-      "4491d1556951c2d2"
+      "4491d1556951c2d2",
+      "36a90414a09e31e8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T18:17:00Z",
-    "state": "cooling",
-    "title": "Zohran · Mamdani",
+    "last_item_at": "2026-12-16T19:01:00Z",
+    "state": "active",
+    "title": "Mamdani · Zohran",
     "topic_id": "us-politics"
   },
   {
@@ -9563,7 +9567,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T23:31:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "WSJ · Trump · Democrats",
     "topic_id": "world-news"
   },
@@ -9736,11 +9740,12 @@
       "9f9b2b8a03da0913",
       "8248111d9d2894a4",
       "b7de7b67ccb97de1",
-      "4f42c23130c4f5c6"
+      "4f42c23130c4f5c6",
+      "34a1a541c2dcc18e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T06:19:22Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-16T22:57:00Z",
+    "state": "active",
     "title": "Mine · Attack · Mining · Pakistan",
     "topic_id": "world-news"
   },
@@ -10632,10 +10637,11 @@
       "c50e8f9182609455",
       "5bd20ca58991ed78",
       "9eff145b056a8f92",
-      "944181462fdd0942"
+      "944181462fdd0942",
+      "da474c89bbd001d1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T17:08:19Z",
+    "last_item_at": "2026-12-16T23:36:22Z",
     "state": "active",
     "title": "Russia · Ukraine · Prisoner · Swap",
     "topic_id": "world-news"
@@ -11977,6 +11983,18 @@
     "state": "pending",
     "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T23:48:44.475140Z",
+    "id": "t57934c17f0cf",
+    "item_ids": [
+      "280ec0b739358190"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T23:42:58Z",
+    "state": "pending",
+    "title": "Bigfoot and the Bionic Man",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-14T23:48:44.602831Z",
@@ -14052,6 +14070,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T23:48:44.475140Z",
+    "id": "t6a80db8c7b46",
+    "item_ids": [
+      "db53b2536216e1a3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T17:55:39Z",
+    "state": "pending",
+    "title": "Emerging markets lose their shine as Fed tests two-year rally",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T01:48:37.108104Z",
     "id": "t6b1f141aeaab",
     "item_ids": [
@@ -15262,6 +15292,18 @@
     "state": "cooling",
     "title": "Trump · Clean · Air · Pardons",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T23:48:44.475140Z",
+    "id": "t75b3bb3e64d8",
+    "item_ids": [
+      "a5fa3e4b5b81d307"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T19:39:48Z",
+    "state": "pending",
+    "title": "Falling ceiling panel at G20 interrupts Australia prime minister's press conference",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-16T22:48:45.059967Z",
@@ -19213,6 +19255,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-16T23:48:44.475140Z",
+    "id": "t960ecbc12a61",
+    "item_ids": [
+      "717cf81a1dad0904"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T18:35:51Z",
+    "state": "pending",
+    "title": "US seeks to revive Syria-Israel talks after change of Israeli government",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-16T10:48:40.616028Z",
     "id": "t9614b7330772",
     "item_ids": [
@@ -20866,11 +20920,12 @@
     "item_ids": [
       "b323256fab245d6b",
       "a4c0e74eb39087a4",
-      "e3ba72eadd77112e"
+      "e3ba72eadd77112e",
+      "284a6175dc186733"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T02:52:27Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-16T14:27:50Z",
+    "state": "active",
     "title": "Lawmakers · Landmark · Aviation · Safety",
     "topic_id": "us-politics"
   },
@@ -23029,12 +23084,13 @@
     "created_at": "2026-12-16T10:48:40.616028Z",
     "id": "tb1aabf175758",
     "item_ids": [
-      "cc3a426bdeade333"
+      "cc3a426bdeade333",
+      "28d2527e443066ad"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T10:03:14Z",
-    "state": "pending",
-    "title": "Mitch McConnell Ruined the Senate He Adored",
+    "last_item_at": "2026-12-16T23:37:16Z",
+    "state": "active",
+    "title": "Senate · Mitch · McConnell",
     "topic_id": "us-politics"
   },
   {
@@ -30648,10 +30704,11 @@
       "242b20ce827b1892",
       "f2b3fc4f3154e523",
       "31abda907e172cbb",
-      "7019ddb885a084ef"
+      "7019ddb885a084ef",
+      "8040a8e991e086b3"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-16T20:47:30Z",
+    "last_item_at": "2026-12-16T22:57:19Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -30801,12 +30858,14 @@
       "697ed885a73e9e2d",
       "21140809398a6219",
       "2e9d02e8f5d64d44",
-      "35acb8bb0659e3c8"
+      "35acb8bb0659e3c8",
+      "ec498b48fa789f9d",
+      "ce909a068e637265"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T16:45:02Z",
+    "last_item_at": "2026-12-16T23:14:06Z",
     "state": "active",
-    "title": "Congress · Trump · Bill · House",
+    "title": "House · Congress · Bill · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -31061,6 +31120,18 @@
     "last_item_at": "2026-12-16T04:05:14Z",
     "state": "active",
     "title": "India · Trade · Deal",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T23:48:44.475140Z",
+    "id": "tf0a0e8d4f13c",
+    "item_ids": [
+      "3f72ea331858e659"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T22:57:06Z",
+    "state": "pending",
+    "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
     "topic_id": "us-politics"
   },
   {
