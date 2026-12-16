@@ -171,10 +171,11 @@
       "6a3e97abf3e7d64f",
       "fae2c685b7d50d88",
       "d6cc731267892476",
-      "10f8601e992a73c4"
+      "10f8601e992a73c4",
+      "eced5971609bee00"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T16:00:00Z",
+    "last_item_at": "2026-12-16T05:20:16Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -4675,12 +4676,13 @@
     "created_at": "2026-12-16T01:48:39.652634Z",
     "id": "t20162b42b95f",
     "item_ids": [
-      "292ae8b97be3c316"
+      "292ae8b97be3c316",
+      "03527f1c8e6699c2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T01:36:18Z",
-    "state": "pending",
-    "title": "New Zealand lays manslaughter charges over Pike River mine disaster",
+    "last_item_at": "2026-12-16T04:44:01Z",
+    "state": "active",
+    "title": "Manslaughter · Charges · Zealand · Mine",
     "topic_id": "world-news"
   },
   {
@@ -21596,6 +21598,18 @@
     "topic_id": "health-sleep"
   },
   {
+    "created_at": "2026-12-16T05:48:37.069166Z",
+    "id": "taded9c0e93a1",
+    "item_ids": [
+      "3308c5d86d99bf24"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T05:01:07Z",
+    "state": "pending",
+    "title": "Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-05T18:48:28.426462Z",
     "id": "tadef7fea3912",
     "item_ids": [
@@ -29981,12 +29995,13 @@
       "312550c7231f84b4",
       "1e504eecf180b6cf",
       "4b72081bcc4013d7",
-      "68ac26e34baadefc"
+      "68ac26e34baadefc",
+      "e2bb9e09a13f25ed"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T12:38:03Z",
+    "last_item_at": "2026-12-15T15:17:01Z",
     "state": "active",
-    "title": "Attack · Drone · President · Colombia",
+    "title": "Drone · Attack · President · Colombia",
     "topic_id": "world-news"
   },
   {
@@ -31899,6 +31914,18 @@
     "state": "pending",
     "title": "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T05:48:37.069166Z",
+    "id": "tfeb20718cdff",
+    "item_ids": [
+      "0aba4fd6496400e5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T05:01:06Z",
+    "state": "pending",
+    "title": "She Married in France. Will Japan Recognize Her Wife?",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-28T04:48:35.820629Z",
