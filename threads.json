@@ -173,10 +173,11 @@
       "d6cc731267892476",
       "10f8601e992a73c4",
       "eced5971609bee00",
-      "7099037d445fe6c0"
+      "7099037d445fe6c0",
+      "f135cf252fad14f7"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T08:41:43Z",
+    "last_item_at": "2026-12-16T09:58:07Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -546,10 +547,11 @@
       "d988abd422617d5a",
       "7cacf32fe1a55f66",
       "0f48315aad1ee741",
-      "dc5ed89645c74460"
+      "dc5ed89645c74460",
+      "180e32a977605b6c"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T16:47:20Z",
+    "last_item_at": "2026-12-16T09:55:00Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -711,10 +713,11 @@
       "65255355afca577a",
       "fa9ae2b0b8dfa3cd",
       "4faee7c2a9ac78af",
-      "498b7d75a00943e5"
+      "498b7d75a00943e5",
+      "6d3150d9d45684e8"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T08:27:49Z",
+    "last_item_at": "2026-12-16T10:06:29Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -1706,12 +1709,13 @@
       "5a23a854c26af7fe",
       "1488969f0fe5589c",
       "997cca4bc87dac9a",
-      "d9b9cb61119f51d8"
+      "d9b9cb61119f51d8",
+      "f4e8a66222d5a2e9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T17:25:00Z",
+    "last_item_at": "2026-12-16T10:03:23Z",
     "state": "active",
-    "title": "Don’t · Need · Affordability · Democrats",
+    "title": "Democrats · Don’t · Need · Affordability",
     "topic_id": "us-politics"
   },
   {
@@ -3355,7 +3359,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T10:04:13Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Know · Rodrigo · Duterte · Trial",
     "topic_id": "world-news"
   },
@@ -3442,7 +3446,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-13T10:00:45Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Democrats · House · Largest · Seats",
     "topic_id": "us-politics"
   },
@@ -9370,12 +9374,13 @@
       "250a59170c3a0121",
       "c8786e6f814323fb",
       "bafa804df987be1a",
-      "2a1c396a2e234d97"
+      "2a1c396a2e234d97",
+      "8e600bb75ed7d754"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T06:09:13Z",
+    "last_item_at": "2026-12-16T06:13:18Z",
     "state": "active",
-    "title": "Protests · Lebanese · Government · Hezbollah",
+    "title": "Protests · Lebanese · Hezbollah · Government",
     "topic_id": "world-news"
   },
   {
@@ -10060,6 +10065,18 @@
     "last_item_at": "2026-11-20T23:06:47Z",
     "state": "pending",
     "title": "The Supreme Court Deserves Celebration, Not Condemnation",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T10:48:40.616028Z",
+    "id": "t4b32f9904c63",
+    "item_ids": [
+      "b6c68af093884b63"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T10:03:36Z",
+    "state": "pending",
+    "title": "Is Turning Point USA at Its Own Turning Point?",
     "topic_id": "us-politics"
   },
   {
@@ -13085,11 +13102,12 @@
       "e3169801859d47e3",
       "410802c3311c3a61",
       "8c5a9292a99057ef",
-      "35ad81329d676649"
+      "35ad81329d676649",
+      "d43a655684371b68"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-07T20:51:00Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-16T10:05:49Z",
+    "state": "active",
     "title": "Nvidia · Scandal",
     "topic_id": "us-politics"
   },
@@ -16205,6 +16223,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-16T10:48:40.616028Z",
+    "id": "t803a9524932f",
+    "item_ids": [
+      "e2f97a4f0f27adda"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-11T21:52:18Z",
+    "state": "pending",
+    "title": "What does Israel's new leader mean for the US and Trump?",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T17:48:41.578622Z",
     "id": "t80458e3b8a17",
     "item_ids": [
@@ -18570,6 +18600,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-16T10:48:40.616028Z",
+    "id": "t9614b7330772",
+    "item_ids": [
+      "fec2b1966562b275"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-16T10:03:30Z",
+    "state": "pending",
+    "title": "Dr. Jay N. Cohn, Inventor of Only Race-Specific Drug to Be Approved, Has Died",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-12-15T23:48:37.344587Z",
     "id": "t96212cb99196",
     "item_ids": [
@@ -20267,6 +20309,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-16T10:48:40.616028Z",
+    "id": "ta418390901dd",
+    "item_ids": [
+      "81fc21654989a213"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T10:07:25Z",
+    "state": "pending",
+    "title": "Trump Can Still Shock the Conscience",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T23:48:50.321788Z",
     "id": "ta432584b0e99",
     "item_ids": [
@@ -20985,6 +21039,18 @@
     "state": "pending",
     "title": "A Slave to Marx",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T10:48:40.616028Z",
+    "id": "ta87361a14983",
+    "item_ids": [
+      "b9e09e746230010f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T00:00:00Z",
+    "state": "pending",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-30T01:48:52.354824Z",
@@ -22265,6 +22331,18 @@
     "last_item_at": "2026-11-25T10:03:47Z",
     "state": "pending",
     "title": "Trapped on the Tarmac: 3-Hour Flight Delays Spike Under Trump",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T10:48:40.616028Z",
+    "id": "tb1aabf175758",
+    "item_ids": [
+      "cc3a426bdeade333"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T10:03:14Z",
+    "state": "pending",
+    "title": "Mitch McConnell Ruined the Senate He Adored",
     "topic_id": "us-politics"
   },
   {
@@ -23624,12 +23702,13 @@
     "created_at": "2026-12-14T06:48:43.808272Z",
     "id": "tbbd6a7dec919",
     "item_ids": [
-      "331992b6272e2103"
+      "331992b6272e2103",
+      "e2750d14fd84c3bb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T06:02:00Z",
-    "state": "pending",
-    "title": "The Israeli Government Nobody Thought Possible",
+    "last_item_at": "2026-12-16T10:06:08Z",
+    "state": "active",
+    "title": "The Unlikely Coalition and Wild Deals That Beat Netanyahu",
     "topic_id": "world-news"
   },
   {
@@ -26497,12 +26576,13 @@
     "created_at": "2026-12-15T10:48:50.026174Z",
     "id": "td4c17ee3a00e",
     "item_ids": [
-      "421472b2a137f358"
+      "421472b2a137f358",
+      "c3af213d10bcef9f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T10:09:56Z",
-    "state": "pending",
-    "title": "Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy",
+    "last_item_at": "2026-12-16T10:07:06Z",
+    "state": "active",
+    "title": "U.S · Cuba · Economy",
     "topic_id": "world-news"
   },
   {
@@ -27813,12 +27893,14 @@
       "ba3e40c9ed6e4d5b",
       "7b8f6b1bdedd71cb",
       "1afadbd8d7dfbe5b",
-      "3f47531a6c481fc7"
+      "3f47531a6c481fc7",
+      "a5bd7a3009384605",
+      "996e5a59295ba643"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T01:44:27Z",
+    "last_item_at": "2026-12-16T10:11:10Z",
     "state": "active",
-    "title": "G20 · Summit · Trump · Leaders",
+    "title": "Trump · G20 · Summit · Leaders",
     "topic_id": "world-news"
   },
   {
@@ -28575,6 +28657,18 @@
     "last_item_at": "2026-11-26T10:02:41Z",
     "state": "pending",
     "title": "The Next Fed Leader Should Be a Bot",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T10:48:40.616028Z",
+    "id": "te53511d524ab",
+    "item_ids": [
+      "30f537ea1ed7448e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T10:02:43Z",
+    "state": "pending",
+    "title": "How AIPAC Lost Washington",
     "topic_id": "us-politics"
   },
   {
@@ -31090,6 +31184,18 @@
     "state": "pending",
     "title": "Voters delivered a rebuke. But Trump is sticking to his agenda",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-16T10:48:40.616028Z",
+    "id": "tf713bb4e9d4d",
+    "item_ids": [
+      "5d202951c4ed54ee"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T10:30:00Z",
+    "state": "pending",
+    "title": "Miami’s G-20 Was Big on Glamour, Low on Cooperation",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-07T00:48:39.417063Z",
