@@ -190,10 +190,11 @@
       "14b5026861854c45",
       "bbcac5d1076c9c52",
       "ea520fbe6d3d1956",
-      "25e6a27813b8200f"
+      "25e6a27813b8200f",
+      "5d47e61814a89023"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T20:09:34Z",
+    "last_item_at": "2026-12-17T21:44:32Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -769,10 +770,11 @@
       "25f7e8d78ce854f4",
       "e6aefef37861c086",
       "2cd4a48b6dd9803b",
-      "725f367b9d1dc983"
+      "725f367b9d1dc983",
+      "4d369612e1491556"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T21:44:00Z",
+    "last_item_at": "2026-12-17T22:17:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -1775,7 +1777,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T22:01:10Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Carney · Climate",
     "topic_id": "world-news"
   },
@@ -3206,6 +3208,18 @@
     "state": "cooling",
     "title": "Federal · Hemp · Ban · Friday",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T22:48:58.834079Z",
+    "id": "t112fbcbd8890",
+    "item_ids": [
+      "2a368f4e27c44207"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T22:14:52Z",
+    "state": "pending",
+    "title": "James Taylor speaks for the first time about the 'shocking news' that fire destroyed his home",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-25T22:30:20.916182Z",
@@ -6827,6 +6841,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T22:48:58.834079Z",
+    "id": "t2d606bea38c7",
+    "item_ids": [
+      "1c40ef889b38b105"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T22:32:00Z",
+    "state": "pending",
+    "title": "Trump in the Back Seat",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-04T23:48:42.286426Z",
     "id": "t2d6d7c39ff5d",
     "item_ids": [
@@ -8415,7 +8441,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T22:18:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "U.N · Lebanon",
     "topic_id": "world-news"
   },
@@ -12065,6 +12091,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T22:48:58.834079Z",
+    "id": "t550614dd6db9",
+    "item_ids": [
+      "3b4daf19c801eee7"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-17T22:43:37Z",
+    "state": "pending",
+    "title": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss",
+    "topic_id": "health-nutrition"
+  },
+  {
     "created_at": "2026-12-08T23:48:30.998005Z",
     "id": "t55061514a730",
     "item_ids": [
@@ -15643,12 +15681,13 @@
       "b659bdff53f1f00a",
       "d8db87bca3dd2192",
       "2243dc679931aad7",
-      "97d0c2f175e1af32"
+      "97d0c2f175e1af32",
+      "6d86664f37c79127"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T18:26:09Z",
+    "last_item_at": "2026-12-17T22:21:37Z",
     "state": "active",
-    "title": "Trump · Bill · Files · Epstein",
+    "title": "Epstein · Files · Bill · Trump",
     "topic_id": "world-news"
   },
   {
@@ -15810,7 +15849,8 @@
       "743fa629a6e7d525",
       "07692bd8b2351542",
       "b0bb27c606e67e9d",
-      "d65bcaf083662d5b"
+      "d65bcaf083662d5b",
+      "af61c5dca27a36b3"
     ],
     "kind": "story",
     "last_item_at": "2026-12-17T21:01:13Z",
@@ -16635,6 +16675,18 @@
     "state": "pending",
     "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T22:48:58.834079Z",
+    "id": "t7a145b86f254",
+    "item_ids": [
+      "b3035d6e30cf30a1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T22:03:00Z",
+    "state": "pending",
+    "title": "America Needs Another Baby Boom",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-25T18:48:30.856667Z",
@@ -23068,6 +23120,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T22:48:58.834079Z",
+    "id": "taace1f8ce45a",
+    "item_ids": [
+      "bbeb054b128c0014"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T22:30:00Z",
+    "state": "pending",
+    "title": "A New Era in American Nuclear Power",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T15:48:29.653356Z",
     "id": "taae2af0c9abf",
     "item_ids": [
@@ -25367,6 +25431,18 @@
     "state": "active",
     "title": "AI · Hardware · Costs",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-17T22:48:58.834079Z",
+    "id": "tbafd26b72ec5",
+    "item_ids": [
+      "354249c887540109"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T22:31:00Z",
+    "state": "pending",
+    "title": "Opinion | The Kremlin vs. Christianity",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-24T16:48:53.011391Z",
@@ -28228,7 +28304,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T22:33:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "The Man Who Saved Canada",
     "topic_id": "world-news"
   },
@@ -32010,10 +32086,13 @@
       "13d7fcf317a32da2",
       "3a0589522a99bd6d",
       "72b346d2325bcb5a",
-      "8cba87b3faa9439a"
+      "8cba87b3faa9439a",
+      "f9cc7fa727af2f23",
+      "b5e59a9430446700",
+      "d46299d1b688c5ac"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-17T20:46:05Z",
+    "last_item_at": "2026-12-17T22:38:11Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -32033,10 +32112,11 @@
       "220495436d184fe8",
       "567831e7d25e1773",
       "2d13c4721c98829e",
-      "c9fe02240a7f6b9c"
+      "c9fe02240a7f6b9c",
+      "64ceecfdfa10df6a"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-14T18:13:12Z",
+    "last_item_at": "2026-12-17T21:51:33Z",
     "state": "active",
     "title": "Tablets",
     "topic_id": "tech-trackers"
@@ -33155,7 +33235,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T21:52:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Chuck · Ocasio-Cortez · Schumer · Senate",
     "topic_id": "us-politics"
   },
@@ -34310,12 +34390,13 @@
       "1d455940003fd120",
       "215836d68b712716",
       "602e2687e6bc14b6",
-      "b9382a098cc3bf6a"
+      "b9382a098cc3bf6a",
+      "67e19ec4d6aafe2d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T21:28:16Z",
-    "state": "cooling",
-    "title": "Jensen · Trump · Huang · Nvidia",
+    "last_item_at": "2026-12-17T21:56:23Z",
+    "state": "active",
+    "title": "Trump · Nvidia · Jensen · Huang",
     "topic_id": "ai-news"
   },
   {
