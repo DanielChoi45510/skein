@@ -179,10 +179,11 @@
       "7099037d445fe6c0",
       "f135cf252fad14f7",
       "4c7c6a566588e60e",
-      "838cc5bec664ce69"
+      "838cc5bec664ce69",
+      "800746cf6693d48b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T00:19:00Z",
+    "last_item_at": "2026-12-17T03:45:48Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -10444,12 +10445,13 @@
     "created_at": "2026-12-16T10:48:40.616028Z",
     "id": "t4b32f9904c63",
     "item_ids": [
-      "b6c68af093884b63"
+      "b6c68af093884b63",
+      "ead2cf91afc4a0ad"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T10:03:36Z",
-    "state": "pending",
-    "title": "Is Turning Point USA at Its Own Turning Point?",
+    "last_item_at": "2026-12-17T05:05:48Z",
+    "state": "active",
+    "title": "Turning · Point",
     "topic_id": "us-politics"
   },
   {
@@ -15106,6 +15108,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T05:48:41.438288Z",
+    "id": "t731383b4aa45",
+    "item_ids": [
+      "b659bdff53f1f00a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T05:07:15Z",
+    "state": "pending",
+    "title": "Trump vetoes Epstein files bill minutes before deadline",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-15T18:48:33.640207Z",
     "id": "t73145f66a22a",
     "item_ids": [
@@ -15250,12 +15264,14 @@
       "78c29591344e67f3",
       "26d958f1c133e9f5",
       "087aeb0400f2b57a",
-      "cd393fb2c3120de2"
+      "cd393fb2c3120de2",
+      "78678b28c275c7c1",
+      "279f9cc151502d56"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T09:42:47Z",
-    "state": "dormant",
-    "title": "Bill · House · Passes · Epstein",
+    "last_item_at": "2026-12-17T05:26:09Z",
+    "state": "active",
+    "title": "Trump · Epstein · Files · Bill",
     "topic_id": "us-politics"
   },
   {
@@ -15322,6 +15338,18 @@
     "state": "pending",
     "title": "A George Floyd Musical: What Could Go Wrong?",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T05:48:41.438288Z",
+    "id": "t74eee3a4c2bc",
+    "item_ids": [
+      "0f7a7fe420e3d35a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T05:01:04Z",
+    "state": "pending",
+    "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-03T16:48:42.723713Z",
@@ -18626,7 +18654,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T05:17:58Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump · Host · Israeli · Florida",
     "topic_id": "world-news"
   },
@@ -24432,10 +24460,11 @@
       "e5dc7518ef0989c9",
       "418399d03f55c31a",
       "c32d1004d09f18f1",
-      "55189506217fc2ee"
+      "55189506217fc2ee",
+      "c99f53a81b86dc6a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T05:00:00Z",
+    "last_item_at": "2026-12-17T05:00:00Z",
     "state": "active",
     "title": "Pepper · Salt",
     "topic_id": "us-politics"
@@ -30366,6 +30395,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T05:48:41.438288Z",
+    "id": "teafea1a5c129",
+    "item_ids": [
+      "bed9277304179005"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T23:21:22Z",
+    "state": "pending",
+    "title": "US sanctions 17 people, six firms, alleging ties to Bahamas drug ring",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-12T22:48:45.785871Z",
     "id": "teb81c5a88261",
     "item_ids": [
@@ -31298,7 +31339,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T05:01:07Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Law · American · Bar · Association",
     "topic_id": "us-politics"
   },
