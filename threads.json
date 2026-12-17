@@ -274,10 +274,11 @@
       "23bdc301d02ae660",
       "fd38a9e4b96103f2",
       "028206107b445f61",
-      "6fb7cf4f45b1d972"
+      "6fb7cf4f45b1d972",
+      "4233d8c899b4e3e1"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T07:45:00Z",
+    "last_item_at": "2026-12-17T11:13:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -398,7 +399,8 @@
       "5ce6c3516ce1b6db",
       "43a58be2ba329e5e",
       "cae4533b736e2516",
-      "02a489c9322c6c1a"
+      "02a489c9322c6c1a",
+      "5b7cbe6643432c58"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-17T13:42:03Z",
@@ -1011,10 +1013,11 @@
       "6bc18b3b1ba89d3e",
       "0088005bdda22e2b",
       "24a7d55d8ba7cc02",
-      "00f997a19a5c64c3"
+      "00f997a19a5c64c3",
+      "a4598136fc188c1d"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T12:15:00Z",
+    "last_item_at": "2026-12-17T14:03:27Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -3030,6 +3033,18 @@
     "state": "pending",
     "title": "Government Gets a Tax Windfall From Anthropic",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T14:24:55.788490Z",
+    "id": "t0f9f599cc486",
+    "item_ids": [
+      "19d3b9f61a797d89"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T12:42:13Z",
+    "state": "pending",
+    "title": "Philippines' Sara Duterte has been impeached - what happens next?",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-24T10:48:41.839815Z",
@@ -15486,12 +15501,13 @@
       "279f9cc151502d56",
       "fbe5ff319625515c",
       "705831619a1366e0",
-      "cce5e86fb37bc7eb"
+      "cce5e86fb37bc7eb",
+      "2773722e85e75f5f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T12:13:24Z",
+    "last_item_at": "2026-12-17T14:15:01Z",
     "state": "active",
-    "title": "Trump · Epstein · Bill · Files",
+    "title": "Epstein · Bill · Trump · Files",
     "topic_id": "us-politics"
   },
   {
@@ -26620,6 +26636,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-17T14:24:55.788490Z",
+    "id": "tc98f5be420d6",
+    "item_ids": [
+      "436cff9a14f19d09"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T14:22:00Z",
+    "state": "pending",
+    "title": "Clean Cooking Eclipses Climate Change for World Leaders",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T11:48:45.891620Z",
     "id": "tc9a18f6f0213",
     "item_ids": [
@@ -32036,12 +32064,13 @@
     "created_at": "2026-12-17T10:48:47.483394Z",
     "id": "tf202aec3d871",
     "item_ids": [
-      "6ea648c54b2fc6a9"
+      "6ea648c54b2fc6a9",
+      "29f4a1ca18a319b9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T10:03:49Z",
-    "state": "pending",
-    "title": "Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms",
+    "last_item_at": "2026-12-17T13:48:57Z",
+    "state": "active",
+    "title": "Ebola · Nightmare · Scenario · Looms",
     "topic_id": "world-news"
   },
   {
