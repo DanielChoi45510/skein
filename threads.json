@@ -14480,12 +14480,13 @@
     "item_ids": [
       "c5059a9ae1fcb457",
       "ec1cf3bb223c9983",
-      "09940a06601a8229"
+      "09940a06601a8229",
+      "fd7c0c73ea2266c6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T01:49:03Z",
+    "last_item_at": "2026-12-17T03:54:52Z",
     "state": "active",
-    "title": "House · College · Sports · Bill",
+    "title": "House · Bill · College · Sports",
     "topic_id": "us-politics"
   },
   {
@@ -30064,12 +30065,13 @@
     "created_at": "2026-12-16T09:48:38.682567Z",
     "id": "te8c3e2e6335e",
     "item_ids": [
-      "a048c06aa8413324"
+      "a048c06aa8413324",
+      "cad48e170068a675"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T09:13:40Z",
-    "state": "pending",
-    "title": "Veterans await vote on benefits bill",
+    "last_item_at": "2026-12-17T04:31:15Z",
+    "state": "active",
+    "title": "Veterans · Bill",
     "topic_id": "us-politics"
   },
   {
@@ -30978,7 +30980,8 @@
       "2e9d02e8f5d64d44",
       "35acb8bb0659e3c8",
       "ec498b48fa789f9d",
-      "ce909a068e637265"
+      "ce909a068e637265",
+      "c0a56cf14fd72747"
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T23:14:06Z",
