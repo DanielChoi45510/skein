@@ -7945,6 +7945,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-17T18:48:44.052464Z",
+    "id": "t34c10d7c567d",
+    "item_ids": [
+      "26bf876358f1e7ad"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T18:12:25Z",
+    "state": "pending",
+    "title": "You can use Claude to dictate text in other apps and websites now",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-29T19:48:38.045447Z",
     "id": "t34d2cfad8829",
     "item_ids": [
@@ -10539,6 +10551,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-17T18:48:44.052464Z",
+    "id": "t49c7209b1ebb",
+    "item_ids": [
+      "b8b267658974612a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T15:52:14Z",
+    "state": "pending",
+    "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-23T01:41:04.329483Z",
     "id": "t49defd2d5d61",
     "item_ids": [
@@ -12459,6 +12483,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-17T18:48:44.052464Z",
+    "id": "t59578e4d8a8b",
+    "item_ids": [
+      "70abe34753ccddb7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T18:23:06Z",
+    "state": "pending",
+    "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+    "topic_id": "jobs-market"
+  },
+  {
     "created_at": "2026-12-01T15:48:37.430861Z",
     "id": "t597691a1b4a5",
     "item_ids": [
@@ -14370,7 +14406,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T18:37:16Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Trump · Christmas · Tree",
     "topic_id": "world-news"
   },
@@ -14643,12 +14679,13 @@
       "0a1fb5a12a24206a",
       "dcf8cd8300d06b01",
       "86c0eeeb919faf43",
-      "f932f65143eaf670"
+      "f932f65143eaf670",
+      "72b0541e6e196d4e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T16:25:06Z",
+    "last_item_at": "2026-12-17T17:25:35Z",
     "state": "active",
-    "title": "Car · Chinese · Ban · House",
+    "title": "House · Chinese · Car · Ban",
     "topic_id": "us-politics"
   },
   {
@@ -15012,6 +15049,18 @@
     "state": "pending",
     "title": "Mamdani’s ‘Affordability’ Deception",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T18:48:44.052464Z",
+    "id": "t6feb2fe31c85",
+    "item_ids": [
+      "5264664ab9e3d363"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T17:54:00Z",
+    "state": "pending",
+    "title": "US State Department takes some systems offline following 'potential security incident,' internal memo shows",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-03T12:48:38.359677Z",
@@ -15425,12 +15474,13 @@
     "item_ids": [
       "b659bdff53f1f00a",
       "d8db87bca3dd2192",
-      "2243dc679931aad7"
+      "2243dc679931aad7",
+      "97d0c2f175e1af32"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T10:59:20Z",
+    "last_item_at": "2026-12-17T18:26:09Z",
     "state": "active",
-    "title": "Epstein · Bill · Trump · Files",
+    "title": "Trump · Bill · Files · Epstein",
     "topic_id": "world-news"
   },
   {
@@ -15586,12 +15636,14 @@
       "cce5e86fb37bc7eb",
       "2773722e85e75f5f",
       "886ac5c51972b7e3",
-      "a6561c4888e28dab"
+      "a6561c4888e28dab",
+      "a049f4b3afbfef8f",
+      "c657d73a5fa8ef6d"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T17:36:25Z",
+    "last_item_at": "2026-12-17T18:37:05Z",
     "state": "active",
-    "title": "Trump · Files · Epstein · Bill",
+    "title": "Epstein · Files · Bill · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -17623,6 +17675,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-17T18:48:44.052464Z",
+    "id": "t835398796022",
+    "item_ids": [
+      "b12684c1bd26692f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T17:17:24Z",
+    "state": "pending",
+    "title": "WTO panel to examine additional US tariffs on Brazilian goods",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t836568bceace",
     "item_ids": [
@@ -18438,6 +18502,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T18:48:44.052464Z",
+    "id": "t8a29722a7cd7",
+    "item_ids": [
+      "d5ae0a9b5d89e1e0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T17:07:55Z",
+    "state": "pending",
+    "title": "US appeals court overturns $525 million patent verdict against Amazon",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-16T17:48:45.822512Z",
     "id": "t8a43ed103883",
     "item_ids": [
@@ -18929,6 +19005,18 @@
     "topic_id": "jobs-market"
   },
   {
+    "created_at": "2026-12-17T18:48:44.052464Z",
+    "id": "t8f65c942ea0f",
+    "item_ids": [
+      "1868313c1684a18f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T16:05:10Z",
+    "state": "pending",
+    "title": "Mistral 5 Flash and Nano",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-15T20:48:31.803380Z",
     "id": "t8f6b4f2deec3",
     "item_ids": [
@@ -19196,12 +19284,13 @@
     "created_at": "2026-12-16T21:48:41.009627Z",
     "id": "t918d001f9b61",
     "item_ids": [
-      "15822fb5f618d81a"
+      "15822fb5f618d81a",
+      "54e31930d5af429a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T20:49:00Z",
-    "state": "pending",
-    "title": "JD Vance Is Trying to Rebuild the Free Market",
+    "last_item_at": "2026-12-17T18:36:00Z",
+    "state": "active",
+    "title": "JD · Vance",
     "topic_id": "world-news"
   },
   {
@@ -21980,12 +22069,13 @@
       "b4987c10aa9312e8",
       "bec78c7b230cbf55",
       "138388f7409f0d56",
-      "4042a0e7932c25d3"
+      "4042a0e7932c25d3",
+      "bfe15dc44ed61adc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T10:05:04Z",
+    "last_item_at": "2026-12-17T18:25:13Z",
     "state": "active",
-    "title": "CEO · Nvidia · Jensen · Huang",
+    "title": "CEO · Jensen · Huang · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -23612,6 +23702,18 @@
     "state": "pending",
     "title": "The Return of the Living Blob",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T18:48:44.052464Z",
+    "id": "tb08e5c7bd965",
+    "item_ids": [
+      "095028da83b4b782"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T16:45:43Z",
+    "state": "pending",
+    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-25T06:48:33.824621Z",
@@ -29280,7 +29382,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T18:07:22Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Serbian · Serbia · Blast · Factory",
     "topic_id": "world-news"
   },
@@ -31598,10 +31700,13 @@
       "b3cf88b7534f25eb",
       "e95ab852d8d017fd",
       "e4918a1a2b6aadb4",
-      "2668e1e75de0f1f4"
+      "2668e1e75de0f1f4",
+      "ce5e1c1252574138",
+      "e4b2347897e5d65e",
+      "13d7fcf317a32da2"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-17T17:19:06Z",
+    "last_item_at": "2026-12-17T18:32:47Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
