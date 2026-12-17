@@ -28,10 +28,11 @@
       "bfa67e88eee0e2b6",
       "14a8d84bbd0d97bc",
       "f8df55302b4f6ab6",
-      "8f1b6737a4f8c50e"
+      "8f1b6737a4f8c50e",
+      "682aee7787d9f28b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T23:30:06Z",
+    "last_item_at": "2026-12-17T12:30:00Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -184,7 +185,8 @@
       "2d7716e93421cf2e",
       "1a06fe31868245bf",
       "ccad7bfe8c515be2",
-      "62ebb1e762ceceab"
+      "62ebb1e762ceceab",
+      "14b5026861854c45"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-17T11:16:00Z",
@@ -526,10 +528,11 @@
       "bad9a7644504140d",
       "5e2301181f829889",
       "fc932b27de49cfee",
-      "bb09322a33af1905"
+      "bb09322a33af1905",
+      "f55fd2ec89a77779"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T11:25:00Z",
+    "last_item_at": "2026-12-17T12:37:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -575,10 +578,11 @@
       "0f48315aad1ee741",
       "dc5ed89645c74460",
       "180e32a977605b6c",
-      "b6c4a91db1fff0ed"
+      "b6c4a91db1fff0ed",
+      "c8d796ceb6842ca1"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T11:45:04Z",
+    "last_item_at": "2026-12-17T12:02:00Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -903,10 +907,12 @@
       "9921b19c947fe618",
       "12de65fdca3e926f",
       "752a9be50b0a86a2",
-      "2f28b67a4ce79805"
+      "2f28b67a4ce79805",
+      "cd8b18c5bc775b39",
+      "01b3e491ef5b47c6"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T10:30:00Z",
+    "last_item_at": "2026-12-17T12:00:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -999,10 +1005,11 @@
       "209d771d066a668b",
       "6bc18b3b1ba89d3e",
       "0088005bdda22e2b",
-      "24a7d55d8ba7cc02"
+      "24a7d55d8ba7cc02",
+      "00f997a19a5c64c3"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T10:03:23Z",
+    "last_item_at": "2026-12-17T12:15:00Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -3876,12 +3883,13 @@
       "325b5c8bf4e9d9d6",
       "f459d89a1ec739fc",
       "b731392c8302bff5",
-      "8d01cdf909625104"
+      "8d01cdf909625104",
+      "f8210afb2ee56c82"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T09:35:02Z",
+    "last_item_at": "2026-12-17T12:23:01Z",
     "state": "active",
-    "title": "Burnham · Europe · Brexit · Britain",
+    "title": "Andy · Burnham · Brexit · Britain",
     "topic_id": "world-news"
   },
   {
@@ -7191,6 +7199,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T12:48:43.324016Z",
+    "id": "t302cd3ae5d5e",
+    "item_ids": [
+      "270dd58ca05adfbe"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T12:00:00Z",
+    "state": "pending",
+    "title": "Jensen Huang’s Sex Diaries",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T10:48:42.909586Z",
     "id": "t304bec67fe05",
     "item_ids": [
@@ -8402,6 +8422,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T12:48:43.324016Z",
+    "id": "t3856cb8dfd32",
+    "item_ids": [
+      "b314f088565e00eb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T12:00:00Z",
+    "state": "pending",
+    "title": "Can We Live Without Encryption?",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T14:48:27.880946Z",
     "id": "t38588800ae65",
     "item_ids": [
@@ -9549,7 +9581,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T12:34:55Z",
-    "state": "active",
+    "state": "cooling",
     "title": "India · Tax · Foreign",
     "topic_id": "us-politics"
   },
@@ -11700,6 +11732,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-17T12:48:43.324016Z",
+    "id": "t54b08336282b",
+    "item_ids": [
+      "cdd6332d9fef4dce"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T12:00:05Z",
+    "state": "pending",
+    "title": "Open models had a moment this year: Here's what you need to know about them.",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t54b757fb8aa9",
     "item_ids": [
@@ -12520,6 +12564,18 @@
     "last_item_at": "2026-11-27T17:37:00Z",
     "state": "pending",
     "title": "Opinion | A ‘Free-Speech Refugee’ From Britain",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T12:48:43.324016Z",
+    "id": "t5b713991ef44",
+    "item_ids": [
+      "4c0b80a7ddc7d4c9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T12:00:00Z",
+    "state": "pending",
+    "title": "Who Gets Labeled as a Domestic Terrorist?",
     "topic_id": "world-news"
   },
   {
@@ -15387,12 +15443,13 @@
       "78678b28c275c7c1",
       "279f9cc151502d56",
       "fbe5ff319625515c",
-      "705831619a1366e0"
+      "705831619a1366e0",
+      "cce5e86fb37bc7eb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T11:17:26Z",
+    "last_item_at": "2026-12-17T12:13:24Z",
     "state": "active",
-    "title": "Trump · Epstein · Files · Bill",
+    "title": "Trump · Epstein · Bill · Files",
     "topic_id": "us-politics"
   },
   {
@@ -18178,10 +18235,11 @@
       "e397a056bd8c5c56",
       "b8eb232989ed806a",
       "baa641c2e39002b5",
-      "1e5476881abee54a"
+      "1e5476881abee54a",
+      "337c456c109db852"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T11:00:00Z",
+    "last_item_at": "2026-12-17T12:08:41Z",
     "state": "active",
     "title": "Eisenkot · Government · Israel · Netanyahu",
     "topic_id": "world-news"
@@ -18810,12 +18868,13 @@
       "d939d8830851be0b",
       "fc594bf32258ea13",
       "133a19abe67f0abd",
-      "ca200ec9d903038b"
+      "ca200ec9d903038b",
+      "79671a69afb67495"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T05:17:58Z",
-    "state": "cooling",
-    "title": "Trump · Host · Israeli · Florida",
+    "last_item_at": "2026-12-17T12:46:10Z",
+    "state": "active",
+    "title": "Host · Israeli · Florida · Trump",
     "topic_id": "world-news"
   },
   {
@@ -20776,6 +20835,18 @@
     "state": "dormant",
     "title": "Unclassified · U.S · Agencies",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T12:48:43.324016Z",
+    "id": "t9eece9a8bb28",
+    "item_ids": [
+      "3d390c18efc3bce3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T09:18:12Z",
+    "state": "pending",
+    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-13T14:48:37.854232Z",
@@ -25724,6 +25795,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-17T12:48:43.324016Z",
+    "id": "tc33c55faab98",
+    "item_ids": [
+      "d249f29e6a0dbd95"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T12:26:00Z",
+    "state": "pending",
+    "title": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T20:20:33.012568Z",
     "id": "tc36a577a8dcc",
     "item_ids": [
@@ -29861,7 +29944,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T12:36:25Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Russia · Europe · Chief",
     "topic_id": "world-news"
   },
