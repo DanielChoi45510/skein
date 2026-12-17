@@ -188,7 +188,8 @@
       "ccad7bfe8c515be2",
       "62ebb1e762ceceab",
       "14b5026861854c45",
-      "bbcac5d1076c9c52"
+      "bbcac5d1076c9c52",
+      "ea520fbe6d3d1956"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-17T13:00:00Z",
@@ -400,10 +401,12 @@
       "43a58be2ba329e5e",
       "cae4533b736e2516",
       "02a489c9322c6c1a",
-      "5b7cbe6643432c58"
+      "5b7cbe6643432c58",
+      "4896bd868a0aa29e",
+      "d0a79829f0d52f45"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T13:42:03Z",
+    "last_item_at": "2026-12-17T17:41:16Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -535,10 +538,11 @@
       "5e2301181f829889",
       "fc932b27de49cfee",
       "bb09322a33af1905",
-      "f55fd2ec89a77779"
+      "f55fd2ec89a77779",
+      "8270729da44ed425"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T12:37:00Z",
+    "last_item_at": "2026-12-17T16:53:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -9980,10 +9984,11 @@
       "616f4c75dc585142",
       "56dc70c4f66a8909",
       "8b83997a02c28f6d",
-      "2b894bdb4b1c91b2"
+      "2b894bdb4b1c91b2",
+      "24ecd70d2f2155cb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T07:46:00Z",
+    "last_item_at": "2026-12-17T12:29:08Z",
     "state": "active",
     "title": "U.K · Inflation · BOE · Rate",
     "topic_id": "world-news"
@@ -12591,6 +12596,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-17T17:48:42.545178Z",
+    "id": "t5a6e01f0c8cb",
+    "item_ids": [
+      "699859a80f98f8df"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T00:00:00Z",
+    "state": "pending",
+    "title": "Introducing Claude Conjectures",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T03:51:06.410293Z",
     "id": "t5a6e7be9f82e",
     "item_ids": [
@@ -12917,10 +12934,11 @@
       "9aaa3714ce73d712",
       "55fc62274a1356a0",
       "4c0036e1229cb19f",
-      "a9e79e8ade0e8634"
+      "a9e79e8ade0e8634",
+      "87588e29dd0215bb"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T00:00:00Z",
+    "last_item_at": "2026-12-17T17:00:00Z",
     "state": "active",
     "title": "OpenAI · ChatGPT · AI · Interventions",
     "topic_id": "ai-news"
@@ -15567,12 +15585,13 @@
       "705831619a1366e0",
       "cce5e86fb37bc7eb",
       "2773722e85e75f5f",
-      "886ac5c51972b7e3"
+      "886ac5c51972b7e3",
+      "a6561c4888e28dab"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T16:08:21Z",
+    "last_item_at": "2026-12-17T17:36:25Z",
     "state": "active",
-    "title": "Epstein · Bill · Trump · Files",
+    "title": "Trump · Files · Epstein · Bill",
     "topic_id": "us-politics"
   },
   {
@@ -17104,12 +17123,13 @@
       "2d77b828553ac7f0",
       "19cba42596a03386",
       "6bd3013bb3d24bf1",
-      "5a288892e20024cf"
+      "5a288892e20024cf",
+      "11185af298274e12"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T05:13:55Z",
+    "last_item_at": "2026-12-17T17:33:46Z",
     "state": "active",
-    "title": "Trump · Russia · Ukraine · Putin",
+    "title": "Trump · Ukraine · Putin · Russia",
     "topic_id": "world-news"
   },
   {
@@ -28315,7 +28335,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T17:38:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Rubio · NATO · War · Ukraine",
     "topic_id": "world-news"
   },
@@ -29070,6 +29090,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T17:48:42.545178Z",
+    "id": "tdb22a1b9f11c",
+    "item_ids": [
+      "573b9c4505cf02a0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T17:00:00Z",
+    "state": "pending",
+    "title": "A new fund to help scientists validate AI-generated ideas",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-15T17:48:34.139458Z",
     "id": "tdb592a3600d0",
     "item_ids": [
@@ -29751,10 +29783,11 @@
       "b7143c670c42f952",
       "58927d96a9da579c",
       "bd104b5469e187f4",
-      "ac71708e408ada41"
+      "ac71708e408ada41",
+      "f94249322baab608"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T22:01:00Z",
+    "last_item_at": "2026-12-17T17:37:24Z",
     "state": "active",
     "title": "AI · Anthropic · Let · Work",
     "topic_id": "us-politics"
@@ -30542,6 +30575,18 @@
     "last_item_at": "2026-11-24T15:24:48Z",
     "state": "pending",
     "title": "Explainer: Libya's messy frozen conflict",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T17:48:42.545178Z",
+    "id": "te66f0fd98312",
+    "item_ids": [
+      "8b3fdc4fa823b959"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T17:34:04Z",
+    "state": "pending",
+    "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
     "topic_id": "world-news"
   },
   {
@@ -31552,10 +31597,11 @@
       "8040a8e991e086b3",
       "b3cf88b7534f25eb",
       "e95ab852d8d017fd",
-      "e4918a1a2b6aadb4"
+      "e4918a1a2b6aadb4",
+      "2668e1e75de0f1f4"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-17T16:19:42Z",
+    "last_item_at": "2026-12-17T17:19:06Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -33354,7 +33400,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T17:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Gemini · AI · Google",
     "topic_id": "ai-news"
   },
@@ -33466,6 +33512,18 @@
     "state": "pending",
     "title": "Qwen4-35B-A3B",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-17T17:48:42.545178Z",
+    "id": "tfa156bbba2e4",
+    "item_ids": [
+      "78cf03a0c5d41e04"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T16:38:00Z",
+    "state": "pending",
+    "title": "Trump’s Epstein Tantrum",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-28T13:48:30.413540Z",
