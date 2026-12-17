@@ -178,10 +178,11 @@
       "eced5971609bee00",
       "7099037d445fe6c0",
       "f135cf252fad14f7",
-      "4c7c6a566588e60e"
+      "4c7c6a566588e60e",
+      "838cc5bec664ce69"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T11:13:00Z",
+    "last_item_at": "2026-12-17T00:19:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -2177,7 +2178,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-02T23:57:58Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds",
     "topic_id": "world-news"
   },
@@ -6036,6 +6037,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T00:48:37.809788Z",
+    "id": "t2907576107e9",
+    "item_ids": [
+      "97dca7e5c9821ff2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T00:00:00Z",
+    "state": "pending",
+    "title": "A Ukrainian Lieutenant’s Choice: Brave the Kill Zone, or Watch Two Men Die",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T06:48:31.971909Z",
     "id": "t2907e9ebe5e6",
     "item_ids": [
@@ -7123,6 +7136,18 @@
     "state": "cooling",
     "title": "Shares · Tech · Slide · Nvidia",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T00:48:37.809788Z",
+    "id": "t3076cab6a28d",
+    "item_ids": [
+      "bae759d1b1362378"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T18:45:47Z",
+    "state": "pending",
+    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-16T18:48:38.211325Z",
@@ -8934,7 +8959,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T00:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Software · Codex",
     "topic_id": "ai-news"
   },
@@ -18680,7 +18705,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T00:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Introducing · Claude",
     "topic_id": "ai-news"
   },
@@ -32749,6 +32774,18 @@
     "last_item_at": "2026-12-08T19:10:03Z",
     "state": "cooling",
     "title": "Trump administration says DC golf course will close for 4 years as part of redevelopment",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T00:48:37.809788Z",
+    "id": "tfb506ac617d1",
+    "item_ids": [
+      "c3b06aeabafd70c4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T00:08:28Z",
+    "state": "pending",
+    "title": "Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’",
     "topic_id": "world-news"
   },
   {
