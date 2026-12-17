@@ -6319,10 +6319,11 @@
       "03aab4428f598142",
       "9c924ccf68586e92",
       "a201b460fd3ff56a",
-      "cde6ce5f94eb0a1e"
+      "cde6ce5f94eb0a1e",
+      "11b0c5da367c76e9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T02:00:00Z",
+    "last_item_at": "2026-12-17T06:00:06Z",
     "state": "active",
     "title": "Iran · Oil · Strait · Hormuz",
     "topic_id": "world-news"
@@ -7382,12 +7383,13 @@
     "item_ids": [
       "82745f87c33d1446",
       "628fb3112974cebb",
-      "d3ab5d0b3b0d8ce6"
+      "d3ab5d0b3b0d8ce6",
+      "23b33993eec6eac6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T19:02:00Z",
-    "state": "cooling",
-    "title": "China · AI",
+    "last_item_at": "2026-12-17T06:02:00Z",
+    "state": "active",
+    "title": "America · AI · China",
     "topic_id": "world-news"
   },
   {
@@ -14591,12 +14593,13 @@
     "created_at": "2026-12-14T22:32:20.128272Z",
     "id": "t6e9cbbb53284",
     "item_ids": [
-      "42b1bf7b0380c315"
+      "42b1bf7b0380c315",
+      "5d65802f9523eece"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T22:28:27Z",
-    "state": "pending",
-    "title": "On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education",
+    "last_item_at": "2026-12-17T06:00:05Z",
+    "state": "active",
+    "title": "The First Lady Has Done Something Remarkable",
     "topic_id": "us-politics"
   },
   {
@@ -15266,10 +15269,11 @@
       "087aeb0400f2b57a",
       "cd393fb2c3120de2",
       "78678b28c275c7c1",
-      "279f9cc151502d56"
+      "279f9cc151502d56",
+      "fbe5ff319625515c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T05:26:09Z",
+    "last_item_at": "2026-12-17T06:38:15Z",
     "state": "active",
     "title": "Trump · Epstein · Files · Bill",
     "topic_id": "us-politics"
@@ -16833,6 +16837,18 @@
     "last_item_at": "2026-12-07T20:21:11Z",
     "state": "pending",
     "title": "Nvidia investor sues board for damage caused by rehiring Huang",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T06:48:52.715125Z",
+    "id": "t7ff4b25eb4a0",
+    "item_ids": [
+      "859aa64ffa97bc64"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T06:01:00Z",
+    "state": "pending",
+    "title": "The Age of Malaise",
     "topic_id": "us-politics"
   },
   {
@@ -18626,7 +18642,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T06:01:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Republicans · Right · Health · Care",
     "topic_id": "us-politics"
   },
@@ -20823,10 +20839,11 @@
       "4a87e5db9b82ad07",
       "392261246d10a0be",
       "6bdce0f49776d726",
-      "71c3e9e157f7ec90"
+      "71c3e9e157f7ec90",
+      "6a1b70fc6be9e2fd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T17:29:00Z",
+    "last_item_at": "2026-12-17T06:22:05Z",
     "state": "active",
     "title": "India · Canada · Deal · Trade",
     "topic_id": "world-news"
@@ -24376,6 +24393,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-17T06:48:52.715125Z",
+    "id": "tb9dc977eb24e",
+    "item_ids": [
+      "d913354316baa413"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T06:05:08Z",
+    "state": "pending",
+    "title": "Former fighter pilot extradited from Australia to face charges in US",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-08T18:48:45.332553Z",
     "id": "tba4283794ca6",
     "item_ids": [
@@ -26497,6 +26526,18 @@
     "state": "cooling",
     "title": "Esther Perel’s New Approach to the Holidays",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T06:48:52.715125Z",
+    "id": "tcc2526cd8cd4",
+    "item_ids": [
+      "c8c26da0c20664a3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T19:56:01Z",
+    "state": "pending",
+    "title": "Upcoming Critical PHP Security Release",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-11T21:48:45.318728Z",
@@ -28740,6 +28781,18 @@
     "last_item_at": "2026-11-29T21:16:00Z",
     "state": "pending",
     "title": "Notable & Quotable: The Hurricane Season That Wasn’t",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T06:48:52.715125Z",
+    "id": "tdcb2fe543ea9",
+    "item_ids": [
+      "6380b927897e74af"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T06:39:59Z",
+    "state": "pending",
+    "title": "Nigeria hit by nationwide blackout after power grid collapse",
     "topic_id": "world-news"
   },
   {
@@ -31139,6 +31192,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T06:48:52.715125Z",
+    "id": "tef5bf1c8a1a4",
+    "item_ids": [
+      "3cca7b36efae3297"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T00:50:11Z",
+    "state": "pending",
+    "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tef67c91c4fc5",
     "item_ids": [
@@ -33171,6 +33236,18 @@
     "state": "pending",
     "title": "The Familiar Strangeness of Home",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T06:48:52.715125Z",
+    "id": "tfcecd58467b6",
+    "item_ids": [
+      "e3f9e6dfd4d6f0c8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T05:01:07Z",
+    "state": "pending",
+    "title": "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-26T01:48:38.580251Z",
