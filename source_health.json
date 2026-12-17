@@ -2,169 +2,169 @@
   "9to5mac": {
     "consecutive_failures": 0,
     "feed_title": "9to5Mac",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 100,
     "last_status": "unchanged",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "ainews-smol": {
     "consecutive_failures": 0,
     "feed_title": "AI News by Latent Space",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 20,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "anthropic-news": {
     "consecutive_failures": 0,
     "feed_title": "Anthropic News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 296,
     "last_status": "unchanged",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "antigravity-blog": {
     "consecutive_failures": 0,
     "feed_title": "Google Antigravity Blog",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 41,
     "last_status": "unchanged",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "ap-top": {
     "consecutive_failures": 0,
     "feed_title": "Top Stories",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": "HTTP 404",
     "last_error_at": "2026-12-08T16:41:27.897804Z",
-    "last_item_count": 28,
+    "last_item_count": 29,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "ap-us": {
     "consecutive_failures": 0,
     "feed_title": "U.S. News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": "HTTP 404",
     "last_error_at": "2026-12-08T15:48:44.965677Z",
     "last_item_count": 29,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "ars-ai": {
     "consecutive_failures": 0,
     "feed_title": "AI - Ars Technica",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 20,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "bbc-africa": {
     "consecutive_failures": 0,
     "feed_title": "BBC News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 30,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "bbc-asia": {
     "consecutive_failures": 0,
     "feed_title": "BBC News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 16,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "bbc-australia": {
     "consecutive_failures": 0,
     "feed_title": "BBC News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 17,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "bbc-europe": {
     "consecutive_failures": 0,
     "feed_title": "BBC News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 23,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "bbc-india": {
     "consecutive_failures": 0,
     "feed_title": "BBC News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 26,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "bbc-latam": {
     "consecutive_failures": 0,
     "feed_title": "BBC News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 17,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "bbc-middle-east": {
     "consecutive_failures": 0,
     "feed_title": "BBC News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 29,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "bbc-world": {
     "consecutive_failures": 0,
     "feed_title": "BBC News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
-    "last_item_count": 33,
+    "last_item_count": 32,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "bls-cpi": {
-    "consecutive_failures": 598,
+    "consecutive_failures": 599,
     "feed_title": null,
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": "HTTP 403",
-    "last_error_at": "2026-12-17T08:48:37.377451Z",
+    "last_error_at": "2026-12-17T09:48:42.599692Z",
     "last_item_count": null,
     "last_status": "error",
     "last_success_at": null
   },
   "bls-empsit": {
-    "consecutive_failures": 598,
+    "consecutive_failures": 599,
     "feed_title": null,
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": "HTTP 403",
-    "last_error_at": "2026-12-17T08:48:37.377451Z",
+    "last_error_at": "2026-12-17T09:48:42.599692Z",
     "last_item_count": null,
     "last_status": "error",
     "last_success_at": null
@@ -172,341 +172,341 @@
   "claude-blog": {
     "consecutive_failures": 0,
     "feed_title": "Claude Blog",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 360,
     "last_status": "unchanged",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "cochrane": {
     "consecutive_failures": 0,
     "feed_title": "Evidence",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": "network error (ConnectError) after 3 attempts",
     "last_error_at": "2026-12-14T12:48:38.576391Z",
     "last_item_count": 10,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "deepmind-blog": {
     "consecutive_failures": 0,
     "feed_title": "Google DeepMind News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 100,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "fed-monetary": {
     "consecutive_failures": 0,
     "feed_title": "FRB: Press Release - Monetary Policy",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 15,
     "last_status": "unchanged",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "five-books": {
     "consecutive_failures": 0,
     "feed_title": "Five Books",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 10,
     "last_status": "unchanged",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "gemini-blog": {
     "consecutive_failures": 0,
     "feed_title": "Gemini",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": "timeout (ReadTimeout) after 3 attempts",
     "last_error_at": "2026-12-13T14:48:37.854232Z",
     "last_item_count": 20,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "google-ai-dev": {
     "consecutive_failures": 0,
     "feed_title": "Google Developers Blog - AI",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 10,
     "last_status": "unchanged",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "hn-frontpage": {
     "consecutive_failures": 0,
     "feed_title": "Hacker News: Front Page",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 15,
-    "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_status": "unchanged",
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "national-review": {
     "consecutive_failures": 0,
     "feed_title": "National Review",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 20,
-    "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_status": "unchanged",
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "notebookcheck": {
     "consecutive_failures": 0,
     "feed_title": "Notebookcheck.net: Notebook Reviews",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 20,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "npr-politics": {
     "consecutive_failures": 0,
     "feed_title": "NPR Topics: Politics",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 10,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "nyt-business": {
     "consecutive_failures": 0,
     "feed_title": "NYT > Business",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 49,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "nyt-economy": {
     "consecutive_failures": 0,
     "feed_title": "NYT > Business > Economy",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 20,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "nyt-opinion": {
     "consecutive_failures": 0,
     "feed_title": "NYT > Opinion",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 49,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "nyt-politics": {
     "consecutive_failures": 0,
     "feed_title": "NYT > U.S. > Politics",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 20,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "nyt-well": {
     "consecutive_failures": 0,
     "feed_title": "NYT > Well",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 20,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "nyt-world": {
     "consecutive_failures": 0,
     "feed_title": "NYT > World News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 57,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "one-useful-thing": {
     "consecutive_failures": 0,
     "feed_title": "One Useful Thing",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 20,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "openai-news": {
     "consecutive_failures": 0,
     "feed_title": "OpenAI News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
-    "last_item_count": 1472,
+    "last_item_count": 1473,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "pragmatic-engineer": {
     "consecutive_failures": 0,
     "feed_title": "The Pragmatic Engineer",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 20,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "reuters-markets": {
     "consecutive_failures": 0,
     "feed_title": "\"when:24h (site:reuters.com/markets OR site:reuters.com/business)\" - Google News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": "HTTP 503 after 3 attempts",
     "last_error_at": "2026-12-16T10:48:40.616028Z",
     "last_item_count": 100,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "reuters-world": {
     "consecutive_failures": 0,
     "feed_title": "\"when:24h site:reuters.com/world\" - Google News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": "HTTP 503 after 3 attempts",
     "last_error_at": "2026-12-16T10:48:40.616028Z",
     "last_item_count": 100,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "rtings": {
     "consecutive_failures": 0,
     "feed_title": "Rtings.com - Latest Reviews",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 30,
     "last_status": "unchanged",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "simon-willison": {
     "consecutive_failures": 0,
     "feed_title": "Simon Willison's Weblog",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 30,
     "last_status": "unchanged",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "stronger-by-science": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "feed_title": "Stronger by Science",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": "HTTP 415",
     "last_error_at": "2026-12-17T08:48:37.377451Z",
     "last_item_count": 15,
-    "last_status": "error",
-    "last_success_at": "2026-12-17T07:16:00.516607Z"
+    "last_status": "ok",
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "sweat-science": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "feed_title": "Sweat Science",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": "HTTP 403",
-    "last_error_at": "2026-12-17T07:16:00.516607Z",
+    "last_error_at": "2026-12-17T09:48:42.599692Z",
     "last_item_count": 20,
-    "last_status": "ok",
+    "last_status": "error",
     "last_success_at": "2026-12-17T08:48:37.377451Z"
   },
   "the-atlantic": {
     "consecutive_failures": 0,
     "feed_title": "The Atlantic",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 25,
     "last_status": "unchanged",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "the-dispatch": {
     "consecutive_failures": 0,
     "feed_title": "The Dispatch",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 10,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "verge-ai": {
     "consecutive_failures": 0,
     "feed_title": "AI | The Verge",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 10,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "verge-installer": {
     "consecutive_failures": 0,
     "feed_title": "Installer | The Verge",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 10,
-    "last_status": "unchanged",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_status": "ok",
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "verge-reviews": {
     "consecutive_failures": 0,
     "feed_title": "Reviews | The Verge",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 10,
-    "last_status": "unchanged",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_status": "ok",
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "wsj-markets": {
     "consecutive_failures": 0,
     "feed_title": "WSJ.com: Markets",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 61,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "wsj-opinion": {
     "consecutive_failures": 0,
     "feed_title": "RSSOpinion",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 100,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   },
   "wsj-world": {
     "consecutive_failures": 0,
     "feed_title": "WSJ.com: World News",
-    "last_attempt_at": "2026-12-17T08:48:37.377451Z",
+    "last_attempt_at": "2026-12-17T09:48:42.599692Z",
     "last_error": null,
     "last_error_at": null,
     "last_item_count": 75,
     "last_status": "ok",
-    "last_success_at": "2026-12-17T08:48:37.377451Z"
+    "last_success_at": "2026-12-17T09:48:42.599692Z"
   }
 }

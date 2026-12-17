@@ -181,10 +181,11 @@
       "4c7c6a566588e60e",
       "838cc5bec664ce69",
       "800746cf6693d48b",
-      "2d7716e93421cf2e"
+      "2d7716e93421cf2e",
+      "1a06fe31868245bf"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T06:39:19Z",
+    "last_item_at": "2026-12-17T09:31:32Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -738,10 +739,11 @@
       "0e292b0aaf9560a1",
       "c271f05bfb95334f",
       "6e06481c876b462d",
-      "5d6f406b8d9aff82"
+      "5d6f406b8d9aff82",
+      "d387f27e8a9ce3d2"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T08:29:10Z",
+    "last_item_at": "2026-12-17T09:41:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -2568,6 +2570,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T09:48:42.599692Z",
+    "id": "t0c78007916a7",
+    "item_ids": [
+      "d1f0f95078ac4a15"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T09:23:38Z",
+    "state": "pending",
+    "title": "U.S. military turns to NASCAR for battlefield equipment",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-24T16:48:53.011391Z",
     "id": "t0c794278b554",
     "item_ids": [
@@ -3352,7 +3366,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T09:16:36Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "England 'asked cameras to look for 2017-18 Ashes ball-tampering'",
     "topic_id": "world-news"
   },
@@ -3836,10 +3850,11 @@
       "bd723ffb69fa57e9",
       "325b5c8bf4e9d9d6",
       "f459d89a1ec739fc",
-      "b731392c8302bff5"
+      "b731392c8302bff5",
+      "8d01cdf909625104"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T05:32:38Z",
+    "last_item_at": "2026-12-17T09:35:02Z",
     "state": "active",
     "title": "Burnham · Europe · Brexit · Britain",
     "topic_id": "world-news"
@@ -4486,12 +4501,13 @@
     "id": "t1baf4d823527",
     "item_ids": [
       "3f94118ccde0b644",
-      "eb53c4af0bf3becc"
+      "eb53c4af0bf3becc",
+      "705350514267921f"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T19:59:51Z",
-    "state": "dormant",
-    "title": "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year",
+    "last_item_at": "2026-12-17T07:53:42Z",
+    "state": "active",
+    "title": "Stocks · Wall · Street · Best",
     "topic_id": "world-news"
   },
   {
@@ -12673,12 +12689,13 @@
       "1e64b36b869d8d72",
       "9aaa3714ce73d712",
       "55fc62274a1356a0",
-      "4c0036e1229cb19f"
+      "4c0036e1229cb19f",
+      "a9e79e8ade0e8634"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T12:15:53Z",
+    "last_item_at": "2026-12-17T00:00:00Z",
     "state": "active",
-    "title": "OpenAI · ChatGPT · Interventions · Partner",
+    "title": "OpenAI · ChatGPT · AI · Interventions",
     "topic_id": "ai-news"
   },
   {
@@ -13299,6 +13316,18 @@
     "last_item_at": "2026-11-25T20:38:48Z",
     "state": "dormant",
     "title": "Global · Youth",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T09:48:42.599692Z",
+    "id": "t6231815acd5f",
+    "item_ids": [
+      "adee60c4cd481d3b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T05:43:45Z",
+    "state": "pending",
+    "title": "Indonesia eases death penalty rules, potentially sparing hundreds including foreigners",
     "topic_id": "world-news"
   },
   {
@@ -14494,12 +14523,13 @@
       "c5059a9ae1fcb457",
       "ec1cf3bb223c9983",
       "09940a06601a8229",
-      "fd7c0c73ea2266c6"
+      "fd7c0c73ea2266c6",
+      "e87372dfef866988"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T03:54:52Z",
+    "last_item_at": "2026-12-17T09:27:00Z",
     "state": "active",
-    "title": "House · Bill · College · Sports",
+    "title": "College · House · Sports · Bill",
     "topic_id": "us-politics"
   },
   {
@@ -20221,12 +20251,14 @@
     "id": "t9bf03d38a907",
     "item_ids": [
       "45d2b5f16b4468de",
-      "478e210e3f35a3dd"
+      "478e210e3f35a3dd",
+      "699733c52928604a",
+      "d0750bf2ad5fec98"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T16:22:07Z",
+    "last_item_at": "2026-12-17T09:24:09Z",
     "state": "active",
-    "title": "Court · Hear · Appeal · Million",
+    "title": "Court · Hear · Jean · Carroll",
     "topic_id": "us-politics"
   },
   {
@@ -21121,12 +21153,13 @@
       "a4c0e74eb39087a4",
       "e3ba72eadd77112e",
       "284a6175dc186733",
-      "0f753c4fb26d3fd8"
+      "0f753c4fb26d3fd8",
+      "0953eac198462572"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T03:44:10Z",
+    "last_item_at": "2026-12-17T09:20:35Z",
     "state": "active",
-    "title": "Lawmakers · Landmark · Aviation · Safety",
+    "title": "Lawmakers · Safety · Landmark · Aviation",
     "topic_id": "us-politics"
   },
   {
@@ -21528,12 +21561,15 @@
       "207dc34dae356e0c",
       "7031f1dfb14ae7ca",
       "f58431fd7214f28e",
-      "53bf9b8723c4faaa"
+      "53bf9b8723c4faaa",
+      "0801ee8133fe7f39",
+      "bb29fb46d150a7a5",
+      "b4987c10aa9312e8"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T05:02:42Z",
+    "last_item_at": "2026-12-17T09:25:16Z",
     "state": "active",
-    "title": "Jensen · Huang · CEO · Nvidia",
+    "title": "Jensen · Huang · Nvidia · CEO",
     "topic_id": "us-politics"
   },
   {
