@@ -182,10 +182,11 @@
       "838cc5bec664ce69",
       "800746cf6693d48b",
       "2d7716e93421cf2e",
-      "1a06fe31868245bf"
+      "1a06fe31868245bf",
+      "ccad7bfe8c515be2"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T09:31:32Z",
+    "last_item_at": "2026-12-17T10:30:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -388,10 +389,11 @@
       "407389e7725b5557",
       "1caa441577dab0ec",
       "e2b7efe5cf3ceca7",
-      "cc55a00123934c05"
+      "cc55a00123934c05",
+      "5ce6c3516ce1b6db"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T08:35:00Z",
+    "last_item_at": "2026-12-17T10:30:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -520,10 +522,11 @@
       "0929c35d7b544e06",
       "05815ffa1b3bbcb7",
       "bad9a7644504140d",
-      "5e2301181f829889"
+      "5e2301181f829889",
+      "fc932b27de49cfee"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T16:35:00Z",
+    "last_item_at": "2026-12-17T10:02:20Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -589,10 +592,11 @@
       "7fa2fc257ac569e6",
       "d26205499a70d15d",
       "f8bcca111fdf3a61",
-      "ec21dce7d3f81670"
+      "ec21dce7d3f81670",
+      "80dd37159e40e508"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T15:37:58Z",
+    "last_item_at": "2026-12-17T10:00:19Z",
     "state": "active",
     "title": "Industrials (incl. aerospace & defense)",
     "topic_id": "markets"
@@ -740,10 +744,11 @@
       "c271f05bfb95334f",
       "6e06481c876b462d",
       "5d6f406b8d9aff82",
-      "d387f27e8a9ce3d2"
+      "d387f27e8a9ce3d2",
+      "25f7e8d78ce854f4"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T09:41:00Z",
+    "last_item_at": "2026-12-17T09:48:10Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -892,10 +897,12 @@
       "498be24c3bb44473",
       "3e881118be2a4801",
       "9921b19c947fe618",
-      "12de65fdca3e926f"
+      "12de65fdca3e926f",
+      "752a9be50b0a86a2",
+      "2f28b67a4ce79805"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T08:19:41Z",
+    "last_item_at": "2026-12-17T10:30:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -987,10 +994,11 @@
       "9e2df2cca46d2ac4",
       "209d771d066a668b",
       "6bc18b3b1ba89d3e",
-      "0088005bdda22e2b"
+      "0088005bdda22e2b",
+      "24a7d55d8ba7cc02"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T14:37:19Z",
+    "last_item_at": "2026-12-17T10:03:23Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -1316,6 +1324,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-17T10:48:47.483394Z",
+    "id": "t0335cc990d80",
+    "item_ids": [
+      "ab69fc58d90dc96d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T10:03:13Z",
+    "state": "pending",
+    "title": "3 Things A.I. Can’t Take Away From Us",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t0395c72c9d2e",
     "item_ids": [
@@ -1328,10 +1348,11 @@
       "8f82dd7a96c7c0f0",
       "db7991a15a0a4134",
       "5f4051c8cd1e5e3a",
-      "78c14a08fe522e1b"
+      "78c14a08fe522e1b",
+      "52f4e92bae2ebd85"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T22:27:00Z",
+    "last_item_at": "2026-12-17T10:04:38Z",
     "state": "active",
     "title": "JD · Vance · 2028",
     "topic_id": "us-politics"
@@ -4717,6 +4738,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-17T10:48:47.483394Z",
+    "id": "t1e5a6d66a3ce",
+    "item_ids": [
+      "3e49b36b0ccebbc8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T10:04:42Z",
+    "state": "pending",
+    "title": "Shots and Prayers",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-04T03:48:36.494635Z",
     "id": "t1e6487cda74a",
     "item_ids": [
@@ -6564,6 +6597,18 @@
     "last_item_at": "2026-12-01T16:36:00Z",
     "state": "pending",
     "title": "Families Face the Wild West of Autism Care",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T10:48:47.483394Z",
+    "id": "t2d1159194892",
+    "item_ids": [
+      "1804975430d184b1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T10:01:48Z",
+    "state": "pending",
+    "title": "Going Above and Beyond for New York Families",
     "topic_id": "us-politics"
   },
   {
@@ -9127,7 +9172,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T10:40:24Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
     "topic_id": "ai-news"
   },
@@ -10662,12 +10707,13 @@
       "8c1223663033aeef",
       "d2e12515753be205",
       "48d7dc1bad7ed808",
-      "f5bd341622035275"
+      "f5bd341622035275",
+      "4d3ee33d9093bf17"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T12:15:52Z",
-    "state": "cooling",
-    "title": "Republicans · Debate · Midterms · Trump",
+    "last_item_at": "2026-12-17T10:02:37Z",
+    "state": "active",
+    "title": "Debate · Republicans · Midterms · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -12261,7 +12307,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T10:41:17Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "India · Bigger · Expand · Parliament",
     "topic_id": "world-news"
   },
@@ -13450,6 +13496,18 @@
     "state": "pending",
     "title": "U.K. Releases Files on Peter Mandelson, Ambassador Tied to Jeffrey Epstein",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T10:48:47.483394Z",
+    "id": "t63c8a810cda8",
+    "item_ids": [
+      "b6ec0a1a63b53b03"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-17T10:01:27Z",
+    "state": "pending",
+    "title": "Ask the Therapist’s Best Advice from 2026",
+    "topic_id": "health-sleep"
   },
   {
     "created_at": "2026-12-15T12:48:39.470540Z",
@@ -18280,6 +18338,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T10:48:47.483394Z",
+    "id": "t8b517b5dc6f3",
+    "item_ids": [
+      "0314bf227a198e57"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T10:04:24Z",
+    "state": "pending",
+    "title": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-02T22:48:44.036065Z",
     "id": "t8b53076f8c77",
     "item_ids": [
@@ -19358,6 +19428,18 @@
     "last_item_at": "2026-11-30T17:23:59Z",
     "state": "pending",
     "title": "Netanyahu backed off from striking Iran this week after failing to get US support, officials say",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T10:48:47.483394Z",
+    "id": "t953d8965ddc2",
+    "item_ids": [
+      "4b7a2268e0acb283"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T10:03:14Z",
+    "state": "pending",
+    "title": "Five Ways the World Made No Sense",
     "topic_id": "world-news"
   },
   {
@@ -21146,6 +21228,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-17T10:48:47.483394Z",
+    "id": "ta2e921630bc1",
+    "item_ids": [
+      "d5050d1f79c1fb8c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T10:45:00Z",
+    "state": "pending",
+    "title": "Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-07T16:48:28.992100Z",
     "id": "ta2f0c50fe1dd",
     "item_ids": [
@@ -21161,6 +21255,18 @@
     "state": "active",
     "title": "Lawmakers · Safety · Landmark · Aviation",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T10:48:47.483394Z",
+    "id": "ta32691dad136",
+    "item_ids": [
+      "87beaaa19afce683"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T10:03:15Z",
+    "state": "pending",
+    "title": "5 Cultural Moments That Helped Us Survive 2026",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T15:48:47.267746Z",
@@ -21564,12 +21670,15 @@
       "53bf9b8723c4faaa",
       "0801ee8133fe7f39",
       "bb29fb46d150a7a5",
-      "b4987c10aa9312e8"
+      "b4987c10aa9312e8",
+      "bec78c7b230cbf55",
+      "138388f7409f0d56",
+      "4042a0e7932c25d3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T09:25:16Z",
+    "last_item_at": "2026-12-17T10:05:04Z",
     "state": "active",
-    "title": "Jensen · Huang · Nvidia · CEO",
+    "title": "CEO · Nvidia · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -22449,7 +22558,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T10:02:15Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Third-Country · Trump · Supreme · Court",
     "topic_id": "us-politics"
   },
@@ -23176,12 +23285,13 @@
       "60078e4d4708974d",
       "c2c6b65a4ef8238e",
       "226d7417990a6ebc",
-      "b67fca17bfceb41a"
+      "b67fca17bfceb41a",
+      "a7a8ad779079feda"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T03:09:34Z",
+    "last_item_at": "2026-12-17T10:03:13Z",
     "state": "active",
-    "title": "Nvidia · A.I · China · AI",
+    "title": "Nvidia · China · A.I · AI",
     "topic_id": "us-politics"
   },
   {
@@ -26771,6 +26881,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T10:48:47.483394Z",
+    "id": "tccf538a3b4d8",
+    "item_ids": [
+      "33cf31ccc8b20a20"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T10:03:22Z",
+    "state": "pending",
+    "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-14T10:48:41.296011Z",
     "id": "tcd0234c63dd3",
     "item_ids": [
@@ -28930,6 +29052,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T10:48:47.483394Z",
+    "id": "tdceeaa528136",
+    "item_ids": [
+      "16faa93481495d84"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T10:10:42Z",
+    "state": "pending",
+    "title": "How the Ebola Response Collapsed in This Congolese Town",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-29T03:48:24.754541Z",
     "id": "tdcf552271dea",
     "item_ids": [
@@ -30463,6 +30597,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T10:48:47.483394Z",
+    "id": "tea54cc5d66ef",
+    "item_ids": [
+      "798df3612bbb2666"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T10:08:23Z",
+    "state": "pending",
+    "title": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-16T09:48:38.682567Z",
     "id": "tea55d8928edb",
     "item_ids": [
@@ -31651,6 +31797,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T10:48:47.483394Z",
+    "id": "tf1be37f80bcd",
+    "item_ids": [
+      "db304c9847fe9631"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T10:04:18Z",
+    "state": "pending",
+    "title": "How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-25T18:48:30.856667Z",
     "id": "tf1dc1063c668",
     "item_ids": [
@@ -31687,6 +31845,18 @@
     "last_item_at": "2026-12-04T11:08:21Z",
     "state": "pending",
     "title": "OECD lifts global growth forecasts as economy weathers energy shock",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T10:48:47.483394Z",
+    "id": "tf202aec3d871",
+    "item_ids": [
+      "6ea648c54b2fc6a9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T10:03:49Z",
+    "state": "pending",
+    "title": "Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms",
     "topic_id": "world-news"
   },
   {
@@ -33692,5 +33862,17 @@
     "state": "pending",
     "title": "Mindful of EU, Argentina golden passport advisers recommend limiting who can apply",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T10:48:47.483394Z",
+    "id": "tfff82bffd182",
+    "item_ids": [
+      "9ee0b1ac301fa193"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T10:00:00Z",
+    "state": "pending",
+    "title": "How the head of the federal prison system is trying to fix a staffing crisis",
+    "topic_id": "us-politics"
   }
 ]
