@@ -189,10 +189,11 @@
       "62ebb1e762ceceab",
       "14b5026861854c45",
       "bbcac5d1076c9c52",
-      "ea520fbe6d3d1956"
+      "ea520fbe6d3d1956",
+      "25e6a27813b8200f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T13:00:00Z",
+    "last_item_at": "2026-12-17T20:09:34Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -276,10 +277,11 @@
       "fd38a9e4b96103f2",
       "028206107b445f61",
       "6fb7cf4f45b1d972",
-      "4233d8c899b4e3e1"
+      "4233d8c899b4e3e1",
+      "c456db9f1d1ac918"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T11:13:00Z",
+    "last_item_at": "2026-12-17T19:23:23Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -1361,6 +1363,18 @@
     "state": "pending",
     "title": "3 Things A.I. Can’t Take Away From Us",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T20:48:47.197772Z",
+    "id": "t035aba0be013",
+    "item_ids": [
+      "9b2ee74a79344111"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T15:27:17Z",
+    "state": "pending",
+    "title": "If a holiday ritual is starting to feel like a burden, here’s how to make changes",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -2619,6 +2633,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-17T20:48:47.197772Z",
+    "id": "t0c6ff2d90bd4",
+    "item_ids": [
+      "7f2e348d17ce0557"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T20:30:59Z",
+    "state": "pending",
+    "title": "School districts and school boards sue to block rules for federal school choice tax credit",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-04T11:48:30.363237Z",
     "id": "t0c771d948f03",
     "item_ids": [
@@ -2967,6 +2993,18 @@
     "last_item_at": "2026-12-10T01:00:00Z",
     "state": "pending",
     "title": "Ukraine’s Radical Idea for Arming Its Military: Let Soldiers Buy Their Own Weapons",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T20:48:47.197772Z",
+    "id": "t0eff52be13d7",
+    "item_ids": [
+      "91c313cfb95dd1bb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T20:22:33Z",
+    "state": "pending",
+    "title": "How Polluters Have Gone Unpunished Under Trump",
     "topic_id": "world-news"
   },
   {
@@ -9416,12 +9454,13 @@
     "created_at": "2026-12-08T03:48:26.754805Z",
     "id": "t3fa311bb86a1",
     "item_ids": [
-      "067f35c36c2d3e26"
+      "067f35c36c2d3e26",
+      "153ab690d54552dd"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T02:28:45Z",
-    "state": "cooling",
-    "title": "Indigenous deaths in custody jump to record level in Australia",
+    "last_item_at": "2026-12-17T19:01:01Z",
+    "state": "active",
+    "title": "US life expectancy hit another record high in 2025",
     "topic_id": "world-news"
   },
   {
@@ -9819,6 +9858,18 @@
     "last_item_at": "2026-12-10T06:51:25Z",
     "state": "pending",
     "title": "Author Salman Rushdie’s attacker faces sentencing in federal case over on-stage stabbing",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T20:48:47.197772Z",
+    "id": "t4369971c80e1",
+    "item_ids": [
+      "a9a9c8270247b9aa"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T19:30:40Z",
+    "state": "pending",
+    "title": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
     "topic_id": "us-politics"
   },
   {
@@ -10398,6 +10449,18 @@
     "last_item_at": "2026-12-01T22:22:30Z",
     "state": "pending",
     "title": "NATO’s ‘Depth’ Isn’t Necessarily an Asset",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T20:48:47.197772Z",
+    "id": "t47f92e6e88b6",
+    "item_ids": [
+      "c8f569570a94723a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T20:14:22Z",
+    "state": "pending",
+    "title": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
     "topic_id": "world-news"
   },
   {
@@ -11732,6 +11795,18 @@
     "state": "pending",
     "title": "Opinion | China’s WTO Accession Was Good for America",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T20:48:47.197772Z",
+    "id": "t53a3ca4cb1c1",
+    "item_ids": [
+      "c5a0110b487dd814"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T17:11:35Z",
+    "state": "pending",
+    "title": "TikTok fined $2 billion as EU targets features that keep users scrolling",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-30T13:48:39.910731Z",
@@ -14754,6 +14829,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T20:48:47.197772Z",
+    "id": "t6c6a77bca8ed",
+    "item_ids": [
+      "dc249de8f330ca2d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T20:09:28Z",
+    "state": "pending",
+    "title": "Christopher Browne named new acting secretary of Smithsonian Institution",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T17:48:41.578622Z",
     "id": "t6c91a41495e4",
     "item_ids": [
@@ -16080,12 +16167,13 @@
     "created_at": "2026-12-16T18:56:15.904726Z",
     "id": "t77145493d6df",
     "item_ids": [
-      "78d7237f9cf1f683"
+      "78d7237f9cf1f683",
+      "660f7c49585fcfd0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T18:52:00Z",
-    "state": "pending",
-    "title": "Opinion | Europe’s New Liability Regime Is a Threat to Americans",
+    "last_item_at": "2026-12-17T19:46:00Z",
+    "state": "active",
+    "title": "Opinion | More Healthcare Woes From Across the Pond",
     "topic_id": "world-news"
   },
   {
@@ -17231,12 +17319,13 @@
       "19cba42596a03386",
       "6bd3013bb3d24bf1",
       "5a288892e20024cf",
-      "11185af298274e12"
+      "11185af298274e12",
+      "6c9448e0bab68b9e"
     ],
     "kind": "story",
     "last_item_at": "2026-12-17T17:33:46Z",
     "state": "active",
-    "title": "Trump · Ukraine · Putin · Russia",
+    "title": "Trump · Ukraine · Russia · Putin",
     "topic_id": "world-news"
   },
   {
@@ -17606,6 +17695,18 @@
     "state": "pending",
     "title": "Indian driver wins $1.3m in life-changing lottery prize",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T20:48:47.197772Z",
+    "id": "t82bea2590679",
+    "item_ids": [
+      "4ab438cca75ce0bb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T19:46:00Z",
+    "state": "pending",
+    "title": "Now Is the Time for Accreditors to Strip Bias",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -18806,12 +18907,13 @@
     "item_ids": [
       "bd36cc9825ca3fb9",
       "fb0afbf68a585c1e",
-      "70ffd594a256f4c9"
+      "70ffd594a256f4c9",
+      "9914683b63167f1e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-05T10:01:59Z",
-    "state": "dormant",
-    "title": "G.O.P · Trump",
+    "last_item_at": "2026-12-17T20:37:36Z",
+    "state": "active",
+    "title": "Trump · G.O.P",
     "topic_id": "us-politics"
   },
   {
@@ -21342,7 +21444,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T20:27:48Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Burnham · AI",
     "topic_id": "world-news"
   },
@@ -22150,10 +22252,11 @@
       "138388f7409f0d56",
       "4042a0e7932c25d3",
       "bfe15dc44ed61adc",
-      "20db867a661cb205"
+      "20db867a661cb205",
+      "c0811c3c14ea8dd4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T19:22:20Z",
+    "last_item_at": "2026-12-17T19:46:00Z",
     "state": "active",
     "title": "CEO · Nvidia · Jensen · Huang",
     "topic_id": "us-politics"
@@ -22290,6 +22393,18 @@
     "state": "pending",
     "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-17T20:48:47.197772Z",
+    "id": "ta647b70e1b08",
+    "item_ids": [
+      "812a184ead572efc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T19:48:58Z",
+    "state": "pending",
+    "title": "Deliberations begin at trial of US Special Forces soldier who won $400K betting on Maduro's ouster",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-11T08:48:46.321205Z",
@@ -26674,6 +26789,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T20:48:47.197772Z",
+    "id": "tc755ab72014d",
+    "item_ids": [
+      "8aa2d9c2e239e769"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T20:00:04Z",
+    "state": "pending",
+    "title": "If Scaring People on Climate Change Didn’t Work, What Will?",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-04T22:48:29.878620Z",
     "id": "tc781c560d794",
     "item_ids": [
@@ -29133,12 +29260,13 @@
     "created_at": "2026-12-16T19:48:43.629946Z",
     "id": "tda00405b97e4",
     "item_ids": [
-      "6cbe25bd8404ec52"
+      "6cbe25bd8404ec52",
+      "811e1b83c4747f84"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T19:07:00Z",
-    "state": "pending",
-    "title": "When New York Took the Subway Back",
+    "last_item_at": "2026-12-17T19:45:00Z",
+    "state": "active",
+    "title": "New York Is in Need of a Broken Windows 2.0",
     "topic_id": "world-news"
   },
   {
@@ -30571,12 +30699,25 @@
     "id": "te497949cc0e6",
     "item_ids": [
       "3063704d0139a27a",
-      "be858d46ab8a5c6b"
+      "be858d46ab8a5c6b",
+      "cbe3c6c83c79629e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T17:45:36Z",
-    "state": "dormant",
-    "title": "Ally · Watchdog · Role",
+    "last_item_at": "2026-12-17T20:29:38Z",
+    "state": "active",
+    "title": "Trump · White · Ally · Watchdog",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T20:48:47.197772Z",
+    "id": "te49fceecd29f",
+    "item_ids": [
+      "67237a1d419bf7d1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T20:13:34Z",
+    "state": "pending",
+    "title": "House ethics panel refers GOP Rep. Andy Ogles for possible prosecution",
     "topic_id": "us-politics"
   },
   {
@@ -31798,10 +31939,12 @@
       "ce5e1c1252574138",
       "e4b2347897e5d65e",
       "13d7fcf317a32da2",
-      "3a0589522a99bd6d"
+      "3a0589522a99bd6d",
+      "72b346d2325bcb5a",
+      "8cba87b3faa9439a"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-17T19:11:56Z",
+    "last_item_at": "2026-12-17T20:46:05Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -34067,6 +34210,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T20:48:47.197772Z",
+    "id": "tfbedd26e4532",
+    "item_ids": [
+      "26abcfb126cdf765"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T17:58:38Z",
+    "state": "pending",
+    "title": "Ageing populations could push 75% of sovereigns into 'junk' territory, S&P warns",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tfc446d87b4c9",
     "item_ids": [
@@ -34316,6 +34471,19 @@
     "last_item_at": "2026-12-10T20:48:24Z",
     "state": "pending",
     "title": "EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T20:48:47.197772Z",
+    "id": "tfe1ac50e8275",
+    "item_ids": [
+      "b5d4e3528aa65dd6",
+      "21263c0e0437d2c9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T18:21:05Z",
+    "state": "active",
+    "title": "Trump · Fires · Deputy · UN",
     "topic_id": "world-news"
   },
   {
