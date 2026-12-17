@@ -383,10 +383,11 @@
       "c5126c0d0c03cefc",
       "745242d97d5908d5",
       "407389e7725b5557",
-      "1caa441577dab0ec"
+      "1caa441577dab0ec",
+      "e2b7efe5cf3ceca7"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T00:48:00Z",
+    "last_item_at": "2026-12-17T07:10:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -16782,12 +16783,13 @@
       "71acad574bdd8354",
       "2d77b828553ac7f0",
       "19cba42596a03386",
-      "6bd3013bb3d24bf1"
+      "6bd3013bb3d24bf1",
+      "5a288892e20024cf"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T16:41:48Z",
+    "last_item_at": "2026-12-17T05:13:55Z",
     "state": "active",
-    "title": "Trump · Russia · Putin · Ukraine",
+    "title": "Trump · Russia · Ukraine · Putin",
     "topic_id": "world-news"
   },
   {

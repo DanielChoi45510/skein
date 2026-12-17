@@ -12,19 +12,19 @@
     "last_modified": "Wed, 16 Dec 2026 20:25:11 GMT"
   },
   "https://deepmind.google/blog/rss.xml": {
-    "etag": "\"sPcOqQ\"",
+    "etag": "\"IiWCng\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"9f0c-Wt/oybgbkp1KZYWXodtF10M6Bt8\"",
+    "etag": "W/\"9f4d-yUszSFR+eZPRqIx0JDOO3ehlHeU\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f312-lPEkLrdOuiglyYhC4NxSHZAOZPc\"",
+    "etag": "W/\"f312-2gz8IGMzAVYgRaBG5oHC9IDJtWw\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"d493-pmYVvD01pkw1qY87JpsMLhfvm+s\"",
+    "etag": "W/\"d493-v2YASSW+Z62upzrymhX7kAfCBrs\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
@@ -32,7 +32,7 @@
     "last_modified": "Wed, 16 Dec 2026 19:38:00 GMT"
   },
   "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss": {
-    "etag": "W/\"b53d-v1DZrYaYmiKbdd0Fqih+mfLQ4qE\"",
+    "etag": "W/\"b554-YDFLbepL7nT8vF1W2t0BijL7NpY\"",
     "last_modified": null
   },
   "https://flipboard.com/@associatedpress/u.s.-news-lhl4uphvz.rss": {
@@ -41,11 +41,7 @@
   },
   "https://hnrss.org/frontpage?points=200": {
     "etag": null,
-    "last_modified": "Thu, 17 Dec 2026 00:04:32 GMT"
-  },
-  "https://latent.space/feeds/news.xml": {
-    "etag": null,
-    "last_modified": "Thu, 17 Dec 2026 06:46:14 GMT"
+    "last_modified": "Thu, 17 Dec 2026 04:20:49 GMT"
   },
   "https://newsletter.pragmaticengineer.com/feed": {
     "etag": "W/\"b5f9f-yeM0y4kC4xa6rHOJZDZmb/mQGHQ\"",
@@ -89,10 +85,10 @@
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Thu, 17 Dec 2026 06:49:00 GMT"
+    "last_modified": "Thu, 17 Dec 2026 07:16:09 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
-    "etag": "W/\"e16f5-te+Gxva+ooT4LXv9aVcZzR6LQSs\"",
+    "etag": "W/\"e16f5-7uVkt5tSmS34y2FxCtvtb9SeuBM\"",
     "last_modified": null
   },
   "https://www.rtings.com/latest-rss.xml": {
