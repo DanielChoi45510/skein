@@ -263,10 +263,11 @@
       "3cfc427885b04c1f",
       "3ebb99d0e9b226c4",
       "23bdc301d02ae660",
-      "fd38a9e4b96103f2"
+      "fd38a9e4b96103f2",
+      "028206107b445f61"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T23:05:37Z",
+    "last_item_at": "2026-12-17T01:21:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -880,10 +881,11 @@
       "8ced61ff9c19abda",
       "fab63a1bf34bedad",
       "498be24c3bb44473",
-      "3e881118be2a4801"
+      "3e881118be2a4801",
+      "9921b19c947fe618"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T17:55:00Z",
+    "last_item_at": "2026-12-17T01:27:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -6837,7 +6839,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T01:30:55Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Australia · Bondi · Shooting · Unity",
     "topic_id": "world-news"
   },
@@ -11900,6 +11902,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-17T01:48:42.485164Z",
+    "id": "t56b7d1a1f824",
+    "item_ids": [
+      "f89f313cdb01ea51"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T01:28:36Z",
+    "state": "pending",
+    "title": "Young Africans hired to play video games for Chinese players",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-15T17:48:34.139458Z",
     "id": "t56f48a1ec93f",
     "item_ids": [
@@ -13437,6 +13451,18 @@
     "last_item_at": "2026-11-26T19:04:00Z",
     "state": "pending",
     "title": "Opinion | Russia Escalates Attacks on Europe",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T01:48:42.485164Z",
+    "id": "t646f8acf3aff",
+    "item_ids": [
+      "7834a00418f02c1e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T00:59:09Z",
+    "state": "pending",
+    "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
     "topic_id": "world-news"
   },
   {
@@ -18571,7 +18597,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T01:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "U.S · Blockade · Iran · War",
     "topic_id": "world-news"
   },
@@ -24485,7 +24511,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T01:00:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Mexico · Top · Captured · Drug",
     "topic_id": "world-news"
   },
@@ -27387,6 +27413,18 @@
     "state": "active",
     "title": "California · Governor · Supreme · Court",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T01:48:42.485164Z",
+    "id": "td4504a951405",
+    "item_ids": [
+      "2934b9bf608131d3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T23:44:46Z",
+    "state": "pending",
+    "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-29T11:48:24.580678Z",
