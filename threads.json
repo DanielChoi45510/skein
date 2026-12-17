@@ -403,10 +403,11 @@
       "02a489c9322c6c1a",
       "5b7cbe6643432c58",
       "4896bd868a0aa29e",
-      "d0a79829f0d52f45"
+      "d0a79829f0d52f45",
+      "05ed8ff0ab74bbd3"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T17:41:16Z",
+    "last_item_at": "2026-12-17T17:42:28Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -922,10 +923,11 @@
       "cd8b18c5bc775b39",
       "01b3e491ef5b47c6",
       "05249219441f2a5c",
-      "ec0605628ad1dd54"
+      "ec0605628ad1dd54",
+      "e3e131de6f444ee5"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T14:57:00Z",
+    "last_item_at": "2026-12-17T16:40:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -4728,6 +4730,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T19:44:29.940908Z",
+    "id": "t1d7b7d740224",
+    "item_ids": [
+      "ea46a6670cc52a49"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T19:18:22Z",
+    "state": "pending",
+    "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-23T15:48:33.493735Z",
     "id": "t1d7faf813b57",
     "item_ids": [
@@ -6452,6 +6466,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T19:44:29.940908Z",
+    "id": "t2abbb6ed0868",
+    "item_ids": [
+      "c8d2eaccbab48733"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T00:00:00Z",
+    "state": "pending",
+    "title": "How to evaluate new models: four best practices from six teams",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-27T10:48:43.377378Z",
     "id": "t2acf986d75f7",
     "item_ids": [
@@ -7647,12 +7673,13 @@
       "226951e61ddb7246",
       "e866670eec369780",
       "d7b26f82123f8c11",
-      "3c10cfe9740f3c98"
+      "3c10cfe9740f3c98",
+      "a81e6fcf570c154c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T17:33:33Z",
+    "last_item_at": "2026-12-17T18:57:04Z",
     "state": "active",
-    "title": "UN · Gaza · Kuwait · Mideast",
+    "title": "Israeli · Gaza · Strike · Mideast",
     "topic_id": "world-news"
   },
   {
@@ -12692,6 +12719,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-17T19:44:29.940908Z",
+    "id": "t5b132b9c9ff1",
+    "item_ids": [
+      "9cf48390637806f7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T00:00:00Z",
+    "state": "pending",
+    "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t5b25431d5ae9",
     "item_ids": [
@@ -13199,12 +13238,13 @@
       "0377ef84a0e9eaf7",
       "a784a5303c5054c8",
       "319eda35164f606a",
-      "e778e8e8502a35e8"
+      "e778e8e8502a35e8",
+      "5b22c12081187622"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T22:16:51Z",
-    "state": "cooling",
-    "title": "GPT-6.3 · GPT-6.2 · Astra · Video",
+    "last_item_at": "2026-12-17T18:53:08Z",
+    "state": "active",
+    "title": "GPT-6.2 · Video · GPT-6.3 · Astra",
     "topic_id": "ai-news"
   },
   {
@@ -13940,12 +13980,13 @@
       "410802c3311c3a61",
       "8c5a9292a99057ef",
       "35ad81329d676649",
-      "d43a655684371b68"
+      "d43a655684371b68",
+      "66571e24bc4cfdd1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T10:05:49Z",
+    "last_item_at": "2026-12-17T12:00:28Z",
     "state": "active",
-    "title": "Nvidia · Scandal",
+    "title": "Five · Questions · Scandal · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -15039,6 +15080,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T19:44:29.940908Z",
+    "id": "t6fc7e212f7f8",
+    "item_ids": [
+      "40d53f466aeff2d4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T23:20:00Z",
+    "state": "pending",
+    "title": "The Ballerina’s Super Bowl: The Nutcracker",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t6fcb97c08330",
     "item_ids": [
@@ -15638,12 +15691,14 @@
       "886ac5c51972b7e3",
       "a6561c4888e28dab",
       "a049f4b3afbfef8f",
-      "c657d73a5fa8ef6d"
+      "c657d73a5fa8ef6d",
+      "743fa629a6e7d525",
+      "07692bd8b2351542"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T18:37:05Z",
+    "last_item_at": "2026-12-17T19:09:20Z",
     "state": "active",
-    "title": "Epstein · Files · Bill · Trump",
+    "title": "Epstein · Trump · Bill · Files",
     "topic_id": "us-politics"
   },
   {
@@ -18562,6 +18617,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T19:44:29.940908Z",
+    "id": "t8a96914468fc",
+    "item_ids": [
+      "3f6de89fc2ff4076"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T19:04:50Z",
+    "state": "pending",
+    "title": "What to Know About the Historic Decline in U.S. Immigration",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T10:48:44.901744Z",
     "id": "t8aa9c591bff1",
     "item_ids": [
@@ -21315,7 +21382,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T19:10:57Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Navy · Killed · Saudi · Syrian",
     "topic_id": "world-news"
   },
@@ -21488,6 +21555,18 @@
     "last_item_at": "2026-11-22T12:00:00Z",
     "state": "pending",
     "title": "A Movie About What Happens When the Party’s Over",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T19:44:29.940908Z",
+    "id": "ta1afd7785ab4",
+    "item_ids": [
+      "21acb27a9b7af3e0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T19:38:00Z",
+    "state": "pending",
+    "title": "We Should Simplify Our Politics",
     "topic_id": "us-politics"
   },
   {
@@ -22070,12 +22149,13 @@
       "bec78c7b230cbf55",
       "138388f7409f0d56",
       "4042a0e7932c25d3",
-      "bfe15dc44ed61adc"
+      "bfe15dc44ed61adc",
+      "20db867a661cb205"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T18:25:13Z",
+    "last_item_at": "2026-12-17T19:22:20Z",
     "state": "active",
-    "title": "CEO · Jensen · Huang · Nvidia",
+    "title": "CEO · Nvidia · Jensen · Huang",
     "topic_id": "us-politics"
   },
   {
@@ -26116,12 +26196,13 @@
     "created_at": "2026-12-17T12:48:43.324016Z",
     "id": "tc33c55faab98",
     "item_ids": [
-      "d249f29e6a0dbd95"
+      "d249f29e6a0dbd95",
+      "ff50d710f52b1bf3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T12:26:00Z",
-    "state": "pending",
-    "title": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
+    "last_item_at": "2026-12-17T19:14:00Z",
+    "state": "active",
+    "title": "House · Lords",
     "topic_id": "world-news"
   },
   {
@@ -26608,12 +26689,13 @@
     "created_at": "2026-12-15T11:48:46.952476Z",
     "id": "tc7a53a6d2b4f",
     "item_ids": [
-      "2f7a3e7e46caf230"
+      "2f7a3e7e46caf230",
+      "6e5ae5489667e1a9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T11:00:00Z",
-    "state": "pending",
-    "title": "Slower Population Growth Is Nothing to Panic About",
+    "last_item_at": "2026-12-17T19:21:15Z",
+    "state": "active",
+    "title": "America’s Population Is Shrinking. What Happens Next?",
     "topic_id": "world-news"
   },
   {
@@ -29631,6 +29713,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T19:44:29.940908Z",
+    "id": "tdd7fbac9f923",
+    "item_ids": [
+      "3a13c726594b47ff"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T00:00:00Z",
+    "state": "pending",
+    "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-03T10:48:42.909586Z",
     "id": "tdd92153cb9f8",
     "item_ids": [
@@ -31703,10 +31797,11 @@
       "2668e1e75de0f1f4",
       "ce5e1c1252574138",
       "e4b2347897e5d65e",
-      "13d7fcf317a32da2"
+      "13d7fcf317a32da2",
+      "3a0589522a99bd6d"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-17T18:32:47Z",
+    "last_item_at": "2026-12-17T19:11:56Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -31769,10 +31864,11 @@
       "953e9e595ecbba11",
       "7a6668f9acbc4694",
       "8d28c0aba52d3494",
-      "24b7e1893beace04"
+      "24b7e1893beace04",
+      "3938b2f833350177"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-16T18:37:47Z",
+    "last_item_at": "2026-12-17T19:38:52Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
@@ -33021,7 +33117,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T19:27:49Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Houston · Top · AP · 25",
     "topic_id": "us-politics"
   },
@@ -33382,6 +33478,18 @@
     "state": "cooling",
     "title": "Permitting · Bill · Speed · Energy",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T19:44:29.940908Z",
+    "id": "tf81eebdaf058",
+    "item_ids": [
+      "330d540cb717f245"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T19:41:00Z",
+    "state": "pending",
+    "title": "How to Fix the Arbitration Boom",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-12T12:48:30.460213Z",
