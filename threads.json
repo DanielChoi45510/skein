@@ -766,10 +766,13 @@
       "6e06481c876b462d",
       "5d6f406b8d9aff82",
       "d387f27e8a9ce3d2",
-      "25f7e8d78ce854f4"
+      "25f7e8d78ce854f4",
+      "e6aefef37861c086",
+      "2cd4a48b6dd9803b",
+      "725f367b9d1dc983"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T09:48:10Z",
+    "last_item_at": "2026-12-17T21:44:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -926,10 +929,11 @@
       "01b3e491ef5b47c6",
       "05249219441f2a5c",
       "ec0605628ad1dd54",
-      "e3e131de6f444ee5"
+      "e3e131de6f444ee5",
+      "cb9396dfc767aa2c"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T16:40:00Z",
+    "last_item_at": "2026-12-17T21:33:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -2436,7 +2440,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T21:42:37Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Don’t · FAA · Air · Control",
     "topic_id": "us-politics"
   },
@@ -3600,6 +3604,18 @@
     "last_item_at": "2026-12-12T02:16:56Z",
     "state": "cooling",
     "title": "Government · Shutdown",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T21:48:45.183120Z",
+    "id": "t14c19a19ed9e",
+    "item_ids": [
+      "7249d0aee7ac0624"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T21:05:10Z",
+    "state": "pending",
+    "title": "Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage",
     "topic_id": "world-news"
   },
   {
@@ -14901,6 +14917,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T21:48:45.183120Z",
+    "id": "t6d095f19f93e",
+    "item_ids": [
+      "acffe8ca6bb07f4f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T21:25:22Z",
+    "state": "pending",
+    "title": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-05T12:48:33.104052Z",
     "id": "t6d2614676595",
     "item_ids": [
@@ -15780,12 +15808,14 @@
       "a049f4b3afbfef8f",
       "c657d73a5fa8ef6d",
       "743fa629a6e7d525",
-      "07692bd8b2351542"
+      "07692bd8b2351542",
+      "b0bb27c606e67e9d",
+      "d65bcaf083662d5b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T19:09:20Z",
+    "last_item_at": "2026-12-17T21:01:13Z",
     "state": "active",
-    "title": "Epstein · Trump · Bill · Files",
+    "title": "Trump · Veto · Epstein · Bill",
     "topic_id": "us-politics"
   },
   {
@@ -17320,10 +17350,11 @@
       "6bd3013bb3d24bf1",
       "5a288892e20024cf",
       "11185af298274e12",
-      "6c9448e0bab68b9e"
+      "6c9448e0bab68b9e",
+      "c658ab05d4f65016"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T17:33:46Z",
+    "last_item_at": "2026-12-17T21:44:00Z",
     "state": "active",
     "title": "Trump · Ukraine · Russia · Putin",
     "topic_id": "world-news"
@@ -19416,12 +19447,13 @@
     "id": "t913086df9556",
     "item_ids": [
       "8c152518c5abb0d4",
-      "34d2df33180e79c4"
+      "34d2df33180e79c4",
+      "db9690581ba2639b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T17:34:23Z",
+    "last_item_at": "2026-12-17T19:51:28Z",
     "state": "active",
-    "title": "Texas · Tech · QB · Thomas",
+    "title": "Texas · Tech · QB · Castellanos",
     "topic_id": "us-politics"
   },
   {
@@ -22253,10 +22285,11 @@
       "4042a0e7932c25d3",
       "bfe15dc44ed61adc",
       "20db867a661cb205",
-      "c0811c3c14ea8dd4"
+      "c0811c3c14ea8dd4",
+      "83ac0e85f5698d3f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T19:46:00Z",
+    "last_item_at": "2026-12-17T21:30:46Z",
     "state": "active",
     "title": "CEO · Nvidia · Jensen · Huang",
     "topic_id": "us-politics"
@@ -22834,6 +22867,18 @@
     "state": "dormant",
     "title": "Do This to Protect Your Data",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T21:48:45.183120Z",
+    "id": "ta984b67b1046",
+    "item_ids": [
+      "ac4914eea94ff088"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T20:44:59Z",
+    "state": "pending",
+    "title": "Half a Century of Punk",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-14T22:32:20.128272Z",
@@ -27427,6 +27472,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-17T21:48:45.183120Z",
+    "id": "tcc1f450cdae2",
+    "item_ids": [
+      "b309eb5aae9a374f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T20:51:07Z",
+    "state": "pending",
+    "title": "At least 13 killed by mudslide in Peruvian Andes",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-17T06:48:52.715125Z",
     "id": "tcc2526cd8cd4",
     "item_ids": [
@@ -30852,6 +30909,18 @@
     "state": "pending",
     "title": "NEWSLETTER: Modi's parliament overhaul tests political balance",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T21:48:45.183120Z",
+    "id": "te5e57db2d4cc",
+    "item_ids": [
+      "7861a2e65be39e79"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T21:45:45Z",
+    "state": "pending",
+    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-16T21:48:41.009627Z",
