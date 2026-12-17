@@ -57,10 +57,11 @@
       "a37ac16854d2be02",
       "c5de51ca1b7da2b0",
       "f4c13dedb1a87ebc",
-      "50a96a6ecf43a57d"
+      "50a96a6ecf43a57d",
+      "41483a61adc64c8b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-15T02:28:49Z",
+    "last_item_at": "2026-12-17T13:14:48Z",
     "state": "active",
     "title": "Consumer Discretionary",
     "topic_id": "markets"
@@ -186,10 +187,11 @@
       "1a06fe31868245bf",
       "ccad7bfe8c515be2",
       "62ebb1e762ceceab",
-      "14b5026861854c45"
+      "14b5026861854c45",
+      "bbcac5d1076c9c52"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T11:16:00Z",
+    "last_item_at": "2026-12-17T13:00:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -394,10 +396,12 @@
       "e2b7efe5cf3ceca7",
       "cc55a00123934c05",
       "5ce6c3516ce1b6db",
-      "43a58be2ba329e5e"
+      "43a58be2ba329e5e",
+      "cae4533b736e2516",
+      "02a489c9322c6c1a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T10:59:00Z",
+    "last_item_at": "2026-12-17T13:42:03Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -814,10 +818,11 @@
       "4d0c631837458c22",
       "bc2e153ce8d3c30a",
       "e1c31f9864d2ffcd",
-      "8881cd89226ada93"
+      "8881cd89226ada93",
+      "3d0b3218ba604f93"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T16:31:09Z",
+    "last_item_at": "2026-12-17T13:28:59Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -1373,12 +1378,13 @@
     "id": "t03b9f61e8436",
     "item_ids": [
       "72589470927ebedd",
-      "527bc84c94ab4106"
+      "527bc84c94ab4106",
+      "c98a07592bd1f10e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-01T10:02:08Z",
-    "state": "dormant",
-    "title": "Donate This Holiday Season: Food Banks Need Your Help",
+    "last_item_at": "2026-12-17T11:36:16Z",
+    "state": "active",
+    "title": "Why some Americans don’t make charitable donations, according to a new AP-NORC poll",
     "topic_id": "us-politics"
   },
   {
@@ -4592,6 +4598,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T13:48:42.788974Z",
+    "id": "t1c6310cf8e2d",
+    "item_ids": [
+      "81e0718de4961e81"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T10:41:58Z",
+    "state": "pending",
+    "title": "What next for Le Pen's legal woes ahead of French presidential election",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-26T11:48:42.917402Z",
     "id": "t1c9c0625d71f",
     "item_ids": [
@@ -6339,6 +6357,18 @@
     "state": "pending",
     "title": "The E.R. Closed at 5 P.M. A Dying Woman Showed Up 11 Minutes Too Late.",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T13:48:42.788974Z",
+    "id": "t2a946cb19842",
+    "item_ids": [
+      "7622ae0e7c452fa1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T12:20:46Z",
+    "state": "pending",
+    "title": "Churches turn into Christmas assembly lines to pack meals for children in need worldwide",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -12423,6 +12453,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-17T13:48:42.788974Z",
+    "id": "t5a002f6ff765",
+    "item_ids": [
+      "4310063af68eb558"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T11:24:39Z",
+    "state": "pending",
+    "title": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-10T19:48:46.878322Z",
     "id": "t5a1707bca42a",
     "item_ids": [
@@ -13638,7 +13680,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-07T13:32:16Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Supreme · Court · Parental · Transgender",
     "topic_id": "us-politics"
   },
@@ -15863,6 +15905,18 @@
     "state": "cooling",
     "title": "EU · Sanctions",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T13:48:42.788974Z",
+    "id": "t77a80e1ca42a",
+    "item_ids": [
+      "40dbfac25aab41f7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T13:30:00Z",
+    "state": "pending",
+    "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-06T11:48:52.466672Z",
@@ -31317,10 +31371,11 @@
       "f2b3fc4f3154e523",
       "31abda907e172cbb",
       "7019ddb885a084ef",
-      "8040a8e991e086b3"
+      "8040a8e991e086b3",
+      "b3cf88b7534f25eb"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-16T22:57:19Z",
+    "last_item_at": "2026-12-17T13:07:14Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -31844,11 +31899,12 @@
     "item_ids": [
       "faaae9959125f611",
       "98c425969c69018c",
-      "d34198fca20e8561"
+      "d34198fca20e8561",
+      "a7269113c3115ece"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T11:33:54Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-17T13:26:08Z",
+    "state": "active",
     "title": "Here’s the latest.",
     "topic_id": "us-politics"
   },
