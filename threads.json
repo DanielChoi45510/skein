@@ -1581,11 +1581,12 @@
     "id": "t04cdf45cd94c",
     "item_ids": [
       "11e3c68c741b677c",
-      "96f6aae80f994aa4"
+      "96f6aae80f994aa4",
+      "c8b71a066d956a4a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T16:29:23Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-17T22:48:00Z",
+    "state": "active",
     "title": "Jacky · Liang",
     "topic_id": "us-politics"
   },
@@ -4858,6 +4859,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T23:37:32.529306Z",
+    "id": "t1da8b13cd9be",
+    "item_ids": [
+      "b9043d0e93495407"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T23:24:03Z",
+    "state": "pending",
+    "title": "California pastor charged with using church funds for Tesla cars, beachfront home, Las Vegas rooms",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T10:43:53.978530Z",
     "id": "t1de2488c3e35",
     "item_ids": [
@@ -7021,6 +7034,18 @@
     "state": "pending",
     "title": "US Army specialist testifies he committed no crimes in Polymarket bet on Maduro's capture",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T23:37:32.529306Z",
+    "id": "t2e2f53ce8893",
+    "item_ids": [
+      "b95ba070d8c0df17"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T22:57:03Z",
+    "state": "pending",
+    "title": "America’s Loss Is the World’s Climate Gain",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -9392,6 +9417,18 @@
     "state": "pending",
     "title": "Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T23:37:32.529306Z",
+    "id": "t3f0fdf1c5ac3",
+    "item_ids": [
+      "fd08711caa556ffd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T22:50:00Z",
+    "state": "pending",
+    "title": "The U.N. ​Is About to Be Leaderless, Reflecting Its Broader Paralysis",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-16T12:48:44.028007Z",
@@ -13962,12 +13999,13 @@
       "0b1e29a4787ac77f",
       "048e61bc2599ce7f",
       "7e059fd4326c9922",
-      "cb110f7e9fc4edf5"
+      "cb110f7e9fc4edf5",
+      "d98e622161f9dffa"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T17:29:10Z",
-    "state": "cooling",
-    "title": "Chinese · NYC · Subway · Death",
+    "last_item_at": "2026-12-17T23:24:33Z",
+    "state": "active",
+    "title": "Chinese · York · Subway · Death",
     "topic_id": "us-politics"
   },
   {
@@ -15850,12 +15888,13 @@
       "07692bd8b2351542",
       "b0bb27c606e67e9d",
       "d65bcaf083662d5b",
-      "af61c5dca27a36b3"
+      "af61c5dca27a36b3",
+      "2756126b2ebc0993"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T21:01:13Z",
+    "last_item_at": "2026-12-17T22:58:36Z",
     "state": "active",
-    "title": "Trump · Veto · Epstein · Bill",
+    "title": "Epstein · Trump · Veto · Bill",
     "topic_id": "us-politics"
   },
   {
@@ -17936,6 +17975,18 @@
     "state": "pending",
     "title": "Gig Work Is Good Work",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T23:37:32.529306Z",
+    "id": "t83738baf5a19",
+    "item_ids": [
+      "481fc9e25e57d991"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T22:50:00Z",
+    "state": "pending",
+    "title": "Amazon, Mamdani and the Socialist Method",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-26T14:48:40.987353Z",
@@ -24367,10 +24418,12 @@
       "832342ce015b032f",
       "e43077c39227953c",
       "c2eed9b6ce10163d",
-      "b9765772a7ff2cc6"
+      "b9765772a7ff2cc6",
+      "803bdfa5d6121e28",
+      "87f6cdf15fac28b1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T10:50:00Z",
+    "last_item_at": "2026-12-17T22:59:00Z",
     "state": "active",
     "title": "China · Huang · Jensen · Nvidia",
     "topic_id": "world-news"
@@ -28852,6 +28905,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-17T23:37:32.529306Z",
+    "id": "td5f9c58875b8",
+    "item_ids": [
+      "fd92c4b7ea219bfe"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T22:56:00Z",
+    "state": "pending",
+    "title": "The National Dysfunction Authorization Act",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-01T15:48:37.430861Z",
     "id": "td60debb1881c",
     "item_ids": [
@@ -30241,10 +30306,11 @@
       "58927d96a9da579c",
       "bd104b5469e187f4",
       "ac71708e408ada41",
-      "f94249322baab608"
+      "f94249322baab608",
+      "02b895091d002f16"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T17:37:24Z",
+    "last_item_at": "2026-12-17T23:18:00Z",
     "state": "active",
     "title": "AI · Anthropic · Let · Work",
     "topic_id": "us-politics"
@@ -30845,12 +30911,13 @@
     "created_at": "2026-12-17T20:48:47.197772Z",
     "id": "te49fceecd29f",
     "item_ids": [
-      "67237a1d419bf7d1"
+      "67237a1d419bf7d1",
+      "3fafb7165ac29cdc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T20:13:34Z",
-    "state": "pending",
-    "title": "House ethics panel refers GOP Rep. Andy Ogles for possible prosecution",
+    "last_item_at": "2026-12-17T23:06:54Z",
+    "state": "active",
+    "title": "Andy · Ogles · House · Ethics",
     "topic_id": "us-politics"
   },
   {
@@ -31082,6 +31149,18 @@
     "state": "pending",
     "title": "Scaling a coordinated response to critical vulnerabilities",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-17T23:37:32.529306Z",
+    "id": "te69721c41998",
+    "item_ids": [
+      "9856517398c022d8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T00:17:40Z",
+    "state": "pending",
+    "title": "Google Search now forcing login after 30 results",
+    "topic_id": "jobs-market"
   },
   {
     "created_at": "2026-12-11T07:48:28.397672Z",
