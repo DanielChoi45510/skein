@@ -183,10 +183,11 @@
       "800746cf6693d48b",
       "2d7716e93421cf2e",
       "1a06fe31868245bf",
-      "ccad7bfe8c515be2"
+      "ccad7bfe8c515be2",
+      "62ebb1e762ceceab"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T10:30:00Z",
+    "last_item_at": "2026-12-17T11:16:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -390,10 +391,11 @@
       "1caa441577dab0ec",
       "e2b7efe5cf3ceca7",
       "cc55a00123934c05",
-      "5ce6c3516ce1b6db"
+      "5ce6c3516ce1b6db",
+      "43a58be2ba329e5e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T10:30:00Z",
+    "last_item_at": "2026-12-17T10:59:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -523,10 +525,11 @@
       "05815ffa1b3bbcb7",
       "bad9a7644504140d",
       "5e2301181f829889",
-      "fc932b27de49cfee"
+      "fc932b27de49cfee",
+      "bb09322a33af1905"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T10:02:20Z",
+    "last_item_at": "2026-12-17T11:25:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -571,10 +574,11 @@
       "7cacf32fe1a55f66",
       "0f48315aad1ee741",
       "dc5ed89645c74460",
-      "180e32a977605b6c"
+      "180e32a977605b6c",
+      "b6c4a91db1fff0ed"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-16T09:55:00Z",
+    "last_item_at": "2026-12-17T11:45:04Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -1551,7 +1555,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T11:12:58Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Israel · Inquiry · Oct · 7",
     "topic_id": "world-news"
   },
@@ -5088,7 +5092,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T11:36:04Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Kyiv · Drone · Incident",
     "topic_id": "world-news"
   },
@@ -8810,11 +8814,12 @@
       "b5c77317900d5421",
       "9664dc95dbab756f",
       "da385e821ffe1490",
-      "30e9812bcc418604"
+      "30e9812bcc418604",
+      "69b42227b5ce5822"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-22T15:00:00Z",
-    "state": "dormant",
+    "last_item_at": "2026-12-17T11:00:00Z",
+    "state": "active",
     "title": "Anthropic · IPO · Future · AI",
     "topic_id": "us-politics"
   },
@@ -14741,6 +14746,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T11:48:56.970096Z",
+    "id": "t6eefccb28d81",
+    "item_ids": [
+      "0e1f1c4655aa32e2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T11:00:00Z",
+    "state": "pending",
+    "title": "Rhetorical Broken Windows at 1600 Pennsylvania Avenue",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-07T20:48:35.178881Z",
     "id": "t6ef488783421",
     "item_ids": [
@@ -15212,12 +15229,13 @@
     "id": "t731383b4aa45",
     "item_ids": [
       "b659bdff53f1f00a",
-      "d8db87bca3dd2192"
+      "d8db87bca3dd2192",
+      "2243dc679931aad7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T07:52:54Z",
+    "last_item_at": "2026-12-17T10:59:20Z",
     "state": "active",
-    "title": "Trump · Epstein · Files · Minutes",
+    "title": "Epstein · Bill · Trump · Files",
     "topic_id": "world-news"
   },
   {
@@ -15368,10 +15386,11 @@
       "cd393fb2c3120de2",
       "78678b28c275c7c1",
       "279f9cc151502d56",
-      "fbe5ff319625515c"
+      "fbe5ff319625515c",
+      "705831619a1366e0"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T06:38:15Z",
+    "last_item_at": "2026-12-17T11:17:26Z",
     "state": "active",
     "title": "Trump · Epstein · Files · Bill",
     "topic_id": "us-politics"
@@ -15784,7 +15803,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T11:31:19Z",
-    "state": "active",
+    "state": "cooling",
     "title": "EU · Sanctions",
     "topic_id": "us-politics"
   },
@@ -18158,10 +18177,11 @@
       "b996710c41c46b43",
       "e397a056bd8c5c56",
       "b8eb232989ed806a",
-      "baa641c2e39002b5"
+      "baa641c2e39002b5",
+      "1e5476881abee54a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T11:32:23Z",
+    "last_item_at": "2026-12-17T11:00:00Z",
     "state": "active",
     "title": "Eisenkot · Government · Israel · Netanyahu",
     "topic_id": "world-news"
@@ -24788,7 +24808,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T10:49:31Z",
-    "state": "active",
+    "state": "cooling",
     "title": "UK stocks edge higher with financials and energy lift",
     "topic_id": "us-politics"
   },
@@ -25374,12 +25394,13 @@
     "created_at": "2026-12-16T14:48:34.691810Z",
     "id": "tc00281f6a718",
     "item_ids": [
-      "990228b4c04eb1f6"
+      "990228b4c04eb1f6",
+      "2500da76a4428dfe"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T14:21:56Z",
-    "state": "pending",
-    "title": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
+    "last_item_at": "2026-12-17T11:37:14Z",
+    "state": "active",
+    "title": "France · Survivor",
     "topic_id": "world-news"
   },
   {
@@ -25529,6 +25550,18 @@
     "last_item_at": "2026-11-29T12:58:20Z",
     "state": "pending",
     "title": "This Colorado Republican sees himself as 'low drama' and hard-working. It might have saved his job",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T11:48:56.970096Z",
+    "id": "tc195aaa7b804",
+    "item_ids": [
+      "ad6c00851d2673e2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T11:22:52Z",
+    "state": "pending",
+    "title": "Putin’s Kaliningrad ‘Buildup’",
     "topic_id": "us-politics"
   },
   {
@@ -29271,12 +29304,13 @@
       "996e5a59295ba643",
       "6db6ab3c22a94f5d",
       "fc108b25185cff87",
-      "18f4b37da6df7ff1"
+      "18f4b37da6df7ff1",
+      "86a5962fc9840d2a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T08:37:35Z",
+    "last_item_at": "2026-12-17T11:00:00Z",
     "state": "active",
-    "title": "Trump · Summit · Florida · G20",
+    "title": "Trump · G20 · Summit · Florida",
     "topic_id": "world-news"
   },
   {
@@ -29719,6 +29753,18 @@
     "last_item_at": "2026-12-14T17:55:28Z",
     "state": "pending",
     "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T11:48:56.970096Z",
+    "id": "te2b32a2af281",
+    "item_ids": [
+      "38e5efc14c86b8b7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T10:39:40Z",
+    "state": "pending",
+    "title": "EU adopts 22nd package of sanctions against Russia",
     "topic_id": "world-news"
   },
   {
@@ -31719,7 +31765,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T11:33:54Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Here’s the latest.",
     "topic_id": "us-politics"
   },
