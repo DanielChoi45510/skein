@@ -180,10 +180,11 @@
       "f135cf252fad14f7",
       "4c7c6a566588e60e",
       "838cc5bec664ce69",
-      "800746cf6693d48b"
+      "800746cf6693d48b",
+      "2d7716e93421cf2e"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T03:45:48Z",
+    "last_item_at": "2026-12-17T06:39:19Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -265,10 +266,11 @@
       "3ebb99d0e9b226c4",
       "23bdc301d02ae660",
       "fd38a9e4b96103f2",
-      "028206107b445f61"
+      "028206107b445f61",
+      "6fb7cf4f45b1d972"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T01:21:00Z",
+    "last_item_at": "2026-12-17T07:45:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -384,10 +386,11 @@
       "745242d97d5908d5",
       "407389e7725b5557",
       "1caa441577dab0ec",
-      "e2b7efe5cf3ceca7"
+      "e2b7efe5cf3ceca7",
+      "cc55a00123934c05"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T07:10:00Z",
+    "last_item_at": "2026-12-17T08:35:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -734,10 +737,11 @@
       "fa5f4abd78e1c8bd",
       "0e292b0aaf9560a1",
       "c271f05bfb95334f",
-      "6e06481c876b462d"
+      "6e06481c876b462d",
+      "5d6f406b8d9aff82"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T02:38:00Z",
+    "last_item_at": "2026-12-17T08:29:10Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -885,10 +889,11 @@
       "fab63a1bf34bedad",
       "498be24c3bb44473",
       "3e881118be2a4801",
-      "9921b19c947fe618"
+      "9921b19c947fe618",
+      "12de65fdca3e926f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T01:27:00Z",
+    "last_item_at": "2026-12-17T08:19:41Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -3520,10 +3525,11 @@
     "item_ids": [
       "1c1bbb76959afbb7",
       "abc5ddb7dbf6c145",
-      "1c1d5d7873ad40a2"
+      "1c1d5d7873ad40a2",
+      "fb982aee9c4a34cc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T18:43:12Z",
+    "last_item_at": "2026-12-17T01:39:03Z",
     "state": "active",
     "title": "UN · Chief · Guterres",
     "topic_id": "world-news"
@@ -3829,12 +3835,13 @@
       "eded6eec7dbd1fd8",
       "bd723ffb69fa57e9",
       "325b5c8bf4e9d9d6",
-      "f459d89a1ec739fc"
+      "f459d89a1ec739fc",
+      "b731392c8302bff5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T06:00:05Z",
+    "last_item_at": "2026-12-17T05:32:38Z",
     "state": "active",
-    "title": "Burnham · Europe · Britain · Brexit",
+    "title": "Burnham · Europe · Brexit · Britain",
     "topic_id": "world-news"
   },
   {
@@ -11482,12 +11489,13 @@
     "id": "t53b7ac9f2c38",
     "item_ids": [
       "b1c2bf1c258495d4",
-      "e012b07abe9e64f1"
+      "e012b07abe9e64f1",
+      "e896a0c2324eb604"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-30T15:17:42Z",
-    "state": "dormant",
-    "title": "Former Philippines President Duterte pleads not guilty to crimes against humanity at ICC",
+    "last_item_at": "2026-12-17T06:25:18Z",
+    "state": "active",
+    "title": "Cliff-hanger vote by Philippine senators to oust or acquit VP Duterte will have far-reaching impact",
     "topic_id": "us-politics"
   },
   {
@@ -15115,12 +15123,13 @@
     "created_at": "2026-12-17T05:48:41.438288Z",
     "id": "t731383b4aa45",
     "item_ids": [
-      "b659bdff53f1f00a"
+      "b659bdff53f1f00a",
+      "d8db87bca3dd2192"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T05:07:15Z",
-    "state": "pending",
-    "title": "Trump vetoes Epstein files bill minutes before deadline",
+    "last_item_at": "2026-12-17T07:52:54Z",
+    "state": "active",
+    "title": "Trump · Epstein · Files · Minutes",
     "topic_id": "world-news"
   },
   {
@@ -15664,6 +15673,18 @@
     "last_item_at": "2026-12-16T18:52:00Z",
     "state": "pending",
     "title": "Opinion | Europe’s New Liability Regime Is a Threat to Americans",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T08:48:37.377451Z",
+    "id": "t771c034f6338",
+    "item_ids": [
+      "4fc896f1898475df"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T07:58:48Z",
+    "state": "pending",
+    "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
     "topic_id": "world-news"
   },
   {
@@ -17825,12 +17846,13 @@
     "created_at": "2026-12-16T16:48:45.847301Z",
     "id": "t886ea2e42742",
     "item_ids": [
-      "ec20092f3711ddfa"
+      "ec20092f3711ddfa",
+      "33fc79bcfaded0d3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T16:00:35Z",
+    "last_item_at": "2026-12-17T08:45:17Z",
     "state": "active",
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "title": "Gemini · Titanium · Frontier",
     "topic_id": "ai-news"
   },
   {
@@ -18824,6 +18846,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T08:48:37.377451Z",
+    "id": "t919cd9104302",
+    "item_ids": [
+      "7483a7d68665321f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T04:08:35Z",
+    "state": "pending",
+    "title": "House approves short-term extension of divisive national security surveillance measure",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-14T17:48:24.488596Z",
     "id": "t91aa409047dc",
     "item_ids": [
@@ -18994,6 +19028,18 @@
     "state": "pending",
     "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-17T08:48:37.377451Z",
+    "id": "t9282b2b609ef",
+    "item_ids": [
+      "571eb4015a372e2e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T18:09:42Z",
+    "state": "pending",
+    "title": "Russia accused of using AI to lure foreigners into Ukraine war",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-26T11:48:42.917402Z",
@@ -20129,7 +20175,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T08:40:09Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Gulf · Markets · Saudi-Houthi · Weigh",
     "topic_id": "world-news"
   },
@@ -21481,10 +21527,11 @@
       "7c84f9a0691554b3",
       "207dc34dae356e0c",
       "7031f1dfb14ae7ca",
-      "f58431fd7214f28e"
+      "f58431fd7214f28e",
+      "53bf9b8723c4faaa"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T18:12:26Z",
+    "last_item_at": "2026-12-17T05:02:42Z",
     "state": "active",
     "title": "Jensen · Huang · CEO · Nvidia",
     "topic_id": "us-politics"
@@ -24398,12 +24445,13 @@
     "created_at": "2026-12-17T06:48:52.715125Z",
     "id": "tb9dc977eb24e",
     "item_ids": [
-      "d913354316baa413"
+      "d913354316baa413",
+      "0b196c5965b3edb6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T06:05:08Z",
-    "state": "pending",
-    "title": "Former fighter pilot extradited from Australia to face charges in US",
+    "last_item_at": "2026-12-17T06:48:50Z",
+    "state": "active",
+    "title": "Extradited · Australia",
     "topic_id": "world-news"
   },
   {
@@ -25021,6 +25069,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T08:48:37.377451Z",
+    "id": "tbe49d7c5c8a7",
+    "item_ids": [
+      "462d34fbf85d1a1f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-16T22:59:15Z",
+    "state": "pending",
+    "title": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tbe7dbb91c658",
     "item_ids": [
@@ -25151,6 +25211,18 @@
     "state": "pending",
     "title": "AI Can Keep Americans Safer",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T08:48:37.377451Z",
+    "id": "tbfb705c69f3c",
+    "item_ids": [
+      "68c64662c58e9dbe"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T05:04:16Z",
+    "state": "pending",
+    "title": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-16T14:48:34.691810Z",
@@ -25835,6 +25907,18 @@
     "last_item_at": "2026-12-08T12:00:00Z",
     "state": "pending",
     "title": "The 10 Best Movies of 2026",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T08:48:37.377451Z",
+    "id": "tc664059c8c90",
+    "item_ids": [
+      "39f46c88bd5eb28d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T08:00:00Z",
+    "state": "pending",
+    "title": "The Defamation Case Involving E. Jean Carroll",
     "topic_id": "world-news"
   },
   {
@@ -29016,12 +29100,13 @@
       "a5bd7a3009384605",
       "996e5a59295ba643",
       "6db6ab3c22a94f5d",
-      "fc108b25185cff87"
+      "fc108b25185cff87",
+      "18f4b37da6df7ff1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T20:00:00Z",
+    "last_item_at": "2026-12-17T08:37:35Z",
     "state": "active",
-    "title": "Trump · G20 · Summit · Florida",
+    "title": "Trump · Summit · Florida · G20",
     "topic_id": "world-news"
   },
   {
@@ -32515,12 +32600,13 @@
       "d5caccf9f9dcd52c",
       "acb31509a2140c39",
       "f6012a0bd05bcfa5",
-      "467bc58d70ef1a1a"
+      "467bc58d70ef1a1a",
+      "5e8567b56551e239"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T10:01:50Z",
+    "last_item_at": "2026-12-17T05:01:07Z",
     "state": "active",
-    "title": "Netanyahu · Eisenkot · Israel · Government",
+    "title": "Israel · Eisenkot · Government · Netanyahu",
     "topic_id": "us-politics"
   },
   {
