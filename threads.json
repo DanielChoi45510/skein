@@ -916,10 +916,12 @@
       "752a9be50b0a86a2",
       "2f28b67a4ce79805",
       "cd8b18c5bc775b39",
-      "01b3e491ef5b47c6"
+      "01b3e491ef5b47c6",
+      "05249219441f2a5c",
+      "ec0605628ad1dd54"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T12:00:00Z",
+    "last_item_at": "2026-12-17T14:57:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -1573,6 +1575,18 @@
     "last_item_at": "2026-12-14T11:12:58Z",
     "state": "cooling",
     "title": "Israel · Inquiry · Oct · 7",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T15:48:36.064255Z",
+    "id": "t050a4e3e6daf",
+    "item_ids": [
+      "c63697d27503d63e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T15:12:00Z",
+    "state": "pending",
+    "title": "Israel Debates Its Position in Syria After Errant Strike Kills U.N. Troops",
     "topic_id": "world-news"
   },
   {
@@ -3315,6 +3329,18 @@
     "last_item_at": "2026-12-16T17:37:46Z",
     "state": "pending",
     "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T15:48:36.064255Z",
+    "id": "t124f1e9fb80f",
+    "item_ids": [
+      "87e943aff9ebfb0b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T14:36:25Z",
+    "state": "pending",
+    "title": "Evan Gershkovich to Join The Atlantic",
     "topic_id": "world-news"
   },
   {
@@ -11634,12 +11660,13 @@
     "item_ids": [
       "b1c2bf1c258495d4",
       "e012b07abe9e64f1",
-      "e896a0c2324eb604"
+      "e896a0c2324eb604",
+      "622caa5e362cde12"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T06:25:18Z",
+    "last_item_at": "2026-12-17T14:26:11Z",
     "state": "active",
-    "title": "Cliff-hanger vote by Philippine senators to oust or acquit VP Duterte will have far-reaching impact",
+    "title": "Duterte · Philippines",
     "topic_id": "us-politics"
   },
   {
@@ -17609,6 +17636,18 @@
     "state": "pending",
     "title": "Russia grasps US offer on European security to revive old demands",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-17T15:48:36.064255Z",
+    "id": "t8441b4e40762",
+    "item_ids": [
+      "c03b58b9dc11b197"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-17T15:48:36.064255Z",
+    "state": "pending",
+    "title": "Inhalers for chronic obstructive pulmonary disease (COPD): how do dual treatments compare?",
+    "topic_id": "health-wellbeing"
   },
   {
     "created_at": "2026-12-13T23:48:40.344991Z",
@@ -27103,6 +27142,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T15:48:36.064255Z",
+    "id": "tcd0640c60308",
+    "item_ids": [
+      "5fecc9d7a6dd8665"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T15:00:00Z",
+    "state": "pending",
+    "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-29T18:48:32.824192Z",
     "id": "tcd4b965593c8",
     "item_ids": [
@@ -31400,10 +31451,11 @@
       "31abda907e172cbb",
       "7019ddb885a084ef",
       "8040a8e991e086b3",
-      "b3cf88b7534f25eb"
+      "b3cf88b7534f25eb",
+      "e95ab852d8d017fd"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-17T13:07:14Z",
+    "last_item_at": "2026-12-17T15:21:38Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
