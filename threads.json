@@ -4295,6 +4295,18 @@
     "topic_id": "jobs-market"
   },
   {
+    "created_at": "2026-12-17T16:48:42.526394Z",
+    "id": "t19c7c790273f",
+    "item_ids": [
+      "2d5691fa8074f856"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T14:24:41Z",
+    "state": "pending",
+    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-14T16:48:40.785192Z",
     "id": "t19d5d8157c82",
     "item_ids": [
@@ -9844,6 +9856,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T16:48:42.526394Z",
+    "id": "t43e7451797ee",
+    "item_ids": [
+      "1965aa1885b3f682"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T15:22:17Z",
+    "state": "pending",
+    "title": "Stray dogs a growing menace in Egypt as human and canine populations rise",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-06T11:48:52.466672Z",
     "id": "t43fee73231de",
     "item_ids": [
@@ -10967,6 +10991,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-17T16:48:42.526394Z",
+    "id": "t4d930aa2559e",
+    "item_ids": [
+      "a51005d4b56c11fa"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T13:16:08Z",
+    "state": "pending",
+    "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-07T14:48:46.487906Z",
     "id": "t4dd29055a345",
     "item_ids": [
@@ -11744,7 +11780,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T15:57:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "U.K · Russia · Burnham-Macron · Call",
     "topic_id": "world-news"
   },
@@ -14588,12 +14624,13 @@
       "28f5aaf2ca39de77",
       "0a1fb5a12a24206a",
       "dcf8cd8300d06b01",
-      "86c0eeeb919faf43"
+      "86c0eeeb919faf43",
+      "f932f65143eaf670"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T00:36:19Z",
+    "last_item_at": "2026-12-17T16:25:06Z",
     "state": "active",
-    "title": "Chinese · Car · Ban · House",
+    "title": "Car · Chinese · Ban · House",
     "topic_id": "us-politics"
   },
   {
@@ -15006,7 +15043,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T16:26:47Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Senegal · Migrant · Boat · Mauritania",
     "topic_id": "world-news"
   },
@@ -15529,10 +15566,11 @@
       "fbe5ff319625515c",
       "705831619a1366e0",
       "cce5e86fb37bc7eb",
-      "2773722e85e75f5f"
+      "2773722e85e75f5f",
+      "886ac5c51972b7e3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T14:15:01Z",
+    "last_item_at": "2026-12-17T16:08:21Z",
     "state": "active",
     "title": "Epstein · Bill · Trump · Files",
     "topic_id": "us-politics"
@@ -18370,10 +18408,11 @@
       "7f7303663a1daad7",
       "6db1dc52f129ad0b",
       "6b513459c90787f6",
-      "f19952e07e0b47a3"
+      "f19952e07e0b47a3",
+      "054236011b0f90ba"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T16:10:34Z",
+    "last_item_at": "2026-12-17T15:50:33Z",
     "state": "active",
     "title": "Cosmic · Galaxy · Nebula",
     "topic_id": "world-news"
@@ -18882,6 +18921,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-17T16:48:42.526394Z",
+    "id": "t8f6d76389834",
+    "item_ids": [
+      "2256738549fa19d5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T16:00:10Z",
+    "state": "pending",
+    "title": "Why Are Blue States Leaving Education Dollars on the Table? Secretary McMahon Blames the Teachers’ Unions",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-14T15:48:28.893016Z",
     "id": "t8f9398472db4",
     "item_ids": [
@@ -19219,6 +19270,18 @@
     "state": "pending",
     "title": "datasette-mcp 0.4",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-17T16:48:42.526394Z",
+    "id": "t91dcbeb05e35",
+    "item_ids": [
+      "47904b30d75cbf6c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T16:38:34Z",
+    "state": "pending",
+    "title": "First ever climate loss and damage funds handed to five countries",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-12T12:48:30.460213Z",
@@ -21392,6 +21455,30 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-17T16:48:42.526394Z",
+    "id": "ta251e60c027d",
+    "item_ids": [
+      "8c68e8d3aef34f85"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T16:41:23Z",
+    "state": "pending",
+    "title": "Bootleggers, Baptists, and Chilean Salmon",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-17T16:48:42.526394Z",
+    "id": "ta2896ac7a4d3",
+    "item_ids": [
+      "540367b57bac469b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T08:43:04Z",
+    "state": "pending",
+    "title": "Taiwan's Kinmen islands, a Cold War relic on the frontline with China",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-04T15:48:46.825284Z",
     "id": "ta28d0fe08a4e",
     "item_ids": [
@@ -22590,7 +22677,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T16:03:29Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Nobel · Chair · Peace · Prize",
     "topic_id": "world-news"
   },
@@ -26627,6 +26714,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-17T16:48:42.526394Z",
+    "id": "tc8df4f718824",
+    "item_ids": [
+      "3cc65c8b84abeae1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T16:18:47Z",
+    "state": "pending",
+    "title": "Kamala Harris Calls for $25 Minimum Wage as She Weighs 2028 Run",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-16T18:48:38.211325Z",
     "id": "tc914c9ad2aeb",
     "item_ids": [
@@ -28486,7 +28585,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-03T16:11:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Progressive Policies Drive Out State Residents",
     "topic_id": "world-news"
   },
@@ -31452,10 +31551,11 @@
       "7019ddb885a084ef",
       "8040a8e991e086b3",
       "b3cf88b7534f25eb",
-      "e95ab852d8d017fd"
+      "e95ab852d8d017fd",
+      "e4918a1a2b6aadb4"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-17T15:21:38Z",
+    "last_item_at": "2026-12-17T16:19:42Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
