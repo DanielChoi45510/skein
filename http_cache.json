@@ -16,15 +16,15 @@
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain": {
-    "etag": "W/\"9ec6-q9VP0jIN5fM2nsr1iS7etZ96+WE\"",
+    "etag": "W/\"9eec-VVZVdaCun6bgh88oSPwcNOEf5Uo\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSOpinion": {
-    "etag": "W/\"f312-hfCQSCmvcu62naqiCb3x4pFFQc8\"",
+    "etag": "W/\"f312-ZmVQGzJT5V8e64APxboWZYIZ7SY\"",
     "last_modified": null
   },
   "https://feeds.content.dowjones.io/public/rss/RSSWorldNews": {
-    "etag": "W/\"d47c-4xAhDbaLAaTFD+Ebsp1jKTy5n6M\"",
+    "etag": "W/\"d47c-a05fyNiRkWjyiPm386VtnY9s0iM\"",
     "last_modified": null
   },
   "https://fivebooks.com/feed/": {
@@ -32,11 +32,11 @@
     "last_modified": "Wed, 16 Dec 2026 19:38:00 GMT"
   },
   "https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss": {
-    "etag": "W/\"b467-ggV+wFClJVVjy6mlMPuPGZfONFM\"",
+    "etag": "W/\"b461-8dlmKHOr1UU9VoZX/ECp9GuXux8\"",
     "last_modified": null
   },
   "https://flipboard.com/@associatedpress/u.s.-news-lhl4uphvz.rss": {
-    "etag": "W/\"b59e-5qb9TtfSMfJYGBk1HaRTfAIAQYo\"",
+    "etag": "W/\"b598-TmSX24oVhc+DWkbiBBcLRrtdoqw\"",
     "last_modified": null
   },
   "https://hnrss.org/frontpage?points=200": {
@@ -85,10 +85,10 @@
   },
   "https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html": {
     "etag": null,
-    "last_modified": "Thu, 17 Dec 2026 00:48:59 GMT"
+    "last_modified": "Thu, 17 Dec 2026 00:56:31 GMT"
   },
   "https://www.oneusefulthing.org/feed": {
-    "etag": "W/\"e16f5-gwcsYEg7p8XKio8zdWK704OHecQ\"",
+    "etag": "W/\"e16f5-L/YtgQOHHYx5dI8E+n3s5Tac5gA\"",
     "last_modified": null
   },
   "https://www.rtings.com/latest-rss.xml": {
@@ -108,11 +108,11 @@
     "last_modified": null
   },
   "https://www.theverge.com/rss/installer-newsletter/index.xml": {
-    "etag": "W/\"566536a11e811a857ae1eec84844f1a6\"",
+    "etag": "W/\"0160f75f279ffa4433493c78a9772ef0\"",
     "last_modified": null
   },
   "https://www.theverge.com/rss/reviews/index.xml": {
-    "etag": "W/\"dd7219b186ddb23cd07a66cbd8795db7\"",
+    "etag": "W/\"9ec9659d8497c1349bfc43f6c81c81b3\"",
     "last_modified": null
   }
 }
