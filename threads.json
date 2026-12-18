@@ -792,10 +792,11 @@
       "4d369612e1491556",
       "7da410730ade4f0a",
       "83671cc83ba8f403",
-      "86d0c787967a3ee2"
+      "86d0c787967a3ee2",
+      "72d3d7387101c8b6"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T10:00:32Z",
+    "last_item_at": "2026-12-18T11:06:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -6341,6 +6342,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-18T11:23:18.344273Z",
+    "id": "t286687bf13f9",
+    "item_ids": [
+      "c7f386afd3cc1cfc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T11:00:00Z",
+    "state": "pending",
+    "title": "An Independent Federal Reserve Still Needs Accountability",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-10T12:48:46.258708Z",
     "id": "t28863e27d2e0",
     "item_ids": [
@@ -8968,6 +8981,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-18T11:23:18.344273Z",
+    "id": "t3a55c740c9eb",
+    "item_ids": [
+      "b7038ab18c896798"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T11:00:00Z",
+    "state": "pending",
+    "title": "On the Kennedy Center Honors",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-07T06:48:43.456946Z",
     "id": "t3a997916d58d",
     "item_ids": [
@@ -9704,6 +9729,18 @@
     "last_item_at": "2026-12-01T06:00:00Z",
     "state": "pending",
     "title": "What We Got Wrong in November",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T11:23:18.344273Z",
+    "id": "t404e9a453b54",
+    "item_ids": [
+      "8acb64a8065221de"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T11:00:00Z",
+    "state": "pending",
+    "title": "Avengers: Doomsday — An Oligarchs’ Convention",
     "topic_id": "us-politics"
   },
   {
@@ -14293,12 +14330,13 @@
       "35ad81329d676649",
       "d43a655684371b68",
       "66571e24bc4cfdd1",
-      "4f914e949af92342"
+      "4f914e949af92342",
+      "6105819626ab3b48"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T10:02:21Z",
+    "last_item_at": "2026-12-18T11:00:00Z",
     "state": "active",
-    "title": "Nvidia · Five · Questions · Scandal",
+    "title": "Nvidia · Scandal · Five · Lutnick",
     "topic_id": "us-politics"
   },
   {
@@ -16117,7 +16155,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T11:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Funding · Bill · Congress",
     "topic_id": "us-politics"
   },
@@ -17146,7 +17184,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T11:21:45Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Venezuela pardons more than 1,000 people detained over political protests",
     "topic_id": "world-news"
   },
@@ -22660,10 +22698,11 @@
       "20db867a661cb205",
       "c0811c3c14ea8dd4",
       "83ac0e85f5698d3f",
-      "f00135da250651c5"
+      "f00135da250651c5",
+      "23057392d4ffaa89"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T09:02:15Z",
+    "last_item_at": "2026-12-18T11:00:19Z",
     "state": "active",
     "title": "CEO · Jensen · Huang · Nvidia",
     "topic_id": "us-politics"
@@ -30703,12 +30742,13 @@
       "bd104b5469e187f4",
       "ac71708e408ada41",
       "f94249322baab608",
-      "02b895091d002f16"
+      "02b895091d002f16",
+      "8055e088cdf62718"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T23:18:00Z",
+    "last_item_at": "2026-12-18T11:00:00Z",
     "state": "active",
-    "title": "AI · Anthropic · Let · Work",
+    "title": "Anthropic · Let · AI · Work",
     "topic_id": "us-politics"
   },
   {
