@@ -425,10 +425,12 @@
       "71acdb406f1b575a",
       "d0e19ae0a2c0a513",
       "43db96f86a58cdf2",
-      "fb84d5e435f272c5"
+      "fb84d5e435f272c5",
+      "f8c10527527bd652",
+      "39ac687c07bb1bfc"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T14:00:04Z",
+    "last_item_at": "2026-12-18T16:35:25Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -6026,6 +6028,18 @@
     "topic_id": "health-training"
   },
   {
+    "created_at": "2026-12-18T16:49:03.211367Z",
+    "id": "t2520d1e932c8",
+    "item_ids": [
+      "32a938a4db501dbb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T15:52:14Z",
+    "state": "pending",
+    "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-27T17:48:40.558263Z",
     "id": "t2525e300730e",
     "item_ids": [
@@ -7411,6 +7425,18 @@
     "state": "pending",
     "title": "A Fight Over Money Is Pitting Europe’s Past Against Its Future",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T16:49:03.211367Z",
+    "id": "t2eea780fd342",
+    "item_ids": [
+      "bd9f7436b623e6aa"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T15:53:15Z",
+    "state": "pending",
+    "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-11T13:48:33.255414Z",
@@ -9253,12 +9279,13 @@
       "ce0c98a827578a5a",
       "8b6bea70855d0bf4",
       "4728800166a2b7d7",
-      "f57839576a47b005"
+      "f57839576a47b005",
+      "44afb845c002f74f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T15:14:28Z",
+    "last_item_at": "2026-12-18T16:16:42Z",
     "state": "active",
-    "title": "Senate · Government · Bill · Shutdown",
+    "title": "Senate · Bill · Government · Shutdown",
     "topic_id": "us-politics"
   },
   {
@@ -9997,7 +10024,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T16:32:52Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Is the Christmas Story About Immigration?",
     "topic_id": "world-news"
   },
@@ -12295,12 +12322,14 @@
       "95da0fde7d56c751",
       "a913764b1be35e0f",
       "bee434900b5ec6c4",
-      "6787b7db3b94e615"
+      "6787b7db3b94e615",
+      "7f5da9bdb51d65f6",
+      "d5f66f509930544b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T00:00:00Z",
-    "state": "cooling",
-    "title": "Gemini · Google · 4 · Neon",
+    "last_item_at": "2026-12-18T16:00:00Z",
+    "state": "active",
+    "title": "Gemini · 4 · Google · Neon",
     "topic_id": "ai-news"
   },
   {
@@ -13444,10 +13473,11 @@
       "55fc62274a1356a0",
       "4c0036e1229cb19f",
       "a9e79e8ade0e8634",
-      "87588e29dd0215bb"
+      "87588e29dd0215bb",
+      "59a3bc9939b05d6b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T17:00:00Z",
+    "last_item_at": "2026-12-18T08:00:00Z",
     "state": "active",
     "title": "OpenAI · ChatGPT · AI · Interventions",
     "topic_id": "ai-news"
@@ -14431,12 +14461,13 @@
       "d43a655684371b68",
       "66571e24bc4cfdd1",
       "4f914e949af92342",
-      "6105819626ab3b48"
+      "6105819626ab3b48",
+      "ec66f3f6c8e8e628"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T11:00:00Z",
+    "last_item_at": "2026-12-18T16:42:14Z",
     "state": "active",
-    "title": "Nvidia · Scandal · Five · Lutnick",
+    "title": "Nvidia · Howard · Scandal · Lutnick",
     "topic_id": "us-politics"
   },
   {
@@ -16200,12 +16231,13 @@
       "7db8f2d20cda80d2",
       "d2aa1579b2d93070",
       "f3b28a96b0ba8f40",
-      "1b6b0a0033f4981a"
+      "1b6b0a0033f4981a",
+      "cca1634283838367"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T15:26:52Z",
+    "last_item_at": "2026-12-18T16:17:20Z",
     "state": "active",
-    "title": "Epstein · Bill · Veto · Trump",
+    "title": "Epstein · Veto · Bill · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -18697,11 +18729,12 @@
     "item_ids": [
       "c38d64c0173f94d5",
       "ed8565833f04ee14",
-      "40ffaa0deb1f5a0d"
+      "40ffaa0deb1f5a0d",
+      "a27f65b2d1c1e2eb"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-20T23:58:00Z",
-    "state": "dormant",
+    "last_item_at": "2026-12-18T16:00:06Z",
+    "state": "active",
     "title": "U.S · Measles",
     "topic_id": "world-news"
   },
@@ -27034,12 +27067,13 @@
     "item_ids": [
       "d249f29e6a0dbd95",
       "ff50d710f52b1bf3",
-      "26fdd0227e78641b"
+      "26fdd0227e78641b",
+      "1401b8a6c624a25b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T15:28:31Z",
+    "last_item_at": "2026-12-18T16:48:00Z",
     "state": "active",
-    "title": "House · Lords",
+    "title": "Burnham · Abolish · House · Lords",
     "topic_id": "world-news"
   },
   {
@@ -28422,12 +28456,13 @@
       "3c8bd49014502bb3",
       "50ae360832f8f707",
       "b4d06c6113855fc6",
-      "e7d6d27b5c35ae8a"
+      "e7d6d27b5c35ae8a",
+      "d8188fb11046ec74"
     ],
     "kind": "question",
-    "last_item_at": "2026-12-11T18:05:31Z",
+    "last_item_at": "2026-12-18T16:44:56Z",
     "state": "active",
-    "title": "Measles · United · States",
+    "title": "U.S · Measles · United · States",
     "topic_id": "health-wellbeing"
   },
   {
@@ -29668,6 +29703,19 @@
     "last_item_at": "2026-12-13T18:53:00Z",
     "state": "cooling",
     "title": "Fed · Inflation",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T16:49:03.211367Z",
+    "id": "td6e80d1a44a2",
+    "item_ids": [
+      "caa31df8d433583b",
+      "686831d839fc651d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T16:37:27Z",
+    "state": "active",
+    "title": "The New Anti-Netanyahu Coalition",
     "topic_id": "us-politics"
   },
   {
@@ -30978,7 +31026,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T16:32:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Big · Green · Defeat",
     "topic_id": "us-politics"
   },
@@ -32836,10 +32884,11 @@
       "b5e59a9430446700",
       "d46299d1b688c5ac",
       "d75f274cffda1c96",
-      "a7e51fa21d150bd0"
+      "a7e51fa21d150bd0",
+      "6ffe9e7b4c2cae36"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-18T15:13:28Z",
+    "last_item_at": "2026-12-18T16:15:00Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
