@@ -803,10 +803,11 @@
       "83671cc83ba8f403",
       "86d0c787967a3ee2",
       "72d3d7387101c8b6",
-      "cd6bb2b83ce0dea3"
+      "cd6bb2b83ce0dea3",
+      "cfd80d526e6cb3b8"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T13:01:59Z",
+    "last_item_at": "2026-12-18T17:34:15Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -1443,10 +1444,11 @@
       "db7991a15a0a4134",
       "5f4051c8cd1e5e3a",
       "78c14a08fe522e1b",
-      "52f4e92bae2ebd85"
+      "52f4e92bae2ebd85",
+      "f28783c364084b50"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T10:04:38Z",
+    "last_item_at": "2026-12-18T17:27:15Z",
     "state": "active",
     "title": "JD · Vance · 2028",
     "topic_id": "us-politics"
@@ -5326,11 +5328,12 @@
     "item_ids": [
       "18c19570a448aee2",
       "7ec12c4476713659",
-      "6d7fc51d74b17b1c"
+      "6d7fc51d74b17b1c",
+      "6ade1dedc261d855"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T12:30:00Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-18T17:11:59Z",
+    "state": "active",
     "title": "2026 · Photos",
     "topic_id": "world-news"
   },
@@ -7449,6 +7452,18 @@
     "state": "pending",
     "title": "New Study Offers Hope Some Metastatic Breast Cancer Patients Can Stop Treatment",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-12-18T17:42:33.400963Z",
+    "id": "t2ef6624bcc9d",
+    "item_ids": [
+      "048797806f15a804"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T03:26:32Z",
+    "state": "pending",
+    "title": "My first hardware project in Shenzhen",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -11127,12 +11142,13 @@
       "b6c68af093884b63",
       "ead2cf91afc4a0ad",
       "74e08b0be6260093",
-      "8b30f94dad496823"
+      "8b30f94dad496823",
+      "4c095a83e0b7cf1c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T13:03:38Z",
+    "last_item_at": "2026-12-18T17:09:40Z",
     "state": "active",
-    "title": "Turning · Point · post-Trump",
+    "title": "Turning · Point · post-Trump · USA",
     "topic_id": "us-politics"
   },
   {
@@ -12324,12 +12340,13 @@
       "bee434900b5ec6c4",
       "6787b7db3b94e615",
       "7f5da9bdb51d65f6",
-      "d5f66f509930544b"
+      "d5f66f509930544b",
+      "b0a6136f371984b2"
     ],
     "kind": "story",
     "last_item_at": "2026-12-18T16:00:00Z",
     "state": "active",
-    "title": "Gemini · 4 · Google · Neon",
+    "title": "Gemini · 4 · Google · Antigravity",
     "topic_id": "ai-news"
   },
   {
@@ -13125,12 +13142,13 @@
     "item_ids": [
       "699859a80f98f8df",
       "93a2f522ecf6d4e9",
-      "7d4d9ecdf3e68684"
+      "7d4d9ecdf3e68684",
+      "fac4abea06e12d06"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T13:00:03Z",
+    "last_item_at": "2026-12-18T17:00:22Z",
     "state": "active",
-    "title": "Conjectures · Test · Claude",
+    "title": "Anthropic · Wants · Conjectures · Claude",
     "topic_id": "ai-news"
   },
   {
@@ -13474,12 +13492,13 @@
       "4c0036e1229cb19f",
       "a9e79e8ade0e8634",
       "87588e29dd0215bb",
-      "59a3bc9939b05d6b"
+      "59a3bc9939b05d6b",
+      "88243b2551bd3a7b"
     ],
     "kind": "story",
     "last_item_at": "2026-12-18T08:00:00Z",
     "state": "active",
-    "title": "OpenAI · ChatGPT · AI · Interventions",
+    "title": "OpenAI · AI · Interventions · ChatGPT",
     "topic_id": "ai-news"
   },
   {
@@ -18054,6 +18073,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-18T17:42:33.400963Z",
+    "id": "t80bae36dcd8c",
+    "item_ids": [
+      "f7829dc1eae71e89"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T17:17:45Z",
+    "state": "pending",
+    "title": "Let’s Not Give Turkey Our Most Advanced Fighter Jets",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-06T18:48:24.012020Z",
     "id": "t80d3c59b23e7",
     "item_ids": [
@@ -18427,6 +18458,18 @@
     "state": "pending",
     "title": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T17:42:33.400963Z",
+    "id": "t83db0aedee62",
+    "item_ids": [
+      "d83a856607b58afd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T00:00:00Z",
+    "state": "pending",
+    "title": "Market beyond your means",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-29T22:48:27.244284Z",
@@ -19200,10 +19243,11 @@
       "6db1dc52f129ad0b",
       "6b513459c90787f6",
       "f19952e07e0b47a3",
-      "054236011b0f90ba"
+      "054236011b0f90ba",
+      "dd3fc2e6a56c0861"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T15:50:33Z",
+    "last_item_at": "2026-12-18T16:52:15Z",
     "state": "active",
     "title": "Cosmic · Galaxy · Nebula",
     "topic_id": "world-news"
@@ -19550,7 +19594,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T17:36:19Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "UN · Migration · Agency · Cameroon",
     "topic_id": "world-news"
   },
@@ -20558,7 +20602,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T16:49:17Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Belgium confirms raids on houses linked to DR Congo president",
     "topic_id": "world-news"
   },
@@ -21376,7 +21420,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T17:30:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Gemini · See · 4 · Builders",
     "topic_id": "ai-news"
   },
@@ -26063,6 +26107,18 @@
     "last_item_at": "2026-12-04T16:55:36Z",
     "state": "pending",
     "title": "US unveils prediction market rules for sports, war, affirming support for industry",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T17:42:33.400963Z",
+    "id": "tbb16ea261b57",
+    "item_ids": [
+      "181949b6d6aab5bf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T17:37:43Z",
+    "state": "pending",
+    "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
     "topic_id": "us-politics"
   },
   {
@@ -32445,6 +32501,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-18T17:42:33.400963Z",
+    "id": "tebfa781bbaca",
+    "item_ids": [
+      "ace30183eba7961e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T14:10:45Z",
+    "state": "pending",
+    "title": "Contabo got pwned. How bad is it? They'd like to know too",
+    "topic_id": "jobs-market"
+  },
+  {
     "created_at": "2026-11-23T17:48:41.578622Z",
     "id": "tec0908083187",
     "item_ids": [
@@ -33307,6 +33375,18 @@
     "state": "pending",
     "title": "Outrage Over Another Cruel ICE Tactic",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T17:42:33.400963Z",
+    "id": "tf0663a74444a",
+    "item_ids": [
+      "43e4efa5b19c5383"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T15:48:04Z",
+    "state": "pending",
+    "title": "Superb England take charge of first Test in SA",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-15T08:48:38.884939Z",
