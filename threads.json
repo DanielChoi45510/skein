@@ -414,10 +414,11 @@
       "05ed8ff0ab74bbd3",
       "13ec978ea629ad05",
       "3e74acde7fd80dd5",
-      "71cea9495558cc71"
+      "71cea9495558cc71",
+      "71acdb406f1b575a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T03:04:31Z",
+    "last_item_at": "2026-12-18T07:18:47Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -4409,12 +4410,13 @@
     "created_at": "2026-12-16T03:48:46.392891Z",
     "id": "t19a5f1225505",
     "item_ids": [
-      "65720a434934509b"
+      "65720a434934509b",
+      "6589c29adfdfca7a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T21:02:43Z",
-    "state": "pending",
-    "title": "Ask HN: Is Hacker News getting slower?",
+    "last_item_at": "2026-12-18T04:55:30Z",
+    "state": "active",
+    "title": "The Hacker News community in your city",
     "topic_id": "jobs-market"
   },
   {
@@ -7840,12 +7842,13 @@
       "e866670eec369780",
       "d7b26f82123f8c11",
       "3c10cfe9740f3c98",
-      "a81e6fcf570c154c"
+      "a81e6fcf570c154c",
+      "a067cfcc71d68142"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T18:57:04Z",
+    "last_item_at": "2026-12-18T05:05:05Z",
     "state": "active",
-    "title": "Israeli · Gaza · Strike · Mideast",
+    "title": "UN · Israeli · Gaza · Mideast",
     "topic_id": "world-news"
   },
   {
@@ -9623,11 +9626,12 @@
       "2a85fee8ebc07b06",
       "c77fbaa2a45479b7",
       "5caaa0a5b5449029",
-      "8170d8559061f7c0"
+      "8170d8559061f7c0",
+      "526c1d2171026e06"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-08T17:06:02Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-18T04:59:37Z",
+    "state": "active",
     "title": "Israeli · West · Bank · Attacks",
     "topic_id": "world-news"
   },
@@ -15979,12 +15983,13 @@
       "b0bb27c606e67e9d",
       "d65bcaf083662d5b",
       "af61c5dca27a36b3",
-      "2756126b2ebc0993"
+      "2756126b2ebc0993",
+      "7db8f2d20cda80d2"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T22:58:36Z",
+    "last_item_at": "2026-12-18T05:07:23Z",
     "state": "active",
-    "title": "Epstein · Trump · Veto · Bill",
+    "title": "Trump · Epstein · Veto · Bill",
     "topic_id": "us-politics"
   },
   {
@@ -18730,6 +18735,18 @@
     "state": "active",
     "title": "2026 · AI",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-18T07:48:34.507222Z",
+    "id": "t88ed6b3673aa",
+    "item_ids": [
+      "0cee751461fac69c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T22:41:04Z",
+    "state": "pending",
+    "title": "Watch: Why is the US population growing at its lowest rate in history?",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -27121,7 +27138,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T07:18:39Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Earthquake · Northwest · Kills · China",
     "topic_id": "world-news"
   },
@@ -28727,12 +28744,13 @@
     "id": "td31c801423e4",
     "item_ids": [
       "55d9b590243879c0",
-      "2a035e347c224656"
+      "2a035e347c224656",
+      "37de956e3840ffef"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T07:20:27Z",
-    "state": "cooling",
-    "title": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
+    "last_item_at": "2026-12-18T06:01:06Z",
+    "state": "active",
+    "title": "Luigi · Mangione · UnitedHealthcare · CEO",
     "topic_id": "us-politics"
   },
   {
@@ -31466,6 +31484,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-18T07:48:34.507222Z",
+    "id": "te7bd1508dcab",
+    "item_ids": [
+      "d144393c5f0ecad6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T20:30:57Z",
+    "state": "pending",
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-22T20:20:33.012568Z",
     "id": "te7fbb70efc77",
     "item_ids": [
@@ -32921,6 +32951,18 @@
     "state": "active",
     "title": "Here’s the latest.",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T07:48:34.507222Z",
+    "id": "tf11bde3bc6cc",
+    "item_ids": [
+      "a751370bb4d7c479"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T17:13:28Z",
+    "state": "pending",
+    "title": "Russia spends 54% more than planned on military in 2026",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-16T02:48:27.656526Z",
