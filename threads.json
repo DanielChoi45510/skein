@@ -191,7 +191,8 @@
       "bbcac5d1076c9c52",
       "ea520fbe6d3d1956",
       "25e6a27813b8200f",
-      "5d47e61814a89023"
+      "5d47e61814a89023",
+      "96ebbf50a8074351"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-17T21:44:32Z",
@@ -546,10 +547,12 @@
       "fc932b27de49cfee",
       "bb09322a33af1905",
       "f55fd2ec89a77779",
-      "8270729da44ed425"
+      "8270729da44ed425",
+      "79dae620c41c12e6",
+      "c3afa340cbd5fd74"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T16:53:00Z",
+    "last_item_at": "2026-12-18T02:08:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -775,10 +778,11 @@
       "2cd4a48b6dd9803b",
       "725f367b9d1dc983",
       "4d369612e1491556",
-      "7da410730ade4f0a"
+      "7da410730ade4f0a",
+      "83671cc83ba8f403"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T01:05:00Z",
+    "last_item_at": "2026-12-18T02:29:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -2958,6 +2962,18 @@
     "state": "pending",
     "title": "China, Japan, South Korea and ASEAN launch talks on digital payments across borders",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T02:48:50.223720Z",
+    "id": "t0ea4dccf73d8",
+    "item_ids": [
+      "746047c7d4a169fb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T17:24:44Z",
+    "state": "pending",
+    "title": "US Senate clears final hurdle before moving to farm bill passage vote",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-25T06:48:33.824621Z",
@@ -5683,12 +5699,13 @@
     "created_at": "2026-12-03T15:48:44.220321Z",
     "id": "t23f6602cf9da",
     "item_ids": [
-      "86836f91366cc550"
+      "86836f91366cc550",
+      "0671df984a6deb61"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-03T15:03:18Z",
-    "state": "dormant",
-    "title": "Trump Administration Urges California Not to Ban Quartz Countertops",
+    "last_item_at": "2026-12-18T02:22:03Z",
+    "state": "active",
+    "title": "California · Ban · Quartz",
     "topic_id": "us-politics"
   },
   {
@@ -10852,10 +10869,11 @@
     "id": "t4b32f9904c63",
     "item_ids": [
       "b6c68af093884b63",
-      "ead2cf91afc4a0ad"
+      "ead2cf91afc4a0ad",
+      "74e08b0be6260093"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T05:05:48Z",
+    "last_item_at": "2026-12-18T02:30:34Z",
     "state": "active",
     "title": "Turning · Point",
     "topic_id": "us-politics"
@@ -11848,12 +11866,13 @@
     "created_at": "2026-12-17T03:48:42.498144Z",
     "id": "t5334b79d2aff",
     "item_ids": [
-      "b5b5c68c3056322e"
+      "b5b5c68c3056322e",
+      "44411948d9fd1584"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T01:47:13Z",
-    "state": "pending",
-    "title": "Trump says Taiwan wasn't discussed much in his meeting with China's Xi",
+    "last_item_at": "2026-12-17T23:38:24Z",
+    "state": "active",
+    "title": "Trump · Taiwan · China",
     "topic_id": "world-news"
   },
   {
@@ -16994,6 +17013,18 @@
     "last_item_at": "2026-12-15T11:21:45Z",
     "state": "active",
     "title": "Venezuela pardons more than 1,000 people detained over political protests",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T02:48:50.223720Z",
+    "id": "t7becb5a1f695",
+    "item_ids": [
+      "3db00ee956d82545"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T00:56:39Z",
+    "state": "pending",
+    "title": "FIFA announces Netflix wins US broadcast rights to the 2030 and 2034 men's World Cups",
     "topic_id": "world-news"
   },
   {
@@ -22230,12 +22261,13 @@
       "bbe95ed972dea5b1",
       "cc122966e02d370b",
       "4a9b7969547b01c8",
-      "d41e5ee0096500b7"
+      "d41e5ee0096500b7",
+      "364a30ce261139c1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T09:06:10Z",
+    "last_item_at": "2026-12-18T02:45:31Z",
     "state": "active",
-    "title": "Trump · Judge · Administration · Blocks",
+    "title": "Judge · Administration · Trump · Blocks",
     "topic_id": "us-politics"
   },
   {
@@ -23273,6 +23305,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-18T02:48:50.223720Z",
+    "id": "tab2bab5c7452",
+    "item_ids": [
+      "c41d86ee81b3d26e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T23:02:38Z",
+    "state": "pending",
+    "title": "Ukraine's Zelenskiy says European response this week was like first day of the war",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "tab5564effefd",
     "item_ids": [
@@ -23636,12 +23680,13 @@
     "created_at": "2026-12-16T05:48:37.069166Z",
     "id": "taded9c0e93a1",
     "item_ids": [
-      "3308c5d86d99bf24"
+      "3308c5d86d99bf24",
+      "2528e276c8c8dc99"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T05:01:07Z",
-    "state": "pending",
-    "title": "Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis",
+    "last_item_at": "2026-12-18T02:00:00Z",
+    "state": "active",
+    "title": "Gas · Crisis · Iran",
     "topic_id": "world-news"
   },
   {
@@ -26662,12 +26707,13 @@
     "id": "tc3ec1ea900fb",
     "item_ids": [
       "85d0c5a4a983edfb",
-      "b6aa410db677fb56"
+      "b6aa410db677fb56",
+      "9f85da13e9371d8e"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-23T21:09:37Z",
-    "state": "dormant",
-    "title": "AI · Data · Centers",
+    "last_item_at": "2026-12-18T02:01:55Z",
+    "state": "active",
+    "title": "Meta · AI · Centers · Data",
     "topic_id": "ai-news"
   },
   {
@@ -33223,6 +33269,18 @@
     "state": "dormant",
     "title": "Jensen · Huang",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T02:48:50.223720Z",
+    "id": "tf3348dfff17b",
+    "item_ids": [
+      "9cc069659788373d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T22:33:13Z",
+    "state": "pending",
+    "title": "Cuba bolsters defenses as US military surveillance intensifies",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-29T05:48:42.998340Z",
