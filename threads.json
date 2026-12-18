@@ -199,10 +199,11 @@
       "6bca3cc090479fa2",
       "aade3fd66199a540",
       "0040e202ec031757",
-      "3fc54978a37333d4"
+      "3fc54978a37333d4",
+      "0ac3e4741405618f"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T14:00:00Z",
+    "last_item_at": "2026-12-18T21:31:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -805,10 +806,11 @@
       "86d0c787967a3ee2",
       "72d3d7387101c8b6",
       "cd6bb2b83ce0dea3",
-      "cfd80d526e6cb3b8"
+      "cfd80d526e6cb3b8",
+      "42525a665c4468c8"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T17:34:15Z",
+    "last_item_at": "2026-12-18T21:32:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -1498,11 +1500,12 @@
     "id": "t03d275fe8859",
     "item_ids": [
       "eba22d39b4b00715",
-      "d6ea4783c08e2a19"
+      "d6ea4783c08e2a19",
+      "3e4f7ef562933553"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-21T16:03:26Z",
-    "state": "dormant",
+    "last_item_at": "2026-12-18T21:37:43Z",
+    "state": "active",
     "title": "Hakeem · Jeffries",
     "topic_id": "us-politics"
   },
@@ -1942,10 +1945,11 @@
       "d9b9cb61119f51d8",
       "f4e8a66222d5a2e9",
       "2378d13db00385eb",
-      "a89860375506e950"
+      "a89860375506e950",
+      "7ecbef974dffe462"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T10:03:06Z",
+    "last_item_at": "2026-12-18T20:48:00Z",
     "state": "active",
     "title": "Democrats · Don’t · Affordability · Trump",
     "topic_id": "us-politics"
@@ -10304,6 +10308,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-18T21:48:37.310031Z",
+    "id": "t438e98499fc0",
+    "item_ids": [
+      "2e1cbbba78d13ad9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T20:49:00Z",
+    "state": "pending",
+    "title": "The Lesson of Macy Gilliam’s DIY Sweater",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-14T19:48:33.737184Z",
     "id": "t4390d2fa8187",
     "item_ids": [
@@ -16870,12 +16886,13 @@
     "created_at": "2026-12-18T10:48:35.399109Z",
     "id": "t783f03be3884",
     "item_ids": [
-      "296ebe62e34b80e7"
+      "296ebe62e34b80e7",
+      "1eaff5c5e9102f9f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T10:02:05Z",
-    "state": "pending",
-    "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+    "last_item_at": "2026-12-18T21:18:24Z",
+    "state": "active",
+    "title": "Chile · Firefighters · Deadly",
     "topic_id": "world-news"
   },
   {
@@ -21497,7 +21514,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T21:06:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Tesla · Self-Driving",
     "topic_id": "world-news"
   },
@@ -30865,6 +30882,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-18T21:48:37.310031Z",
+    "id": "tdcb850b91632",
+    "item_ids": [
+      "212a0f18c34deebe"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T21:37:00Z",
+    "state": "pending",
+    "title": "France’s Government Survives No-Confidence Votes, Clearing Path for Budget",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T05:00:54.883483Z",
     "id": "tdcdd856e9c0a",
     "item_ids": [
@@ -31262,6 +31291,18 @@
     "state": "active",
     "title": "Anthropic · Let · AI · Work",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T21:48:37.310031Z",
+    "id": "tdf6babb593b4",
+    "item_ids": [
+      "7f86bc880026fc08"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T21:07:30Z",
+    "state": "pending",
+    "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-04T10:48:44.667928Z",
@@ -33185,10 +33226,11 @@
       "6ffe9e7b4c2cae36",
       "5461012167d47d6e",
       "97c625d83457c4dc",
-      "792e66e4f43c8b67"
+      "792e66e4f43c8b67",
+      "b18c07a8a277e587"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-18T20:42:33Z",
+    "last_item_at": "2026-12-18T21:34:12Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -35735,6 +35777,18 @@
     "last_item_at": "2026-12-12T17:59:33Z",
     "state": "pending",
     "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T21:48:37.310031Z",
+    "id": "tfd6d8b209b75",
+    "item_ids": [
+      "b57525ae0e210367"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T19:37:15Z",
+    "state": "pending",
+    "title": "Georgia will have to change makeup of election boards after state Supreme Court ruling",
     "topic_id": "us-politics"
   },
   {
