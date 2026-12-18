@@ -287,10 +287,11 @@
       "6fb7cf4f45b1d972",
       "4233d8c899b4e3e1",
       "c456db9f1d1ac918",
-      "77ec15be765953fa"
+      "77ec15be765953fa",
+      "1605fc1bfd854dc4"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T01:29:00Z",
+    "last_item_at": "2026-12-18T09:34:13Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -559,10 +560,11 @@
       "8270729da44ed425",
       "79dae620c41c12e6",
       "c3afa340cbd5fd74",
-      "e7fca6c17e556406"
+      "e7fca6c17e556406",
+      "264becf7d9d664d5"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T10:30:00Z",
+    "last_item_at": "2026-12-18T11:25:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -633,10 +635,11 @@
       "d26205499a70d15d",
       "f8bcca111fdf3a61",
       "ec21dce7d3f81670",
-      "80dd37159e40e508"
+      "80dd37159e40e508",
+      "350d304c6fa4503a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T10:00:19Z",
+    "last_item_at": "2026-12-18T11:58:00Z",
     "state": "active",
     "title": "Industrials (incl. aerospace & defense)",
     "topic_id": "markets"
@@ -992,10 +995,11 @@
       "46c986349185a10f",
       "02e89665364de232",
       "8949b805de8624d7",
-      "fd49570931c16749"
+      "fd49570931c16749",
+      "f7de83ae3ba68445"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-14T23:13:00Z",
+    "last_item_at": "2026-12-18T11:43:00Z",
     "state": "active",
     "title": "Real Estate",
     "topic_id": "markets"
@@ -12633,7 +12637,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T12:16:20Z",
-    "state": "active",
+    "state": "cooling",
     "title": "States · Social · Medicaid · Security",
     "topic_id": "us-politics"
   },
@@ -16055,7 +16059,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T11:30:59Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
     "topic_id": "ai-news"
   },
@@ -16098,12 +16102,13 @@
       "af61c5dca27a36b3",
       "2756126b2ebc0993",
       "7db8f2d20cda80d2",
-      "d2aa1579b2d93070"
+      "d2aa1579b2d93070",
+      "f3b28a96b0ba8f40"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T09:12:36Z",
+    "last_item_at": "2026-12-18T12:24:39Z",
     "state": "active",
-    "title": "Trump · Veto · Epstein · Bill",
+    "title": "Trump · Epstein · Bill · Veto",
     "topic_id": "us-politics"
   },
   {
@@ -17019,6 +17024,18 @@
     "state": "pending",
     "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-18T12:48:43.702694Z",
+    "id": "t7a82bfe0dd88",
+    "item_ids": [
+      "387ac498f425a55b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T12:00:00Z",
+    "state": "pending",
+    "title": "Now Everyone Talks Like Trump",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -18870,7 +18887,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T12:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "2026 · AI",
     "topic_id": "ai-news"
   },
@@ -20693,6 +20710,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-18T12:48:43.702694Z",
+    "id": "t97667a515637",
+    "item_ids": [
+      "75dd069fe9a45910"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T11:55:42Z",
+    "state": "pending",
+    "title": "Will the Pretti Murder Charges Stick?",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-14T22:32:20.128272Z",
     "id": "t97958452b12d",
     "item_ids": [
@@ -22052,6 +22081,18 @@
     "state": "pending",
     "title": "Donald Trump Remakes the G20",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T12:48:43.702694Z",
+    "id": "ta12f8272ec45",
+    "item_ids": [
+      "59bfc909d656c051"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-18T12:48:43.702694Z",
+    "state": "pending",
+    "title": "What are the benefits and risks of hands-on manual therapy (manipulation-mobilisation) for treating neck pain?",
+    "topic_id": "health-wellbeing"
   },
   {
     "created_at": "2026-12-01T09:48:48.422621Z",
@@ -26337,6 +26378,18 @@
     "last_item_at": "2026-11-23T10:02:48Z",
     "state": "pending",
     "title": "Colombia Marks 10 Years Since FARC Peace Deal: In Photos",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T12:48:43.702694Z",
+    "id": "tbe166c1bc092",
+    "item_ids": [
+      "8b2047d249acaffc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T10:43:23Z",
+    "state": "pending",
+    "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
     "topic_id": "world-news"
   },
   {
@@ -30714,6 +30767,18 @@
     "state": "pending",
     "title": "How Iraq Became the Iranian Regime’s Lifeline",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T12:48:43.702694Z",
+    "id": "tdf583e2ffc8a",
+    "item_ids": [
+      "0bfc28e6a5ff3f6d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T12:44:35Z",
+    "state": "pending",
+    "title": "German states back commission to assess possible AfD ban",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-30T16:48:37.469686Z",
