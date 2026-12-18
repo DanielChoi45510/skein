@@ -29,10 +29,11 @@
       "14a8d84bbd0d97bc",
       "f8df55302b4f6ab6",
       "8f1b6737a4f8c50e",
-      "682aee7787d9f28b"
+      "682aee7787d9f28b",
+      "b2a2e5806e914a4a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T12:30:00Z",
+    "last_item_at": "2026-12-18T10:00:07Z",
     "state": "active",
     "title": "Communication Services",
     "topic_id": "markets"
@@ -195,10 +196,12 @@
       "96ebbf50a8074351",
       "3aac243dae939fba",
       "ee4c9b698a836463",
-      "6bca3cc090479fa2"
+      "6bca3cc090479fa2",
+      "aade3fd66199a540",
+      "0040e202ec031757"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T09:45:00Z",
+    "last_item_at": "2026-12-18T10:30:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -416,10 +419,11 @@
       "13ec978ea629ad05",
       "3e74acde7fd80dd5",
       "71cea9495558cc71",
-      "71acdb406f1b575a"
+      "71acdb406f1b575a",
+      "d0e19ae0a2c0a513"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T07:18:47Z",
+    "last_item_at": "2026-12-18T10:02:40Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -554,10 +558,11 @@
       "f55fd2ec89a77779",
       "8270729da44ed425",
       "79dae620c41c12e6",
-      "c3afa340cbd5fd74"
+      "c3afa340cbd5fd74",
+      "e7fca6c17e556406"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T02:08:00Z",
+    "last_item_at": "2026-12-18T10:30:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -604,10 +609,12 @@
       "dc5ed89645c74460",
       "180e32a977605b6c",
       "b6c4a91db1fff0ed",
-      "c8d796ceb6842ca1"
+      "c8d796ceb6842ca1",
+      "0386d90b2ace605e",
+      "3e2de24b5229e3e8"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T12:02:00Z",
+    "last_item_at": "2026-12-18T10:02:12Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -784,10 +791,11 @@
       "725f367b9d1dc983",
       "4d369612e1491556",
       "7da410730ade4f0a",
-      "83671cc83ba8f403"
+      "83671cc83ba8f403",
+      "86d0c787967a3ee2"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T02:29:00Z",
+    "last_item_at": "2026-12-18T10:00:32Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -1916,12 +1924,13 @@
       "997cca4bc87dac9a",
       "d9b9cb61119f51d8",
       "f4e8a66222d5a2e9",
-      "2378d13db00385eb"
+      "2378d13db00385eb",
+      "a89860375506e950"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T23:23:00Z",
+    "last_item_at": "2026-12-18T10:03:06Z",
     "state": "active",
-    "title": "Democrats · Don’t · Need · Affordability",
+    "title": "Democrats · Don’t · Affordability · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -3264,12 +3273,13 @@
     "item_ids": [
       "b4ceb35014383039",
       "e0629089ac404c6f",
-      "0b75031b88b7fa60"
+      "0b75031b88b7fa60",
+      "a0cbc360ddc243d4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T10:00:00Z",
-    "state": "cooling",
-    "title": "Federal · Hemp · Ban · Friday",
+    "last_item_at": "2026-12-18T10:00:00Z",
+    "state": "active",
+    "title": "Federal · Friday · Hemp · Ban",
     "topic_id": "us-politics"
   },
   {
@@ -4553,6 +4563,18 @@
     "last_item_at": "2026-12-14T19:08:27Z",
     "state": "pending",
     "title": "US senator probes if firms made White House ballroom donations for favorable treatment",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T10:48:35.399109Z",
+    "id": "t1ad2eb3204f9",
+    "item_ids": [
+      "eee953b069caf596"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T10:02:44Z",
+    "state": "pending",
+    "title": "Jim McDermott, Unbending Progressive of the House, Has Died",
     "topic_id": "us-politics"
   },
   {
@@ -6161,7 +6183,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T10:00:52Z",
-    "state": "active",
+    "state": "cooling",
     "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
     "topic_id": "world-news"
   },
@@ -10200,12 +10222,14 @@
       "c8786e6f814323fb",
       "bafa804df987be1a",
       "2a1c396a2e234d97",
-      "8e600bb75ed7d754"
+      "8e600bb75ed7d754",
+      "e5aa3c96cf34f4d2",
+      "5a820edd0fe82f29"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T06:13:18Z",
+    "last_item_at": "2026-12-18T10:27:39Z",
     "state": "active",
-    "title": "Protests · Lebanese · Hezbollah · Government",
+    "title": "Lebanese · Lebanon · Government · Hezbollah",
     "topic_id": "world-news"
   },
   {
@@ -10244,12 +10268,25 @@
       "56dc70c4f66a8909",
       "8b83997a02c28f6d",
       "2b894bdb4b1c91b2",
-      "24ecd70d2f2155cb"
+      "24ecd70d2f2155cb",
+      "a561b8610f138dde"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T12:29:08Z",
+    "last_item_at": "2026-12-18T10:45:00Z",
     "state": "active",
     "title": "U.K · Inflation · BOE · Rate",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T10:48:35.399109Z",
+    "id": "t455a8b99adcb",
+    "item_ids": [
+      "746f1ab428c7e406"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T10:01:04Z",
+    "state": "pending",
+    "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
     "topic_id": "world-news"
   },
   {
@@ -14255,12 +14292,13 @@
       "8c5a9292a99057ef",
       "35ad81329d676649",
       "d43a655684371b68",
-      "66571e24bc4cfdd1"
+      "66571e24bc4cfdd1",
+      "4f914e949af92342"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T12:00:28Z",
+    "last_item_at": "2026-12-18T10:02:21Z",
     "state": "active",
-    "title": "Five · Questions · Scandal · Nvidia",
+    "title": "Nvidia · Five · Questions · Scandal",
     "topic_id": "us-politics"
   },
   {
@@ -16521,6 +16559,18 @@
     "state": "pending",
     "title": "How Revolut raises ambition without lowering the bar",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-18T10:48:35.399109Z",
+    "id": "t783f03be3884",
+    "item_ids": [
+      "296ebe62e34b80e7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T10:02:05Z",
+    "state": "pending",
+    "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -22333,6 +22383,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-18T10:48:35.399109Z",
+    "id": "ta45a6d67c141",
+    "item_ids": [
+      "aff196548a4b9a9b"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-18T10:04:17Z",
+    "state": "pending",
+    "title": "Is Venting Actually Helping You Solve That Problem?",
+    "topic_id": "health-wellbeing"
+  },
+  {
     "created_at": "2026-12-03T19:48:39.734367Z",
     "id": "ta4785295d31c",
     "item_ids": [
@@ -23115,6 +23177,18 @@
     "state": "pending",
     "title": "China to impose export controls on some legged robots, related items",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T10:48:35.399109Z",
+    "id": "ta8b7e4dcb917",
+    "item_ids": [
+      "96a76e13175f75dc"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-18T10:02:30Z",
+    "state": "pending",
+    "title": "Gary Gulman’s New Special ‘Grandiloquent’ Explores Family, Belonging and Trauma",
+    "topic_id": "health-wellbeing"
   },
   {
     "created_at": "2026-12-08T16:41:27.897804Z",
@@ -25543,7 +25617,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T09:55:26Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Gemini Decision 2: A frontier decision model",
     "topic_id": "ai-news"
   },
@@ -26504,6 +26578,18 @@
     "last_item_at": "2026-11-27T08:58:08Z",
     "state": "dormant",
     "title": "Guinea-Bissau · Military · Elections · Extending",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T10:48:35.399109Z",
+    "id": "tc0f17b2ebe4d",
+    "item_ids": [
+      "56003ebcdbb57116"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T09:59:29Z",
+    "state": "pending",
+    "title": "Poland, U.K. Hacks by Secretive Russian Agency Signal Shift",
     "topic_id": "world-news"
   },
   {
@@ -28821,12 +28907,13 @@
     "item_ids": [
       "55d9b590243879c0",
       "2a035e347c224656",
-      "37de956e3840ffef"
+      "37de956e3840ffef",
+      "207cc851db79acc7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T06:01:06Z",
+    "last_item_at": "2026-12-18T10:00:00Z",
     "state": "active",
-    "title": "Luigi · Mangione · UnitedHealthcare · CEO",
+    "title": "Luigi · Mangione · Brian · Thompson",
     "topic_id": "us-politics"
   },
   {
@@ -29312,6 +29399,18 @@
     "state": "cooling",
     "title": "Inside the Freakout Over Encryption",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T10:48:35.399109Z",
+    "id": "td6a2243e7af4",
+    "item_ids": [
+      "954ede4795eab8df"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T10:02:32Z",
+    "state": "pending",
+    "title": "Nice Sweater. Horrifying Backstory.",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-04T14:48:44.239809Z",
@@ -35135,6 +35234,18 @@
     "state": "pending",
     "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-18T10:48:35.399109Z",
+    "id": "tfec4bf274f6c",
+    "item_ids": [
+      "3dbfdd1718264403"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T10:03:00Z",
+    "state": "pending",
+    "title": "A.I. Is About to Expose Just How Much Scientific Research Is Fraudulent",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-15T22:48:30.550000Z",
