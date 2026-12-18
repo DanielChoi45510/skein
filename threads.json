@@ -192,7 +192,8 @@
       "ea520fbe6d3d1956",
       "25e6a27813b8200f",
       "5d47e61814a89023",
-      "96ebbf50a8074351"
+      "96ebbf50a8074351",
+      "3aac243dae939fba"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-17T21:44:32Z",
@@ -411,10 +412,11 @@
       "d0a79829f0d52f45",
       "05ed8ff0ab74bbd3",
       "13ec978ea629ad05",
-      "3e74acde7fd80dd5"
+      "3e74acde7fd80dd5",
+      "71cea9495558cc71"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T01:16:00Z",
+    "last_item_at": "2026-12-18T03:04:31Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -12852,12 +12854,13 @@
     "created_at": "2026-12-17T17:48:42.545178Z",
     "id": "t5a6e01f0c8cb",
     "item_ids": [
-      "699859a80f98f8df"
+      "699859a80f98f8df",
+      "93a2f522ecf6d4e9"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T00:00:00Z",
-    "state": "pending",
-    "title": "Introducing Claude Conjectures",
+    "last_item_at": "2026-12-18T03:39:31Z",
+    "state": "active",
+    "title": "Claude · Conjectures",
     "topic_id": "ai-news"
   },
   {
@@ -29288,7 +29291,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T03:05:15Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "US administration officials met with signers of AI accord on Thursday",
     "topic_id": "world-news"
   },
