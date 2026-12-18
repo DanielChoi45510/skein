@@ -279,10 +279,11 @@
       "028206107b445f61",
       "6fb7cf4f45b1d972",
       "4233d8c899b4e3e1",
-      "c456db9f1d1ac918"
+      "c456db9f1d1ac918",
+      "77ec15be765953fa"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T19:23:23Z",
+    "last_item_at": "2026-12-18T01:29:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -408,10 +409,11 @@
       "4896bd868a0aa29e",
       "d0a79829f0d52f45",
       "05ed8ff0ab74bbd3",
-      "13ec978ea629ad05"
+      "13ec978ea629ad05",
+      "3e74acde7fd80dd5"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T00:35:00Z",
+    "last_item_at": "2026-12-18T01:16:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -772,10 +774,11 @@
       "e6aefef37861c086",
       "2cd4a48b6dd9803b",
       "725f367b9d1dc983",
-      "4d369612e1491556"
+      "4d369612e1491556",
+      "7da410730ade4f0a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T22:17:00Z",
+    "last_item_at": "2026-12-18T01:05:00Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -933,10 +936,11 @@
       "05249219441f2a5c",
       "ec0605628ad1dd54",
       "e3e131de6f444ee5",
-      "cb9396dfc767aa2c"
+      "cb9396dfc767aa2c",
+      "1a649523054b12b0"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T21:33:00Z",
+    "last_item_at": "2026-12-18T01:17:00Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -10668,7 +10672,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T01:15:55Z",
-    "state": "active",
+    "state": "cooling",
     "title": "AOC · Ocasio-Cortez · Senate · Run",
     "topic_id": "us-politics"
   },
@@ -17496,7 +17500,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T01:06:58Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Data · Center",
     "topic_id": "us-politics"
   },
@@ -30019,12 +30023,13 @@
     "created_at": "2026-12-17T06:48:52.715125Z",
     "id": "tdcb2fe543ea9",
     "item_ids": [
-      "6380b927897e74af"
+      "6380b927897e74af",
+      "b387a2683e95dced"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T06:39:59Z",
-    "state": "pending",
-    "title": "Nigeria hit by nationwide blackout after power grid collapse",
+    "last_item_at": "2026-12-18T01:38:31Z",
+    "state": "active",
+    "title": "Nigeria · Blackout",
     "topic_id": "world-news"
   },
   {
