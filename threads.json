@@ -194,10 +194,11 @@
       "5d47e61814a89023",
       "96ebbf50a8074351",
       "3aac243dae939fba",
-      "ee4c9b698a836463"
+      "ee4c9b698a836463",
+      "6bca3cc090479fa2"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T21:44:32Z",
+    "last_item_at": "2026-12-18T09:45:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -5137,6 +5138,18 @@
     "state": "pending",
     "title": "American Civics Classes Are Worth Protecting",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T09:48:44.034174Z",
+    "id": "t1fa5e930eefc",
+    "item_ids": [
+      "51ad8de0c5e872dd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T09:30:00Z",
+    "state": "pending",
+    "title": "Why U.S. Allies Want Nuclear-Powered Subs",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-07T16:48:28.992100Z",
@@ -16008,12 +16021,13 @@
       "d65bcaf083662d5b",
       "af61c5dca27a36b3",
       "2756126b2ebc0993",
-      "7db8f2d20cda80d2"
+      "7db8f2d20cda80d2",
+      "d2aa1579b2d93070"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T05:07:23Z",
+    "last_item_at": "2026-12-18T09:12:36Z",
     "state": "active",
-    "title": "Trump · Epstein · Veto · Bill",
+    "title": "Trump · Veto · Epstein · Bill",
     "topic_id": "us-politics"
   },
   {
@@ -19210,7 +19224,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T09:31:57Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Nepal · Death · August · Floods",
     "topic_id": "world-news"
   },
@@ -19645,12 +19659,13 @@
       "070ce28f37e5ca94",
       "bb24dce3af26df5a",
       "f6d0fa6d29c4d849",
-      "abb97c9aa9b1cc5d"
+      "abb97c9aa9b1cc5d",
+      "e14ee8c2849f82b6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T01:00:00Z",
-    "state": "cooling",
-    "title": "U.S · Blockade · Iran · War",
+    "last_item_at": "2026-12-18T09:41:58Z",
+    "state": "active",
+    "title": "U.S · Europe · War · Iran",
     "topic_id": "world-news"
   },
   {
@@ -22582,12 +22597,13 @@
       "bfe15dc44ed61adc",
       "20db867a661cb205",
       "c0811c3c14ea8dd4",
-      "83ac0e85f5698d3f"
+      "83ac0e85f5698d3f",
+      "f00135da250651c5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T21:30:46Z",
+    "last_item_at": "2026-12-18T09:02:15Z",
     "state": "active",
-    "title": "CEO · Nvidia · Jensen · Huang",
+    "title": "CEO · Jensen · Huang · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -34900,12 +34916,13 @@
     "id": "tfcecd58467b6",
     "item_ids": [
       "e3f9e6dfd4d6f0c8",
-      "786becc16cfa681f"
+      "786becc16cfa681f",
+      "4d6b2a8983157414"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T23:28:56Z",
+    "last_item_at": "2026-12-18T09:13:17Z",
     "state": "active",
-    "title": "Sovereign · Immunity · Maduro",
+    "title": "Maduro · Sovereign · Immunity · U.S",
     "topic_id": "us-politics"
   },
   {
