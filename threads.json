@@ -2315,6 +2315,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-18T08:48:26.713455Z",
+    "id": "t0a02ecf6f346",
+    "item_ids": [
+      "2383c79a3518c7ff"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T06:09:50Z",
+    "state": "pending",
+    "title": "Iran's economy is under siege, but resisting collapse",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t0a053169ecc5",
     "item_ids": [
@@ -13984,6 +13996,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-18T08:48:26.713455Z",
+    "id": "t63ac5d1251c5",
+    "item_ids": [
+      "0e39b3a26e7c0d34"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T08:15:18Z",
+    "state": "pending",
+    "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-15T08:48:38.884939Z",
     "id": "t63b81583d598",
     "item_ids": [
@@ -17465,6 +17489,18 @@
     "last_item_at": "2026-11-23T12:36:00Z",
     "state": "dormant",
     "title": "The Morning Risk Report: Fugitives Seek New Hideouts as UAE Begins Extraditing",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T08:48:26.713455Z",
+    "id": "t7f2585fced6f",
+    "item_ids": [
+      "074df91a0597e348"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T07:44:06Z",
+    "state": "pending",
+    "title": "Nepal minister to visit Syria, Israel amid protests over peacekeeper deaths",
     "topic_id": "world-news"
   },
   {
@@ -21428,6 +21464,18 @@
     "state": "pending",
     "title": "Lina Khan’s Grand Theft Antitrust",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T08:48:26.713455Z",
+    "id": "t9d6b257e0cd6",
+    "item_ids": [
+      "906717f254ed247e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T07:41:45Z",
+    "state": "pending",
+    "title": "Japan's biggest postwar military buildup reaches factories and homes",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-02T12:48:46.699939Z",
@@ -25943,6 +25991,18 @@
     "last_item_at": "2026-11-22T17:25:20Z",
     "state": "pending",
     "title": "Binding of Isaac developer removes AI music from Repentance Plus",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-18T08:48:26.713455Z",
+    "id": "tbc63d8ef73ad",
+    "item_ids": [
+      "e80cb4a54bf6eb10"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T08:03:51Z",
+    "state": "pending",
+    "title": "Quoting Hang Xu",
     "topic_id": "ai-news"
   },
   {
@@ -31088,6 +31148,18 @@
     "last_item_at": "2026-11-30T06:00:24Z",
     "state": "pending",
     "title": "In France, to Feast Is Political",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T08:48:26.713455Z",
+    "id": "te45c3299cf5c",
+    "item_ids": [
+      "a87edf67863e5e24"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T21:56:55Z",
+    "state": "pending",
+    "title": "EXCLUSIVE: US Energy Dept proposes phasing out nuclear worker radiation protection rule",
     "topic_id": "us-politics"
   },
   {
