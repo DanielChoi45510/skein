@@ -193,7 +193,8 @@
       "25e6a27813b8200f",
       "5d47e61814a89023",
       "96ebbf50a8074351",
-      "3aac243dae939fba"
+      "3aac243dae939fba",
+      "ee4c9b698a836463"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-17T21:44:32Z",
@@ -1179,7 +1180,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T04:05:57Z",
-    "state": "active",
+    "state": "cooling",
     "title": "US signs trade deals with Vietnam and India at G20",
     "topic_id": "world-news"
   },
@@ -15231,7 +15232,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T04:15:13Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump · Putin · G20",
     "topic_id": "world-news"
   },
@@ -17865,7 +17866,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T04:14:31Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Chief · Raoni · Metuktire",
     "topic_id": "world-news"
   },
