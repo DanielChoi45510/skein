@@ -198,10 +198,11 @@
       "ee4c9b698a836463",
       "6bca3cc090479fa2",
       "aade3fd66199a540",
-      "0040e202ec031757"
+      "0040e202ec031757",
+      "3fc54978a37333d4"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T10:30:00Z",
+    "last_item_at": "2026-12-18T14:00:00Z",
     "state": "active",
     "title": "Major earnings surprises",
     "topic_id": "markets"
@@ -288,10 +289,11 @@
       "4233d8c899b4e3e1",
       "c456db9f1d1ac918",
       "77ec15be765953fa",
-      "1605fc1bfd854dc4"
+      "1605fc1bfd854dc4",
+      "37abdb5215eaa33a"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T09:34:13Z",
+    "last_item_at": "2026-12-18T13:52:00Z",
     "state": "active",
     "title": "Energy",
     "topic_id": "markets"
@@ -422,10 +424,11 @@
       "71cea9495558cc71",
       "71acdb406f1b575a",
       "d0e19ae0a2c0a513",
-      "43db96f86a58cdf2"
+      "43db96f86a58cdf2",
+      "fb84d5e435f272c5"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T13:04:53Z",
+    "last_item_at": "2026-12-18T14:00:04Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -2548,6 +2551,18 @@
     "state": "pending",
     "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T14:48:49.063888Z",
+    "id": "t0b175620b840",
+    "item_ids": [
+      "7da47b06c1ed5b2b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T14:01:39Z",
+    "state": "pending",
+    "title": "As tribes fight prediction markets in court, a handful see a business opportunity",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-11T18:48:42.310446Z",
@@ -5681,6 +5696,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-18T14:48:49.063888Z",
+    "id": "t2299d802f7e8",
+    "item_ids": [
+      "4e5846d85ecf5072"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T14:00:00Z",
+    "state": "pending",
+    "title": "Photos of the Week: Heart Rock, Fish Glasses, Cave Performance",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-09T20:48:32.867376Z",
     "id": "t229dd93a0c5c",
     "item_ids": [
@@ -8026,10 +8053,11 @@
       "bd333cb29006a72d",
       "297804c941d40c1c",
       "220902bd6d898580",
-      "7d6eb1fe070a1c38"
+      "7d6eb1fe070a1c38",
+      "c2047d4392df11ba"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T16:33:19Z",
+    "last_item_at": "2026-12-18T00:00:00Z",
     "state": "active",
     "title": "OpenAI · Frontier · AI · Gap",
     "topic_id": "ai-news"
@@ -10291,12 +10319,13 @@
       "2a1c396a2e234d97",
       "8e600bb75ed7d754",
       "e5aa3c96cf34f4d2",
-      "5a820edd0fe82f29"
+      "5a820edd0fe82f29",
+      "1a7ec48841caf5e7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T10:27:39Z",
+    "last_item_at": "2026-12-18T11:20:10Z",
     "state": "active",
-    "title": "Lebanese · Lebanon · Government · Hezbollah",
+    "title": "Lebanon · Hezbollah · Lebanese · Government",
     "topic_id": "world-news"
   },
   {
@@ -20606,6 +20635,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-18T14:48:49.063888Z",
+    "id": "t964e8c2effdf",
+    "item_ids": [
+      "80de1f380c52c091"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T14:11:16Z",
+    "state": "pending",
+    "title": "Why It’s So Hard to Spy on China",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-26T10:48:29.270946Z",
     "id": "t966d2ecec7a7",
     "item_ids": [
@@ -25153,7 +25194,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T14:46:47Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Israel · EU · Foreign · Relations",
     "topic_id": "world-news"
   },
@@ -32156,6 +32197,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-18T14:48:49.063888Z",
+    "id": "tea8423d171bd",
+    "item_ids": [
+      "8a7535da27c96294"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T14:33:38Z",
+    "state": "pending",
+    "title": "Congress Referees from the Sidelines",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-07T23:48:41.538102Z",
     "id": "tea8b6d1fd9d2",
     "item_ids": [
@@ -32795,10 +32848,12 @@
       "8d28c0aba52d3494",
       "24b7e1893beace04",
       "3938b2f833350177",
-      "e4823e4951d93f8d"
+      "e4823e4951d93f8d",
+      "bd0c7f49abd60cab",
+      "d2998be2b517b340"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-18T13:00:00Z",
+    "last_item_at": "2026-12-18T14:39:32Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
