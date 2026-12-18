@@ -14028,12 +14028,13 @@
       "048e61bc2599ce7f",
       "7e059fd4326c9922",
       "cb110f7e9fc4edf5",
-      "d98e622161f9dffa"
+      "d98e622161f9dffa",
+      "71e2f32a0117fe96"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T23:24:33Z",
+    "last_item_at": "2026-12-18T05:01:06Z",
     "state": "active",
-    "title": "Chinese · York · Subway · Death",
+    "title": "NYC · Chinese · Subway · Death",
     "topic_id": "us-politics"
   },
   {
@@ -23195,7 +23196,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T05:03:57Z",
-    "state": "active",
+    "state": "cooling",
     "title": "TikTok · Settlement · Fund · Trump",
     "topic_id": "us-politics"
   },
@@ -25305,6 +25306,18 @@
     "state": "pending",
     "title": "Police recover an estimated $200M in stolen Nvidia chips after pursuing a fleeing tractor-trailer",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T05:16:52.727015Z",
+    "id": "tb8868337ec96",
+    "item_ids": [
+      "e038ee60b0bfece1"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T05:01:12Z",
+    "state": "pending",
+    "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-08T12:48:28.407576Z",
@@ -31451,12 +31464,13 @@
       "95b19989a596548b",
       "1df3feaf8aedb8b3",
       "0bfb6749bdfd01b4",
-      "e7f750fcfffadf73"
+      "e7f750fcfffadf73",
+      "485a73863297db40"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-12T11:34:42Z",
-    "state": "cooling",
-    "title": "Houthis · Attack · Saudi · Houthi",
+    "last_item_at": "2026-12-17T14:56:37Z",
+    "state": "active",
+    "title": "Saudi · Houthis · Houthi · Attack",
     "topic_id": "world-news"
   },
   {
@@ -32752,6 +32766,18 @@
     "state": "active",
     "title": "India · Trade · Deal",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T05:16:52.727015Z",
+    "id": "tf087cbd16ba4",
+    "item_ids": [
+      "c8b9354fba2fa2be"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T05:00:17Z",
+    "state": "pending",
+    "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-16T23:48:44.475140Z",
