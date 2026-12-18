@@ -428,7 +428,8 @@
       "43db96f86a58cdf2",
       "fb84d5e435f272c5",
       "f8c10527527bd652",
-      "39ac687c07bb1bfc"
+      "39ac687c07bb1bfc",
+      "c092ee659427f130"
     ],
     "kind": "fixed",
     "last_item_at": "2026-12-18T16:35:25Z",
@@ -1070,10 +1071,11 @@
       "0088005bdda22e2b",
       "24a7d55d8ba7cc02",
       "00f997a19a5c64c3",
-      "a4598136fc188c1d"
+      "a4598136fc188c1d",
+      "89b8f67abb1a84ad"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T14:03:27Z",
+    "last_item_at": "2026-12-18T23:48:00Z",
     "state": "active",
     "title": "Trade & tariffs",
     "topic_id": "markets"
@@ -14609,12 +14611,13 @@
       "66571e24bc4cfdd1",
       "4f914e949af92342",
       "6105819626ab3b48",
-      "ec66f3f6c8e8e628"
+      "ec66f3f6c8e8e628",
+      "c9846e39a2900d44"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T16:42:14Z",
+    "last_item_at": "2026-12-18T23:15:00Z",
     "state": "active",
-    "title": "Nvidia · Howard · Scandal · Lutnick",
+    "title": "Howard · Scandal · Lutnick · Nvidia",
     "topic_id": "us-politics"
   },
   {
@@ -15520,10 +15523,11 @@
       "db0dc8bb8f489155",
       "29af788cd2ea3f59",
       "025282bf58f887a4",
-      "3fce5f4bf46a5d05"
+      "3fce5f4bf46a5d05",
+      "a6e5a764e5dc6f4a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T13:00:00Z",
+    "last_item_at": "2026-12-18T23:04:08Z",
     "state": "active",
     "title": "ChatGPT · Skydive · OpenAI · Computer",
     "topic_id": "ai-news"
@@ -16563,7 +16567,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T22:53:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Trump · Clean · Air · Pardons",
     "topic_id": "us-politics"
   },
@@ -16713,6 +16717,18 @@
     "last_item_at": "2026-12-12T19:13:02Z",
     "state": "pending",
     "title": "Researchers derailed AI cyberattacks with video games",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-18T23:48:32.155561Z",
+    "id": "t767921f5dba1",
+    "item_ids": [
+      "cafa28babd98a68f"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T00:00:00Z",
+    "state": "pending",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
     "topic_id": "ai-news"
   },
   {
@@ -17086,6 +17102,18 @@
     "last_item_at": "2026-12-11T17:55:00Z",
     "state": "pending",
     "title": "The Kind of Travel That Unlocks the Past",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T23:48:32.155561Z",
+    "id": "t7965acfed53f",
+    "item_ids": [
+      "9080539863c2ea78"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T23:01:59Z",
+    "state": "pending",
+    "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
     "topic_id": "world-news"
   },
   {
@@ -22953,6 +22981,18 @@
     "topic_id": "health-sleep"
   },
   {
+    "created_at": "2026-12-18T23:48:32.155561Z",
+    "id": "ta4f6bc7ce7b8",
+    "item_ids": [
+      "30bc467cf00aa228"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T00:00:00Z",
+    "state": "pending",
+    "title": "From better models to faster inference with Etched",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-11T16:48:32.100171Z",
     "id": "ta4fc65ebfbde",
     "item_ids": [
@@ -23268,12 +23308,13 @@
     "created_at": "2026-12-17T20:48:47.197772Z",
     "id": "ta647b70e1b08",
     "item_ids": [
-      "812a184ead572efc"
+      "812a184ead572efc",
+      "335d5cd7fbaf4bc5"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T19:48:58Z",
-    "state": "pending",
-    "title": "Deliberations begin at trial of US Special Forces soldier who won $400K betting on Maduro's ouster",
+    "last_item_at": "2026-12-18T22:50:34Z",
+    "state": "active",
+    "title": "Soldier · Maduro · Ouster",
     "topic_id": "us-politics"
   },
   {
@@ -24822,12 +24863,13 @@
       "226d7417990a6ebc",
       "b67fca17bfceb41a",
       "a7a8ad779079feda",
-      "34632d369deb33e7"
+      "34632d369deb33e7",
+      "1133abffce6500b4"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T20:41:04Z",
+    "last_item_at": "2026-12-18T23:41:05Z",
     "state": "active",
-    "title": "Nvidia · A.I · AI · China",
+    "title": "Nvidia · China · A.I · AI",
     "topic_id": "us-politics"
   },
   {
@@ -25625,6 +25667,18 @@
     "state": "dormant",
     "title": "I Was Disabled in Middle Age. It Opened Up the World.",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T23:48:32.155561Z",
+    "id": "tb5d957be36ed",
+    "item_ids": [
+      "459b9f1e320ff2ad"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T22:37:33Z",
+    "state": "pending",
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-09T08:48:40.470019Z",
@@ -29429,6 +29483,18 @@
     "last_item_at": "2026-12-08T03:23:34Z",
     "state": "pending",
     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T23:48:32.155561Z",
+    "id": "td2d4942ec135",
+    "item_ids": [
+      "77dd62c49957d154"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T22:40:24Z",
+    "state": "pending",
+    "title": "Trump says a meeting with North Korean leader will be arranged next year",
     "topic_id": "world-news"
   },
   {
@@ -34031,10 +34097,11 @@
       "f96624556d4bc00d",
       "f4247b1fe58e58e0",
       "ee625b020107e87e",
-      "bbed94bfd280cc56"
+      "bbed94bfd280cc56",
+      "fb0f8ad4442f504b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T15:46:01Z",
+    "last_item_at": "2026-12-18T23:07:39Z",
     "state": "active",
     "title": "Nvidia · Republicans · Scandal · Trump",
     "topic_id": "us-politics"
@@ -36097,7 +36164,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T23:10:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump · Minnesota",
     "topic_id": "us-politics"
   },
