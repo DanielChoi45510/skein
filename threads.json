@@ -407,10 +407,11 @@
       "5b7cbe6643432c58",
       "4896bd868a0aa29e",
       "d0a79829f0d52f45",
-      "05ed8ff0ab74bbd3"
+      "05ed8ff0ab74bbd3",
+      "13ec978ea629ad05"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T17:42:28Z",
+    "last_item_at": "2026-12-18T00:35:00Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -14717,6 +14718,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-18T00:48:51.779834Z",
+    "id": "t6b0045a24dd4",
+    "item_ids": [
+      "7fbbcd1095b6ccdd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T00:17:57Z",
+    "state": "pending",
+    "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-02T01:48:37.108104Z",
     "id": "t6b1f141aeaab",
     "item_ids": [
@@ -15070,6 +15083,18 @@
     "state": "pending",
     "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T00:48:51.779834Z",
+    "id": "t6de4ed96704b",
+    "item_ids": [
+      "38c63816928b04ec"
+    ],
+    "kind": "question",
+    "last_item_at": "2026-12-18T00:48:51.779834Z",
+    "state": "pending",
+    "title": "For pregnant women in low- and middle-income countries, what are the effects of supplementation with vitamins and minerals that the body needs in very small amounts (multiple micronutrients)?",
+    "topic_id": "health-sleep"
   },
   {
     "created_at": "2026-12-08T15:48:44.965677Z",
@@ -15972,6 +15997,18 @@
     "last_item_at": "2026-12-17T05:01:04Z",
     "state": "pending",
     "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T00:48:51.779834Z",
+    "id": "t74f07cb0a630",
+    "item_ids": [
+      "a7302b3f08b00cfc"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T16:30:26Z",
+    "state": "pending",
+    "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
     "topic_id": "world-news"
   },
   {
@@ -19010,6 +19047,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-18T00:48:51.779834Z",
+    "id": "t8ba200c8312c",
+    "item_ids": [
+      "242106b05b2abef7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T00:29:00Z",
+    "state": "pending",
+    "title": "What the Work of a ‘Wife’ Entails",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-09T17:48:43.778705Z",
     "id": "t8bd89c4b0fc6",
     "item_ids": [
@@ -19042,12 +19091,13 @@
       "bd36cc9825ca3fb9",
       "fb0afbf68a585c1e",
       "70ffd594a256f4c9",
-      "9914683b63167f1e"
+      "9914683b63167f1e",
+      "2e5cca1ee91e5bac"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T20:37:36Z",
+    "last_item_at": "2026-12-17T23:38:16Z",
     "state": "active",
-    "title": "Trump · G.O.P",
+    "title": "Trump · Faces · G.O.P",
     "topic_id": "us-politics"
   },
   {
@@ -22786,6 +22836,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-18T00:48:51.779834Z",
+    "id": "ta7f5a5cd02c3",
+    "item_ids": [
+      "55f9a79da05d041a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T23:45:34Z",
+    "state": "pending",
+    "title": "Lutnick’s Bad Day on Capitol Hill",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-23T01:41:04.329483Z",
     "id": "ta80f3ae426cb",
     "item_ids": [
@@ -25337,7 +25399,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T23:47:09Z",
-    "state": "active",
+    "state": "cooling",
     "title": "White · House · Lisa · Cook",
     "topic_id": "us-politics"
   },
@@ -26629,6 +26691,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-18T00:48:51.779834Z",
+    "id": "tc44c6412fa28",
+    "item_ids": [
+      "f0253abfb195c222"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T00:34:48Z",
+    "state": "pending",
+    "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-24T12:48:39.386490Z",
     "id": "tc4656034b718",
     "item_ids": [
@@ -27770,6 +27844,18 @@
     "topic_id": "ai-news"
   },
   {
+    "created_at": "2026-12-18T00:48:51.779834Z",
+    "id": "tcd1dd31df3da",
+    "item_ids": [
+      "b9343adb0736d007"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T00:09:50Z",
+    "state": "pending",
+    "title": "Justice Department charges 5 in 'massive breach' of security clearance system",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-29T18:48:32.824192Z",
     "id": "tcd4b965593c8",
     "item_ids": [
@@ -27951,6 +28037,18 @@
     "last_item_at": "2026-11-22T15:47:38Z",
     "state": "pending",
     "title": "The World’s Biggest Climate Conference Just Fell Apart",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T00:48:51.779834Z",
+    "id": "tcf424097f3dd",
+    "item_ids": [
+      "c7aee40d72068214"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T00:06:09Z",
+    "state": "pending",
+    "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
     "topic_id": "world-news"
   },
   {
@@ -30034,7 +30132,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T00:31:52Z",
-    "state": "active",
+    "state": "cooling",
     "title": "How India became the world's 'protest capital'",
     "topic_id": "world-news"
   },
@@ -32995,7 +33093,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-14T23:50:01Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trade · Vietnam",
     "topic_id": "us-politics"
   },
@@ -34101,12 +34199,13 @@
     "created_at": "2026-12-17T17:48:42.545178Z",
     "id": "tfa156bbba2e4",
     "item_ids": [
-      "78cf03a0c5d41e04"
+      "78cf03a0c5d41e04",
+      "a401798258c2ce04"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T16:38:00Z",
-    "state": "pending",
-    "title": "Trump’s Epstein Tantrum",
+    "last_item_at": "2026-12-17T19:14:09Z",
+    "state": "active",
+    "title": "Epstein · Trump",
     "topic_id": "world-news"
   },
   {
@@ -34556,12 +34655,13 @@
     "created_at": "2026-12-17T06:48:52.715125Z",
     "id": "tfcecd58467b6",
     "item_ids": [
-      "e3f9e6dfd4d6f0c8"
+      "e3f9e6dfd4d6f0c8",
+      "786becc16cfa681f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T05:01:07Z",
-    "state": "pending",
-    "title": "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims",
+    "last_item_at": "2026-12-17T23:28:56Z",
+    "state": "active",
+    "title": "Sovereign · Immunity · Maduro",
     "topic_id": "us-politics"
   },
   {
