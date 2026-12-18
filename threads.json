@@ -421,10 +421,11 @@
       "3e74acde7fd80dd5",
       "71cea9495558cc71",
       "71acdb406f1b575a",
-      "d0e19ae0a2c0a513"
+      "d0e19ae0a2c0a513",
+      "43db96f86a58cdf2"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T10:02:40Z",
+    "last_item_at": "2026-12-18T13:04:53Z",
     "state": "active",
     "title": "Fed & interest rates",
     "topic_id": "markets"
@@ -796,10 +797,11 @@
       "7da410730ade4f0a",
       "83671cc83ba8f403",
       "86d0c787967a3ee2",
-      "72d3d7387101c8b6"
+      "72d3d7387101c8b6",
+      "cd6bb2b83ce0dea3"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T11:06:00Z",
+    "last_item_at": "2026-12-18T13:01:59Z",
     "state": "active",
     "title": "Information Technology",
     "topic_id": "markets"
@@ -2191,6 +2193,18 @@
     "state": "dormant",
     "title": "Engineering · Software",
     "topic_id": "jobs-market"
+  },
+  {
+    "created_at": "2026-12-18T13:48:42.648838Z",
+    "id": "t08a3ecb932d6",
+    "item_ids": [
+      "032284fcd901ef8e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-17T18:12:42Z",
+    "state": "pending",
+    "title": "NEWSLETTER: Trump ends the year confronting limits of his power",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T03:51:06.410293Z",
@@ -6393,6 +6407,18 @@
     "state": "pending",
     "title": "How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T13:48:42.648838Z",
+    "id": "t28d4d713545d",
+    "item_ids": [
+      "c136f3d0c0d6fb89"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T13:11:42Z",
+    "state": "pending",
+    "title": "Elon Musk Says He Isn’t MAGA. He’s Worse.",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-27T03:48:41.308049Z",
@@ -11017,12 +11043,13 @@
     "item_ids": [
       "b6c68af093884b63",
       "ead2cf91afc4a0ad",
-      "74e08b0be6260093"
+      "74e08b0be6260093",
+      "8b30f94dad496823"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T02:30:34Z",
+    "last_item_at": "2026-12-18T13:03:38Z",
     "state": "active",
-    "title": "Turning · Point",
+    "title": "Turning · Point · post-Trump",
     "topic_id": "us-politics"
   },
   {
@@ -13000,12 +13027,13 @@
     "id": "t5a6e01f0c8cb",
     "item_ids": [
       "699859a80f98f8df",
-      "93a2f522ecf6d4e9"
+      "93a2f522ecf6d4e9",
+      "7d4d9ecdf3e68684"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T03:39:31Z",
+    "last_item_at": "2026-12-18T13:00:03Z",
     "state": "active",
-    "title": "Claude · Conjectures",
+    "title": "Conjectures · Test · Claude",
     "topic_id": "ai-news"
   },
   {
@@ -17716,12 +17744,13 @@
       "5a288892e20024cf",
       "11185af298274e12",
       "6c9448e0bab68b9e",
-      "c658ab05d4f65016"
+      "c658ab05d4f65016",
+      "97b428b1c2de7701"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T21:44:00Z",
+    "last_item_at": "2026-12-18T12:58:51Z",
     "state": "active",
-    "title": "Trump · Ukraine · Russia · Putin",
+    "title": "Trump · Putin · Ukraine · Russia",
     "topic_id": "world-news"
   },
   {
@@ -29048,12 +29077,13 @@
     "created_at": "2026-12-15T14:48:44.125771Z",
     "id": "td3ba3c93faca",
     "item_ids": [
-      "a3e2dab1e224e5e0"
+      "a3e2dab1e224e5e0",
+      "5b898b97d6de73da"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T14:10:55Z",
-    "state": "pending",
-    "title": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high",
+    "last_item_at": "2026-12-18T13:08:10Z",
+    "state": "active",
+    "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity",
     "topic_id": "us-politics"
   },
   {
@@ -32510,10 +32540,11 @@
       "6bfe9c8a04b7347a",
       "711d308b94cb67ac",
       "3d5be64dd9e471c2",
-      "276e9e4cd28b42e6"
+      "276e9e4cd28b42e6",
+      "28191601e5a000ef"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-16T13:34:00Z",
+    "last_item_at": "2026-12-18T13:13:05Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
@@ -32694,10 +32725,11 @@
       "8cba87b3faa9439a",
       "f9cc7fa727af2f23",
       "b5e59a9430446700",
-      "d46299d1b688c5ac"
+      "d46299d1b688c5ac",
+      "d75f274cffda1c96"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-17T22:38:11Z",
+    "last_item_at": "2026-12-18T13:23:01Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -32762,10 +32794,11 @@
       "7a6668f9acbc4694",
       "8d28c0aba52d3494",
       "24b7e1893beace04",
-      "3938b2f833350177"
+      "3938b2f833350177",
+      "e4823e4951d93f8d"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-17T19:38:52Z",
+    "last_item_at": "2026-12-18T13:00:00Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
@@ -33744,6 +33777,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-18T13:48:42.648838Z",
+    "id": "tf3dcb4a2a7b6",
+    "item_ids": [
+      "b7f510204f8c2784"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T12:57:00Z",
+    "state": "pending",
+    "title": "GM to Make Tomahawk Missile Parts in Latest Defense Expansion",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T14:48:24.489328Z",
     "id": "tf41504e4e9e0",
     "item_ids": [
@@ -34089,6 +34134,18 @@
     "state": "pending",
     "title": "‘The Tuners’: The Hidden Contest at the International Chopin Piano Competition",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T13:48:42.648838Z",
+    "id": "tf600e327ec0a",
+    "item_ids": [
+      "0be6e21ab9878e0b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T12:24:05Z",
+    "state": "pending",
+    "title": "Show HN: Everything Is Shit Now",
+    "topic_id": "jobs-market"
   },
   {
     "created_at": "2026-12-06T20:48:35.254034Z",
