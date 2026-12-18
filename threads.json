@@ -1334,6 +1334,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-18T06:48:29.288032Z",
+    "id": "t031549e8d597",
+    "item_ids": [
+      "fef7058d32936a07"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T05:09:55Z",
+    "state": "pending",
+    "title": "Chinese battery company CATL sues US over military designation",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-04T10:48:44.667928Z",
     "id": "t031c063dbfbf",
     "item_ids": [
@@ -1944,6 +1956,18 @@
     "last_item_at": "2026-11-25T11:00:00Z",
     "state": "pending",
     "title": "SEC Proposes Reforms to Shareholder Democracy",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T06:48:29.288032Z",
+    "id": "t07117a7fce5e",
+    "item_ids": [
+      "c5c3eb01ae987bc6"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T06:00:00Z",
+    "state": "pending",
+    "title": "The Abject Failure of the Federal Measles Response",
     "topic_id": "us-politics"
   },
   {
@@ -5002,6 +5026,18 @@
     "state": "pending",
     "title": "Are concentrated antibodies from people who have recovered from COVID-19, or from animals, a beneficial treatment for people with COVID-19?",
     "topic_id": "health-wellbeing"
+  },
+  {
+    "created_at": "2026-12-18T06:48:29.288032Z",
+    "id": "t1ec0a86b7bea",
+    "item_ids": [
+      "1a4c2fd9a2f819b0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T06:00:00Z",
+    "state": "pending",
+    "title": "Trump’s Lies Are Getting Dumber",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-27T10:48:43.377378Z",
@@ -10559,11 +10595,12 @@
     "created_at": "2026-12-17T20:48:47.197772Z",
     "id": "t47f92e6e88b6",
     "item_ids": [
-      "c8f569570a94723a"
+      "c8f569570a94723a",
+      "4e668fbb9c3a8ccc"
     ],
     "kind": "story",
     "last_item_at": "2026-12-17T20:14:22Z",
-    "state": "pending",
+    "state": "active",
     "title": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
     "topic_id": "world-news"
   },
@@ -30531,7 +30568,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T05:55:12Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Edmundo · Gonz · Lez · Venezuela",
     "topic_id": "world-news"
   },
@@ -34134,7 +34171,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T05:41:57Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "VIEW India raises policy rate by a surprise 50 bps as inflation risks grow",
     "topic_id": "world-news"
   },
