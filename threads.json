@@ -963,10 +963,11 @@
       "ec0605628ad1dd54",
       "e3e131de6f444ee5",
       "cb9396dfc767aa2c",
-      "1a649523054b12b0"
+      "1a649523054b12b0",
+      "77f0a43812215c26"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T01:17:00Z",
+    "last_item_at": "2026-12-18T15:40:39Z",
     "state": "active",
     "title": "Materials",
     "topic_id": "markets"
@@ -2028,6 +2029,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-18T15:48:51.023076Z",
+    "id": "t074a7870c35d",
+    "item_ids": [
+      "992bd0924dea7c61"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T14:09:05Z",
+    "state": "pending",
+    "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-05T14:48:38.161491Z",
     "id": "t074be45ef118",
     "item_ids": [
@@ -2973,6 +2986,18 @@
     "state": "dormant",
     "title": "MAGA Is Dead. A Cult of Personality Remains.",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T15:48:51.023076Z",
+    "id": "t0e22de319bb4",
+    "item_ids": [
+      "a42ddbd5edf496d4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T08:44:07Z",
+    "state": "pending",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-10T20:48:35.232744Z",
@@ -4788,10 +4813,11 @@
     "item_ids": [
       "3f94118ccde0b644",
       "eb53c4af0bf3becc",
-      "705350514267921f"
+      "705350514267921f",
+      "203d21f265ce8937"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T07:53:42Z",
+    "last_item_at": "2026-12-18T14:42:04Z",
     "state": "active",
     "title": "Stocks · Wall · Street · Best",
     "topic_id": "world-news"
@@ -9226,12 +9252,13 @@
       "2a679aed93deacc4",
       "ce0c98a827578a5a",
       "8b6bea70855d0bf4",
-      "4728800166a2b7d7"
+      "4728800166a2b7d7",
+      "f57839576a47b005"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T03:40:17Z",
+    "last_item_at": "2026-12-18T15:14:28Z",
     "state": "active",
-    "title": "Bill · Government · Senate · Shutdown",
+    "title": "Senate · Government · Bill · Shutdown",
     "topic_id": "us-politics"
   },
   {
@@ -10794,7 +10821,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T14:59:04Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "New Images of Attack Satellite Highlight China’s Rapid Space Advances",
     "topic_id": "us-politics"
   },
@@ -12889,6 +12916,18 @@
     "state": "active",
     "title": "French · Presidential · Race",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T15:48:51.023076Z",
+    "id": "t594137df24b3",
+    "item_ids": [
+      "c357e10738e5c5a9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T15:24:14Z",
+    "state": "pending",
+    "title": "Indiana appeals court overturns Richard Allen’s 130-year sentence in Delphi teen murders",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-02T14:48:31.588161Z",
@@ -16160,12 +16199,13 @@
       "2756126b2ebc0993",
       "7db8f2d20cda80d2",
       "d2aa1579b2d93070",
-      "f3b28a96b0ba8f40"
+      "f3b28a96b0ba8f40",
+      "1b6b0a0033f4981a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T12:24:39Z",
+    "last_item_at": "2026-12-18T15:26:52Z",
     "state": "active",
-    "title": "Trump · Epstein · Bill · Veto",
+    "title": "Epstein · Bill · Veto · Trump",
     "topic_id": "us-politics"
   },
   {
@@ -20955,12 +20995,13 @@
       "bfbcb23c3d6ce2c5",
       "87dcf70cfdb67728",
       "a8f293090fd9e276",
-      "0b7e9de2f2576822"
+      "0b7e9de2f2576822",
+      "7470b3008e73ac7a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-11T15:05:00Z",
-    "state": "cooling",
-    "title": "Russian · Ukraine · Kyiv · Attack",
+    "last_item_at": "2026-12-18T10:19:55Z",
+    "state": "active",
+    "title": "Ukraine · Kyiv · Attack · Russian",
     "topic_id": "world-news"
   },
   {
@@ -23361,7 +23402,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T14:59:42Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
     "topic_id": "world-news"
   },
@@ -26992,10 +27033,11 @@
     "id": "tc33c55faab98",
     "item_ids": [
       "d249f29e6a0dbd95",
-      "ff50d710f52b1bf3"
+      "ff50d710f52b1bf3",
+      "26fdd0227e78641b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T19:14:00Z",
+    "last_item_at": "2026-12-18T15:28:31Z",
     "state": "active",
     "title": "House · Lords",
     "topic_id": "world-news"
@@ -27317,6 +27359,18 @@
     "state": "pending",
     "title": "How iFood scales coding agents across 15,000 repositories",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-18T15:48:51.023076Z",
+    "id": "tc59ec56ad14f",
+    "item_ids": [
+      "10517454723d2dcd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T15:31:04Z",
+    "state": "pending",
+    "title": "What Happened to the Climate Coalition?",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-13T19:48:45.385050Z",
@@ -28995,12 +29049,13 @@
     "item_ids": [
       "f8a3d7fb857feb73",
       "19062bddc7b72974",
-      "0ec83af289276e3f"
+      "0ec83af289276e3f",
+      "726eb791aea58af6"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-04T16:23:00Z",
-    "state": "dormant",
-    "title": "Labor · Major · League · Baseball",
+    "last_item_at": "2026-12-18T11:00:07Z",
+    "state": "active",
+    "title": "Major · Labor · League · Baseball",
     "topic_id": "us-politics"
   },
   {
@@ -30304,7 +30359,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T15:01:36Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "North · Kim · Visit · China",
     "topic_id": "world-news"
   },
@@ -31496,12 +31551,13 @@
     "id": "te49fceecd29f",
     "item_ids": [
       "67237a1d419bf7d1",
-      "3fafb7165ac29cdc"
+      "3fafb7165ac29cdc",
+      "bd78f55ca03d2e8f"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T23:06:54Z",
+    "last_item_at": "2026-12-18T15:20:26Z",
     "state": "active",
-    "title": "Andy · Ogles · House · Ethics",
+    "title": "House · Andy · Ethics · Ogles",
     "topic_id": "us-politics"
   },
   {
@@ -32779,10 +32835,11 @@
       "f9cc7fa727af2f23",
       "b5e59a9430446700",
       "d46299d1b688c5ac",
-      "d75f274cffda1c96"
+      "d75f274cffda1c96",
+      "a7e51fa21d150bd0"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-18T13:23:01Z",
+    "last_item_at": "2026-12-18T15:13:28Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -32850,10 +32907,11 @@
       "3938b2f833350177",
       "e4823e4951d93f8d",
       "bd0c7f49abd60cab",
-      "d2998be2b517b340"
+      "d2998be2b517b340",
+      "f8bd2f3a589721a5"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-18T14:39:32Z",
+    "last_item_at": "2026-12-18T15:37:47Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
@@ -33313,7 +33371,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T15:17:01Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Drone · Attack · President · Colombia",
     "topic_id": "world-news"
   },
@@ -33517,12 +33575,13 @@
       "d27d68d3be24f989",
       "f96624556d4bc00d",
       "f4247b1fe58e58e0",
-      "ee625b020107e87e"
+      "ee625b020107e87e",
+      "bbed94bfd280cc56"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T17:22:56Z",
+    "last_item_at": "2026-12-18T15:46:01Z",
     "state": "active",
-    "title": "Republicans · Nvidia · America · Trump",
+    "title": "Nvidia · Republicans · Scandal · Trump",
     "topic_id": "us-politics"
   },
   {
