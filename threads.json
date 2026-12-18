@@ -3515,7 +3515,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T19:12:37Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Warren · Buffett · 96",
     "topic_id": "world-news"
   },
@@ -4948,6 +4948,18 @@
     "state": "pending",
     "title": "US Justice Department targeted in AI-powered cyberattacks, Forbes reports",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T19:48:48.182310Z",
+    "id": "t1cf3b218dbc3",
+    "item_ids": [
+      "a2f9643b686c8984"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T00:00:00Z",
+    "state": "pending",
+    "title": "Seven security projects for defenders to start now",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-14T07:48:41.793344Z",
@@ -6981,6 +6993,18 @@
     "state": "cooling",
     "title": "Nancy · Pelosi · House · Congress",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T19:48:48.182310Z",
+    "id": "t2c7b7ebcbf66",
+    "item_ids": [
+      "742a545ebc32d344"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T12:25:18Z",
+    "state": "pending",
+    "title": "Ask HN: Should HN have its own /meet page?",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-01T03:48:29.284399Z",
@@ -9984,6 +10008,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-18T19:48:48.182310Z",
+    "id": "t411c58ac29fe",
+    "item_ids": [
+      "559cd034f65f763b"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T10:29:34Z",
+    "state": "pending",
+    "title": "European funds lead weekly inflows into global equity funds in the week to December 16",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "t41302bcb8d76",
     "item_ids": [
@@ -11266,6 +11302,18 @@
     "state": "pending",
     "title": "My Father, John le Carré, Knew Whom to Trust",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T19:48:48.182310Z",
+    "id": "t4bea4664ead5",
+    "item_ids": [
+      "ec4ff57d2bf8a820"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T19:42:00Z",
+    "state": "pending",
+    "title": "The Fed’s Inflation Target Will Hurt Our Kids",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-23T17:48:41.578622Z",
@@ -14766,6 +14814,18 @@
     "last_item_at": "2026-12-08T22:21:04Z",
     "state": "pending",
     "title": "Melania Trump shares a fashion moment with a toddler during a holiday visit at a children's hospital",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T19:48:48.182310Z",
+    "id": "t67be0d21c022",
+    "item_ids": [
+      "884f0033fd9e40fd"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T19:06:00Z",
+    "state": "pending",
+    "title": "The Profound Unlikability of Tech Leaders",
     "topic_id": "us-politics"
   },
   {
@@ -20104,10 +20164,11 @@
     "id": "t918d001f9b61",
     "item_ids": [
       "15822fb5f618d81a",
-      "54e31930d5af429a"
+      "54e31930d5af429a",
+      "24fc2a6e305b30ba"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T18:36:00Z",
+    "last_item_at": "2026-12-18T19:45:00Z",
     "state": "active",
     "title": "JD · Vance",
     "topic_id": "world-news"
@@ -22442,6 +22503,18 @@
     "state": "pending",
     "title": "Donate This Holiday Season: Minnesotans Deserve Your Help",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T19:48:48.182310Z",
+    "id": "ta24bc1c66b41",
+    "item_ids": [
+      "599295fa64a75d90"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T10:15:01Z",
+    "state": "pending",
+    "title": "French audit body says government's 2027 deficit target entails risks",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-12-17T16:48:42.526394Z",
@@ -26121,7 +26194,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T18:49:20Z",
-    "state": "active",
+    "state": "cooling",
     "title": "AI · Hardware · Costs",
     "topic_id": "ai-news"
   },
@@ -30033,12 +30106,13 @@
       "77ea6f75cd98933a",
       "52df000ca9b617de",
       "2be1cf09866fb1f3",
-      "87a9f9b9cd752c6e"
+      "87a9f9b9cd752c6e",
+      "2763759220341c19"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T11:00:00Z",
+    "last_item_at": "2026-12-18T19:02:00Z",
     "state": "active",
-    "title": "Trump · Trade · Tariffs · China",
+    "title": "Trump · Tariffs · Trade · China",
     "topic_id": "world-news"
   },
   {
@@ -31922,6 +31996,18 @@
     "state": "dormant",
     "title": "The Case for Capitalism: Your Thanksgiving Meal",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T19:48:48.182310Z",
+    "id": "te651e05dab04",
+    "item_ids": [
+      "f642777f0bbecc73"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T19:39:00Z",
+    "state": "pending",
+    "title": "An Anti-American Proposal",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-24T15:48:51.224435Z",
@@ -35735,12 +35821,13 @@
     "created_at": "2026-12-15T22:48:30.550000Z",
     "id": "tfef14262e953",
     "item_ids": [
-      "114670a888632b92"
+      "114670a888632b92",
+      "7314c344b77c3e13"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T22:38:00Z",
-    "state": "pending",
-    "title": "Josh Shapiro Says Yes to School Choice",
+    "last_item_at": "2026-12-18T19:38:00Z",
+    "state": "active",
+    "title": "Josh · Shapiro · School · Choice",
     "topic_id": "us-politics"
   },
   {
