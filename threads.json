@@ -4015,7 +4015,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T22:27:05Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Datasette · Advent · Data",
     "topic_id": "ai-news"
   },
@@ -8454,6 +8454,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-18T22:48:36.197928Z",
+    "id": "t35451f064808",
+    "item_ids": [
+      "dae0a848dcab8852"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T22:36:00Z",
+    "state": "pending",
+    "title": "‘This Triumphal Arch/Military Complex’",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-26T21:48:44.228305Z",
     "id": "t357228781498",
     "item_ids": [
@@ -8683,7 +8695,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T22:33:29Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "A.I · Outages",
     "topic_id": "us-politics"
   },
@@ -11187,7 +11199,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T22:25:29Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "USAID · Agency · Documents",
     "topic_id": "us-politics"
   },
@@ -19191,7 +19203,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T22:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "French · Connection · Changed · My",
     "topic_id": "world-news"
   },
@@ -19836,6 +19848,18 @@
     "last_item_at": "2026-11-27T05:01:06Z",
     "state": "pending",
     "title": "As Google threatens to cut schools' search access, Los Angeles blocks AI features",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T22:48:36.197928Z",
+    "id": "t8e4fa625c7e4",
+    "item_ids": [
+      "8252ef8b3de56dee"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T22:36:26Z",
+    "state": "pending",
+    "title": "There’s Virtue in Doing Difficult Things",
     "topic_id": "us-politics"
   },
   {
@@ -22148,7 +22172,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T22:26:44Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Halt · Aid · Government",
     "topic_id": "us-politics"
   },
@@ -22883,10 +22907,11 @@
       "cc122966e02d370b",
       "4a9b7969547b01c8",
       "d41e5ee0096500b7",
-      "364a30ce261139c1"
+      "364a30ce261139c1",
+      "389a2164c75c6f51"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T02:45:31Z",
+    "last_item_at": "2026-12-18T21:03:03Z",
     "state": "active",
     "title": "Judge · Administration · Trump · Blocks",
     "topic_id": "us-politics"
@@ -24967,12 +24992,13 @@
     "id": "tb1aabf175758",
     "item_ids": [
       "cc3a426bdeade333",
-      "28d2527e443066ad"
+      "28d2527e443066ad",
+      "2ca701cc9bb97be7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T23:37:16Z",
+    "last_item_at": "2026-12-18T22:36:00Z",
     "state": "active",
-    "title": "Senate · Mitch · McConnell",
+    "title": "Mitch · Senate · McConnell",
     "topic_id": "us-politics"
   },
   {
@@ -27668,6 +27694,18 @@
     "last_item_at": "2026-12-04T13:22:22Z",
     "state": "pending",
     "title": "EU imposes anti-subsidy duties on some China tyre and paper products",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T22:48:36.197928Z",
+    "id": "tc58878b042c0",
+    "item_ids": [
+      "46d9f32116d00e91"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T19:45:43Z",
+    "state": "pending",
+    "title": "US retailers must identify origins of some beef under farm bill",
     "topic_id": "us-politics"
   },
   {
@@ -31501,7 +31539,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T22:29:29Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Cyberattacks · State · Agencies · Security",
     "topic_id": "us-politics"
   },
@@ -32783,6 +32821,18 @@
     "topic_id": "jobs-market"
   },
   {
+    "created_at": "2026-12-18T22:48:36.197928Z",
+    "id": "tebfd0e05cf25",
+    "item_ids": [
+      "fe4cbae8cf994029"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T21:59:31Z",
+    "state": "pending",
+    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-23T17:48:41.578622Z",
     "id": "tec0908083187",
     "item_ids": [
@@ -33227,10 +33277,11 @@
       "5461012167d47d6e",
       "97c625d83457c4dc",
       "792e66e4f43c8b67",
-      "b18c07a8a277e587"
+      "b18c07a8a277e587",
+      "202c7cc3ee241edb"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-18T21:34:12Z",
+    "last_item_at": "2026-12-18T22:42:00Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -33710,12 +33761,13 @@
       "3c158a31338dc675",
       "7d293ea58998d6bb",
       "9ac89d1c5a12038e",
-      "24256d12668b33be"
+      "24256d12668b33be",
+      "ae28bfecba795384"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T18:24:59Z",
-    "state": "cooling",
-    "title": "York · Subway · Chinese · Chef",
+    "last_item_at": "2026-12-18T21:33:00Z",
+    "state": "active",
+    "title": "Subway · York · Chinese · Chef",
     "topic_id": "world-news"
   },
   {
