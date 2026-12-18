@@ -619,10 +619,11 @@
       "b6c4a91db1fff0ed",
       "c8d796ceb6842ca1",
       "0386d90b2ace605e",
-      "3e2de24b5229e3e8"
+      "3e2de24b5229e3e8",
+      "a90314d4ffd71b90"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T10:02:12Z",
+    "last_item_at": "2026-12-18T18:13:57Z",
     "state": "active",
     "title": "Health Care",
     "topic_id": "markets"
@@ -866,10 +867,11 @@
       "bc2e153ce8d3c30a",
       "e1c31f9864d2ffcd",
       "8881cd89226ada93",
-      "3d0b3218ba604f93"
+      "3d0b3218ba604f93",
+      "f28c739d1642392b"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-17T13:28:59Z",
+    "last_item_at": "2026-12-18T17:49:00Z",
     "state": "active",
     "title": "Inflation & jobs reports",
     "topic_id": "markets"
@@ -1766,7 +1768,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T18:00:37Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "China · Weapon",
     "topic_id": "world-news"
   },
@@ -4041,6 +4043,18 @@
     "state": "cooling",
     "title": "Right · Left",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T18:48:54.841337Z",
+    "id": "t168866ee7967",
+    "item_ids": [
+      "7006916e2d14286c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T17:59:32Z",
+    "state": "pending",
+    "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-11-25T12:48:38.475626Z",
@@ -6325,7 +6339,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T18:12:17Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Google · Lyria · 4 · Music",
     "topic_id": "ai-news"
   },
@@ -10582,7 +10596,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T18:29:45Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Houthis · Yemen",
     "topic_id": "world-news"
   },
@@ -12585,6 +12599,18 @@
     "last_item_at": "2026-11-19T22:31:41Z",
     "state": "pending",
     "title": "Apple is hiring engineers to build its own AI agent",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-18T18:48:54.841337Z",
+    "id": "t562243f08d06",
+    "item_ids": [
+      "a7c2e8371b3c255d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T00:00:00Z",
+    "state": "pending",
+    "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
     "topic_id": "ai-news"
   },
   {
@@ -16251,12 +16277,14 @@
       "d2aa1579b2d93070",
       "f3b28a96b0ba8f40",
       "1b6b0a0033f4981a",
-      "cca1634283838367"
+      "cca1634283838367",
+      "3b7fd7714eec3065",
+      "1ec7f38ced1dc460"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T16:17:20Z",
+    "last_item_at": "2026-12-18T18:47:02Z",
     "state": "active",
-    "title": "Epstein · Veto · Bill · Trump",
+    "title": "Trump · Epstein · Bill · Veto",
     "topic_id": "us-politics"
   },
   {
@@ -17460,6 +17488,18 @@
     "state": "pending",
     "title": "5 ways states could expand voting access after Democrats' election gains",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T18:48:54.841337Z",
+    "id": "t7cae3490fc97",
+    "item_ids": [
+      "bc4d7bfd5c0c85b8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T18:17:00Z",
+    "state": "pending",
+    "title": "Dubai Is Going to Extremes to Get Christmas Trees and Turkeys in Wartime",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-06T17:48:40.107893Z",
@@ -24817,6 +24857,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-18T18:48:54.841337Z",
+    "id": "tb2192310e815",
+    "item_ids": [
+      "61e2d002c6890961"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T16:51:37Z",
+    "state": "pending",
+    "title": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-11T02:48:45.790747Z",
     "id": "tb23009af3e55",
     "item_ids": [
@@ -25260,7 +25312,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T18:41:58Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Supreme · Court · Ten · Commandments",
     "topic_id": "us-politics"
   },
@@ -25873,7 +25925,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-04T18:45:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "World · Economic · Forum · Lagarde",
     "topic_id": "world-news"
   },
@@ -26295,12 +26347,13 @@
       "eadfcf5daf6c8a9b",
       "9fb43ad55061cc0d",
       "051a859871f4e361",
-      "728c619d8874a2be"
+      "728c619d8874a2be",
+      "bdec203daaece2a3"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T18:56:45Z",
+    "last_item_at": "2026-12-18T18:16:29Z",
     "state": "active",
-    "title": "Right · Far-Right · Spain · Election",
+    "title": "Right · Spain · Far-Right · Election",
     "topic_id": "world-news"
   },
   {
@@ -26458,6 +26511,18 @@
     "state": "pending",
     "title": "The Shakespearean Tragedy of King Donald",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-18T18:48:54.841337Z",
+    "id": "tbd3b08ac3301",
+    "item_ids": [
+      "338bc0d789fc0e35"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T18:03:05Z",
+    "state": "pending",
+    "title": "US adds 47 entities, including Megaspeed Indonesia, to trade blacklist",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T12:34:08.686149Z",
@@ -31329,7 +31394,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-08T17:44:17Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "US House releases bill to extend government funding through March 2027",
     "topic_id": "us-politics"
   },
@@ -32953,10 +33018,12 @@
       "d46299d1b688c5ac",
       "d75f274cffda1c96",
       "a7e51fa21d150bd0",
-      "6ffe9e7b4c2cae36"
+      "6ffe9e7b4c2cae36",
+      "5461012167d47d6e",
+      "97c625d83457c4dc"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-18T16:15:00Z",
+    "last_item_at": "2026-12-18T18:23:30Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
@@ -33440,7 +33507,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-15T18:24:59Z",
-    "state": "active",
+    "state": "cooling",
     "title": "York · Subway · Chinese · Chef",
     "topic_id": "world-news"
   },
@@ -35298,6 +35365,18 @@
     "last_item_at": "2026-12-14T05:18:43Z",
     "state": "pending",
     "title": "Somalia's national airline takes off again after 35 years on the ground",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T18:48:54.841337Z",
+    "id": "tfbc9c89101cb",
+    "item_ids": [
+      "f451f871113acae0"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T18:00:00Z",
+    "state": "pending",
+    "title": "485 Deep Thoughts About the Internet in 2026",
     "topic_id": "world-news"
   },
   {
