@@ -5179,6 +5179,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-18T20:48:47.732767Z",
+    "id": "t1edf826ac74f",
+    "item_ids": [
+      "aaba65a4903da05d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T20:03:45Z",
+    "state": "pending",
+    "title": "9 Ways Science Is Under Siege",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-02T21:48:22.806199Z",
     "id": "t1eefffb5e80a",
     "item_ids": [
@@ -8159,12 +8171,13 @@
       "297804c941d40c1c",
       "220902bd6d898580",
       "7d6eb1fe070a1c38",
-      "c2047d4392df11ba"
+      "c2047d4392df11ba",
+      "88f5bfc0a828ea1a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T00:00:00Z",
+    "last_item_at": "2026-12-18T11:30:00Z",
     "state": "active",
-    "title": "OpenAI · Frontier · AI · Gap",
+    "title": "OpenAI · Frontier · Gap · AI",
     "topic_id": "ai-news"
   },
   {
@@ -8749,11 +8762,12 @@
     "id": "t376ccfaba32d",
     "item_ids": [
       "01b9d9389ee61559",
-      "71643e28bc1a1ec5"
+      "71643e28bc1a1ec5",
+      "97c7d22f2c9a1e9b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T22:18:00Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-18T19:57:35Z",
+    "state": "active",
     "title": "U.N · Lebanon",
     "topic_id": "world-news"
   },
@@ -13711,6 +13725,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-18T20:48:47.732767Z",
+    "id": "t5e653e80a95b",
+    "item_ids": [
+      "06a758758751c9d9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T19:21:02Z",
+    "state": "pending",
+    "title": "Walz, in last speech as governor, says an 'authoritarian in the White House' won't break Minnesota",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-28T00:48:35.466642Z",
     "id": "t5e68550f6de9",
     "item_ids": [
@@ -16339,12 +16365,13 @@
       "1b6b0a0033f4981a",
       "cca1634283838367",
       "3b7fd7714eec3065",
-      "1ec7f38ced1dc460"
+      "1ec7f38ced1dc460",
+      "576ebced022be1ad"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T18:47:02Z",
+    "last_item_at": "2026-12-18T20:07:46Z",
     "state": "active",
-    "title": "Trump · Epstein · Bill · Veto",
+    "title": "Trump · Bill · Veto · Epstein",
     "topic_id": "us-politics"
   },
   {
@@ -19673,6 +19700,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-18T20:48:47.732767Z",
+    "id": "t8d256f4f57cb",
+    "item_ids": [
+      "b62978525652d443"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T19:50:41Z",
+    "state": "pending",
+    "title": "Fresh talks on future of Chagos Islands set for new year",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-11-23T10:43:53.978530Z",
     "id": "t8d2a75b32666",
     "item_ids": [
@@ -20126,10 +20165,11 @@
     "item_ids": [
       "8c152518c5abb0d4",
       "34d2df33180e79c4",
-      "db9690581ba2639b"
+      "db9690581ba2639b",
+      "d26891ff41e88e30"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T19:51:28Z",
+    "last_item_at": "2026-12-18T19:53:24Z",
     "state": "active",
     "title": "Texas · Tech · QB · Castellanos",
     "topic_id": "us-politics"
@@ -23919,6 +23959,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-18T20:48:47.732767Z",
+    "id": "tab7f59587c2e",
+    "item_ids": [
+      "327efe7e80beef36"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T18:11:49Z",
+    "state": "pending",
+    "title": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-02T18:48:28.277541Z",
     "id": "tab8f5f7dc513",
     "item_ids": [
@@ -24727,12 +24779,13 @@
       "c2c6b65a4ef8238e",
       "226d7417990a6ebc",
       "b67fca17bfceb41a",
-      "a7a8ad779079feda"
+      "a7a8ad779079feda",
+      "34632d369deb33e7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T10:03:13Z",
+    "last_item_at": "2026-12-18T20:41:04Z",
     "state": "active",
-    "title": "Nvidia · China · A.I · AI",
+    "title": "Nvidia · A.I · AI · China",
     "topic_id": "us-politics"
   },
   {
@@ -24745,6 +24798,18 @@
     "last_item_at": "2026-12-01T12:00:00Z",
     "state": "pending",
     "title": "The Return of the Living Blob",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T20:48:47.732767Z",
+    "id": "tb08940729f3d",
+    "item_ids": [
+      "86d5f6b35861f16d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T20:04:00Z",
+    "state": "pending",
+    "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
     "topic_id": "world-news"
   },
   {
@@ -26764,6 +26829,18 @@
     "last_item_at": "2026-12-16T22:59:15Z",
     "state": "pending",
     "title": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-18T20:48:47.732767Z",
+    "id": "tbe74020c9ad8",
+    "item_ids": [
+      "00bc6e9b7bf3767d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T18:23:14Z",
+    "state": "pending",
+    "title": "College football postseason kicks off during a week filled with off-field drama and chaos",
     "topic_id": "world-news"
   },
   {
@@ -29470,12 +29547,13 @@
     "item_ids": [
       "3a62a2948c5faff2",
       "3a8f59744a2eef9d",
-      "73f7def6dae91cf5"
+      "73f7def6dae91cf5",
+      "88ef27aad3cbf530"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-15T23:15:19Z",
+    "last_item_at": "2026-12-18T20:19:00Z",
     "state": "active",
-    "title": "California · Governor · Supreme · Court",
+    "title": "California · Death · Supreme · Court",
     "topic_id": "us-politics"
   },
   {
@@ -33106,10 +33184,11 @@
       "a7e51fa21d150bd0",
       "6ffe9e7b4c2cae36",
       "5461012167d47d6e",
-      "97c625d83457c4dc"
+      "97c625d83457c4dc",
+      "792e66e4f43c8b67"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-18T18:23:30Z",
+    "last_item_at": "2026-12-18T20:42:33Z",
     "state": "active",
     "title": "Phones",
     "topic_id": "tech-trackers"
