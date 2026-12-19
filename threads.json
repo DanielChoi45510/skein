@@ -3541,6 +3541,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-19T18:48:35.773985Z",
+    "id": "t1226b6dd397c",
+    "item_ids": [
+      "a99c6c9ba564fe37"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T13:39:22Z",
+    "state": "pending",
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-12-16T17:48:45.822512Z",
     "id": "t12475d3dc1b7",
     "item_ids": [
@@ -6405,7 +6417,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T18:12:19Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Shot · San · ICE · Antonio",
     "topic_id": "world-news"
   },
@@ -8003,7 +8015,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T17:17:05Z",
-    "state": "active",
+    "state": "cooling",
     "title": "AI · Attacks · Hit · Unemployment",
     "topic_id": "us-politics"
   },
@@ -8749,6 +8761,18 @@
     "state": "pending",
     "title": "JB Pritzker’s Illinois Folly",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-19T18:48:35.773985Z",
+    "id": "t36c09d112808",
+    "item_ids": [
+      "18e0c7122cfc7ce9"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T18:32:00Z",
+    "state": "pending",
+    "title": "Three People Rescued After U.S. Strike on Suspected Drug Boat",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -11359,6 +11383,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-19T18:48:35.773985Z",
+    "id": "t4a9ed1115198",
+    "item_ids": [
+      "d665fffd498769ca"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T16:58:48Z",
+    "state": "pending",
+    "title": "The Republicans Breaking From Trump",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-03T12:48:38.359677Z",
     "id": "t4aa4a12f2f13",
     "item_ids": [
@@ -11610,7 +11646,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T18:27:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "A Better Alternative to Medicare for All",
     "topic_id": "us-politics"
   },
@@ -13379,7 +13415,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T17:18:57Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Wall · Street · Stocks · AI",
     "topic_id": "us-politics"
   },
@@ -17935,6 +17971,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-19T18:48:35.773985Z",
+    "id": "t7cd61320a686",
+    "item_ids": [
+      "c8f4977188f454eb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T17:43:00Z",
+    "state": "pending",
+    "title": "The Dangers of the Anti-Aging Obsession",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T06:48:37.854466Z",
     "id": "t7d06582d50d5",
     "item_ids": [
@@ -18106,7 +18154,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T18:30:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Muse · Charm · Meta · AI",
     "topic_id": "ai-news"
   },
@@ -21611,10 +21659,11 @@
       "87dcf70cfdb67728",
       "a8f293090fd9e276",
       "0b7e9de2f2576822",
-      "7470b3008e73ac7a"
+      "7470b3008e73ac7a",
+      "b82ef31cd9cdb192"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T10:19:55Z",
+    "last_item_at": "2026-12-19T17:07:55Z",
     "state": "active",
     "title": "Ukraine · Kyiv · Attack · Russian",
     "topic_id": "world-news"
@@ -23788,6 +23837,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-19T18:48:35.773985Z",
+    "id": "ta6d74b861419",
+    "item_ids": [
+      "2273891245ab0b8c"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T18:17:53Z",
+    "state": "pending",
+    "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-12T10:48:41.623806Z",
     "id": "ta6ebf39dfa5d",
     "item_ids": [
@@ -24709,7 +24770,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T18:19:44Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Mike · Johnson · House · Speaker",
     "topic_id": "us-politics"
   },
@@ -25844,7 +25905,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T18:20:59Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Google · Schools · AI · Search",
     "topic_id": "ai-news"
   },
@@ -30117,7 +30178,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T17:57:44Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Morocco · Senegal · Afcon · Final",
     "topic_id": "world-news"
   },
@@ -30268,7 +30329,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T17:33:20Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Cuba · U.S · Hunger · Economy",
     "topic_id": "world-news"
   },
@@ -31360,12 +31421,13 @@
       "ff4665a6b12f078e",
       "2bd8e38e262fc731",
       "c27076dfe3c04ce3",
-      "559bb7f05d1eae4f"
+      "559bb7f05d1eae4f",
+      "549c63d6508df97e"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-14T18:07:22Z",
-    "state": "cooling",
-    "title": "Serbian · Serbia · Blast · Factory",
+    "last_item_at": "2026-12-19T18:39:05Z",
+    "state": "active",
+    "title": "Serbia · Blast · Serbian · Factory",
     "topic_id": "world-news"
   },
   {
@@ -34380,12 +34442,13 @@
     "created_at": "2026-12-18T17:42:33.400963Z",
     "id": "tf0663a74444a",
     "item_ids": [
-      "43e4efa5b19c5383"
+      "43e4efa5b19c5383",
+      "ecf764f095d0c9a1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T15:48:04Z",
-    "state": "pending",
-    "title": "Superb England take charge of first Test in SA",
+    "last_item_at": "2026-12-19T15:53:14Z",
+    "state": "active",
+    "title": "Emotional Root leads England before Ackerman ton",
     "topic_id": "world-news"
   },
   {
@@ -36512,12 +36575,13 @@
       "59b25d2b8e233edf",
       "6af81f6bdcce3c70",
       "fa2d72d573071fad",
-      "2511789410705c2a"
+      "2511789410705c2a",
+      "3290b47b0fee3309"
     ],
     "kind": "story",
-    "last_item_at": "2026-11-27T23:11:19Z",
-    "state": "dormant",
-    "title": "Severe · Storms · Power · Thanksgiving",
+    "last_item_at": "2026-12-19T18:04:14Z",
+    "state": "active",
+    "title": "Severe · Storm · Storms · Thanksgiving",
     "topic_id": "world-news"
   },
   {
