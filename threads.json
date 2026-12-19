@@ -6556,7 +6556,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T20:03:38Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Google · 4 · Gemini",
     "topic_id": "ai-news"
   },
@@ -17207,7 +17207,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T20:08:01Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Democrats · Scrutiny · Trump · ICE",
     "topic_id": "us-politics"
   },
@@ -36804,6 +36804,18 @@
     "state": "pending",
     "title": "She Married in France. Will Japan Recognize Her Wife?",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-19T20:15:49.712273Z",
+    "id": "tfeb2e9f03cd6",
+    "item_ids": [
+      "e59b716d7b43dd4e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T20:00:05Z",
+    "state": "pending",
+    "title": "Relationships, Investing and Stripping",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-28T04:48:35.820629Z",
