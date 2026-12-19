@@ -1341,6 +1341,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-19T07:48:47.879185Z",
+    "id": "t02dfe25eedcd",
+    "item_ids": [
+      "04eb666c4f2635a4"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T22:49:08Z",
+    "state": "pending",
+    "title": "Brazil's data centers face $15 billion in lost investments over tax incentive delays",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-25T13:48:31.796423Z",
     "id": "t02feccfa2ebd",
     "item_ids": [
@@ -8181,12 +8193,13 @@
       "220902bd6d898580",
       "7d6eb1fe070a1c38",
       "c2047d4392df11ba",
-      "88f5bfc0a828ea1a"
+      "88f5bfc0a828ea1a",
+      "34e35f141d9f4f95"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T11:30:00Z",
+    "last_item_at": "2026-12-19T06:17:33Z",
     "state": "active",
-    "title": "OpenAI · Frontier · Gap · AI",
+    "title": "Frontier · AI · OpenAI · Gap",
     "topic_id": "ai-news"
   },
   {
@@ -9033,12 +9046,13 @@
       "15437028b9c43fb3",
       "793a2e98c021ebf7",
       "fc46316fb45e6afa",
-      "11f62121f2fe8763"
+      "11f62121f2fe8763",
+      "b5ca8948c42ddbf1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T11:44:47Z",
+    "last_item_at": "2026-12-18T10:20:21Z",
     "state": "active",
-    "title": "Miners · Trapped · India · Mine",
+    "title": "India · Miners · Trapped · Mine",
     "topic_id": "world-news"
   },
   {
@@ -13680,6 +13694,18 @@
     "last_item_at": "2026-11-23T11:38:55Z",
     "state": "pending",
     "title": "Search and rescue teams race against time after Nigeria boat tragedy",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-19T07:48:47.879185Z",
+    "id": "t5d7b962fb84d",
+    "item_ids": [
+      "0d81148e0048f562"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T16:28:36Z",
+    "state": "pending",
+    "title": "VIDEO: The Gangs of Gaza: Palestinian militias working for Israel",
     "topic_id": "world-news"
   },
   {
