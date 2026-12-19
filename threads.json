@@ -21667,6 +21667,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-19T01:16:43.284673Z",
+    "id": "t9ba92ea88a72",
+    "item_ids": [
+      "c6ad585a8ec2c4d8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T00:58:50Z",
+    "state": "pending",
+    "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-03T18:48:40.454621Z",
     "id": "t9bd031788e6f",
     "item_ids": [
@@ -25273,12 +25285,13 @@
       "c2eed9b6ce10163d",
       "b9765772a7ff2cc6",
       "803bdfa5d6121e28",
-      "87f6cdf15fac28b1"
+      "87f6cdf15fac28b1",
+      "cb94e56e015e1210"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T22:59:00Z",
+    "last_item_at": "2026-12-18T23:27:40Z",
     "state": "active",
-    "title": "China · Huang · Jensen · Nvidia",
+    "title": "Nvidia · China · Jensen · Huang",
     "topic_id": "world-news"
   },
   {
@@ -27450,12 +27463,13 @@
       "d249f29e6a0dbd95",
       "ff50d710f52b1bf3",
       "26fdd0227e78641b",
-      "1401b8a6c624a25b"
+      "1401b8a6c624a25b",
+      "1149fd5faad84e93"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T16:48:00Z",
+    "last_item_at": "2026-12-19T01:00:00Z",
     "state": "active",
-    "title": "Burnham · Abolish · House · Lords",
+    "title": "Burnham · House · Lords · Abolish",
     "topic_id": "world-news"
   },
   {
@@ -28465,6 +28479,18 @@
     "state": "pending",
     "title": "Why I Changed My Mind About the Death Penalty",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-19T01:16:43.284673Z",
+    "id": "tcaf450204fc9",
+    "item_ids": [
+      "750076b38c4f915e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T01:00:00Z",
+    "state": "pending",
+    "title": "U.S. Sending Marines to Guantánamo as Trump Hangs Military Threat Over Havana",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-04T22:48:29.878620Z",
