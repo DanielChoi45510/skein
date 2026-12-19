@@ -7764,12 +7764,13 @@
     "created_at": "2026-12-17T00:48:37.809788Z",
     "id": "t3076cab6a28d",
     "item_ids": [
-      "bae759d1b1362378"
+      "bae759d1b1362378",
+      "8d76e4de44fb7268"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T18:45:47Z",
-    "state": "pending",
-    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "last_item_at": "2026-12-18T20:56:56Z",
+    "state": "active",
+    "title": "Redis · Confirms · Breach",
     "topic_id": "ai-news"
   },
   {
@@ -22980,12 +22981,13 @@
       "364a30ce261139c1",
       "389a2164c75c6f51",
       "1ece7fbf84bd1a47",
-      "919ea11f1659d105"
+      "919ea11f1659d105",
+      "5a304a64470ee90c"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-19T02:20:02Z",
+    "last_item_at": "2026-12-19T05:26:16Z",
     "state": "active",
-    "title": "Judge · Administration · Trump · Blocks",
+    "title": "Judge · Trump · Administration · Blocks",
     "topic_id": "us-politics"
   },
   {
@@ -24908,12 +24910,13 @@
       "b67fca17bfceb41a",
       "a7a8ad779079feda",
       "34632d369deb33e7",
-      "1133abffce6500b4"
+      "1133abffce6500b4",
+      "117a2eabfc5a6c39"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T23:41:05Z",
+    "last_item_at": "2026-12-19T05:00:06Z",
     "state": "active",
-    "title": "Nvidia · China · A.I · AI",
+    "title": "Nvidia · AI · China · A.I",
     "topic_id": "us-politics"
   },
   {
@@ -31083,12 +31086,13 @@
     "created_at": "2026-12-18T21:48:37.310031Z",
     "id": "tdcb850b91632",
     "item_ids": [
-      "212a0f18c34deebe"
+      "212a0f18c34deebe",
+      "8d5517a62e97ac3a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T21:37:00Z",
-    "state": "pending",
-    "title": "France’s Government Survives No-Confidence Votes, Clearing Path for Budget",
+    "last_item_at": "2026-12-19T05:01:06Z",
+    "state": "active",
+    "title": "France · Budget",
     "topic_id": "world-news"
   },
   {
@@ -35703,6 +35707,18 @@
     "last_item_at": "2026-12-11T02:39:54Z",
     "state": "pending",
     "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-19T05:48:48.749328Z",
+    "id": "tfb82fe765fb1",
+    "item_ids": [
+      "b38d954d2d6ce4ec"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T21:51:46Z",
+    "state": "pending",
+    "title": "Immich v4.0",
     "topic_id": "ai-news"
   },
   {
