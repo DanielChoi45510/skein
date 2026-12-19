@@ -5834,6 +5834,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-19T14:48:44.475029Z",
+    "id": "t22932d2d57af",
+    "item_ids": [
+      "d3b309b5b1053aa2"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T13:01:23Z",
+    "state": "pending",
+    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-18T14:48:49.063888Z",
     "id": "t2299d802f7e8",
     "item_ids": [
@@ -13149,6 +13161,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-19T14:48:44.475029Z",
+    "id": "t58156186d478",
+    "item_ids": [
+      "a07a8ac8cb4dc729"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T13:52:23Z",
+    "state": "pending",
+    "title": "Vance is taking center stage at the Turning Point conference as he considers a run for president",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-04T08:48:31.977448Z",
     "id": "t58166bc8e2a9",
     "item_ids": [
@@ -19714,6 +19738,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-19T14:48:44.475029Z",
+    "id": "t8a32aab0c1c7",
+    "item_ids": [
+      "86a484d41b93bdd7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T12:38:29Z",
+    "state": "pending",
+    "title": "France deploys 70,000 police and imposes restrictions ahead of cost of living protests",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-16T17:48:45.822512Z",
     "id": "t8a43ed103883",
     "item_ids": [
@@ -22370,6 +22406,18 @@
     "last_item_at": "2026-12-11T23:10:41Z",
     "state": "pending",
     "title": "Cosmopolitan v5.0",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-19T14:48:44.475029Z",
+    "id": "t9e47a6dcb906",
+    "item_ids": [
+      "b17f2fbfd07a386d"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T14:00:00Z",
+    "state": "pending",
+    "title": "Of course AI can’t make GTA VI",
     "topic_id": "ai-news"
   },
   {
@@ -33661,10 +33709,11 @@
       "711d308b94cb67ac",
       "3d5be64dd9e471c2",
       "276e9e4cd28b42e6",
-      "28191601e5a000ef"
+      "28191601e5a000ef",
+      "ece11b3b688b16fb"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-18T13:13:05Z",
+    "last_item_at": "2026-12-19T14:26:00Z",
     "state": "active",
     "title": "Laptops",
     "topic_id": "tech-trackers"
