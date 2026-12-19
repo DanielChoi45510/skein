@@ -8292,12 +8292,13 @@
       "7d6eb1fe070a1c38",
       "c2047d4392df11ba",
       "88f5bfc0a828ea1a",
-      "34e35f141d9f4f95"
+      "34e35f141d9f4f95",
+      "a077186f78fc98de"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-19T06:17:33Z",
+    "last_item_at": "2026-12-19T15:00:00Z",
     "state": "active",
-    "title": "Frontier · AI · OpenAI · Gap",
+    "title": "AI · Frontier · OpenAI · Gap",
     "topic_id": "ai-news"
   },
   {
@@ -10397,7 +10398,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T15:41:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Is Letter Grading Better in Medical School?",
     "topic_id": "us-politics"
   },
@@ -19506,7 +19507,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T15:32:15Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Mexico · Brazil · Canada · Talks",
     "topic_id": "world-news"
   },
@@ -20241,6 +20242,18 @@
     "last_item_at": "2026-11-25T04:31:18Z",
     "state": "dormant",
     "title": "Islands · Security · Treaty · China",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-19T15:48:49.151407Z",
+    "id": "t8ec0516ae134",
+    "item_ids": [
+      "51cd3d4bfd5d7620"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T15:26:14Z",
+    "state": "pending",
+    "title": "Costa Rica extradites suspected drug trafficking ringleader to US",
     "topic_id": "world-news"
   },
   {
@@ -31168,7 +31181,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T15:24:44Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Agrees · Trump",
     "topic_id": "world-news"
   },
