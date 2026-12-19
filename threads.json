@@ -5235,6 +5235,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-19T12:14:57.988062Z",
+    "id": "t1eee6c5d88d6",
+    "item_ids": [
+      "326b2f13ef93526a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T12:00:27Z",
+    "state": "pending",
+    "title": "The Case for ‘Normie’ Politicians",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-02T21:48:22.806199Z",
     "id": "t1eefffb5e80a",
     "item_ids": [
@@ -6721,6 +6733,18 @@
     "topic_id": "jobs-market"
   },
   {
+    "created_at": "2026-12-19T12:14:57.988062Z",
+    "id": "t29c19f934f2f",
+    "item_ids": [
+      "35ea243a3d213f17"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T12:00:10Z",
+    "state": "pending",
+    "title": "My Year of Doomscrolling",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-11T22:48:47.693176Z",
     "id": "t29c3bca6e965",
     "item_ids": [
@@ -8069,6 +8093,18 @@
     "state": "pending",
     "title": "SEC and LSU strike deal to avert expulsion threat after player eligibility dispute",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-19T12:14:57.988062Z",
+    "id": "t32130374303b",
+    "item_ids": [
+      "a3ba49b0d9aaf2d8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T12:00:14Z",
+    "state": "pending",
+    "title": "Bob Woodward’s Secrets",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-13T18:48:36.228148Z",
@@ -10931,7 +10967,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T12:04:02Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
     "topic_id": "us-politics"
   },
@@ -11637,6 +11673,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-19T12:14:57.988062Z",
+    "id": "t4d4c1c92d292",
+    "item_ids": [
+      "038bae67531041ec"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T11:59:43Z",
+    "state": "pending",
+    "title": "Fire contained at a major aviation and defense company in eastern France",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-08T11:48:43.348404Z",
     "id": "t4d4d4e175a0b",
     "item_ids": [
@@ -12306,6 +12354,18 @@
     "last_item_at": "2026-12-09T20:38:00Z",
     "state": "pending",
     "title": "NEWSLETTER: From the Gulf bureau: Nine months of war",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-19T12:14:57.988062Z",
+    "id": "t53033c71b8d4",
+    "item_ids": [
+      "3bb1d8fb52ed2668"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T12:00:00Z",
+    "state": "pending",
+    "title": "A Succession Crisis at the UN",
     "topic_id": "world-news"
   },
   {
@@ -14609,6 +14669,18 @@
     "last_item_at": "2026-12-17T00:59:09Z",
     "state": "pending",
     "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-19T12:14:57.988062Z",
+    "id": "t647a67c9f4dd",
+    "item_ids": [
+      "046b9cab95c0e782"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T12:00:27Z",
+    "state": "pending",
+    "title": "A Lame-Duck Trump Faces a Changing World",
     "topic_id": "world-news"
   },
   {
@@ -18871,6 +18943,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-19T12:14:57.988062Z",
+    "id": "t8578ae771cee",
+    "item_ids": [
+      "17222ca3d5024cc5"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T12:00:20Z",
+    "state": "pending",
+    "title": "A Conversation About Jesus, Faith and Christmas",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-04T00:48:57.190767Z",
     "id": "t857e06f31088",
     "item_ids": [
@@ -19891,12 +19975,13 @@
     "created_at": "2026-12-18T20:48:47.732767Z",
     "id": "t8d256f4f57cb",
     "item_ids": [
-      "b62978525652d443"
+      "b62978525652d443",
+      "fd57d671d4f81717"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T19:50:41Z",
-    "state": "pending",
-    "title": "Fresh talks on future of Chagos Islands set for new year",
+    "last_item_at": "2026-12-19T12:00:00Z",
+    "state": "active",
+    "title": "The Faraway Islands Still Fighting for International Law",
     "topic_id": "world-news"
   },
   {
@@ -22474,6 +22559,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-19T12:14:57.988062Z",
+    "id": "t9fd775bd8c3e",
+    "item_ids": [
+      "0b7450e870888952"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T12:00:07Z",
+    "state": "pending",
+    "title": "The Ripple Effect of a Girl’s Education",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-30T10:48:37.088411Z",
     "id": "t9fe0e1211112",
     "item_ids": [
@@ -23822,12 +23919,13 @@
     "item_ids": [
       "3c37785fd0d99fac",
       "382a89549f52ab18",
-      "c59151606b97b7b4"
+      "c59151606b97b7b4",
+      "0f56c9579c8be7d7"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T19:51:00Z",
+    "last_item_at": "2026-12-19T12:00:19Z",
     "state": "active",
-    "title": "The Upside of Trump",
+    "title": "Trump Is Scrooged",
     "topic_id": "world-news"
   },
   {
@@ -28990,6 +29088,18 @@
     "state": "pending",
     "title": "The Effects of Alzheimer’s on Our Caregivers",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-19T12:14:57.988062Z",
+    "id": "tcd594a72b4d7",
+    "item_ids": [
+      "6cf134d7f3d8a270"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T12:00:00Z",
+    "state": "pending",
+    "title": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-11-23T01:41:04.329483Z",
@@ -35165,6 +35275,18 @@
     "last_item_at": "2026-12-11T12:28:05Z",
     "state": "pending",
     "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+    "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-19T12:14:57.988062Z",
+    "id": "tf68dee94753f",
+    "item_ids": [
+      "6a0ffece644964cf"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T08:04:59Z",
+    "state": "pending",
+    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
     "topic_id": "ai-news"
   },
   {
