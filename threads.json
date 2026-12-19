@@ -5327,7 +5327,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T04:44:01Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Manslaughter · Charges · Zealand · Mine",
     "topic_id": "world-news"
   },
@@ -16236,10 +16236,11 @@
       "d8db87bca3dd2192",
       "2243dc679931aad7",
       "97d0c2f175e1af32",
-      "6d86664f37c79127"
+      "6d86664f37c79127",
+      "3217dcc4a02e96aa"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T22:21:37Z",
+    "last_item_at": "2026-12-19T03:33:24Z",
     "state": "active",
     "title": "Epstein · Files · Bill · Trump",
     "topic_id": "world-news"
@@ -19326,12 +19327,13 @@
       "18667c5a5061b53e",
       "515165888157e83d",
       "bb8c35d0a2269fec",
-      "76621e50208ee099"
+      "76621e50208ee099",
+      "1f60325b1fa78e85"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T22:12:08Z",
-    "state": "cooling",
-    "title": "El · Record-Breaking · Ni · Global",
+    "last_item_at": "2026-12-19T04:47:47Z",
+    "state": "active",
+    "title": "Record-Breaking · Global · El · Ni",
     "topic_id": "world-news"
   },
   {
@@ -25658,6 +25660,18 @@
     "state": "pending",
     "title": "Apple removed my open-source app from EU App Stores after 9 years",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-19T04:48:48.683603Z",
+    "id": "tb58b7fc85c23",
+    "item_ids": [
+      "032a9918ed54be29"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T23:16:09Z",
+    "state": "pending",
+    "title": "Court deals Trump setback in effort to ban foreign students at Harvard",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -33894,7 +33908,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T04:05:14Z",
-    "state": "active",
+    "state": "cooling",
     "title": "India · Trade · Deal",
     "topic_id": "us-politics"
   },
