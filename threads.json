@@ -569,10 +569,11 @@
       "79dae620c41c12e6",
       "c3afa340cbd5fd74",
       "e7fca6c17e556406",
-      "264becf7d9d664d5"
+      "264becf7d9d664d5",
+      "e1d7e539b8007687"
     ],
     "kind": "fixed",
-    "last_item_at": "2026-12-18T11:25:00Z",
+    "last_item_at": "2026-12-19T00:00:00Z",
     "state": "active",
     "title": "Financials",
     "topic_id": "markets"
@@ -21822,7 +21823,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T00:09:58Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Nuclear · Deal · Saudi · Arabia",
     "topic_id": "us-politics"
   },
@@ -22936,10 +22937,11 @@
       "4a9b7969547b01c8",
       "d41e5ee0096500b7",
       "364a30ce261139c1",
-      "389a2164c75c6f51"
+      "389a2164c75c6f51",
+      "1ece7fbf84bd1a47"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T21:03:03Z",
+    "last_item_at": "2026-12-18T23:54:13Z",
     "state": "active",
     "title": "Judge · Administration · Trump · Blocks",
     "topic_id": "us-politics"
@@ -26007,6 +26009,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-19T00:48:27.507311Z",
+    "id": "tb85b7d9339ee",
+    "item_ids": [
+      "5bd559d3620895a8"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T00:00:00Z",
+    "state": "pending",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "topic_id": "ai-news"
+  },
+  {
     "created_at": "2026-11-24T05:48:25.381856Z",
     "id": "tb86d71fd0b9b",
     "item_ids": [
@@ -28632,7 +28646,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T00:15:44Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "US civil rights agency drops 60-year-old requirement for companies to report demographic data",
     "topic_id": "us-politics"
   },
@@ -32018,12 +32032,13 @@
     "item_ids": [
       "67237a1d419bf7d1",
       "3fafb7165ac29cdc",
-      "bd78f55ca03d2e8f"
+      "bd78f55ca03d2e8f",
+      "d464d9e4f94d9f9a"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T15:20:26Z",
+    "last_item_at": "2026-12-18T23:47:40Z",
     "state": "active",
-    "title": "House · Andy · Ethics · Ogles",
+    "title": "House · Rep · Andy · Ethics",
     "topic_id": "us-politics"
   },
   {
@@ -32405,6 +32420,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-19T00:48:27.507311Z",
+    "id": "te8092e38b9c8",
+    "item_ids": [
+      "3f233ed32155ed1a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T23:52:00Z",
+    "state": "pending",
+    "title": "Democrats Are Backing a Reform That Could Make Politics Worse",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-11-22T09:09:42.410739Z",
     "id": "te86729cd3c05",
     "item_ids": [
@@ -32429,12 +32456,13 @@
       "1df3feaf8aedb8b3",
       "0bfb6749bdfd01b4",
       "e7f750fcfffadf73",
-      "485a73863297db40"
+      "485a73863297db40",
+      "ba6e21f116c35639"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T14:56:37Z",
+    "last_item_at": "2026-12-18T21:33:27Z",
     "state": "active",
-    "title": "Saudi · Houthis · Houthi · Attack",
+    "title": "Houthis · Houthi · Attack · Saudi",
     "topic_id": "world-news"
   },
   {
