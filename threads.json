@@ -4841,7 +4841,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T11:00:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Rubio · Marco · Foreign · Policy",
     "topic_id": "world-news"
   },
@@ -5003,6 +5003,18 @@
     "last_item_at": "2026-12-14T06:51:11Z",
     "state": "pending",
     "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-19T11:48:46.986858Z",
+    "id": "t1d332213033f",
+    "item_ids": [
+      "b17b5551da88fd76"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T11:00:08Z",
+    "state": "pending",
+    "title": "The Canadian Books We Loved in 2026",
     "topic_id": "world-news"
   },
   {
@@ -6895,7 +6907,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T11:30:00Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Why MLB’s 2027 Season Is In Trouble",
     "topic_id": "world-news"
   },
@@ -9958,6 +9970,18 @@
     "state": "pending",
     "title": "National Australia Bank says cyberattack disrupts banking services",
     "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-19T11:48:46.986858Z",
+    "id": "t4029e7963865",
+    "item_ids": [
+      "9486197d2b15a3af"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T11:23:10Z",
+    "state": "pending",
+    "title": "Short Story",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-01T06:48:39.201242Z",
@@ -13199,6 +13223,18 @@
     "state": "cooling",
     "title": "These Two Women Are Driving Europe’s Rightward Shift",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-19T11:48:46.986858Z",
+    "id": "t597f3bd5e3c1",
+    "item_ids": [
+      "2f7bf692dfbadb71"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T11:03:51Z",
+    "state": "pending",
+    "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+    "topic_id": "us-politics"
   },
   {
     "created_at": "2026-11-22T09:09:42.410739Z",
@@ -20411,7 +20447,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T11:10:54Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Trump · AI · Cybersecurity",
     "topic_id": "us-politics"
   },
@@ -21828,10 +21864,11 @@
       "45d2b5f16b4468de",
       "478e210e3f35a3dd",
       "699733c52928604a",
-      "d0750bf2ad5fec98"
+      "d0750bf2ad5fec98",
+      "0ac9fa5627f120bc"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T09:24:09Z",
+    "last_item_at": "2026-12-19T11:00:00Z",
     "state": "active",
     "title": "Court · Hear · Jean · Carroll",
     "topic_id": "us-politics"
@@ -30228,7 +30265,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T11:00:10Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Inside the Freakout Over Encryption",
     "topic_id": "us-politics"
   },
@@ -30668,6 +30705,18 @@
     "last_item_at": "2026-11-23T17:33:00Z",
     "state": "dormant",
     "title": "Artificial Intelligence Can’t Replace a Doctor",
+    "topic_id": "us-politics"
+  },
+  {
+    "created_at": "2026-12-19T11:48:46.986858Z",
+    "id": "td9a3c89e9f2b",
+    "item_ids": [
+      "ad63d420a6c54043"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T11:00:00Z",
+    "state": "pending",
+    "title": "Medicare for All’s Trans-Surgery Mandate Shows the Left’s True Colors",
     "topic_id": "us-politics"
   },
   {
@@ -33605,10 +33654,11 @@
       "567831e7d25e1773",
       "2d13c4721c98829e",
       "c9fe02240a7f6b9c",
-      "64ceecfdfa10df6a"
+      "64ceecfdfa10df6a",
+      "751f04868b5a1132"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-17T21:51:33Z",
+    "last_item_at": "2026-12-19T10:49:00Z",
     "state": "active",
     "title": "Tablets",
     "topic_id": "tech-trackers"
@@ -34366,6 +34416,18 @@
     "last_item_at": "2026-11-20T23:16:00Z",
     "state": "pending",
     "title": "Indian Man Sentenced to Almost 20 Years in Murder-for-Hire Plot on U.S. Soil",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-19T11:48:46.986858Z",
+    "id": "tf23e9fc50097",
+    "item_ids": [
+      "bd757985bea0540a"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T11:00:00Z",
+    "state": "pending",
+    "title": "Frederic Church, America’s Panoramist",
     "topic_id": "world-news"
   },
   {
@@ -35980,6 +36042,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-19T11:48:46.986858Z",
+    "id": "tfbd2e74d83c1",
+    "item_ids": [
+      "179aafb3a672cf88"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T11:00:00Z",
+    "state": "pending",
+    "title": "The GOP’s Looming Trump Problem in 2028",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-17T20:48:47.197772Z",
     "id": "tfbedd26e4532",
     "item_ids": [
@@ -36159,6 +36233,18 @@
     "state": "pending",
     "title": "Sierra completes 3 months of work in 2 days with Codex",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-19T11:48:46.986858Z",
+    "id": "tfd20441c7a7e",
+    "item_ids": [
+      "7e20f1db930cca63"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T11:29:00Z",
+    "state": "pending",
+    "title": "Spider-Man, Sportsbooks, and GTA VI: The Business of Culture in 2026",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-12T18:48:36.839064Z",
