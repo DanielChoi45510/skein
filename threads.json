@@ -10870,6 +10870,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-19T02:48:53.829815Z",
+    "id": "t476236cc492e",
+    "item_ids": [
+      "7f0fda0ac2ec3e9e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T20:50:26Z",
+    "state": "pending",
+    "title": "New versions of CockroachDB are going to be closed source",
+    "topic_id": "jobs-market"
+  },
+  {
     "created_at": "2026-12-03T22:48:39.012636Z",
     "id": "t4771aff91fd3",
     "item_ids": [
@@ -11895,7 +11907,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T02:03:40Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Judge · Transgender · Ban · Sports",
     "topic_id": "us-politics"
   },
@@ -16688,12 +16700,13 @@
       "3298713995b15316",
       "6545db87281ad58e",
       "e84826799faf6e6f",
-      "32862f55b034ae5a"
+      "32862f55b034ae5a",
+      "d6aa18c5f02ff355"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-10T15:00:00Z",
-    "state": "cooling",
-    "title": "Anthropic · Put · AI",
+    "last_item_at": "2026-12-18T00:00:00Z",
+    "state": "active",
+    "title": "AI · Anthropic · Put",
     "topic_id": "ai-news"
   },
   {
@@ -20769,6 +20782,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-19T02:48:53.829815Z",
+    "id": "t95346514914c",
+    "item_ids": [
+      "fa4a7e954a6e8a10"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T01:56:07Z",
+    "state": "pending",
+    "title": "Second Google engineer resigns publicly amid AI concerns",
+    "topic_id": "us-politics"
+  },
+  {
     "created_at": "2026-12-01T00:48:30.028723Z",
     "id": "t9536dd5fd235",
     "item_ids": [
@@ -22950,10 +22975,11 @@
       "d41e5ee0096500b7",
       "364a30ce261139c1",
       "389a2164c75c6f51",
-      "1ece7fbf84bd1a47"
+      "1ece7fbf84bd1a47",
+      "919ea11f1659d105"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T23:54:13Z",
+    "last_item_at": "2026-12-19T02:20:02Z",
     "state": "active",
     "title": "Judge · Administration · Trump · Blocks",
     "topic_id": "us-politics"
@@ -24275,7 +24301,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T01:30:52Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Summit · G20 · Leaders · World",
     "topic_id": "us-politics"
   },
@@ -30007,7 +30033,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-05T01:42:21Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "South · Africa · ANC",
     "topic_id": "world-news"
   },
@@ -32987,6 +33013,18 @@
     "state": "pending",
     "title": "Would You Buy a Used Civilization From This Man?",
     "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-19T02:48:53.829815Z",
+    "id": "tec341bf38bc4",
+    "item_ids": [
+      "f6de8fae77277eed"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-18T19:57:18Z",
+    "state": "pending",
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "topic_id": "ai-news"
   },
   {
     "created_at": "2026-12-06T14:48:42.227953Z",
