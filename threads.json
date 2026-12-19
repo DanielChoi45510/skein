@@ -8797,7 +8797,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T16:51:28Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Lawmaker · AI",
     "topic_id": "us-politics"
   },
@@ -13278,7 +13278,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T17:06:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "French · Presidential · Race",
     "topic_id": "world-news"
   },
@@ -17725,7 +17725,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T16:49:13Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Supreme · AR-15 · Court · Gun",
     "topic_id": "us-politics"
   },
@@ -19718,10 +19718,11 @@
       "6b513459c90787f6",
       "f19952e07e0b47a3",
       "054236011b0f90ba",
-      "dd3fc2e6a56c0861"
+      "dd3fc2e6a56c0861",
+      "964315ccb9a4de86"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T16:52:15Z",
+    "last_item_at": "2026-12-19T16:50:21Z",
     "state": "active",
     "title": "Cosmic · Galaxy · Nebula",
     "topic_id": "world-news"
