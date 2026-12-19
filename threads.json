@@ -6552,12 +6552,13 @@
     "created_at": "2026-12-17T00:48:37.809788Z",
     "id": "t2907576107e9",
     "item_ids": [
-      "97dca7e5c9821ff2"
+      "97dca7e5c9821ff2",
+      "9d337a1005a6c593"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-17T00:00:00Z",
-    "state": "pending",
-    "title": "A Ukrainian Lieutenant’s Choice: Brave the Kill Zone, or Watch Two Men Die",
+    "last_item_at": "2026-12-19T03:00:00Z",
+    "state": "active",
+    "title": "Kill · Zone",
     "topic_id": "world-news"
   },
   {
@@ -14378,12 +14379,13 @@
     "created_at": "2026-12-18T08:48:26.713455Z",
     "id": "t63ac5d1251c5",
     "item_ids": [
-      "0e39b3a26e7c0d34"
+      "0e39b3a26e7c0d34",
+      "0e65c8454512e843"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T08:15:18Z",
-    "state": "pending",
-    "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+    "last_item_at": "2026-12-19T03:10:23Z",
+    "state": "active",
+    "title": "Japan · Spending",
     "topic_id": "world-news"
   },
   {
@@ -30224,6 +30226,18 @@
     "state": "pending",
     "title": "[AINews] Perplexity hits a $1B revenue run rate, up 4x in 2026",
     "topic_id": "ai-news"
+  },
+  {
+    "created_at": "2026-12-19T03:48:48.404922Z",
+    "id": "td7e2fcb505fb",
+    "item_ids": [
+      "6424e3220bfaf11e"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T01:58:10Z",
+    "state": "pending",
+    "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+    "topic_id": "world-news"
   },
   {
     "created_at": "2026-12-01T16:48:39.556753Z",
