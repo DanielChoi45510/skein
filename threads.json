@@ -1466,12 +1466,13 @@
       "5f4051c8cd1e5e3a",
       "78c14a08fe522e1b",
       "52f4e92bae2ebd85",
-      "f28783c364084b50"
+      "f28783c364084b50",
+      "02805e9c87643522"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-18T17:27:15Z",
+    "last_item_at": "2026-12-19T21:31:05Z",
     "state": "active",
-    "title": "JD · Vance · 2028",
+    "title": "Vance · JD · 2028",
     "topic_id": "us-politics"
   },
   {
@@ -3931,7 +3932,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T21:47:46Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Supreme · Court · Privacy",
     "topic_id": "us-politics"
   },
@@ -4768,7 +4769,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T21:35:31Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Supreme · Court · Alabama · Map",
     "topic_id": "us-politics"
   },
@@ -5816,7 +5817,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T21:32:50Z",
-    "state": "active",
+    "state": "cooling",
     "title": "National Park Service will now allow guns in visitor centers, other public building areas",
     "topic_id": "us-politics"
   },
@@ -7132,7 +7133,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-09T21:34:37Z",
-    "state": "cooling",
+    "state": "dormant",
     "title": "Nancy · Pelosi · House · Congress",
     "topic_id": "us-politics"
   },
@@ -8778,12 +8779,13 @@
     "created_at": "2026-12-19T18:48:35.773985Z",
     "id": "t36c09d112808",
     "item_ids": [
-      "18e0c7122cfc7ce9"
+      "18e0c7122cfc7ce9",
+      "97bc280dc681a4ba"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-19T18:32:00Z",
-    "state": "pending",
-    "title": "Three People Rescued After U.S. Strike on Suspected Drug Boat",
+    "last_item_at": "2026-12-19T21:06:04Z",
+    "state": "active",
+    "title": "People · Strike",
     "topic_id": "world-news"
   },
   {
@@ -12115,11 +12117,12 @@
       "2a65f9c38c789387",
       "11cf765adec7cdb7",
       "02ab9fe6e4972906",
-      "22e6318cffdd6eed"
+      "22e6318cffdd6eed",
+      "043289c3037a45d1"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-16T02:03:40Z",
-    "state": "cooling",
+    "last_item_at": "2026-12-19T21:36:25Z",
+    "state": "active",
     "title": "Judge · Transgender · Ban · Sports",
     "topic_id": "us-politics"
   },
@@ -12452,6 +12455,18 @@
     "last_item_at": "2026-12-09T20:38:00Z",
     "state": "pending",
     "title": "NEWSLETTER: From the Gulf bureau: Nine months of war",
+    "topic_id": "world-news"
+  },
+  {
+    "created_at": "2026-12-19T21:48:30.726239Z",
+    "id": "t5273e1823129",
+    "item_ids": [
+      "d8c6e4f7d0332cc3"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T20:21:06Z",
+    "state": "pending",
+    "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports",
     "topic_id": "world-news"
   },
   {
@@ -16520,12 +16535,13 @@
       "2243dc679931aad7",
       "97d0c2f175e1af32",
       "6d86664f37c79127",
-      "3217dcc4a02e96aa"
+      "3217dcc4a02e96aa",
+      "fc743960cb339979"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-19T03:33:24Z",
+    "last_item_at": "2026-12-19T20:38:17Z",
     "state": "active",
-    "title": "Epstein · Files · Bill · Trump",
+    "title": "Trump · Files · Bill · Epstein",
     "topic_id": "world-news"
   },
   {
@@ -19066,6 +19082,18 @@
     "topic_id": "world-news"
   },
   {
+    "created_at": "2026-12-19T21:48:30.726239Z",
+    "id": "t851784288519",
+    "item_ids": [
+      "ccd0e51520a9e8b7"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T21:13:06Z",
+    "state": "pending",
+    "title": "Trump says he wants group probing alleged China interference to work longer",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-08T18:48:45.332553Z",
     "id": "t852c772b90c2",
     "item_ids": [
@@ -20705,7 +20733,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T20:49:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "We Keep Our Politics Out of the ABA Council",
     "topic_id": "us-politics"
   },
@@ -34088,10 +34116,11 @@
       "e4823e4951d93f8d",
       "bd0c7f49abd60cab",
       "d2998be2b517b340",
-      "f8bd2f3a589721a5"
+      "f8bd2f3a589721a5",
+      "e119ebe0ee2e613d"
     ],
     "kind": "tracker",
-    "last_item_at": "2026-12-18T15:37:47Z",
+    "last_item_at": "2026-12-19T20:30:00Z",
     "state": "active",
     "title": "Wearables",
     "topic_id": "tech-trackers"
