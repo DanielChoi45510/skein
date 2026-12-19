@@ -2188,6 +2188,18 @@
     "topic_id": "us-politics"
   },
   {
+    "created_at": "2026-12-19T19:48:46.588908Z",
+    "id": "t085e85c26a1d",
+    "item_ids": [
+      "4030b1dbfec3f1fb"
+    ],
+    "kind": "story",
+    "last_item_at": "2026-12-19T19:07:20Z",
+    "state": "pending",
+    "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+    "topic_id": "world-news"
+  },
+  {
     "created_at": "2026-12-06T09:48:25.718201Z",
     "id": "t0869e6f645c3",
     "item_ids": [
@@ -7057,7 +7069,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T19:01:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Mamdani · Zohran",
     "topic_id": "us-politics"
   },
@@ -9522,7 +9534,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T19:04:00Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Exoskeletons and Robotic Caregivers: Inside Japan’s Bet on Age Tech",
     "topic_id": "world-news"
   },
@@ -18454,7 +18466,7 @@
     ],
     "kind": "story",
     "last_item_at": "2026-12-16T19:26:16Z",
-    "state": "active",
+    "state": "cooling",
     "title": "Immigration · Charged · Alex · Pretti",
     "topic_id": "world-news"
   },
@@ -31422,10 +31434,11 @@
       "2bd8e38e262fc731",
       "c27076dfe3c04ce3",
       "559bb7f05d1eae4f",
-      "549c63d6508df97e"
+      "549c63d6508df97e",
+      "b724622337cd45ff"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-19T18:39:05Z",
+    "last_item_at": "2026-12-19T19:04:41Z",
     "state": "active",
     "title": "Serbia · Blast · Serbian · Factory",
     "topic_id": "world-news"
@@ -34334,12 +34347,13 @@
     "id": "tef9b700d49e1",
     "item_ids": [
       "50f14314eeaed36d",
-      "df2cedd1128049aa"
+      "df2cedd1128049aa",
+      "b8dae1d00ed72b3b"
     ],
     "kind": "story",
-    "last_item_at": "2026-12-13T13:12:00Z",
-    "state": "cooling",
-    "title": "Protest · Israel · Government",
+    "last_item_at": "2026-12-19T19:12:24Z",
+    "state": "active",
+    "title": "Thousands · Israel · Protest · Government",
     "topic_id": "world-news"
   },
   {
